@@ -1,0 +1,39 @@
+version: '1.17'
+stats: true
+storage:
+  # SQL kullanmak istiyorsanız bunu "sql" yapın.
+  type: yaml
+  # SQL kullanmıyorsanız bu ayarların etkisi yoktur.
+  database:
+    # Valid values: mysql, mariadb
+    type: mysql
+    address: localhost
+    port: 3306
+    name: chatcolor_db
+    user: database_user
+    password: "DEGISTIR"
+settings:
+  event-priority: LOWEST
+  auto-save: true
+  save-interval: 10
+  color-override: false
+  notify-others: false
+  join-message: false
+  confirm-timeout: 15
+  default-color: '&7'
+  command-name: chatcolor
+  force-group-colors: true
+  default-color-enabled: true
+  command-opens-gui: false
+  ignore-symbol-prefixes: true
+  remove-inaccessible-colors: false
+  hide-custom-color-prefix: false
+placeholders:
+- '[item]'
+default:
+  code: 1
+  color: '&7'
+
+# db7fd9d1-a39f-4673-88f8-72b461a6f139
+# 0sBc7WpqZJrHFOTSV60KQFpXrGOW7CjZx
+# bbb-%%__BUILTBYBIT__%%

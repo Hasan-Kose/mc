@@ -1,0 +1,180 @@
+# AxGraves Eklentisi Yapılandırma Dosyası (config.yml)
+# Çeviren: Minecraft Sihirbazı
+
+# Eklenti tarafından kullanılan önek (prefix).
+prefix: '<gradient:#F08080:#B23A3A><b>ᴍᴇᴢᴀʀ</b></gradient> &8| '
+
+# Mezarların ne kadar hızlı kaybolması gerektiğini belirler (saniye cinsinden).
+# Bir sonraki sunucu yeniden başlatılmasına kadar kalması için -1 olarak ayarlayın.
+# saniye cinsinden
+despawn-time-seconds: 600
+
+# Süresi dolduğunda mezarların tüm eşyaları yere düşürmesi gerekir mi?
+# 'false' ise: eşyalar silinir.
+drop-items: true
+
+# 'drop-items' true ise, düşen eşyaların bir hızı/ivmesi olmalı mı?
+# (düştüklerinde etrafa yayılmalı mı, yoksa tek bir blokta mı kalmalı?)
+dropped-item-velocity: true
+
+# Oyuncuların 'Shift + Sağ Tık' yaparak bir ölüm sandığındaki tüm eşyaları anında alabilme yeteneği olmalı mı?
+enable-instant-pickup: true
+
+# Sadece 'enable-instant-pickup' true ise çalışır.
+# Bu ayar, yalnızca mezarın sahibinin eşyaları anında alabilmesini sağlar.
+instant-pickup-only-own: true
+
+# Eğer 'keep-inventory' (envanteri koru) özelliğinin çalışmasını istiyorsanız, bu ayarı kapatmalısınız.
+override-keep-inventory: false
+
+# Etkinleştirilirse, başka bir eklenti korumaya çalışsa bile seviyeler ölümde alınır ve mezarda saklanır.
+override-keep-level: false
+
+# Mezar hologramlarının ne kadar yükseğe doğması gerekir?
+# Sadece yeni mezarlar için geçerlidir.
+hologram-height: 1.5
+
+# Oyuncu kafasının ne kadar yüksekte olması gerekir?
+# Bazı sürümlerde, bazı istemcilerde (client) kafalar yere gömülmüş görünebilir.
+# Bunu düzeltmek için bu seçeneği VEYA ViaVersion'ın hologram-y ayarını kullanın.
+# Sadece yeni mezarlar için geçerlidir.
+head-height: -1.2
+
+# true: Kafa 360 derecenin tamamında dönebilir.
+# false: Kafa yalnızca 4 yöne (kuzey, doğu, güney, batı) bakabilir.
+rotate-head-360: true
+
+# Kafa otomatik olarak dönmeli mi?
+auto-rotation:
+  enabled: false
+  speed: 10.0
+
+# true: Yalnızca ölen kişi ve 'axgraves.admin' iznine sahip olanlar mezarı açabilir.
+# false: Herkes mezarı açabilir.
+interact-only-own: true
+
+# Oyuncu öldüğünde herhangi bir tecrübe (XP) kaybetmeli mi?
+# Bu bir yüzdelik değerdir, bu nedenle 1.0 %100 XP'yi korur.
+xp-keep-percentage: 1.0
+
+# Eşyalar mezarda saklansın mı?
+# Devre dışı bırakılırsa eşyalar yere düşer.
+store-items: true
+
+# Eklenti, tecrübe puanlarını (XP) mezarlarda depolamalı mı?
+# Devre dışı bırakılırsa, XP yere düşecektir.
+store-xp: true
+
+# Eşyalar mezara hangi sırayla yerleştirilmelidir?
+# Diğer tüm eşyalar bu belirtilenlerden SONRA yerleştirilecektir.
+# değerler: ARMOR (Zırh), HAND (Ana El), OFFHAND (İkincil El)
+grave-item-order:
+- ARMOR
+- HAND
+- OFFHAND
+
+# Zırh parçaları otomatik olarak kuşanılmalı mı?
+auto-equip-armor: true
+
+# Bir oyuncu aynı anda kaç mezara sahip olabilir?
+# Limite ulaşılırsa, en eski mezar silinir.
+# Devre dışı bırakmak için -1 olarak ayarlayın.
+# Oyunculara 'axgraves.limit.<miktar>' iznini vererek bu limiti geçersiz kılabilirsiniz.
+grave-limit: -1
+
+# Tüm eşyalar mezardan alındığında mezar kaybolmalı mı?
+despawn-when-empty: true
+
+save-graves:
+  # Sunucu durduğunda mezarlar kaydedilmeli mi?
+  enabled: true
+  # Mezarlar ne sıklıkla otomatik kaydedilmelidir?
+  # -1 olarak ayarlamak, yalnızca sunucu kapanırken kaydedilmesini sağlar (bir çökme durumunda kaydedilmeyebilir).
+  auto-save-seconds: 30
+
+# Varsayılan olarak her mezar, oyuncunun kafasını kullanacaktır.
+# Bu ayar ile bunu geçersiz kılabilirsiniz.
+custom-grave-skull:
+  enabled: false
+  base64: ''
+
+# İstediğiniz sayıda dünya ekleyebilirsiniz.
+# Eğer bir dünya tanımlamazsanız, eklenti o boyutun varsayılan dünya limitlerini kullanacaktır.
+spawn-height-limits:
+  world: # Normal Dünya
+    min: -64
+    max: 319
+  world_nether: # Nether
+    min: 0
+    max: 319
+  world_the_end: # End
+    min: 0
+    max: 319
+
+# En az 1 tane tanımlamanız gerekir.
+# Güncellenmesi için yeniden başlatma gereklidir.
+command-aliases:
+- axgraves
+- mezar
+- mezarlar
+- grave
+- graves
+
+# %world% yer tutucusu (placeholder) için kullanılır.
+# Burada bir dünya tanımlanmazsa, dünyanın orijinal adını kullanır.
+# Not: Dünya adları büyük/küçük harf duyarlıdır (case-sensitive).
+world-name:
+  world: Dünya
+  world_nether: Nether
+  world_the_end: End
+
+# Mezarların doğmayacağı dünyaların listesi.
+# Büyük/küçük harf duyarlıdır (case-sensitive).
+disabled-worlds:
+- blacklisted_world
+
+# Oyuncular aşağıdaki nedenlerden herhangi biriyle ölürse, mezar oluşturulmaz.
+# Geçerli değerlerin listesi: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
+# Büyük/küçük harf duyarlıdır.
+blacklisted-death-causes:
+- EXAMPLE_DEATH_CAUSE
+
+# Ölüm anında silinecek ve mezarlarda görünmeyecek eşyaların listesi.
+blacklisted-items:
+  '1': # Örnek Kara Listeye Alınmış Eşya Tanımı
+    material: barrier # Malzeme türü (bariyer)
+    name-contains: Yasaklı öğe adı # Adında bu ifadeyi içeren eşyalar
+
+# Ölüm olayının öncelik düzeyi. Her şey çalışıyorsa dokunmayınız.
+# Mezarlar boş oluşuyorsa daha düşük bir değer deneyiniz (düşük = önce çalışır).
+# Değerler: LOWEST, LOW, NORMAL, HIGH, HIGHEST, MONITOR
+# Değişiklik için yeniden başlatma gerekir.
+death-listener-priority: HIGHEST
+
+# Hologram gösterimleri için ayarlar.
+holograms:
+  # Görünmez yapmak için 00000000 olarak ayarlayın.
+  # Biçim (onaltılık - hexadecimal): AARRGGBB
+  background-color: 00000000
+  # liste: left (sol), right (sağ), center (orta)
+  alignment: center
+  # liste: fixed (sabit), vertical (dikey), horizontal (yatay), center (orta)
+  billboard: VERTICAL
+  # Gösterimlerin arkasındaki bloklar/varlıklar görünür olmalı mı?
+  see-through: false
+  # Yazıların gölgesi olsun mu?
+  shadow: true
+
+# Eklenti, yeni bir güncelleme olup olmadığını size bildirmeli mi?
+update-notifier:
+  # Etkinleştirilirse, mesaj konsolda görüntülenir.
+  enabled: true
+  # Etkinleştirilirse, '<eklenti-adı>.update-notify' iznine sahip tüm oyunculara katıldıklarında güncelleme mesajı yayınlanır.
+  on-join: true
+
+# Konsola ayrıntılı hata ayıklama bilgisi yazar.
+# Yalnızca geliştirici isterse açınız.
+debug: false
+
+# Düzenlemeyin
+version: '19'

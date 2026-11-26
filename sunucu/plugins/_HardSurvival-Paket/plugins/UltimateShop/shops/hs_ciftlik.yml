@@ -1,0 +1,1198 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ DÜKKÂN · ÇIFTLIK
+#  Çürüyen satış + talep duyarlı alış fiyatları.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+settings:
+  menu: hs-sablon-hs_ciftlik
+  buy-more: true
+  shop-name: '&8çɪғᴛʟɪᴋ'
+  hide-message: false
+items:
+  A:
+    display-name: '&#33EEBB&lBuğday'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: WHEAT
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.78 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 1.78
+        max-amount: 3.56
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.56 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.17
+        max-amount: 0.56
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.17 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  B:
+    display-name: '&#33EEBB&lHavuç'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: CARROT
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.07 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 1.07
+        max-amount: 2.13
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.33 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.1
+        max-amount: 0.33
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.1 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  C:
+    display-name: '&#33EEBB&lPatates'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: POTATO
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.07 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 1.07
+        max-amount: 2.13
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.33 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.1
+        max-amount: 0.33
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.1 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  D:
+    display-name: '&#33EEBB&lPancar'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: BEETROOT
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.42 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 1.42
+        max-amount: 2.84
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.44 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.13
+        max-amount: 0.44
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.13 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  E:
+    display-name: '&#33EEBB&lKarpuz Dilimi'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: MELON_SLICE
+        amount: 1
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.14 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.04
+        max-amount: 0.14
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.04 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  F:
+    display-name: '&#33EEBB&lBal Kabağı'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: PUMPKIN
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2.67 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 2.67
+        max-amount: 5.33
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.83 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.25
+        max-amount: 0.83
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.25 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  G:
+    display-name: '&#33EEBB&lŞeker Kamışı'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: SUGAR_CANE
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.8 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 0.8
+        max-amount: 1.6
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.25 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.07
+        max-amount: 0.25
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.07 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  H:
+    display-name: '&#33EEBB&lKaktüs'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: CACTUS
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.07 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 1.07
+        max-amount: 2.13
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.33 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.1
+        max-amount: 0.33
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.1 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  I:
+    display-name: '&#33EEBB&lBambu'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: BAMBOO
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.27 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 0.27
+        max-amount: 0.53
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.08 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.02
+        max-amount: 0.08
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.02 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  J:
+    display-name: '&#33EEBB&lKakao Çekirdeği'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: COCOA_BEANS
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.42 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 1.42
+        max-amount: 2.84
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    buy-conditions:
+      1:
+        type: permission
+        permission: hs.cag.2
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.44 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.13
+        max-amount: 0.44
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@a&r&8▸ &7Alış Kilidi &8› &#E8834A◈ Bakır Çağı &file açılır. &8(&7⛓&8)'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.13 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  K:
+    display-name: '&#33EEBB&lNether Siğili'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: NETHER_WART
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.6 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 1.6
+        max-amount: 3.2
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    buy-conditions:
+      1:
+        type: permission
+        permission: hs.cag.3
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.5 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.15
+        max-amount: 0.5
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@a&r&8▸ &7Alış Kilidi &8› &#D8D8D8◆ Demir Çağı &file açılır. &8(&7⛓&8)'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.15 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  L:
+    display-name: '&#33EEBB&lTatlı Meyve'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: SWEET_BERRIES
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.89 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 0.89
+        max-amount: 1.78
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.28 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.08
+        max-amount: 0.28
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.08 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  M:
+    display-name: '&#33EEBB&lYosun'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: KELP
+        amount: 1
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.14 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.04
+        max-amount: 0.14
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.04 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  N:
+    display-name: '&#33EEBB&lBal Şişesi'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: HONEY_BOTTLE
+        amount: 1
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '8.33 * (0.5 ^ ({sell-times-player} / 640))'
+        min-amount: 2.5
+        max-amount: 8.33
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF640&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D2.5 ⛃&f, &#FF77FF1.112&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  O:
+    display-name: '&#33EEBB&lYumurta'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: EGG
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.33 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 5.33
+        max-amount: 10.67
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.67 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.5
+        max-amount: 1.67
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.5 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  P:
+    display-name: '&#33EEBB&lDeri'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: LEATHER
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '12.44 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 12.44
+        max-amount: 24.89
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    buy-conditions:
+      1:
+        type: permission
+        permission: hs.cag.2
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '3.89 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 1.17
+        max-amount: 3.89
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@a&r&8▸ &7Alış Kilidi &8› &#E8834A◈ Bakır Çağı &file açılır. &8(&7⛓&8)'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D1.17 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  Q:
+    display-name: '&#33EEBB&lÇiğ Sığır Eti'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: BEEF
+        amount: 1
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2.78 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.83
+        max-amount: 2.78
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.83 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  R:
+    display-name: '&#33EEBB&lÇiğ Domuz Pirzolası'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: PORKCHOP
+        amount: 1
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2.78 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.83
+        max-amount: 2.78
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.83 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  S:
+    display-name: '&#33EEBB&lÇiğ Tavuk'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: CHICKEN
+        amount: 1
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2.5 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.75
+        max-amount: 2.5
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.75 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  T:
+    display-name: '&#33EEBB&lÇiğ Koyun Eti'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: MUTTON
+        amount: 1
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2.5 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.75
+        max-amount: 2.5
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.75 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  U:
+    display-name: '&#33EEBB&lBeyaz Yün'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: WHITE_WOOL
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.33 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 5.33
+        max-amount: 10.67
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.67 * (0.5 ^ ({sell-times-player} / 1728))'
+        min-amount: 0.5
+        max-amount: 1.67
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    sell-times-reset-mode: TIMED
+    sell-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@b&r&8▸ &7Çürüme &8› &fHer &#FF77FF1.728&f adette fiyat yarıya iner.'
+    - '@b&r&8▸ &7Taban &8› &#FFC94D0.5 ⛃&f, &#FF77FF3.002&f adetten sonra.'
+    - '@b&r&8▸ &7Bugün Satılan &8› &#FF77FF{sell-times-player}&f adet.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  V:
+    display-name: '&#33EEBB&lBuğday Tohumu'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: WHEAT_SEEDS
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.36 * (1 + 0.5 * {buy-times-server} / 17280)'
+        min-amount: 0.36
+        max-amount: 0.71
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'

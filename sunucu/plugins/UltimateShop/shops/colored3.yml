@@ -1,0 +1,339 @@
+settings:
+  menu: 'example-shop-menu'
+  buy-more: true
+  shop-name: '&f七七七七七七七七'
+  hide-message: false
+
+items:
+  A:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: GREEN_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.46'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  B:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: LIGHT_BLUE_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '6.37'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  C:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: CYAN_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.33'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  D:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: BLUE_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '6.08'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  E:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: PURPLE_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.33'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  F:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: MAGENTA_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.72'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  G:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: PINK_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '6.37'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  H:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: BROWN_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '4.94'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  I:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: BLACK_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.46'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  J:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: GRAY_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '4.88'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  K:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: LIGHT_GRAY_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.72'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  L:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: WHITE_TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '4.16'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '0.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+
+
+
+buttons:
+  l:
+    display-item:
+      material: paper
+      custom-model-data: 118
+      name: '&f&l← öɴᴄᴇᴋɪ sᴀʏғᴀ'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'colored2'
+  c:
+    display-item:
+      material: paper
+      custom-model-data: 116
+      name: '&f&l◂ öɴᴄᴇᴋɪ ᴅüᴋᴋâɴ'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'drops'
+  k:
+    display-item:
+      material: paper
+      custom-model-data: 117
+      name: '&f&lsᴏɴʀᴀᴋɪ ᴅüᴋᴋâɴ ▸'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'flowers'
+  d:
+    display-item:
+      material: iron_ingot
+      name: '&#33EEBB&lᴍᴀᴅᴇɴʟᴇʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'minerals'
+  e:
+    display-item:
+      material: redstone
+      name: '&#33EEBB&lᴋıᴢıʟᴛᴀş'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'redstone'
+  f:
+    display-item:
+      material: string
+      name: '&#33EEBB&lɢᴀɴɪᴍᴇᴛʟᴇʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'drops'
+  g:
+    display-item:
+      material: orange_concrete
+      name: '&#33EEBB&lʀᴇɴᴋʟɪ ʙʟᴏᴋʟᴀʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+  h:
+    display-item:
+      material: red_tulip
+      name: '&#33EEBB&lçɪçᴇᴋʟᴇʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'flowers'
+  i:
+    display-item:
+      material: grass_block
+      name: '&#33EEBB&lʙʟᴏᴋʟᴀʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'blocks'
+  j:
+    display-item:
+      material: oak_log
+      name: '&#33EEBB&lᴏᴅᴜɴ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'logs'

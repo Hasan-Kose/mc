@@ -1,0 +1,70 @@
+# This file lets you disable the command, change the name and aliases, and set the priority.
+# If you edit the name/aliases at the top of this file, you will need to restart the server to see all the changes applied properly.
+# Enabling the priority setting will make this command take priority over commands from other plugins on the server.
+enabled: true
+name: eternaltags
+aliases: []
+priority: false
+subcommands:
+  help:
+    name: help
+    aliases: []
+  categories:
+    name: categories
+    aliases: []
+  clear:
+    name: clear
+    aliases: []
+  convert:
+    name: convert
+    aliases: []
+  create:
+    name: create
+    aliases: []
+  delete:
+    name: delete
+    aliases: []
+  edit:
+    name: edit
+    aliases: []
+    subcommands:
+      category:
+        name: category
+        aliases: []
+      description:
+        name: description
+        aliases: []
+      icon:
+        name: icon
+        aliases: []
+      name:
+        name: name
+        aliases: []
+      order:
+        name: order
+        aliases: []
+      permission:
+        name: permission
+        aliases: []
+      tag:
+        name: tag
+        aliases: []
+  favorite:
+    name: favorite
+    aliases:
+      - favourite
+  random:
+    name: random
+    aliases: []
+  reload:
+    name: reload
+    aliases: []
+  search:
+    name: search
+    aliases: []
+  setall:
+    name: setall
+    aliases: []
+  set:
+    name: set
+    aliases: []

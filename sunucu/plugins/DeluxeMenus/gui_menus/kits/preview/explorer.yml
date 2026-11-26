@@ -1,0 +1,150 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'explorer_kit':
+    material: LEATHER_BOOTS
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB'
+    lore:
+      - '&r&8· &7Karada ve suda yeni bölgeler keşfederken'
+      - '&r&8· &7yolunuzu bulmanız için gerekenleri sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#FF5555⚔ Teçhizat &8› &fDemir kılıç, kazma ve göğüslük.'
+      - '&r&8▸ &#FFAA00✶ Yön &8› &fPusula ve boş harita, yol bulmak için.'
+      - '&r&8▸ &#FFAA00✶ Yolculuk &8› &fMeşe tekne ve &#FF77FF16 &fadet meşale.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF22 &fadet pişmiş biftek, yolculuk için.'
+
+
+  'explorer_kit_cooldown':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 27
+     - 28
+     - 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#FFD84D&lʙᴇᴋʟᴇᴍᴇᴅᴇ'
+    lore:
+      - '&r&8▸ &7Durum &8› &fBekleme süresi sürüyor. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &#FF77FF%essentials_kit_time_until_available_explorer% &fsonra hazır olur.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_explorer%"
+          output: "no"
+    click_commands:
+      - "[sound] BLOCK_NOTE_BLOCK_BASS"
+      - "[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_explorer% &fbekleyin. &8(&#FFD84D⌛&8)"
+
+
+  'explorer_kit_available':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 27
+     - 28
+     - 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#5CFF8A&lᴋɪᴛɪ ᴀʟ'
+    lore:
+      - '&r&8▸ &7Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınır.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti teslim almak için &#FFD84Dtıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[player] essentials:kit explorer"
+      - '[message] &f Kâşif kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - "[close]"
+
+
+
+
+
+
+  '1':
+    material: IRON_SWORD
+    amount: 1
+    slot: 12
+    enchantments:
+      - unbreaking;1
+    display_name: '&#33EEBBKâşif Kılıcı'
+
+  '2':
+    material: IRON_PICKAXE
+    amount: 1
+    slot: 13
+    display_name: '&#33EEBBKâşif Kazması'
+
+  '3':
+    material: IRON_CHESTPLATE
+    amount: 1
+    slot: 14
+    display_name: '&#33EEBBKâşif Göğüslüğü'
+
+  '4':
+    material: COMPASS
+    amount: 1
+    slot: 15
+    display_name: '&#33EEBBKâşif Pusulası'
+
+  '5':
+    material: OAK_BOAT
+    amount: 1
+    slot: 16
+
+  '6':
+    material: MAP
+    amount: 1
+    slot: 21
+
+  '7':
+    material: TORCH
+    amount: 16
+    slot: 22
+
+  '8':
+    material: COOKED_BEEF
+    amount: 22
+    slot: 23
+
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Normal kit menüsüne geri dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] normal_kits"
+

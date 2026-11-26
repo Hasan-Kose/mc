@@ -1,0 +1,10 @@
+# ChatGames 1.4.6 — GRAINLORD Türkçe dil dosyası (resmî dil)
+# Not: Eklenti yalnızca "en-us" dil kodunu tanıdığı için Türkçe metinler bu dosyada tutulur.
+permission: |-
+  <red>✖ Bu komutu kullanma yetkiniz bulunmamaktadır.</red>
+reload: |-
+  <green>✔ ChatGames ayarları yeniden yüklendi.</green>
+  <gray>Yeni içerikler bir sonraki oyundan itibaren kullanılacaktır.</gray>
+cooldown: |-
+  <red>✖ Yanlış bir seçenek gönderdiniz.</red>
+  <gray>Yeniden yanıt vermeden önce lütfen birkaç saniye bekleyiniz.</gray>

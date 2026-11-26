@@ -1,0 +1,141 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca ödeme/XP değerleri (income, points, experience,
+# *-progression-equation, max-level) yazıldı. Gelir = emek değeri × %40 payı, doygun seviye çarpanı (J6).
+Weaponsmith:
+  fullname: Weaponsmith
+  shortname: W
+  FullDescription:
+  - "Silah üretip onararak para kazanır."
+  ChatColour: DARK_PURPLE
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: '60*joblevel+6*joblevel*joblevel+0.05*joblevel*joblevel*joblevel'
+  income-progression-equation: 'baseincome*(1+0.6*joblevel/(joblevel+40))*(1-0.1*(numjobs-1))'
+  points-progression-equation: 'basepoints*(1+0.6*joblevel/(joblevel+40))*(1-0.1*(numjobs-1))'
+  experience-progression-equation: 'baseexperience*(1-0.05*(numjobs-1))'
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Gui:
+    ItemStack: crafting_table
+  Craft:
+    wooden_sword:
+      income: 0.37
+      points: 0.09
+      experience: 6.06
+    leather_boots:
+      income: 1.11
+      points: 0.28
+      experience: 18.19
+    leather_chestplate:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    leather_helmet:
+      income: 0.93
+      points: 0.23
+      experience: 15.16
+    leather_leggings:
+      income: 1.3
+      points: 0.32
+      experience: 21.22
+    iron_sword:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    iron_boots:
+      income: 2.96
+      points: 0.74
+      experience: 48.5
+    iron_chestplate:
+      income: 5.93
+      points: 1.48
+      experience: 97.01
+    iron_helmet:
+      income: 3.7
+      points: 0.93
+      experience: 60.63
+    iron_leggings:
+      income: 5.19
+      points: 1.3
+      experience: 84.88
+    gold_sword:
+      income: 2.22
+      points: 0.56
+      experience: 36.38
+    gold_boots:
+      income: 4.44
+      points: 1.11
+      experience: 72.75
+    gold_chestplate:
+      income: 8.89
+      points: 2.22
+      experience: 145.51
+    gold_helmet:
+      income: 5.56
+      points: 1.39
+      experience: 90.94
+    gold_leggings:
+      income: 7.78
+      points: 1.94
+      experience: 127.32
+    diamond_sword:
+      income: 2.96
+      points: 0.74
+      experience: 48.5
+    diamond_pickaxe:
+      income: 4.44
+      points: 1.11
+      experience: 72.75
+    diamond_axe:
+      income: 4.44
+      points: 1.11
+      experience: 72.75
+    diamond_helmet:
+      income: 7.41
+      points: 1.85
+      experience: 121.26
+    diamond_chestplate:
+      income: 11.85
+      points: 2.96
+      experience: 194.01
+    diamond_leggings:
+      income: 10.37
+      points: 2.59
+      experience: 169.76
+    diamond_boots:
+      income: 5.93
+      points: 1.48
+      experience: 97.01
+    turtle_helmet:
+      income: 7.41
+      points: 1.85
+      experience: 121.26
+  Repair:
+    wood_sword:
+      income: 0.37
+      points: 0.09
+      experience: 6.06
+    iron_sword:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    gold_sword:
+      income: 1.11
+      points: 0.28
+      experience: 18.19
+    diamond_sword:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+  Smelt:
+    iron_ingot:
+      income: 0.48
+      points: 0.12
+      experience: 7.88
+    gold_ingot:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+    diamond:
+      income: 2.59
+      points: 0.65
+      experience: 42.44

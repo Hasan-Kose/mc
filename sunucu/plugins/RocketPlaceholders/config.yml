@@ -1,0 +1,39 @@
+#
+#
+#    _____  _                _           _     _
+#    |  __ \| |              | |         | |   | |
+#    | |__) | | __ _  ___ ___| |__   ___ | | __| | ___ _ __ ___
+#    |  ___/| |/ _` |/ __/ _ \ '_ \ / _ \| |/ _` |/ _ \ '__/ __|
+#    | |    | | (_| | (_|  __/ | | | (_) | | (_| |  __/ |  \__ \
+#    |_|    |_|\__,_|\___\___|_| |_|\___/|_|\__,_|\___|_|  |___/
+#
+#
+# This config has been generated with RocketPlaceholders v2.3.2
+# RocketPlaceholders Wiki: https://docs.rocketplugins.space/rocketplaceholders
+
+# RocketPlaceholders prefix
+prefix: "&9RocketPlaceholders &8»&r"
+no_permission: "&cBu komutu kullanma yetkin yok!"
+debug: false
+
+#Enable Update Message on Join. Default: true
+update-message: true
+
+mysql:
+  # If this is not enabled will be used local placeholders
+  enabled: false
+  # The main server is the server from the placeholders are copied
+  main: false
+  # Database information
+  ip: 0.0.0.0
+  port: 3306
+  username: ""
+  password: "DEGISTIR"
+  database: ""
+
+#db7fd9d1-a39f-4673-88f8-72b461a6f139
+#0TRyZkoqNo2G4bibX3ESwPed9lzI32L2S
+# bbb-%%__BUILTBYBIT__%%
+# poly-%%__POLYMART__%%
+
+# All placeholders have been moved in the placeholders folder.

@@ -1,0 +1,80 @@
+# ==================== [SECTION] SETTINGS ====================
+# > [MenuType] : String | Represents the menu type. Allowed values: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/MenuType.html
+# > [Title] : String | Sets menu title.
+# > [Auto_Refresh] : Integer | Defines menu refresh rate in seconds. Set 0 to disable.
+# > [PlaceholderAPI -> Enabled] : Boolean | When enabled, applies PlaceholderAPI placeholders for all items in the menu per player.
+#  
+# ==================== [SECTION] CONTENT ====================
+# You can freely edit items in this section as you wish (add, remove, modify items).
+# > [Item] : Section | Item to display.
+#     [*] Navigate to https://nightexpressdev.com/nightcore/configuration/item-formation/ for a list of available options.
+# > [Priority] : Integer | Item priority. Higher values will override other item(s) in the same slot(s).
+# > [Slots] : Int Array | Item slots, starts from 0. Split with commas.
+#     Slots: '0,4,9,10'
+# > [Type] : String | Defines item click action.
+#     [*] Available types: ['close', 'user_skin', 'page_next', 'page_previous']
+# > [Click_Commands] : Section | Executes commands on click with PlaceholderAPI support.
+#     [*] Works only if [Type] is not set (null).
+#     [*] Available click types: [LEFT, RIGHT, SHIFT_LEFT, SHIFT_RIGHT, DROP_KEY, SWAP_KEY, DRAG_N_DROP]
+#     [*] Use prefix 'player:' to run command by a player.
+#     Click_Commands:
+#       LEFT:
+#       - say Hello
+#       - give %player_name% diamond 1
+#       - player: warp shop
+# ==================================================
+Settings:
+  MenuType: minecraft:generic_9x5
+  Title: <black>Bakiye Sıralaması - %currency_name%</black>
+  Auto_Refresh: -1
+  PlaceholderAPI:
+    Enabled: false
+  AutoRefresh:
+    Interval: 0
+Entry:
+  Name: <yellow>#%pos%</yellow> <white>%player_name%</white>
+  Lore:
+  - <green>%balance%</green>
+  Slots: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35
+  Icon:
+    Material: minecraft:player_head
+    Lore: []
+Buttons:
+  black_stained_glass_pane:
+    States:
+      default:
+        Icon:
+          Material: minecraft:black_stained_glass_pane
+          Lore: []
+          Hide_Tooltip: true
+    Slots: 36,37,38,39,40,41,42,43,44
+  next_page:
+    States:
+      default:
+        Icon:
+          Material: minecraft:arrow
+          Display_Name: <white><b><u>Sonraki Sayfa</u> →</b></white>
+          Lore: []
+        Actions:
+          Base: next_page
+        Condition: has_next_page
+    Slots: '44'
+  previous_page:
+    States:
+      default:
+        Icon:
+          Material: minecraft:arrow
+          Display_Name: <white><b>← <u>Önceki Sayfa</u></b></white>
+          Lore: []
+        Actions:
+          Base: previous_page
+        Condition: has_previous_page
+    Slots: '36'
+  close:
+    States:
+      default:
+        Icon:
+          Material: minecraft:iron_door
+          Display_Name: <red><b>Kapat</b></red>
+          Lore: []
+    Slots: '40'

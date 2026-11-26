@@ -1,0 +1,32 @@
+# Dünyalar ve büyük dosyalar
+world/
+world_nether/
+world_the_end/
+*.jar
+cache/
+libraries/
+versions/
+logs/
+crash-reports/
+
+# Şifre ve gizli bilgiler
+**/database.yml
+**/mysql.yml
+*.db
+*.sqlite
+.env
+**/*secret*
+**/*token*
+
+# Oyuncu verisi
+**/userdata/
+**/playerdata/
+usercache.json
+
+# Sunucu kopyasında hariç tutulanlar
+sunucu/logs/
+sunucu/plugins/Votifier/rsa/
+sunucu/plugins/NotBounties/secret.yml
+**/_yedek/
+**/_duzenleme-yedekleri/
+__pycache__/

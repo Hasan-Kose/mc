@@ -1,0 +1,131 @@
+menu_title: '&f七七七七七七七七'
+open_command: rtp
+register_command: true
+size: 36
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'rtp_nether':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 0
+    - 1
+    - 2
+    - 9
+    - 10
+    - 11
+    - 18
+    - 19
+    - 20
+    - 27
+    - 28
+    - 29
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&r&#33EEBB&lɴᴇᴛʜᴇʀ''ᴀ ʀᴀsᴛɢᴇʟᴇ ışıɴʟᴀɴ'
+    lore:
+      - '&r&8· &7Nether dünyasının tehlikeli derinliklerinde'
+      - '&r&8· &7keşfedilmemiş bir noktaya ışınlanırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙöʟɢᴇ öᴢᴇʟʟɪᴋʟᴇʀɪ'
+      - '&r&8▸ &7Dünya Boyutu &8› &#FF77FF30k x 30k &7sınır.'
+      - '&r&8▸ &7PvP Koruması &8› &fSistem genelinde kapalı. &8(&#FF5C5C✘&8)'
+      - '&r&8▸ &7Alan Sahiplen &8› &fBu dünyada koruma yok. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴜʟʟᴀɴıᴍ şᴀʀᴛʟᴀʀı'
+      - '&r&8▸ &7Bekleme Süresi &8› &#FF77FF15 &fsaniye bekleme. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Güvenli Çıkış &8› &fRastgele mağara tabanı.&7'
+      - ' '
+      - '&r&#5CFF8A➥ &fIşınlanmak için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - "[sound] ENTITY_ENDERMAN_TELEPORT"
+      - "[player] betterrtp:rtp world world_nether"
+      - "[close]"
+
+
+  'rtp_overworld':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 3
+    - 4
+    - 5
+    - 12
+    - 13
+    - 14
+    - 21
+    - 22
+    - 23
+    - 30
+    - 31
+    - 32
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&r&#33EEBB&lÜsᴛ ᴅüɴʏᴀ''ʏᴀ ʀᴀsᴛɢᴇʟᴇ ışıɴʟᴀɴ'
+    lore:
+      - '&r&8· &7Üst dünyanın geniş ve yabani doğasında'
+      - '&r&8· &7güvenli veya sakin bir noktaya ışınlanırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙöʟɢᴇ öᴢᴇʟʟɪᴋʟᴇʀɪ'
+      - '&r&8▸ &7Dünya Boyutu &8› &#FF77FF50k x 50k &7sınır.'
+      - '&r&8▸ &7PvP Koruması &8› &fSistem genelinde kapalı. &8(&#FF5C5C✘&8)'
+      - '&r&8▸ &7Alan Sahiplen &8› &fBölgeler korunabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴜʟʟᴀɴıᴍ şᴀʀᴛʟᴀʀı'
+      - '&r&8▸ &7Bekleme Süresi &8› &#FF77FF15 &fsaniye bekleme. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Güvenli Çıkış &8› &fYüzey zemin seviyesi.&7'
+      - ' '
+      - '&r&#5CFF8A➥ &fIşınlanmak için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - "[sound] ENTITY_ENDERMAN_TELEPORT"
+      - "[player] betterrtp:rtp world world"
+      - "[close]"
+
+
+  'rtp_end':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 6
+    - 7
+    - 8
+    - 15
+    - 16
+    - 17
+    - 24
+    - 25
+    - 26
+    - 33
+    - 34
+    - 35
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&r&#33EEBB&lᴇɴᴅ''ᴇ ʀᴀsᴛɢᴇʟᴇ ışıɴʟᴀɴ'
+    lore:
+      - '&r&8· &7End boşluğunun karanlık ve ıssız adalarında'
+      - '&r&8· &7uzak bir noktaya ışınlanırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙöʟɢᴇ öᴢᴇʟʟɪᴋʟᴇʀɪ'
+      - '&r&8▸ &7Dünya Boyutu &8› &#FF77FF30k x 30k &7sınır.'
+      - '&r&8▸ &7PvP Koruması &8› &fSistem genelinde kapalı. &8(&#FF5C5C✘&8)'
+      - '&r&8▸ &7Alan Sahiplen &8› &fBu dünyada koruma yok. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴜʟʟᴀɴıᴍ şᴀʀᴛʟᴀʀı'
+      - '&r&8▸ &7Bekleme Süresi &8› &#FF77FF15 &fsaniye bekleme. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Güvenli Çıkış &8› &fEnd ada platformları.&7'
+      - ' '
+      - '&r&#5CFF8A➥ &fIşınlanmak için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - "[sound] ENTITY_ENDERMAN_TELEPORT"
+      - "[player] betterrtp:rtp world world_the_end"
+      - "[close]"

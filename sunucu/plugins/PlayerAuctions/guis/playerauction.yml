@@ -1,0 +1,221 @@
+# PlayerAuctions by Olzie-12
+# https://www.spigotmc.org/resources/83073
+# We also have a discord server for help: https://olziedev.com/discord or check docs https://docs.olziedev.com/projects/playerauctions
+# Also if you find any bugs be happy to report them I will fix them :)
+# Made with love
+
+pauction:
+  # Should we enable the gui?
+  enabled: true
+  # What is the name of the gui?
+  name: "playerauctions"
+  # The title of the gui (Can use color codes) the variable "[category]" will only work if it is enabled.
+  title: "&f七七七七七七七七"
+  # What is the size of this GUI? (multiples of 9 can only go up to 54)
+  size: 54
+  # What are the actions when this menu is opened up?
+  open-actions: []
+  # What are the actions when this menu is closed?
+  close-actions: []
+  # should /ah open the gui? if so you just do /ah open (if enabled)
+  override-pauction: true
+  # Should the page items be removed if there is page for that button. E.g. you're on page 0, it won't show the previous item.
+  # You can also put an item where this page item is, and it'll only show if the page item isn't there.
+  show-needed-page-items: false
+  # Should the GUI cycle through pages even if there isn't a page in that direction? E.g. if you're on the last page, and you click next, it will go to the first page.
+  cycle-through-pages: false
+  # Should the menu just instantly cancel the auction and collect the item for the player?
+  cancel-collect: false
+  # What are the blacklisted slots that auctions will not appear in the GUI?
+  # This is useful if you want to add empty slots in the middle of the GUI instead of having an item there instead.
+  blacklisted-slots: ["45", "53"]
+
+  # Searching for auctions through the GUI
+  search:
+    # Should the feature be enabled?
+    # You will need ProtocolLib for this to work.
+    enabled: false
+    # What is the title for the inventory?
+    title: "&8&lArama &8› &8[search] &8(&8[page]/[pages]&8)"
+    # What are the premade lines in the sign? %search% is the variable they have to enter the auction in.
+    lines:
+      - "%search%"
+      - "----------------"
+      - "Aranacak metni"
+      - "giriniz."
+    # This is the sign material that will be used for the search. This is only allowed to be a sign.
+    material: OAK_SIGN
+
+    dialog:
+      title: "Arama"
+      message: "Lütfen eşya adı, satıcı adı veya ilan numarasıyla arama yapınız."
+      input-title: "Metin giriniz"
+      confirm-button: "Ara"
+      cancel-button: "İptal"
+
+    item:
+      material: OAK_SIGN
+      data: 0
+      name: "{#33EEBB}&lɪʟᴀɴ ᴀʀᴀ"
+      lore:
+        - "&r&8· &7Pazardaki ilanlar arasında satıcı adı, eşya"
+        - "&r&8· &7adı veya ilan numarasıyla arama yaparsınız."
+        - " "
+        - "&r&8❖ {#33EEBB}&lᴀʀᴀᴍᴀ öʟçüᴛʟᴇʀɪ"
+        - "&r&8▸ &fSatıcının tam oyuncu adıyla arayabilirsiniz."
+        - "&r&8▸ &fEşyanın adı veya türüyle arayabilirsiniz."
+        - "&r&8▸ &fİlan numarasıyla doğrudan ulaşabilirsiniz."
+        - " "
+        - "&r{#5CFF8A}➥ &fArama yapmak için {#FFD84D}sol tıklayın&7."
+      slot: 46
+      amount: 1
+      glowing: false
+
+  # Preview an item's contents.
+  preview:
+    # Should we enable the gui?
+    enabled: true
+    # What is the name of the gui?
+    name: "preview"
+    # What is the title of the inventory?
+    title: "&8&lİçerik Önizleme"
+    # The variable "[preview]" will display the message below if the auction can be previewed.
+    preview: "&r{#33EEBB}➥ &fİçeriği incelemek için {#FF5C5C}sağ tıklayın&7."
+    # The variable "[preview]" will display the message below if the actuin cannot be previewed.
+    no-preview: ""
+
+  icon:
+    price-per-item: "&r&8▸ &7Birim Fiyat &8› {#FFC94D}[price_item] ⛃ &fakçe tanesi için ödenir."
+    none-price-per-item: ""
+    enchants-entry: "&r&8▸ {#33EEBB}[enchant] &f[level]\n"
+    no-enchants-entry: "&r&8▸ &fBüyü bulunmaz."
+    repair-cost: "&r&8▸ &7Onarım Bedeli &8› {#FF77FF}[repair_cost] &fXP harcanır."
+    no-repair-cost: "&r&8▸ &7Onarım Bedeli &8› &fHerhangi bir bedel gerekmez."
+    lore-line-prefix: ""
+    has-lore: "[lore]\n "
+    lore-use-minimessage: false
+    no-lore: ""
+    no-fee: ""
+    fee: "&8(&7Taban &8› {#FFC94D}[price] ⛃ &8· &7Vergi &8› {#FF77FF}%[tax]&8) "
+    item-flags:
+      - "HIDE_ATTRIBUTES"
+    name: ""
+    lore:
+      - "[lore]"
+      - " "
+      - "&r&8▸ &7Fiyat &8› {#FFC94D}[price] ⛃ &fakçe karşılığında satılır."
+      - "[price_item]"
+      - "&r&8▸ &7Satıcı &8› &f[seller] adlı oyuncu tarafından açıldı."
+      - "&r&8▸ &7Miktar &8› {#FF77FF}[amount] &fadet eşya ilanda bulunur."
+      - "&r&8▸ &7Kalan Süre &8› {#FFD84D}[expire]&fiçinde satın alınabilir."
+      - " "
+      - "&r&f &fSatın almak için {#FFD84D}sol tıklayın&7."
+      - "[delauction]"
+
+    lore-bidding:
+      - "[lore]"
+      - " "
+      - "&r&8▸ &7Güncel Teklif &8› {#FFC94D}[price] ⛃ &fakçe ile en yüksektir."
+      - "&r&8▸ &7Satıcı &8› &f[seller] adlı oyuncu tarafından açıldı."
+      - "&r&8▸ &7Teklif Sahibi &8› &f[bidder] adlı oyuncu önde gidiyor."
+      - "&r&8▸ &7Kalan Süre &8› {#FFD84D}[expire]&fiçinde teklif verilebilir."
+      - " "
+      - "&r&f &fTeklif vermek için {#FFD84D}sol tıklayın&7."
+      - "[delauction]"
+    # The variable "[delauction]" will display the message below if they do have permission to cancel the auction.
+    del-auction: "[preview]\n&r{#5CC8FF}➥ &fİlanı kaldırmak için {#FF5C5C}shift + sağ tıklayın&7."
+    # The variable "[delauction]" will display the message below if they don't have permission to cancel the auction.
+    del-not-auction: "[preview]"
+    # What are the commands that are ran when a player clicks on an auction?
+    commands: []
+
+  clickable-items:
+    next-page:
+      # This is the name of the next page item
+      # If you wish to disable any of these please set them the material to "AIR"
+      name: "{#33EEBB}&lsᴏɴʀᴀᴋɪ sᴀʏғᴀ →"
+      # this is the material of the next page item. valid material names: https://javadocs.olziedev.com/spigot/latest/org/bukkit/Material.html
+      material: PAPER
+      custom-model-data: 100009
+      data: 0
+      lore:
+        - "&r&8· &7Bir sonraki ilan sayfasına geçersiniz."
+      slot:
+      - 50
+      - 51
+      amount: 1
+      glowing: false
+      # These only work if the skull is a PLAYER_HEAD and the data is 3!
+      #texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWE0ZjY4YzhmYjI3OWU1MGFiNzg2ZjlmYTU0Yzg4Y2E0ZWNmZTFlYjVmZDVmMGMzOGM1NGM5YjFjNzIwM2Q3YSJ9fX0= - Skull texture
+      #owner: Next - Skull owner
+    previous-page:
+      name: "{#33EEBB}&l← öɴᴄᴇᴋɪ sᴀʏғᴀ"
+      material: PAPER
+      custom-model-data: 100009
+      data: 0
+      lore:
+        - "&r&8· &7Bir önceki ilan sayfasına dönersiniz."
+      slot:
+      - 47
+      - 48
+      amount: 1
+      glowing: false
+    refresh:
+      name: "{#33EEBB}&lʏᴇɴɪʟᴇ"
+      material: PAPER
+      custom-model-data: 100009
+      data: 0
+      lore:
+        - "&r&8· &7İlan listesini güncel hâliyle yeniden yüklersiniz."
+      slot: 49
+      amount: 1
+      glowing: false
+      cooldown: 3
+    category:
+      # If you have enabled the category GUI then this item wil appear into the main GUI.
+      name: "{#33EEBB}&lᴋᴀᴛᴇɢᴏʀɪ ᴍᴇɴüsü"
+      material: BOOK
+      data: 0
+      lore:
+        - "&r&8· &7Kategori seçim menüsüne geri dönersiniz."
+      slot: 45
+      amount: 1
+      glowing: false
+    category-swapper:
+      # If you have enabled the category GUI then this item wil appear into the main GUI.
+      name: "{#33EEBB}&lᴋᴀᴛᴇɢᴏʀɪ"
+      material: BOOK
+      data: 0
+      lore:
+        - "&r&8· &7Kategoriler arasında sırayla geçiş yaparsınız."
+        - " "
+        - "%categories%"
+      slot: 51
+      amount: 1
+      glowing: false
+      current-category: "&r&8▸ {#5CFF8A}%category%"
+      other-category: "&r&8▸ &7%category%"
+    myauctions:
+      # If you have enabled the my auctions GUI then this item wil appear into the main GUI.
+      name: "{#33EEBB}&lɪʟᴀɴʟᴀʀıᴍ"
+      material: PAPER
+      custom-model-data: 100009
+      data: 0
+      lore:
+        - "&r&8· &7Pazarda açtığınız kendi ilanlarınızı görürsünüz."
+      slot: 52
+      amount: 1
+      glowing: false
+    sort:
+      name: "{#33EEBB}&lsıʀᴀʟᴀ"
+      material: PAPER
+      custom-model-data: 100009
+      data: 0
+      lore:
+        - "&r&8· &7İlanların sıralama ölçütünü değiştirirsiniz."
+        - "&r&8▸ &7Seçili Ölçüt &8› &f%sort% düzenine göre sıralı."
+      slot: 46
+      amount: 1
+      glowing: false
+
+  items: []

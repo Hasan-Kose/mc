@@ -1,0 +1,1717 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'cosmetics_1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fŞapkaları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_hats_1"
+
+  'cosmetics_2':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fOk efektlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_projectile_1"
+
+  'cosmetics_3':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fBalonları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_balloons"
+
+  'cosmetics_4':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fEmojileri görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_emotes"
+
+  'cosmetics_5':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fParçacık efektlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_particle_1"
+
+  'cosmetics_6':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fParlamaları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_glows"
+
+  'cosmetics_7':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fSohbet renklerini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+
+
+
+
+
+
+
+
+#Cosmetics
+
+
+  'cosmetics_toggle_1':
+    material: PAPER
+    model_data: 42
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF18.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.red
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% red"
+      - "[message] &f Sohbet renginiz seçildi &8› &c&lᴋıʀᴍıᴢı&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_1':
+    material: PAPER
+    model_data: 42
+    amount: 1
+    slot: 19
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF18.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 18900'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.red true"
+      - "[console] eco take %player_name% 18900"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_2':
+    material: PAPER
+    model_data: 34
+    amount: 1
+    slot: 20
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&4&lᴋᴏʏᴜ ᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF22.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.dark.red
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% dark.red"
+      - "[message] &f Sohbet renginiz seçildi &8› &4&lᴋᴏʏᴜ ᴋıʀᴍıᴢı&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_2':
+    material: PAPER
+    model_data: 34
+    amount: 1
+    slot: 20
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&4&lᴋᴏʏᴜ ᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF22.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 22500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.dark.red true"
+      - "[console] eco take %player_name% 22500"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_3':
+    material: PAPER
+    model_data: 47
+    amount: 1
+    slot: 21
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lsᴀʀı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF27.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.yellow
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% yellow"
+      - "[message] &f Sohbet renginiz seçildi &8› &e&lsᴀʀı&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_3':
+    material: PAPER
+    model_data: 47
+    amount: 1
+    slot: 21
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lsᴀʀı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF27.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 27000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.yellow true"
+      - "[console] eco take %player_name% 27000"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_4':
+    material: PAPER
+    model_data: 35
+    amount: 1
+    slot: 22
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&6&lᴀʟᴛıɴ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF31.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.gold
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% gold"
+      - "[message] &f Sohbet renginiz seçildi &8› &6&lᴀʟᴛıɴ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_4':
+    material: PAPER
+    model_data: 35
+    amount: 1
+    slot: 22
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&6&lᴀʟᴛıɴ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF31.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 31500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.gold true"
+      - "[console] eco take %player_name% 31500"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_5':
+    material: PAPER
+    model_data: 37
+    amount: 1
+    slot: 23
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF34.200 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.green
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% green"
+      - "[message] &f Sohbet renginiz seçildi &8› &a&lʏᴇşɪʟ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_5':
+    material: PAPER
+    model_data: 37
+    amount: 1
+    slot: 23
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF34.200 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 34200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.green true"
+      - "[console] eco take %player_name% 34200"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_6':
+    material: PAPER
+    model_data: 33
+    amount: 1
+    slot: 24
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&2&lᴋᴏʏᴜ ʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF36.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.dark.green
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% dark.green"
+      - "[message] &f Sohbet renginiz seçildi &8› &2&lᴋᴏʏᴜ ʏᴇşɪʟ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_6':
+    material: PAPER
+    model_data: 33
+    amount: 1
+    slot: 24
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&2&lᴋᴏʏᴜ ʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF36.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 36000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.dark.green true"
+      - "[console] eco take %player_name% 36000"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_7':
+    material: PAPER
+    model_data: 27
+    amount: 1
+    slot: 25
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF39.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.aqua
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% aqua"
+      - "[message] &f Sohbet renginiz seçildi &8› &b&lᴛᴜʀᴋᴜᴀᴢ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_7':
+    material: PAPER
+    model_data: 27
+    amount: 1
+    slot: 25
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF39.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 39600'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.aqua true"
+      - "[console] eco take %player_name% 39600"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_8':
+    material: PAPER
+    model_data: 31
+    amount: 1
+    slot: 28
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&3&lᴋᴏʏᴜ ᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF44.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.dark.aqua
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% dark.aqua"
+      - "[message] &f Sohbet renginiz seçildi &8› &3&lᴋᴏʏᴜ ᴛᴜʀᴋᴜᴀᴢ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_8':
+    material: PAPER
+    model_data: 31
+    amount: 1
+    slot: 28
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&3&lᴋᴏʏᴜ ᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF44.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 44100'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.dark.aqua true"
+      - "[console] eco take %player_name% 44100"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_9':
+    material: PAPER
+    model_data: 29
+    amount: 1
+    slot: 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&9&lᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF45.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.blue
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% blue"
+      - "[message] &f Sohbet renginiz seçildi &8› &9&lᴍᴀᴠɪ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_9':
+    material: PAPER
+    model_data: 29
+    amount: 1
+    slot: 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&9&lᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF45.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 45900'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.blue true"
+      - "[console] eco take %player_name% 45900"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_10':
+    material: PAPER
+    model_data: 32
+    amount: 1
+    slot: 30
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&1&lᴋᴏʏᴜ ᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF48.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.dark.blue
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% dark.blue"
+      - "[message] &f Sohbet renginiz seçildi &8› &1&lᴋᴏʏᴜ ᴍᴀᴠɪ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_10':
+    material: PAPER
+    model_data: 32
+    amount: 1
+    slot: 30
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&1&lᴋᴏʏᴜ ᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF48.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 48600'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.dark.blue true"
+      - "[console] eco take %player_name% 48600"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_11':
+    material: PAPER
+    model_data: 39
+    amount: 1
+    slot: 31
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&d&lᴘᴇᴍʙᴇ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF53.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.light.purple
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% light.purple"
+      - "[message] &f Sohbet renginiz seçildi &8› &d&lᴘᴇᴍʙᴇ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_11':
+    material: PAPER
+    model_data: 39
+    amount: 1
+    slot: 31
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&d&lᴘᴇᴍʙᴇ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF53.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 53100'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.light.purple true"
+      - "[console] eco take %player_name% 53100"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_12':
+    material: PAPER
+    model_data: 40
+    amount: 1
+    slot: 32
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&5&lᴍᴏʀ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF54.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.dark.purple
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% dark.purple"
+      - "[message] &f Sohbet renginiz seçildi &8› &5&lᴍᴏʀ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_12':
+    material: PAPER
+    model_data: 40
+    amount: 1
+    slot: 32
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&5&lᴍᴏʀ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF54.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 54900'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.dark.purple true"
+      - "[console] eco take %player_name% 54900"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_13':
+    material: PAPER
+    model_data: 46
+    amount: 1
+    slot: 33
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f&lʙᴇʏᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF14.400 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.white
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% white"
+      - "[message] &f Sohbet renginiz seçildi &8› &f&lʙᴇʏᴀᴢ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_13':
+    material: PAPER
+    model_data: 46
+    amount: 1
+    slot: 33
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f&lʙᴇʏᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF14.400 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 14400'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.white true"
+      - "[console] eco take %player_name% 14400"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_14':
+    material: PAPER
+    model_data: 36
+    amount: 1
+    slot: 34
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&8&lᴋᴏʏᴜ ɢʀɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF10.800 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.dark.gray
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% dark.gray"
+      - "[message] &f Sohbet renginiz seçildi &8› &8&lᴋᴏʏᴜ ɢʀɪ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_14':
+    material: PAPER
+    model_data: 36
+    amount: 1
+    slot: 34
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&8&lᴋᴏʏᴜ ɢʀɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF10.800 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 10800'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.dark.gray true"
+      - "[console] eco take %player_name% 10800"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_15':
+    material: PAPER
+    model_data: 28
+    amount: 1
+    slot: 37
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#242323&lsɪʏᴀʜ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF71.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.black
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% black"
+      - "[message] &f Sohbet renginiz seçildi &8› &#242323&lsɪʏᴀʜ&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_15':
+    material: PAPER
+    model_data: 28
+    amount: 1
+    slot: 37
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#161515&lsɪʏᴀʜ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF71.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 71100'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.color.black true"
+      - "[console] eco take %player_name% 71100"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_rainbow':
+    material: PAPER
+    model_data: 41
+    amount: 1
+    slot: 38
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lG&d&lö&c&lk&b&lk&a&lu&9&lş&6&la&e&lğ&d&lı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF250 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.custom.bright-rainbow
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% %bright-rainbow"
+      - "[message] &f Sohbet renginiz seçildi &8› &eG&dö&ck&bk&au&9ş&6a&eğ&dı&7. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'cosmetics_purchase_rainbow':
+    material: PAPER
+    model_data: 41
+    amount: 1
+    slot: 38
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lG&d&lö&c&lk&b&lk&a&lu&9&lş&6&la&e&lğ&d&lı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF250 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 250'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.custom.bright-rainbow true"
+      - "[console] coins take %player_name% 250"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_16':
+    material: PAPER
+    model_data: 30
+    amount: 1
+    slot: 39
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lᴋᴀʟıɴ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.modifier.bold
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolors.bold.selected true"
+      - "[player] chatcolor add bold"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_16_1':
+    material: PAPER
+    model_data: 30
+    amount: 1
+    slot: 39
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lᴋᴀʟıɴ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission1:
+          type: "has permission"
+          permission: chatcolor.modifier.bold
+        permission2:
+          type: "has permission"
+          permission: chatcolors.bold.selected
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolors.bold.selected false"
+      - "[player] chatcolor remove bold"
+      - "[close]"
+
+
+
+  'cosmetics_purchase_16':
+    material: PAPER
+    model_data: 30
+    amount: 1
+    slot: 39
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lᴋᴀʟıɴ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 50'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.modifier.bold true"
+      - "[console] coins take %player_name% 50"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_17':
+    material: PAPER
+    model_data: 44
+    amount: 1
+    slot: 40
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&müsᴛü çɪᴢɪʟɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.modifier.strikethrough
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolors.strikethrough.selected true"
+      - "[player] chatcolor add strikethrough"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_17_1':
+    material: PAPER
+    model_data: 44
+    amount: 1
+    slot: 40
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&müsᴛü çɪᴢɪʟɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission1:
+          type: "has permission"
+          permission: chatcolor.modifier.strikethrough
+        permission2:
+          type: "has permission"
+          permission: chatcolors.strikethrough.selected
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolors.strikethrough.selected false"
+      - "[player] chatcolor remove strikethrough"
+      - "[close]"
+
+
+
+  'cosmetics_purchase_17':
+    material: PAPER
+    model_data: 44
+    amount: 1
+    slot: 40
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&müsᴛü çɪᴢɪʟɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 50'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.modifier.strikethrough true"
+      - "[console] coins take %player_name% 50"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_18':
+    material: PAPER
+    model_data: 45
+    amount: 1
+    slot: 41
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&nᴀʟᴛı çɪᴢɪʟɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.modifier.underlined
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolors.underlined.selected true"
+      - "[player] chatcolor add underlined"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_18_1':
+    material: PAPER
+    model_data: 45
+    amount: 1
+    slot: 41
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&nᴀʟᴛı çɪᴢɪʟɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission1:
+          type: "has permission"
+          permission: chatcolor.modifier.underlined
+        permission2:
+          type: "has permission"
+          permission: chatcolors.underlined.selected
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolors.underlined.selected false"
+      - "[player] chatcolor remove underlined"
+      - "[close]"
+
+
+
+  'cosmetics_purchase_18':
+    material: PAPER
+    model_data: 45
+    amount: 1
+    slot: 41
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&nᴀʟᴛı çɪᴢɪʟɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 50'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.modifier.underlined true"
+      - "[console] coins take %player_name% 50"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_19':
+    material: PAPER
+    model_data: 38
+    amount: 1
+    slot: 42
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&oɪᴛᴀʟɪᴋ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.modifier.italic
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolors.italic.selected true"
+      - "[player] chatcolor add italic"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_19_1':
+    material: PAPER
+    model_data: 38
+    amount: 1
+    slot: 42
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&oɪᴛᴀʟɪᴋ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission1:
+          type: "has permission"
+          permission: chatcolor.modifier.italic
+        permission2:
+          type: "has permission"
+          permission: chatcolors.italic.selected
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolors.italic.selected false"
+      - "[player] chatcolor remove italic"
+      - "[close]"
+
+
+
+  'cosmetics_purchase_19':
+    material: PAPER
+    model_data: 38
+    amount: 1
+    slot: 42
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&oɪᴛᴀʟɪᴋ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınızı bu renkle yazarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fSohbet rengi&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 50'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set chatcolor.modifier.italic true"
+      - "[console] coins take %player_name% 50"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+
+
+
+
+
+  'remove_button':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 52
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lsᴏʜʙᴇᴛ ʀᴇɴɢɪɴɪ ᴋᴀʟᴅıʀ'
+    lore:
+      - '&r&#5CFF8A➥ &fSohbet renginizi kaldırmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: chatcolor.color.white
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% white"
+      - "[message] &f Sohbet renginiz kaldırıldı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'remove_button_1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 52
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lsᴏʜʙᴇᴛ ʀᴇɴɢɪɴɪ ᴋᴀʟᴅıʀ'
+    lore:
+      - '&r&#5CFF8A➥ &fSohbet renginizi kaldırmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] chatcolor %player_name% gray"
+      - "[message] &f Sohbet renginiz kaldırıldı. &8(&#5CFF8A✔&8)"
+      - "[close]"

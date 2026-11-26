@@ -1,0 +1,444 @@
+settings:
+  menu: 'example-shop-menu'
+  buy-more: true
+  shop-name: '&f七七七七七七七七'
+  hide-message: false
+
+items:
+  A:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: STRING
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.53'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '3.95'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  B:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: FEATHER
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2.73'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.90'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  C:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: GUNPOWDER
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '9.75'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.75'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  D:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: FLINT
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '7.15'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '3.10'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  E:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: BONE
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '8.84'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '3.25'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  F:
+    price-mode: ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: GHAST_TEAR
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '156.65'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '40.25'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  G:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: INK_SAC
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '7.54'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2.25'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  H:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: GLOW_INK_SAC
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '8.45'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '3.90'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  I:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: SPIDER_EYE
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '6.37'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  J:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: ROTTEN_FLESH
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '7.15'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '3.30'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  K:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: LEATHER
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '10.34'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5.25'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  L:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: RABBIT_HIDE
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '8.84'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '3.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  M:
+    price-mode: ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: ENDER_PEARL
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '19.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '7.0'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  N:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: SLIME_BALL
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '11.05'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '4.75'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  O:
+    price-mode: ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: MAGMA_CREAM
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '117.98'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '18.50'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  P:
+    price-mode: ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        amount: 1
+        material: PHANTOM_MEMBRANE
+    buy-prices:
+      '1':
+        amount: '85.02'
+        economy-plugin: Vault
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      '1':
+        amount: '6.50'
+        economy-plugin: Vault
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  Q:
+    price-mode: ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        amount: 1
+        material: BLAZE_ROD
+    buy-prices:
+      '1':
+        amount: '69.67'
+        economy-plugin: Vault
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      '1':
+        amount: '4'
+        economy-plugin: Vault
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  R:
+    price-mode: ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        amount: 1
+        material: ARROW
+    buy-prices:
+      '1':
+        amount: '17.55'
+        economy-plugin: Vault
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      '1':
+        amount: '1.60'
+        economy-plugin: Vault
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+
+buttons:
+  c:
+    display-item:
+      material: paper
+      custom-model-data: 116
+      name: '&f&l◂ öɴᴄᴇᴋɪ ᴅüᴋᴋâɴ'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'farming'
+  k:
+    display-item:
+      material: paper
+      custom-model-data: 117
+      name: '&f&lsᴏɴʀᴀᴋɪ ᴅüᴋᴋâɴ ▸'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'colored'
+  d:
+    display-item:
+      material: iron_ingot
+      name: '&#33EEBB&lᴍᴀᴅᴇɴʟᴇʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'minerals'
+  e:
+    display-item:
+      material: redstone
+      name: '&#33EEBB&lᴋıᴢıʟᴛᴀş'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'redstone'
+  f:
+    display-item:
+      material: wheat
+      flags:
+       - 'HIDE_ADDITIONAL_TOOLTIP'
+      name: '&#33EEBB&lçɪғᴛçɪʟɪᴋ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'farming'
+  g:
+    display-item:
+      material: string
+      name: '&#33EEBB&lɢᴀɴɪᴍᴇᴛʟᴇʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+  h:
+    display-item:
+      material: orange_concrete
+      name: '&#33EEBB&lʀᴇɴᴋʟɪ ʙʟᴏᴋʟᴀʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'colored'
+  i:
+    display-item:
+      material: red_tulip
+      name: '&#33EEBB&lçɪçᴇᴋʟᴇʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'flowers'
+  j:
+    display-item:
+      material: grass_block
+      name: '&#33EEBB&lʙʟᴏᴋʟᴀʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'blocks'

@@ -1,0 +1,32 @@
+tasks:
+  place:
+    type: "blockplace"
+    amount: 100
+    block: OAK_PLANKS
+    reverse-if-broken: true
+display:
+  name: "&#33EEBB&lGörev 2"
+  lore-normal:
+    - "&r&8· &7Görevleri sırayla bitirerek Battlepass"
+    - "&r&8· &7kademelerinin kilidini teker teker açın."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF100 &fMeşe Tahtası yerleştirin."
+    - "&r&8▸ &7Ödül &8› &fBattlepass &#FF77FF2&f. kademesi."
+    - "&r&8▸ &7Sonraki &8› &fGörev &#FF77FF3 &fkilidi açılır."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:bp2_task:place_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:bp2_task:place_goal}_fullbar:&f% &#FF77FF{place:progress}&7/&#FF77FF100 &fyerleştirildi."
+  type: "BOOK"
+rewards:
+  - "lp user {player} permission set battlepass.quest.2 false"
+  - "lp user {player} permission set battlepass.tier.2 true"
+  - "lp user {player} permission set battlepass.quest.3 true"
+progress-placeholders:
+  '*': "&#FF77FF{place:progress}&7/&#FF77FF100 &fyerleştirildi"
+options:
+  category: "battlepass"
+  requires:
+    - "bp1"
+  repeatable: false

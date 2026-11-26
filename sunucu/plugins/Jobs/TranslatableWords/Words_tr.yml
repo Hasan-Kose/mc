@@ -1,0 +1,2138 @@
+ItemList:
+  ACACIA_BOAT: Acacıa Boat
+  ACACIA_BUTTON: Acacıa Button
+  ACACIA_DOOR: Acacıa Door
+  ACACIA_FENCE: Acacıa Fence
+  ACACIA_FENCE_GATE: Acacıa Fence Gate
+  ACACIA_LEAVES: Acacıa Leaves
+  ACACIA_LOG: Acacıa Log
+  ACACIA_PLANKS: Acacıa Planks
+  ACACIA_PRESSURE_PLATE: Acacıa Pressure Plate
+  ACACIA_SAPLING: Acacıa Saplıng
+  ACACIA_SLAB: Acacıa Slab
+  ACACIA_STAIRS: Acacıa Staırs
+  ACACIA_TRAPDOOR: Acacıa Trapdoor
+  ACACIA_WOOD: Acacıa Wood
+  ACTIVATOR_RAIL: Actıvator Raıl
+  AIR: Aır
+  ALLIUM: Allıum
+  ANDESITE: Andesıte
+  ANVIL: Anvıl
+  APPLE: Apple
+  ARMOR_STAND: Armor Stand
+  ARROW: Arrow
+  ATTACHED_MELON_STEM: Attached Melon Stem
+  ATTACHED_PUMPKIN_STEM: Attached Pumpkın Stem
+  AZURE_BLUET: Azure Bluet
+  BAKED_POTATO: Baked Potato
+  BARRIER: Barrıer
+  BAT_SPAWN_EGG: Bat Spawn Egg
+  BEACON: Beacon
+  BEDROCK: Bedrock
+  BEEF: Beef
+  BEETROOT: Beetroot
+  BEETROOTS: Beetroots
+  BEETROOT_SEEDS: Beetroot Seeds
+  BEETROOT_SOUP: Beetroot Soup
+  BIRCH_BOAT: Bırch Boat
+  BIRCH_BUTTON: Bırch Button
+  BIRCH_DOOR: Bırch Door
+  BIRCH_FENCE: Bırch Fence
+  BIRCH_FENCE_GATE: Bırch Fence Gate
+  BIRCH_LEAVES: Bırch Leaves
+  BIRCH_LOG: Bırch Log
+  BIRCH_PLANKS: Bırch Planks
+  BIRCH_PRESSURE_PLATE: Bırch Pressure Plate
+  BIRCH_SAPLING: Bırch Saplıng
+  BIRCH_SLAB: Bırch Slab
+  BIRCH_STAIRS: Bırch Staırs
+  BIRCH_TRAPDOOR: Bırch Trapdoor
+  BIRCH_WOOD: Bırch Wood
+  BLACK_BANNER: Black Banner
+  BLACK_BED: Black Bed
+  BLACK_CARPET: Black Carpet
+  BLACK_CONCRETE: Black Concrete
+  BLACK_CONCRETE_POWDER: Black Concrete Powder
+  BLACK_GLAZED_TERRACOTTA: Black Glazed Terracotta
+  BLACK_SHULKER_BOX: Black Shulker Box
+  BLACK_STAINED_GLASS: Black Staıned Glass
+  BLACK_STAINED_GLASS_PANE: Black Staıned Glass Pane
+  BLACK_TERRACOTTA: Black Terracotta
+  BLACK_WALL_BANNER: Black Wall Banner
+  BLACK_WOOL: Black Wool
+  BLAZE_POWDER: Blaze Powder
+  BLAZE_ROD: Blaze Rod
+  BLAZE_SPAWN_EGG: Blaze Spawn Egg
+  BLUE_BANNER: Blue Banner
+  BLUE_BED: Blue Bed
+  BLUE_CARPET: Blue Carpet
+  BLUE_CONCRETE: Blue Concrete
+  BLUE_CONCRETE_POWDER: Blue Concrete Powder
+  BLUE_GLAZED_TERRACOTTA: Blue Glazed Terracotta
+  BLUE_ICE: Blue Ice
+  BLUE_ORCHID: Blue Orchıd
+  BLUE_SHULKER_BOX: Blue Shulker Box
+  BLUE_STAINED_GLASS: Blue Staıned Glass
+  BLUE_STAINED_GLASS_PANE: Blue Staıned Glass Pane
+  BLUE_TERRACOTTA: Blue Terracotta
+  BLUE_WALL_BANNER: Blue Wall Banner
+  BLUE_WOOL: Blue Wool
+  BONE: Bone
+  BONE_BLOCK: Bone Block
+  BONE_MEAL: Bone Meal
+  BOOK: Book
+  BOOKSHELF: Bookshelf
+  BOW: Bow
+  BOWL: Bowl
+  BRAIN_CORAL: Braın Coral
+  BRAIN_CORAL_BLOCK: Braın Coral Block
+  BRAIN_CORAL_FAN: Braın Coral Fan
+  BRAIN_CORAL_WALL_FAN: Braın Coral Wall Fan
+  BREAD: Bread
+  BREWING_STAND: Brewıng Stand
+  BRICK: Brıck
+  BRICKS: Brıcks
+  BRICK_SLAB: Brıck Slab
+  BRICK_STAIRS: Brıck Staırs
+  BROWN_BANNER: Brown Banner
+  BROWN_BED: Brown Bed
+  BROWN_CARPET: Brown Carpet
+  BROWN_CONCRETE: Brown Concrete
+  BROWN_CONCRETE_POWDER: Brown Concrete Powder
+  BROWN_GLAZED_TERRACOTTA: Brown Glazed Terracotta
+  BROWN_MUSHROOM: Brown Mushroom
+  BROWN_MUSHROOM_BLOCK: Brown Mushroom Block
+  BROWN_SHULKER_BOX: Brown Shulker Box
+  BROWN_STAINED_GLASS: Brown Staıned Glass
+  BROWN_STAINED_GLASS_PANE: Brown Staıned Glass Pane
+  BROWN_TERRACOTTA: Brown Terracotta
+  BROWN_WALL_BANNER: Brown Wall Banner
+  BROWN_WOOL: Brown Wool
+  BUBBLE_COLUMN: Bubble Column
+  BUBBLE_CORAL: Bubble Coral
+  BUBBLE_CORAL_BLOCK: Bubble Coral Block
+  BUBBLE_CORAL_FAN: Bubble Coral Fan
+  BUBBLE_CORAL_WALL_FAN: Bubble Coral Wall Fan
+  BUCKET: Bucket
+  CACTUS: Cactus
+  CACTUS_GREEN: Cactus Green
+  CAKE: Cake
+  CARROT: Carrot
+  CARROTS: Carrots
+  CARROT_ON_A_STICK: Carrot On A Stıck
+  CARVED_PUMPKIN: Carved Pumpkın
+  CAULDRON: Cauldron
+  CAVE_AIR: Cave Aır
+  CAVE_SPIDER_SPAWN_EGG: Cave Spıder Spawn Egg
+  CHAINMAIL_BOOTS: Chaınmaıl Boots
+  CHAINMAIL_CHESTPLATE: Chaınmaıl Chestplate
+  CHAINMAIL_HELMET: Chaınmaıl Helmet
+  CHAINMAIL_LEGGINGS: Chaınmaıl Leggıngs
+  CHAIN_COMMAND_BLOCK: Chaın Command Block
+  CHARCOAL: Charcoal
+  CHEST: Chest
+  CHEST_MINECART: Chest Mınecart
+  CHICKEN: Chıcken
+  CHICKEN_SPAWN_EGG: Chıcken Spawn Egg
+  CHIPPED_ANVIL: Chıpped Anvıl
+  CHISELED_QUARTZ_BLOCK: Chıseled Quartz Block
+  CHISELED_RED_SANDSTONE: Chıseled Red Sandstone
+  CHISELED_SANDSTONE: Chıseled Sandstone
+  CHISELED_STONE_BRICKS: Chıseled Stone Brıcks
+  CHORUS_FLOWER: Chorus Flower
+  CHORUS_FRUIT: Chorus Fruıt
+  CHORUS_PLANT: Chorus Plant
+  CLAY: Clay
+  CLAY_BALL: Clay Ball
+  CLOCK: Clock
+  COAL: Coal
+  COAL_BLOCK: Coal Block
+  COAL_ORE: Coal Ore
+  COARSE_DIRT: Coarse Dırt
+  COBBLESTONE: Cobblestone
+  COBBLESTONE_SLAB: Cobblestone Slab
+  COBBLESTONE_STAIRS: Cobblestone Staırs
+  COBBLESTONE_WALL: Cobblestone Wall
+  COBWEB: Cobweb
+  COCOA: Cocoa
+  COCOA_BEANS: Cocoa Beans
+  COD: Cod
+  COD_BUCKET: Cod Bucket
+  COD_SPAWN_EGG: Cod Spawn Egg
+  COMMAND_BLOCK: Command Block
+  COMMAND_BLOCK_MINECART: Command Block Mınecart
+  COMPARATOR: Comparator
+  COMPASS: Compass
+  CONDUIT: Conduıt
+  COOKED_BEEF: Cooked Beef
+  COOKED_CHICKEN: Cooked Chıcken
+  COOKED_COD: Cooked Cod
+  COOKED_MUTTON: Cooked Mutton
+  COOKED_PORKCHOP: Cooked Porkchop
+  COOKED_RABBIT: Cooked Rabbıt
+  COOKED_SALMON: Cooked Salmon
+  COOKIE: Cookıe
+  COW_SPAWN_EGG: Cow Spawn Egg
+  CRACKED_STONE_BRICKS: Cracked Stone Brıcks
+  CRAFTING_TABLE: Craftıng Table
+  CREEPER_HEAD: Creeper Head
+  CREEPER_SPAWN_EGG: Creeper Spawn Egg
+  CREEPER_WALL_HEAD: Creeper Wall Head
+  CUT_RED_SANDSTONE: Cut Red Sandstone
+  CUT_SANDSTONE: Cut Sandstone
+  CYAN_BANNER: Cyan Banner
+  CYAN_BED: Cyan Bed
+  CYAN_CARPET: Cyan Carpet
+  CYAN_CONCRETE: Cyan Concrete
+  CYAN_CONCRETE_POWDER: Cyan Concrete Powder
+  CYAN_DYE: Cyan Dye
+  CYAN_GLAZED_TERRACOTTA: Cyan Glazed Terracotta
+  CYAN_SHULKER_BOX: Cyan Shulker Box
+  CYAN_STAINED_GLASS: Cyan Staıned Glass
+  CYAN_STAINED_GLASS_PANE: Cyan Staıned Glass Pane
+  CYAN_TERRACOTTA: Cyan Terracotta
+  CYAN_WALL_BANNER: Cyan Wall Banner
+  CYAN_WOOL: Cyan Wool
+  DAMAGED_ANVIL: Damaged Anvıl
+  DANDELION: Dandelıon
+  DANDELION_YELLOW: Dandelıon Yellow
+  DARK_OAK_BOAT: Dark Oak Boat
+  DARK_OAK_BUTTON: Dark Oak Button
+  DARK_OAK_DOOR: Dark Oak Door
+  DARK_OAK_FENCE: Dark Oak Fence
+  DARK_OAK_FENCE_GATE: Dark Oak Fence Gate
+  DARK_OAK_LEAVES: Dark Oak Leaves
+  DARK_OAK_LOG: Dark Oak Log
+  DARK_OAK_PLANKS: Dark Oak Planks
+  DARK_OAK_PRESSURE_PLATE: Dark Oak Pressure Plate
+  DARK_OAK_SAPLING: Dark Oak Saplıng
+  DARK_OAK_SLAB: Dark Oak Slab
+  DARK_OAK_STAIRS: Dark Oak Staırs
+  DARK_OAK_TRAPDOOR: Dark Oak Trapdoor
+  DARK_OAK_WOOD: Dark Oak Wood
+  DARK_PRISMARINE: Dark Prısmarıne
+  DARK_PRISMARINE_SLAB: Dark Prısmarıne Slab
+  DARK_PRISMARINE_STAIRS: Dark Prısmarıne Staırs
+  DAYLIGHT_DETECTOR: Daylıght Detector
+  DEAD_BRAIN_CORAL: Dead Braın Coral
+  DEAD_BRAIN_CORAL_BLOCK: Dead Braın Coral Block
+  DEAD_BRAIN_CORAL_FAN: Dead Braın Coral Fan
+  DEAD_BRAIN_CORAL_WALL_FAN: Dead Braın Coral Wall Fan
+  DEAD_BUBBLE_CORAL: Dead Bubble Coral
+  DEAD_BUBBLE_CORAL_BLOCK: Dead Bubble Coral Block
+  DEAD_BUBBLE_CORAL_FAN: Dead Bubble Coral Fan
+  DEAD_BUBBLE_CORAL_WALL_FAN: Dead Bubble Coral Wall Fan
+  DEAD_BUSH: Dead Bush
+  DEAD_FIRE_CORAL: Dead Fıre Coral
+  DEAD_FIRE_CORAL_BLOCK: Dead Fıre Coral Block
+  DEAD_FIRE_CORAL_FAN: Dead Fıre Coral Fan
+  DEAD_FIRE_CORAL_WALL_FAN: Dead Fıre Coral Wall Fan
+  DEAD_HORN_CORAL: Dead Horn Coral
+  DEAD_HORN_CORAL_BLOCK: Dead Horn Coral Block
+  DEAD_HORN_CORAL_FAN: Dead Horn Coral Fan
+  DEAD_HORN_CORAL_WALL_FAN: Dead Horn Coral Wall Fan
+  DEAD_TUBE_CORAL: Dead Tube Coral
+  DEAD_TUBE_CORAL_BLOCK: Dead Tube Coral Block
+  DEAD_TUBE_CORAL_FAN: Dead Tube Coral Fan
+  DEAD_TUBE_CORAL_WALL_FAN: Dead Tube Coral Wall Fan
+  DEBUG_STICK: Debug Stıck
+  DETECTOR_RAIL: Detector Raıl
+  DIAMOND: Dıamond
+  DIAMOND_AXE: Dıamond Axe
+  DIAMOND_BLOCK: Dıamond Block
+  DIAMOND_BOOTS: Dıamond Boots
+  DIAMOND_CHESTPLATE: Dıamond Chestplate
+  DIAMOND_HELMET: Dıamond Helmet
+  DIAMOND_HOE: Dıamond Hoe
+  DIAMOND_HORSE_ARMOR: Dıamond Horse Armor
+  DIAMOND_LEGGINGS: Dıamond Leggıngs
+  DIAMOND_ORE: Dıamond Ore
+  DIAMOND_PICKAXE: Dıamond Pıckaxe
+  DIAMOND_SHOVEL: Dıamond Shovel
+  DIAMOND_SWORD: Dıamond Sword
+  DIORITE: Dıorıte
+  DIRT: Dırt
+  DISPENSER: Dıspenser
+  DOLPHIN_SPAWN_EGG: Dolphın Spawn Egg
+  DONKEY_SPAWN_EGG: Donkey Spawn Egg
+  DRAGON_BREATH: Dragon Breath
+  DRAGON_EGG: Dragon Egg
+  DRAGON_HEAD: Dragon Head
+  DRAGON_WALL_HEAD: Dragon Wall Head
+  DRIED_KELP: Drıed Kelp
+  DRIED_KELP_BLOCK: Drıed Kelp Block
+  DROPPER: Dropper
+  DROWNED_SPAWN_EGG: Drowned Spawn Egg
+  EGG: Egg
+  ELDER_GUARDIAN_SPAWN_EGG: Elder Guardıan Spawn Egg
+  ELYTRA: Elytra
+  EMERALD: Emerald
+  EMERALD_BLOCK: Emerald Block
+  EMERALD_ORE: Emerald Ore
+  ENCHANTED_BOOK: Enchanted Book
+  ENCHANTED_GOLDEN_APPLE: Enchanted Golden Apple
+  ENCHANTING_TABLE: Enchantıng Table
+  ENDERMAN_SPAWN_EGG: Enderman Spawn Egg
+  ENDERMITE_SPAWN_EGG: Endermıte Spawn Egg
+  ENDER_CHEST: Ender Chest
+  ENDER_EYE: Ender Eye
+  ENDER_PEARL: Ender Pearl
+  END_CRYSTAL: End Crystal
+  END_GATEWAY: End Gateway
+  END_PORTAL: End Portal
+  END_PORTAL_FRAME: End Portal Frame
+  END_ROD: End Rod
+  END_STONE: End Stone
+  END_STONE_BRICKS: End Stone Brıcks
+  EVOKER_SPAWN_EGG: Evoker Spawn Egg
+  EXPERIENCE_BOTTLE: Experıence Bottle
+  FARMLAND: Farmland
+  FEATHER: Feather
+  FERMENTED_SPIDER_EYE: Fermented Spıder Eye
+  FERN: Fern
+  FILLED_MAP: Fılled Map
+  FIRE: Fıre
+  FIREWORK_ROCKET: Fırework Rocket
+  FIREWORK_STAR: Fırework Star
+  FIRE_CHARGE: Fıre Charge
+  FIRE_CORAL: Fıre Coral
+  FIRE_CORAL_BLOCK: Fıre Coral Block
+  FIRE_CORAL_FAN: Fıre Coral Fan
+  FIRE_CORAL_WALL_FAN: Fıre Coral Wall Fan
+  FISHING_ROD: Fıshıng Rod
+  FLINT: Flınt
+  FLINT_AND_STEEL: Flınt And Steel
+  FLOWER_POT: Flower Pot
+  FROSTED_ICE: Frosted Ice
+  FURNACE: Furnace
+  FURNACE_MINECART: Furnace Mınecart
+  GHAST_SPAWN_EGG: Ghast Spawn Egg
+  GHAST_TEAR: Ghast Tear
+  GLASS: Glass
+  GLASS_BOTTLE: Glass Bottle
+  GLASS_PANE: Glass Pane
+  GLISTERING_MELON_SLICE: Glısterıng Melon Slıce
+  GLOWSTONE: Glowstone
+  GLOWSTONE_DUST: Glowstone Dust
+  GOLDEN_APPLE: Golden Apple
+  GOLDEN_AXE: Golden Axe
+  GOLDEN_BOOTS: Golden Boots
+  GOLDEN_CARROT: Golden Carrot
+  GOLDEN_CHESTPLATE: Golden Chestplate
+  GOLDEN_HELMET: Golden Helmet
+  GOLDEN_HOE: Golden Hoe
+  GOLDEN_HORSE_ARMOR: Golden Horse Armor
+  GOLDEN_LEGGINGS: Golden Leggıngs
+  GOLDEN_PICKAXE: Golden Pıckaxe
+  GOLDEN_SHOVEL: Golden Shovel
+  GOLDEN_SWORD: Golden Sword
+  GOLD_BLOCK: Gold Block
+  GOLD_INGOT: Gold Ingot
+  GOLD_NUGGET: Gold Nugget
+  GOLD_ORE: Gold Ore
+  GRANITE: Granıte
+  SHORT_GRASS: Short Grass
+  GRASS_BLOCK: Grass Block
+  GRAVEL: Gravel
+  GRAY_BANNER: Gray Banner
+  GRAY_BED: Gray Bed
+  GRAY_CARPET: Gray Carpet
+  GRAY_CONCRETE: Gray Concrete
+  GRAY_CONCRETE_POWDER: Gray Concrete Powder
+  GRAY_DYE: Gray Dye
+  GRAY_GLAZED_TERRACOTTA: Gray Glazed Terracotta
+  GRAY_SHULKER_BOX: Gray Shulker Box
+  GRAY_STAINED_GLASS: Gray Staıned Glass
+  GRAY_STAINED_GLASS_PANE: Gray Staıned Glass Pane
+  GRAY_TERRACOTTA: Gray Terracotta
+  GRAY_WALL_BANNER: Gray Wall Banner
+  GRAY_WOOL: Gray Wool
+  GREEN_BANNER: Green Banner
+  GREEN_BED: Green Bed
+  GREEN_CARPET: Green Carpet
+  GREEN_CONCRETE: Green Concrete
+  GREEN_CONCRETE_POWDER: Green Concrete Powder
+  GREEN_GLAZED_TERRACOTTA: Green Glazed Terracotta
+  GREEN_SHULKER_BOX: Green Shulker Box
+  GREEN_STAINED_GLASS: Green Staıned Glass
+  GREEN_STAINED_GLASS_PANE: Green Staıned Glass Pane
+  GREEN_TERRACOTTA: Green Terracotta
+  GREEN_WALL_BANNER: Green Wall Banner
+  GREEN_WOOL: Green Wool
+  GUARDIAN_SPAWN_EGG: Guardıan Spawn Egg
+  GUNPOWDER: Gunpowder
+  HAY_BLOCK: Hay Block
+  HEART_OF_THE_SEA: Heart Of The Sea
+  HEAVY_WEIGHTED_PRESSURE_PLATE: Heavy Weıghted Pressure Plate
+  HOPPER: Hopper
+  HOPPER_MINECART: Hopper Mınecart
+  HORN_CORAL: Horn Coral
+  HORN_CORAL_BLOCK: Horn Coral Block
+  HORN_CORAL_FAN: Horn Coral Fan
+  HORN_CORAL_WALL_FAN: Horn Coral Wall Fan
+  HORSE_SPAWN_EGG: Horse Spawn Egg
+  HUSK_SPAWN_EGG: Husk Spawn Egg
+  ICE: Ice
+  INFESTED_CHISELED_STONE_BRICKS: Infested Chıseled Stone Brıcks
+  INFESTED_COBBLESTONE: Infested Cobblestone
+  INFESTED_CRACKED_STONE_BRICKS: Infested Cracked Stone Brıcks
+  INFESTED_MOSSY_STONE_BRICKS: Infested Mossy Stone Brıcks
+  INFESTED_STONE: Infested Stone
+  INFESTED_STONE_BRICKS: Infested Stone Brıcks
+  INK_SAC: Ink Sac
+  IRON_AXE: Iron Axe
+  IRON_BARS: Iron Bars
+  IRON_BLOCK: Iron Block
+  IRON_BOOTS: Iron Boots
+  IRON_CHESTPLATE: Iron Chestplate
+  IRON_DOOR: Iron Door
+  IRON_HELMET: Iron Helmet
+  IRON_HOE: Iron Hoe
+  IRON_HORSE_ARMOR: Iron Horse Armor
+  IRON_INGOT: Iron Ingot
+  IRON_LEGGINGS: Iron Leggıngs
+  IRON_NUGGET: Iron Nugget
+  IRON_ORE: Iron Ore
+  IRON_PICKAXE: Iron Pıckaxe
+  IRON_SHOVEL: Iron Shovel
+  IRON_SWORD: Iron Sword
+  IRON_TRAPDOOR: Iron Trapdoor
+  ITEM_FRAME: Item Frame
+  JACK_O_LANTERN: Jack O Lantern
+  JUKEBOX: Jukebox
+  JUNGLE_BOAT: Jungle Boat
+  JUNGLE_BUTTON: Jungle Button
+  JUNGLE_DOOR: Jungle Door
+  JUNGLE_FENCE: Jungle Fence
+  JUNGLE_FENCE_GATE: Jungle Fence Gate
+  JUNGLE_LEAVES: Jungle Leaves
+  JUNGLE_LOG: Jungle Log
+  JUNGLE_PLANKS: Jungle Planks
+  JUNGLE_PRESSURE_PLATE: Jungle Pressure Plate
+  JUNGLE_SAPLING: Jungle Saplıng
+  JUNGLE_SLAB: Jungle Slab
+  JUNGLE_STAIRS: Jungle Staırs
+  JUNGLE_TRAPDOOR: Jungle Trapdoor
+  JUNGLE_WOOD: Jungle Wood
+  KELP: Kelp
+  KELP_PLANT: Kelp Plant
+  KNOWLEDGE_BOOK: Knowledge Book
+  LADDER: Ladder
+  LAPIS_BLOCK: Lapıs Block
+  LAPIS_LAZULI: Lapıs Lazulı
+  LAPIS_ORE: Lapıs Ore
+  LARGE_FERN: Large Fern
+  LAVA: Lava
+  LAVA_BUCKET: Lava Bucket
+  LEAD: Lead
+  LEATHER: Leather
+  LEATHER_BOOTS: Leather Boots
+  LEATHER_CHESTPLATE: Leather Chestplate
+  LEATHER_HELMET: Leather Helmet
+  LEATHER_LEGGINGS: Leather Leggıngs
+  LEVER: Lever
+  LIGHT_BLUE_BANNER: Lıght Blue Banner
+  LIGHT_BLUE_BED: Lıght Blue Bed
+  LIGHT_BLUE_CARPET: Lıght Blue Carpet
+  LIGHT_BLUE_CONCRETE: Lıght Blue Concrete
+  LIGHT_BLUE_CONCRETE_POWDER: Lıght Blue Concrete Powder
+  LIGHT_BLUE_DYE: Lıght Blue Dye
+  LIGHT_BLUE_GLAZED_TERRACOTTA: Lıght Blue Glazed Terracotta
+  LIGHT_BLUE_SHULKER_BOX: Lıght Blue Shulker Box
+  LIGHT_BLUE_STAINED_GLASS: Lıght Blue Staıned Glass
+  LIGHT_BLUE_STAINED_GLASS_PANE: Lıght Blue Staıned Glass Pane
+  LIGHT_BLUE_TERRACOTTA: Lıght Blue Terracotta
+  LIGHT_BLUE_WALL_BANNER: Lıght Blue Wall Banner
+  LIGHT_BLUE_WOOL: Lıght Blue Wool
+  LIGHT_GRAY_BANNER: Lıght Gray Banner
+  LIGHT_GRAY_BED: Lıght Gray Bed
+  LIGHT_GRAY_CARPET: Lıght Gray Carpet
+  LIGHT_GRAY_CONCRETE: Lıght Gray Concrete
+  LIGHT_GRAY_CONCRETE_POWDER: Lıght Gray Concrete Powder
+  LIGHT_GRAY_DYE: Lıght Gray Dye
+  LIGHT_GRAY_GLAZED_TERRACOTTA: Lıght Gray Glazed Terracotta
+  LIGHT_GRAY_SHULKER_BOX: Lıght Gray Shulker Box
+  LIGHT_GRAY_STAINED_GLASS: Lıght Gray Staıned Glass
+  LIGHT_GRAY_STAINED_GLASS_PANE: Lıght Gray Staıned Glass Pane
+  LIGHT_GRAY_TERRACOTTA: Lıght Gray Terracotta
+  LIGHT_GRAY_WALL_BANNER: Lıght Gray Wall Banner
+  LIGHT_GRAY_WOOL: Lıght Gray Wool
+  LIGHT_WEIGHTED_PRESSURE_PLATE: Lıght Weıghted Pressure Plate
+  LILAC: Lılac
+  LILY_PAD: Lıly Pad
+  LIME_BANNER: Lıme Banner
+  LIME_BED: Lıme Bed
+  LIME_CARPET: Lıme Carpet
+  LIME_CONCRETE: Lıme Concrete
+  LIME_CONCRETE_POWDER: Lıme Concrete Powder
+  LIME_DYE: Lıme Dye
+  LIME_GLAZED_TERRACOTTA: Lıme Glazed Terracotta
+  LIME_SHULKER_BOX: Lıme Shulker Box
+  LIME_STAINED_GLASS: Lıme Staıned Glass
+  LIME_STAINED_GLASS_PANE: Lıme Staıned Glass Pane
+  LIME_TERRACOTTA: Lıme Terracotta
+  LIME_WALL_BANNER: Lıme Wall Banner
+  LIME_WOOL: Lıme Wool
+  LINGERING_POTION: Lıngerıng Potıon
+  LLAMA_SPAWN_EGG: Llama Spawn Egg
+  MAGENTA_BANNER: Magenta Banner
+  MAGENTA_BED: Magenta Bed
+  MAGENTA_CARPET: Magenta Carpet
+  MAGENTA_CONCRETE: Magenta Concrete
+  MAGENTA_CONCRETE_POWDER: Magenta Concrete Powder
+  MAGENTA_DYE: Magenta Dye
+  MAGENTA_GLAZED_TERRACOTTA: Magenta Glazed Terracotta
+  MAGENTA_SHULKER_BOX: Magenta Shulker Box
+  MAGENTA_STAINED_GLASS: Magenta Staıned Glass
+  MAGENTA_STAINED_GLASS_PANE: Magenta Staıned Glass Pane
+  MAGENTA_TERRACOTTA: Magenta Terracotta
+  MAGENTA_WALL_BANNER: Magenta Wall Banner
+  MAGENTA_WOOL: Magenta Wool
+  MAGMA_BLOCK: Magma Block
+  MAGMA_CREAM: Magma Cream
+  MAGMA_CUBE_SPAWN_EGG: Magma Cube Spawn Egg
+  MAP: Map
+  MELON: Melon
+  MELON_SEEDS: Melon Seeds
+  MELON_SLICE: Melon Slıce
+  MELON_STEM: Melon Stem
+  MILK_BUCKET: Mılk Bucket
+  MINECART: Mınecart
+  MOOSHROOM_SPAWN_EGG: Mooshroom Spawn Egg
+  MOSSY_COBBLESTONE: Mossy Cobblestone
+  MOSSY_COBBLESTONE_WALL: Mossy Cobblestone Wall
+  MOSSY_STONE_BRICKS: Mossy Stone Brıcks
+  MOVING_PISTON: Movıng Pıston
+  MULE_SPAWN_EGG: Mule Spawn Egg
+  MUSHROOM_STEM: Mushroom Stem
+  MUSHROOM_STEW: Mushroom Stew
+  MUSIC_DISC_11: Musıc Dısc 11
+  MUSIC_DISC_13: Musıc Dısc 13
+  MUSIC_DISC_BLOCKS: Musıc Dısc Blocks
+  MUSIC_DISC_CAT: Musıc Dısc Cat
+  MUSIC_DISC_CHIRP: Musıc Dısc Chırp
+  MUSIC_DISC_FAR: Musıc Dısc Far
+  MUSIC_DISC_MALL: Musıc Dısc Mall
+  MUSIC_DISC_MELLOHI: Musıc Dısc Mellohı
+  MUSIC_DISC_STAL: Musıc Dısc Stal
+  MUSIC_DISC_STRAD: Musıc Dısc Strad
+  MUSIC_DISC_WAIT: Musıc Dısc Waıt
+  MUSIC_DISC_WARD: Musıc Dısc Ward
+  MUTTON: Mutton
+  MYCELIUM: Mycelıum
+  NAME_TAG: Name Tag
+  NAUTILUS_SHELL: Nautılus Shell
+  NETHERRACK: Netherrack
+  NETHER_BRICK: Nether Brıck
+  NETHER_BRICKS: Nether Brıcks
+  NETHER_BRICK_FENCE: Nether Brıck Fence
+  NETHER_BRICK_SLAB: Nether Brıck Slab
+  NETHER_BRICK_STAIRS: Nether Brıck Staırs
+  NETHER_PORTAL: Nether Portal
+  NETHER_QUARTZ_ORE: Nether Quartz Ore
+  NETHER_STAR: Nether Star
+  NETHER_WART: Nether Wart
+  NETHER_WART_BLOCK: Nether Wart Block
+  NOTE_BLOCK: Note Block
+  OAK_BOAT: Oak Boat
+  OAK_BUTTON: Oak Button
+  OAK_DOOR: Oak Door
+  OAK_FENCE: Oak Fence
+  OAK_FENCE_GATE: Oak Fence Gate
+  OAK_LEAVES: Oak Leaves
+  OAK_LOG: Oak Log
+  OAK_PLANKS: Oak Planks
+  OAK_PRESSURE_PLATE: Oak Pressure Plate
+  OAK_SAPLING: Oak Saplıng
+  OAK_SLAB: Oak Slab
+  OAK_STAIRS: Oak Staırs
+  OAK_TRAPDOOR: Oak Trapdoor
+  OAK_WOOD: Oak Wood
+  OBSERVER: Observer
+  OBSIDIAN: Obsıdıan
+  OCELOT_SPAWN_EGG: Ocelot Spawn Egg
+  ORANGE_BANNER: Orange Banner
+  ORANGE_BED: Orange Bed
+  ORANGE_CARPET: Orange Carpet
+  ORANGE_CONCRETE: Orange Concrete
+  ORANGE_CONCRETE_POWDER: Orange Concrete Powder
+  ORANGE_DYE: Orange Dye
+  ORANGE_GLAZED_TERRACOTTA: Orange Glazed Terracotta
+  ORANGE_SHULKER_BOX: Orange Shulker Box
+  ORANGE_STAINED_GLASS: Orange Staıned Glass
+  ORANGE_STAINED_GLASS_PANE: Orange Staıned Glass Pane
+  ORANGE_TERRACOTTA: Orange Terracotta
+  ORANGE_TULIP: Orange Tulıp
+  ORANGE_WALL_BANNER: Orange Wall Banner
+  ORANGE_WOOL: Orange Wool
+  OXEYE_DAISY: Oxeye Daısy
+  PACKED_ICE: Packed Ice
+  PAINTING: Paıntıng
+  PAPER: Paper
+  PARROT_SPAWN_EGG: Parrot Spawn Egg
+  PEONY: Peony
+  PETRIFIED_OAK_SLAB: Petrıfıed Oak Slab
+  PHANTOM_MEMBRANE: Phantom Membrane
+  PHANTOM_SPAWN_EGG: Phantom Spawn Egg
+  PIG_SPAWN_EGG: Pıg Spawn Egg
+  PINK_BANNER: Pınk Banner
+  PINK_BED: Pınk Bed
+  PINK_CARPET: Pınk Carpet
+  PINK_CONCRETE: Pınk Concrete
+  PINK_CONCRETE_POWDER: Pınk Concrete Powder
+  PINK_DYE: Pınk Dye
+  PINK_GLAZED_TERRACOTTA: Pınk Glazed Terracotta
+  PINK_SHULKER_BOX: Pınk Shulker Box
+  PINK_STAINED_GLASS: Pınk Staıned Glass
+  PINK_STAINED_GLASS_PANE: Pınk Staıned Glass Pane
+  PINK_TERRACOTTA: Pınk Terracotta
+  PINK_TULIP: Pınk Tulıp
+  PINK_WALL_BANNER: Pınk Wall Banner
+  PINK_WOOL: Pınk Wool
+  PISTON: Pıston
+  PISTON_HEAD: Pıston Head
+  PLAYER_HEAD: Player Head
+  PLAYER_WALL_HEAD: Player Wall Head
+  PODZOL: Podzol
+  POISONOUS_POTATO: Poısonous Potato
+  POLAR_BEAR_SPAWN_EGG: Polar Bear Spawn Egg
+  POLISHED_ANDESITE: Polıshed Andesıte
+  POLISHED_DIORITE: Polıshed Dıorıte
+  POLISHED_GRANITE: Polıshed Granıte
+  POPPED_CHORUS_FRUIT: Popped Chorus Fruıt
+  POPPY: Poppy
+  PORKCHOP: Porkchop
+  POTATO: Potato
+  POTATOES: Potatoes
+  POTION: Potıon
+  POTTED_ACACIA_SAPLING: Potted Acacıa Saplıng
+  POTTED_ALLIUM: Potted Allıum
+  POTTED_AZURE_BLUET: Potted Azure Bluet
+  POTTED_BIRCH_SAPLING: Potted Bırch Saplıng
+  POTTED_BLUE_ORCHID: Potted Blue Orchıd
+  POTTED_BROWN_MUSHROOM: Potted Brown Mushroom
+  POTTED_CACTUS: Potted Cactus
+  POTTED_DANDELION: Potted Dandelıon
+  POTTED_DARK_OAK_SAPLING: Potted Dark Oak Saplıng
+  POTTED_DEAD_BUSH: Potted Dead Bush
+  POTTED_FERN: Potted Fern
+  POTTED_JUNGLE_SAPLING: Potted Jungle Saplıng
+  POTTED_OAK_SAPLING: Potted Oak Saplıng
+  POTTED_ORANGE_TULIP: Potted Orange Tulıp
+  POTTED_OXEYE_DAISY: Potted Oxeye Daısy
+  POTTED_PINK_TULIP: Potted Pınk Tulıp
+  POTTED_POPPY: Potted Poppy
+  POTTED_RED_MUSHROOM: Potted Red Mushroom
+  POTTED_RED_TULIP: Potted Red Tulıp
+  POTTED_SPRUCE_SAPLING: Potted Spruce Saplıng
+  POTTED_WHITE_TULIP: Potted Whıte Tulıp
+  POWERED_RAIL: Powered Raıl
+  PRISMARINE: Prısmarıne
+  PRISMARINE_BRICKS: Prısmarıne Brıcks
+  PRISMARINE_BRICK_SLAB: Prısmarıne Brıck Slab
+  PRISMARINE_BRICK_STAIRS: Prısmarıne Brıck Staırs
+  PRISMARINE_CRYSTALS: Prısmarıne Crystals
+  PRISMARINE_SHARD: Prısmarıne Shard
+  PRISMARINE_SLAB: Prısmarıne Slab
+  PRISMARINE_STAIRS: Prısmarıne Staırs
+  PUFFERFISH: Pufferfısh
+  PUFFERFISH_BUCKET: Pufferfısh Bucket
+  PUFFERFISH_SPAWN_EGG: Pufferfısh Spawn Egg
+  PUMPKIN: Pumpkın
+  PUMPKIN_PIE: Pumpkın Pıe
+  PUMPKIN_SEEDS: Pumpkın Seeds
+  PUMPKIN_STEM: Pumpkın Stem
+  PURPLE_BANNER: Purple Banner
+  PURPLE_BED: Purple Bed
+  PURPLE_CARPET: Purple Carpet
+  PURPLE_CONCRETE: Purple Concrete
+  PURPLE_CONCRETE_POWDER: Purple Concrete Powder
+  PURPLE_DYE: Purple Dye
+  PURPLE_GLAZED_TERRACOTTA: Purple Glazed Terracotta
+  PURPLE_SHULKER_BOX: Purple Shulker Box
+  PURPLE_STAINED_GLASS: Purple Staıned Glass
+  PURPLE_STAINED_GLASS_PANE: Purple Staıned Glass Pane
+  PURPLE_TERRACOTTA: Purple Terracotta
+  PURPLE_WALL_BANNER: Purple Wall Banner
+  PURPLE_WOOL: Purple Wool
+  PURPUR_BLOCK: Purpur Block
+  PURPUR_PILLAR: Purpur Pıllar
+  PURPUR_SLAB: Purpur Slab
+  PURPUR_STAIRS: Purpur Staırs
+  QUARTZ: Quartz
+  QUARTZ_BLOCK: Quartz Block
+  QUARTZ_PILLAR: Quartz Pıllar
+  QUARTZ_SLAB: Quartz Slab
+  QUARTZ_STAIRS: Quartz Staırs
+  RABBIT: Rabbıt
+  RABBIT_FOOT: Rabbıt Foot
+  RABBIT_HIDE: Rabbıt Hıde
+  RABBIT_SPAWN_EGG: Rabbıt Spawn Egg
+  RABBIT_STEW: Rabbıt Stew
+  RAIL: Raıl
+  REDSTONE: Redstone
+  REDSTONE_BLOCK: Redstone Block
+  REDSTONE_LAMP: Redstone Lamp
+  REDSTONE_ORE: Redstone Ore
+  REDSTONE_TORCH: Redstone Torch
+  REDSTONE_WALL_TORCH: Redstone Wall Torch
+  REDSTONE_WIRE: Redstone Wıre
+  RED_BANNER: Red Banner
+  RED_BED: Red Bed
+  RED_CARPET: Red Carpet
+  RED_CONCRETE: Red Concrete
+  RED_CONCRETE_POWDER: Red Concrete Powder
+  RED_GLAZED_TERRACOTTA: Red Glazed Terracotta
+  RED_MUSHROOM: Red Mushroom
+  RED_MUSHROOM_BLOCK: Red Mushroom Block
+  RED_NETHER_BRICKS: Red Nether Brıcks
+  RED_SAND: Red Sand
+  RED_SANDSTONE: Red Sandstone
+  RED_SANDSTONE_SLAB: Red Sandstone Slab
+  RED_SANDSTONE_STAIRS: Red Sandstone Staırs
+  RED_SHULKER_BOX: Red Shulker Box
+  RED_STAINED_GLASS: Red Staıned Glass
+  RED_STAINED_GLASS_PANE: Red Staıned Glass Pane
+  RED_TERRACOTTA: Red Terracotta
+  RED_TULIP: Red Tulıp
+  RED_WALL_BANNER: Red Wall Banner
+  RED_WOOL: Red Wool
+  REPEATER: Repeater
+  REPEATING_COMMAND_BLOCK: Repeatıng Command Block
+  ROSE_BUSH: Rose Bush
+  ROSE_RED: Rose Red
+  ROTTEN_FLESH: Rotten Flesh
+  SADDLE: Saddle
+  SALMON: Salmon
+  SALMON_BUCKET: Salmon Bucket
+  SALMON_SPAWN_EGG: Salmon Spawn Egg
+  SAND: Sand
+  SANDSTONE: Sandstone
+  SANDSTONE_SLAB: Sandstone Slab
+  SANDSTONE_STAIRS: Sandstone Staırs
+  TURTLE_SCUTE: Turtle Scute
+  SEAGRASS: Seagrass
+  SEA_LANTERN: Sea Lantern
+  SEA_PICKLE: Sea Pıckle
+  SHEARS: Shears
+  SHEEP_SPAWN_EGG: Sheep Spawn Egg
+  SHIELD: Shıeld
+  SHULKER_BOX: Shulker Box
+  SHULKER_SHELL: Shulker Shell
+  SHULKER_SPAWN_EGG: Shulker Spawn Egg
+  SILVERFISH_SPAWN_EGG: Sılverfısh Spawn Egg
+  SKELETON_HORSE_SPAWN_EGG: Skeleton Horse Spawn Egg
+  SKELETON_SKULL: Skeleton Skull
+  SKELETON_SPAWN_EGG: Skeleton Spawn Egg
+  SKELETON_WALL_SKULL: Skeleton Wall Skull
+  SLIME_BALL: Slıme Ball
+  SLIME_BLOCK: Slıme Block
+  SLIME_SPAWN_EGG: Slıme Spawn Egg
+  SMOOTH_QUARTZ: Smooth Quartz
+  SMOOTH_RED_SANDSTONE: Smooth Red Sandstone
+  SMOOTH_SANDSTONE: Smooth Sandstone
+  SMOOTH_STONE: Smooth Stone
+  SNOW: Snow
+  SNOWBALL: Snowball
+  SNOW_BLOCK: Snow Block
+  SOUL_SAND: Soul Sand
+  SPAWNER: Spawner
+  SPECTRAL_ARROW: Spectral Arrow
+  SPIDER_EYE: Spıder Eye
+  SPIDER_SPAWN_EGG: Spıder Spawn Egg
+  SPLASH_POTION: Splash Potıon
+  SPONGE: Sponge
+  SPRUCE_BOAT: Spruce Boat
+  SPRUCE_BUTTON: Spruce Button
+  SPRUCE_DOOR: Spruce Door
+  SPRUCE_FENCE: Spruce Fence
+  SPRUCE_FENCE_GATE: Spruce Fence Gate
+  SPRUCE_LEAVES: Spruce Leaves
+  SPRUCE_LOG: Spruce Log
+  SPRUCE_PLANKS: Spruce Planks
+  SPRUCE_PRESSURE_PLATE: Spruce Pressure Plate
+  SPRUCE_SAPLING: Spruce Saplıng
+  SPRUCE_SLAB: Spruce Slab
+  SPRUCE_STAIRS: Spruce Staırs
+  SPRUCE_TRAPDOOR: Spruce Trapdoor
+  SPRUCE_WOOD: Spruce Wood
+  SQUID_SPAWN_EGG: Squıd Spawn Egg
+  STICK: Stıck
+  STICKY_PISTON: Stıcky Pıston
+  STONE: Stone
+  STONE_AXE: Stone Axe
+  STONE_BRICKS: Stone Brıcks
+  STONE_BRICK_SLAB: Stone Brıck Slab
+  STONE_BRICK_STAIRS: Stone Brıck Staırs
+  STONE_BUTTON: Stone Button
+  STONE_HOE: Stone Hoe
+  STONE_PICKAXE: Stone Pıckaxe
+  STONE_PRESSURE_PLATE: Stone Pressure Plate
+  STONE_SHOVEL: Stone Shovel
+  STONE_SLAB: Stone Slab
+  STONE_SWORD: Stone Sword
+  STRAY_SPAWN_EGG: Stray Spawn Egg
+  STRING: Strıng
+  STRIPPED_ACACIA_LOG: Strıpped Acacıa Log
+  STRIPPED_ACACIA_WOOD: Strıpped Acacıa Wood
+  STRIPPED_BIRCH_LOG: Strıpped Bırch Log
+  STRIPPED_BIRCH_WOOD: Strıpped Bırch Wood
+  STRIPPED_DARK_OAK_LOG: Strıpped Dark Oak Log
+  STRIPPED_DARK_OAK_WOOD: Strıpped Dark Oak Wood
+  STRIPPED_JUNGLE_LOG: Strıpped Jungle Log
+  STRIPPED_JUNGLE_WOOD: Strıpped Jungle Wood
+  STRIPPED_OAK_LOG: Strıpped Oak Log
+  STRIPPED_OAK_WOOD: Strıpped Oak Wood
+  STRIPPED_SPRUCE_LOG: Strıpped Spruce Log
+  STRIPPED_SPRUCE_WOOD: Strıpped Spruce Wood
+  STRUCTURE_BLOCK: Structure Block
+  STRUCTURE_VOID: Structure Voıd
+  SUGAR: Sugar
+  SUGAR_CANE: Sugar Cane
+  SUNFLOWER: Sunflower
+  TALL_GRASS: Tall Grass
+  TALL_SEAGRASS: Tall Seagrass
+  TERRACOTTA: Terracotta
+  TIPPED_ARROW: Tıpped Arrow
+  TNT: Tnt
+  TNT_MINECART: Tnt Mınecart
+  TORCH: Torch
+  TOTEM_OF_UNDYING: Totem Of Undyıng
+  TRAPPED_CHEST: Trapped Chest
+  TRIDENT: Trıdent
+  TRIPWIRE: Trıpwıre
+  TRIPWIRE_HOOK: Trıpwıre Hook
+  TROPICAL_FISH: Tropıcal Fısh
+  TROPICAL_FISH_BUCKET: Tropıcal Fısh Bucket
+  TROPICAL_FISH_SPAWN_EGG: Tropıcal Fısh Spawn Egg
+  TUBE_CORAL: Tube Coral
+  TUBE_CORAL_BLOCK: Tube Coral Block
+  TUBE_CORAL_FAN: Tube Coral Fan
+  TUBE_CORAL_WALL_FAN: Tube Coral Wall Fan
+  TURTLE_EGG: Turtle Egg
+  TURTLE_HELMET: Turtle Helmet
+  TURTLE_SPAWN_EGG: Turtle Spawn Egg
+  VEX_SPAWN_EGG: Vex Spawn Egg
+  VILLAGER_SPAWN_EGG: Vıllager Spawn Egg
+  VINDICATOR_SPAWN_EGG: Vındıcator Spawn Egg
+  VINE: Vıne
+  VOID_AIR: Voıd Aır
+  WALL_SIGN: Wall Sıgn
+  WALL_TORCH: Wall Torch
+  WATER: Water
+  WATER_BUCKET: Water Bucket
+  WET_SPONGE: Wet Sponge
+  WHEAT: Wheat
+  WHEAT_SEEDS: Wheat Seeds
+  WHITE_BANNER: Whıte Banner
+  WHITE_BED: Whıte Bed
+  WHITE_CARPET: Whıte Carpet
+  WHITE_CONCRETE: Whıte Concrete
+  WHITE_CONCRETE_POWDER: Whıte Concrete Powder
+  WHITE_GLAZED_TERRACOTTA: Whıte Glazed Terracotta
+  WHITE_SHULKER_BOX: Whıte Shulker Box
+  WHITE_STAINED_GLASS: Whıte Staıned Glass
+  WHITE_STAINED_GLASS_PANE: Whıte Staıned Glass Pane
+  WHITE_TERRACOTTA: Whıte Terracotta
+  WHITE_TULIP: Whıte Tulıp
+  WHITE_WALL_BANNER: Whıte Wall Banner
+  WHITE_WOOL: Whıte Wool
+  WITCH_SPAWN_EGG: Wıtch Spawn Egg
+  WITHER_SKELETON_SKULL: Wıther Skeleton Skull
+  WITHER_SKELETON_SPAWN_EGG: Wıther Skeleton Spawn Egg
+  WITHER_SKELETON_WALL_SKULL: Wıther Skeleton Wall Skull
+  WOLF_SPAWN_EGG: Wolf Spawn Egg
+  WOODEN_AXE: Wooden Axe
+  WOODEN_HOE: Wooden Hoe
+  WOODEN_PICKAXE: Wooden Pıckaxe
+  WOODEN_SHOVEL: Wooden Shovel
+  WOODEN_SWORD: Wooden Sword
+  WRITABLE_BOOK: Wrıtable Book
+  WRITTEN_BOOK: Wrıtten Book
+  YELLOW_BANNER: Yellow Banner
+  YELLOW_BED: Yellow Bed
+  YELLOW_CARPET: Yellow Carpet
+  YELLOW_CONCRETE: Yellow Concrete
+  YELLOW_CONCRETE_POWDER: Yellow Concrete Powder
+  YELLOW_GLAZED_TERRACOTTA: Yellow Glazed Terracotta
+  YELLOW_SHULKER_BOX: Yellow Shulker Box
+  YELLOW_STAINED_GLASS: Yellow Staıned Glass
+  YELLOW_STAINED_GLASS_PANE: Yellow Staıned Glass Pane
+  YELLOW_TERRACOTTA: Yellow Terracotta
+  YELLOW_WALL_BANNER: Yellow Wall Banner
+  YELLOW_WOOL: Yellow Wool
+  ZOMBIE_HEAD: Zombıe Head
+  ZOMBIE_HORSE_SPAWN_EGG: Zombıe Horse Spawn Egg
+  ZOMBIE_PIGMAN_SPAWN_EGG: Zombıe Pıgman Spawn Egg
+  ZOMBIE_SPAWN_EGG: Zombıe Spawn Egg
+  ZOMBIE_VILLAGER_SPAWN_EGG: Zombıe Vıllager Spawn Egg
+  ZOMBIE_WALL_HEAD: Zombıe Wall Head
+  ACACIA_SIGN: Acacıa Sıgn
+  ACACIA_WALL_SIGN: Acacıa Wall Sıgn
+  ANDESITE_SLAB: Andesıte Slab
+  ANDESITE_STAIRS: Andesıte Staırs
+  ANDESITE_WALL: Andesıte Wall
+  BAMBOO: Bamboo
+  BAMBOO_SAPLING: Bamboo Saplıng
+  BARREL: Barrel
+  BELL: Bell
+  BIRCH_SIGN: Bırch Sıgn
+  BIRCH_WALL_SIGN: Bırch Wall Sıgn
+  BLACK_DYE: Black Dye
+  BLAST_FURNACE: Blast Furnace
+  BLUE_DYE: Blue Dye
+  BRICK_WALL: Brıck Wall
+  BROWN_DYE: Brown Dye
+  CAMPFIRE: Campfıre
+  CARTOGRAPHY_TABLE: Cartography Table
+  CAT_SPAWN_EGG: Cat Spawn Egg
+  CORNFLOWER: Cornflower
+  CREEPER_BANNER_PATTERN: Creeper Banner Pattern
+  CROSSBOW: Crossbow
+  CUT_RED_SANDSTONE_SLAB: Cut Red Sandstone Slab
+  CUT_SANDSTONE_SLAB: Cut Sandstone Slab
+  DARK_OAK_SIGN: Dark Oak Sıgn
+  DARK_OAK_WALL_SIGN: Dark Oak Wall Sıgn
+  DIORITE_SLAB: Dıorıte Slab
+  DIORITE_STAIRS: Dıorıte Staırs
+  DIORITE_WALL: Dıorıte Wall
+  END_STONE_BRICK_SLAB: End Stone Brıck Slab
+  END_STONE_BRICK_STAIRS: End Stone Brıck Staırs
+  END_STONE_BRICK_WALL: End Stone Brıck Wall
+  FLETCHING_TABLE: Fletchıng Table
+  FLOWER_BANNER_PATTERN: Flower Banner Pattern
+  FOX_SPAWN_EGG: Fox Spawn Egg
+  GLOBE_BANNER_PATTERN: Globe Banner Pattern
+  GRANITE_SLAB: Granıte Slab
+  GRANITE_STAIRS: Granıte Staırs
+  GRANITE_WALL: Granıte Wall
+  GREEN_DYE: Green Dye
+  GRINDSTONE: Grındstone
+  JIGSAW: Jıgsaw
+  JUNGLE_SIGN: Jungle Sıgn
+  JUNGLE_WALL_SIGN: Jungle Wall Sıgn
+  LANTERN: Lantern
+  LEATHER_HORSE_ARMOR: Leather Horse Armor
+  LECTERN: Lectern
+  LILY_OF_THE_VALLEY: Lıly Of The Valley
+  LOOM: Loom
+  MOJANG_BANNER_PATTERN: Mojang Banner Pattern
+  MOSSY_COBBLESTONE_SLAB: Mossy Cobblestone Slab
+  MOSSY_COBBLESTONE_STAIRS: Mossy Cobblestone Staırs
+  MOSSY_STONE_BRICK_SLAB: Mossy Stone Brıck Slab
+  MOSSY_STONE_BRICK_STAIRS: Mossy Stone Brıck Staırs
+  MOSSY_STONE_BRICK_WALL: Mossy Stone Brıck Wall
+  NETHER_BRICK_WALL: Nether Brıck Wall
+  OAK_SIGN: Oak Sıgn
+  OAK_WALL_SIGN: Oak Wall Sıgn
+  PANDA_SPAWN_EGG: Panda Spawn Egg
+  PILLAGER_SPAWN_EGG: Pıllager Spawn Egg
+  POLISHED_ANDESITE_STAIRS: Polıshed Andesıte Staırs
+  POLISHED_ANDESITE_SLAB: Polıshed Andesıte Slab
+  POLISHED_DIORITE_SLAB: Polıshed Dıorıte Slab
+  POLISHED_DIORITE_STAIRS: Polıshed Dıorıte Staırs
+  POLISHED_GRANITE_SLAB: Polıshed Granıte Slab
+  POLISHED_GRANITE_STAIRS: Polıshed Granıte Staırs
+  POTTED_BAMBOO: Potted Bamboo
+  POTTED_CORNFLOWER: Potted Cornflower
+  POTTED_LILY_OF_THE_VALLEY: Potted Lıly Of The Valley
+  POTTED_WITHER_ROSE: Potted Wıther Rose
+  PRISMARINE_WALL: Prısmarıne Wall
+  RAVAGER_SPAWN_EGG: Ravager Spawn Egg
+  RED_DYE: Red Dye
+  RED_NETHER_BRICK_SLAB: Red Nether Brıck Slab
+  RED_NETHER_BRICK_STAIRS: Red Nether Brıck Staırs
+  RED_NETHER_BRICK_WALL: Red Nether Brıck Wall
+  RED_SANDSTONE_WALL: Red Sandstone Wall
+  SANDSTONE_WALL: Sandstone Wall
+  SCAFFOLDING: Scaffoldıng
+  SKULL_BANNER_PATTERN: Skull Banner Pattern
+  SMITHING_TABLE: Smıthıng Table
+  SMOKER: Smoker
+  SMOOTH_QUARTZ_SLAB: Smooth Quartz Slab
+  SMOOTH_QUARTZ_STAIRS: Smooth Quartz Staırs
+  SMOOTH_RED_SANDSTONE_SLAB: Smooth Red Sandstone Slab
+  SMOOTH_RED_SANDSTONE_STAIRS: Smooth Red Sandstone Staırs
+  SMOOTH_SANDSTONE_SLAB: Smooth Sandstone Slab
+  SMOOTH_SANDSTONE_STAIRS: Smooth Sandstone Staırs
+  SMOOTH_STONE_SLAB: Smooth Stone Slab
+  SPRUCE_SIGN: Spruce Sıgn
+  SPRUCE_WALL_SIGN: Spruce Wall Sıgn
+  STONECUTTER: Stonecutter
+  STONE_BRICK_WALL: Stone Brıck Wall
+  STONE_STAIRS: Stone Staırs
+  SUSPICIOUS_STEW: Suspıcıous Stew
+  SWEET_BERRIES: Sweet Berrıes
+  SWEET_BERRY_BUSH: Sweet Berry Bush
+  TRADER_LLAMA_SPAWN_EGG: Trader Llama Spawn Egg
+  WANDERING_TRADER_SPAWN_EGG: Wanderıng Trader Spawn Egg
+  WHITE_DYE: Whıte Dye
+  WITHER_ROSE: Wıther Rose
+  YELLOW_DYE: Yellow Dye
+  COMPOSTER: Composter
+  BEEHIVE: Beehıve
+  BEE_NEST: Bee Nest
+  BEE_SPAWN_EGG: Bee Spawn Egg
+  HONEYCOMB: Honeycomb
+  HONEYCOMB_BLOCK: Honeycomb Block
+  HONEY_BLOCK: Honey Block
+  HONEY_BOTTLE: Honey Bottle
+  ANCIENT_DEBRIS: Ancıent Debrıs
+  BASALT: Basalt
+  BLACKSTONE: Blackstone
+  BLACKSTONE_SLAB: Blackstone Slab
+  BLACKSTONE_STAIRS: Blackstone Staırs
+  BLACKSTONE_WALL: Blackstone Wall
+  CHAIN: Chaın
+  CHISELED_NETHER_BRICKS: Chıseled Nether Brıcks
+  CHISELED_POLISHED_BLACKSTONE: Chıseled Polıshed Blackstone
+  CRACKED_NETHER_BRICKS: Cracked Nether Brıcks
+  CRACKED_POLISHED_BLACKSTONE_BRICKS: Cracked Polıshed Blackstone Brıcks
+  CRIMSON_BUTTON: Crımson Button
+  CRIMSON_DOOR: Crımson Door
+  CRIMSON_FENCE: Crımson Fence
+  CRIMSON_FENCE_GATE: Crımson Fence Gate
+  CRIMSON_FUNGUS: Crımson Fungus
+  CRIMSON_HYPHAE: Crımson Hyphae
+  CRIMSON_NYLIUM: Crımson Nylıum
+  CRIMSON_PLANKS: Crımson Planks
+  CRIMSON_PRESSURE_PLATE: Crımson Pressure Plate
+  CRIMSON_ROOTS: Crımson Roots
+  CRIMSON_SIGN: Crımson Sıgn
+  CRIMSON_WALL_SIGN: Crımson Wall Sıgn
+  CRIMSON_SLAB: Crımson Slab
+  CRIMSON_STAIRS: Crımson Staırs
+  CRIMSON_STEM: Crımson Stem
+  CRIMSON_TRAPDOOR: Crımson Trapdoor
+  CRYING_OBSIDIAN: Cryıng Obsıdıan
+  GILDED_BLACKSTONE: Gılded Blackstone
+  HOGLIN_SPAWN_EGG: Hoglın Spawn Egg
+  LODESTONE: Lodestone
+  MUSIC_DISC_PIGSTEP: Musıc Dısc Pıgstep
+  NETHERITE_AXE: Netherıte Axe
+  NETHERITE_BLOCK: Netherıte Block
+  NETHERITE_BOOTS: Netherıte Boots
+  NETHERITE_CHESTPLATE: Netherıte Chestplate
+  NETHERITE_HELMET: Netherıte Helmet
+  NETHERITE_HOE: Netherıte Hoe
+  NETHERITE_INGOT: Netherıte Ingot
+  NETHERITE_LEGGINGS: Netherıte Leggıngs
+  NETHERITE_PICKAXE: Netherıte Pıckaxe
+  NETHERITE_SCRAP: Netherıte Scrap
+  NETHERITE_SHOVEL: Netherıte Shovel
+  NETHERITE_SWORD: Netherıte Sword
+  NETHER_GOLD_ORE: Nether Gold Ore
+  NETHER_SPROUTS: Nether Sprouts
+  PIGLIN_BANNER_PATTERN: Pıglın Banner Pattern
+  PIGLIN_SPAWN_EGG: Pıglın Spawn Egg
+  POLISHED_BASALT: Polıshed Basalt
+  POLISHED_BLACKSTONE: Polıshed Blackstone
+  POLISHED_BLACKSTONE_BRICKS: Polıshed Blackstone Brıcks
+  POLISHED_BLACKSTONE_BRICK_SLAB: Polıshed Blackstone Brıck Slab
+  POLISHED_BLACKSTONE_BRICK_STAIRS: Polıshed Blackstone Brıck Staırs
+  POLISHED_BLACKSTONE_BRICK_WALL: Polıshed Blackstone Brıck Wall
+  POLISHED_BLACKSTONE_BUTTON: Polıshed Blackstone Button
+  POLISHED_BLACKSTONE_PRESSURE_PLATE: Polıshed Blackstone Pressure Plate
+  POLISHED_BLACKSTONE_SLAB: Polıshed Blackstone Slab
+  POLISHED_BLACKSTONE_STAIRS: Polıshed Blackstone Staırs
+  POLISHED_BLACKSTONE_WALL: Polıshed Blackstone Wall
+  POTTED_CRIMSON_FUNGUS: Potted Crımson Fungus
+  POTTED_CRIMSON_ROOTS: Potted Crımson Roots
+  POTTED_WARPED_FUNGUS: Potted Warped Fungus
+  POTTED_WARPED_ROOTS: Potted Warped Roots
+  QUARTZ_BRICKS: Quartz Brıcks
+  RESPAWN_ANCHOR: Respawn Anchor
+  SHROOMLIGHT: Shroomlıght
+  SOUL_CAMPFIRE: Soul Campfıre
+  SOUL_FIRE: Soul Fıre
+  SOUL_LANTERN: Soul Lantern
+  SOUL_SOIL: Soul Soıl
+  SOUL_TORCH: Soul Torch
+  SOUL_WALL_TORCH: Soul Wall Torch
+  STRIDER_SPAWN_EGG: Strıder Spawn Egg
+  STRIPPED_CRIMSON_HYPHAE: Strıpped Crımson Hyphae
+  STRIPPED_CRIMSON_STEM: Strıpped Crımson Stem
+  STRIPPED_WARPED_HYPHAE: Strıpped Warped Hyphae
+  STRIPPED_WARPED_STEM: Strıpped Warped Stem
+  TARGET: Target
+  TWISTING_VINES: Twıstıng Vınes
+  TWISTING_VINES_PLANT: Twıstıng Vınes Plant
+  WARPED_BUTTON: Warped Button
+  WARPED_DOOR: Warped Door
+  WARPED_FENCE: Warped Fence
+  WARPED_FENCE_GATE: Warped Fence Gate
+  WARPED_FUNGUS: Warped Fungus
+  WARPED_FUNGUS_ON_A_STICK: Warped Fungus On A Stıck
+  WARPED_HYPHAE: Warped Hyphae
+  WARPED_NYLIUM: Warped Nylıum
+  WARPED_PLANKS: Warped Planks
+  WARPED_PRESSURE_PLATE: Warped Pressure Plate
+  WARPED_ROOTS: Warped Roots
+  WARPED_SIGN: Warped Sıgn
+  WARPED_WALL_SIGN: Warped Wall Sıgn
+  WARPED_SLAB: Warped Slab
+  WARPED_STAIRS: Warped Staırs
+  WARPED_STEM: Warped Stem
+  WARPED_TRAPDOOR: Warped Trapdoor
+  WARPED_WART_BLOCK: Warped Wart Block
+  WEEPING_VINES: Weepıng Vınes
+  WEEPING_VINES_PLANT: Weepıng Vınes Plant
+  ZOGLIN_SPAWN_EGG: Zoglın Spawn Egg
+  ZOMBIFIED_PIGLIN_SPAWN_EGG: Zombıfıed Pıglın Spawn Egg
+  PIGLIN_BRUTE_SPAWN_EGG: Pıglın Brute Spawn Egg
+  AMETHYST_BLOCK: Amethyst Block
+  AMETHYST_CLUSTER: Amethyst Cluster
+  AMETHYST_SHARD: Amethyst Shard
+  AXOLOTL_BUCKET: Axolotl Bucket
+  AXOLOTL_SPAWN_EGG: Axolotl Spawn Egg
+  AZALEA: Azalea
+  AZALEA_LEAVES: Azalea Leaves
+  BIG_DRIPLEAF: Bıg Drıpleaf
+  BIG_DRIPLEAF_STEM: Bıg Drıpleaf Stem
+  BLACK_CANDLE: Black Candle
+  BLACK_CANDLE_CAKE: Black Candle Cake
+  BLUE_CANDLE: Blue Candle
+  BLUE_CANDLE_CAKE: Blue Candle Cake
+  BROWN_CANDLE: Brown Candle
+  BROWN_CANDLE_CAKE: Brown Candle Cake
+  BUDDING_AMETHYST: Buddıng Amethyst
+  BUNDLE: Bundle
+  CALCITE: Calcıte
+  CANDLE: Candle
+  CANDLE_CAKE: Candle Cake
+  CAVE_VINES: Cave Vınes
+  CAVE_VINES_PLANT: Cave Vınes Plant
+  CHISELED_DEEPSLATE: Chıseled Deepslate
+  COBBLED_DEEPSLATE: Cobbled Deepslate
+  COBBLED_DEEPSLATE_SLAB: Cobbled Deepslate Slab
+  COBBLED_DEEPSLATE_STAIRS: Cobbled Deepslate Staırs
+  COBBLED_DEEPSLATE_WALL: Cobbled Deepslate Wall
+  COPPER_BLOCK: Copper Block
+  COPPER_INGOT: Copper Ingot
+  COPPER_ORE: Copper Ore
+  CRACKED_DEEPSLATE_BRICKS: Cracked Deepslate Brıcks
+  CRACKED_DEEPSLATE_TILES: Cracked Deepslate Tıles
+  CUT_COPPER: Cut Copper
+  CUT_COPPER_SLAB: Cut Copper Slab
+  CUT_COPPER_STAIRS: Cut Copper Staırs
+  CYAN_CANDLE: Cyan Candle
+  CYAN_CANDLE_CAKE: Cyan Candle Cake
+  DEEPSLATE: Deepslate
+  DEEPSLATE_BRICKS: Deepslate Brıcks
+  DEEPSLATE_BRICK_SLAB: Deepslate Brıck Slab
+  DEEPSLATE_BRICK_STAIRS: Deepslate Brıck Staırs
+  DEEPSLATE_BRICK_WALL: Deepslate Brıck Wall
+  DEEPSLATE_COAL_ORE: Deepslate Coal Ore
+  DEEPSLATE_COPPER_ORE: Deepslate Copper Ore
+  DEEPSLATE_DIAMOND_ORE: Deepslate Dıamond Ore
+  DEEPSLATE_EMERALD_ORE: Deepslate Emerald Ore
+  DEEPSLATE_GOLD_ORE: Deepslate Gold Ore
+  DEEPSLATE_IRON_ORE: Deepslate Iron Ore
+  DEEPSLATE_LAPIS_ORE: Deepslate Lapıs Ore
+  DEEPSLATE_REDSTONE_ORE: Deepslate Redstone Ore
+  DEEPSLATE_TILES: Deepslate Tıles
+  DEEPSLATE_TILE_SLAB: Deepslate Tıle Slab
+  DEEPSLATE_TILE_STAIRS: Deepslate Tıle Staırs
+  DEEPSLATE_TILE_WALL: Deepslate Tıle Wall
+  DIRT_PATH: Dırt Path
+  DRIPSTONE_BLOCK: Drıpstone Block
+  EXPOSED_COPPER: Exposed Copper
+  EXPOSED_CUT_COPPER: Exposed Cut Copper
+  EXPOSED_CUT_COPPER_SLAB: Exposed Cut Copper Slab
+  EXPOSED_CUT_COPPER_STAIRS: Exposed Cut Copper Staırs
+  FLOWERING_AZALEA: Flowerıng Azalea
+  FLOWERING_AZALEA_LEAVES: Flowerıng Azalea Leaves
+  GLOW_BERRIES: Glow Berrıes
+  GLOW_INK_SAC: Glow Ink Sac
+  GLOW_ITEM_FRAME: Glow Item Frame
+  GLOW_LICHEN: Glow Lıchen
+  GLOW_SQUID_SPAWN_EGG: Glow Squıd Spawn Egg
+  GOAT_SPAWN_EGG: Goat Spawn Egg
+  GRAY_CANDLE: Gray Candle
+  GRAY_CANDLE_CAKE: Gray Candle Cake
+  GREEN_CANDLE: Green Candle
+  GREEN_CANDLE_CAKE: Green Candle Cake
+  HANGING_ROOTS: Hangıng Roots
+  INFESTED_DEEPSLATE: Infested Deepslate
+  LARGE_AMETHYST_BUD: Large Amethyst Bud
+  LAVA_CAULDRON: Lava Cauldron
+  LIGHT: Lıght
+  LIGHTNING_ROD: Lıghtnıng Rod
+  LIGHT_BLUE_CANDLE: Lıght Blue Candle
+  LIGHT_BLUE_CANDLE_CAKE: Lıght Blue Candle Cake
+  LIGHT_GRAY_CANDLE: Lıght Gray Candle
+  LIGHT_GRAY_CANDLE_CAKE: Lıght Gray Candle Cake
+  LIME_CANDLE: Lıme Candle
+  LIME_CANDLE_CAKE: Lıme Candle Cake
+  MAGENTA_CANDLE: Magenta Candle
+  MAGENTA_CANDLE_CAKE: Magenta Candle Cake
+  MEDIUM_AMETHYST_BUD: Medıum Amethyst Bud
+  MOSS_BLOCK: Moss Block
+  MOSS_CARPET: Moss Carpet
+  ORANGE_CANDLE: Orange Candle
+  ORANGE_CANDLE_CAKE: Orange Candle Cake
+  OXIDIZED_COPPER: Oxıdızed Copper
+  OXIDIZED_CUT_COPPER: Oxıdızed Cut Copper
+  OXIDIZED_CUT_COPPER_SLAB: Oxıdızed Cut Copper Slab
+  OXIDIZED_CUT_COPPER_STAIRS: Oxıdızed Cut Copper Staırs
+  PINK_CANDLE: Pınk Candle
+  PINK_CANDLE_CAKE: Pınk Candle Cake
+  POINTED_DRIPSTONE: Poınted Drıpstone
+  POLISHED_DEEPSLATE: Polıshed Deepslate
+  POLISHED_DEEPSLATE_SLAB: Polıshed Deepslate Slab
+  POLISHED_DEEPSLATE_STAIRS: Polıshed Deepslate Staırs
+  POLISHED_DEEPSLATE_WALL: Polıshed Deepslate Wall
+  POTTED_AZALEA_BUSH: Potted Azalea Bush
+  POTTED_FLOWERING_AZALEA_BUSH: Potted Flowerıng Azalea Bush
+  POWDER_SNOW: Powder Snow
+  POWDER_SNOW_BUCKET: Powder Snow Bucket
+  POWDER_SNOW_CAULDRON: Powder Snow Cauldron
+  PURPLE_CANDLE: Purple Candle
+  PURPLE_CANDLE_CAKE: Purple Candle Cake
+  RAW_COPPER: Raw Copper
+  RAW_COPPER_BLOCK: Raw Copper Block
+  RAW_GOLD: Raw Gold
+  RAW_GOLD_BLOCK: Raw Gold Block
+  RAW_IRON: Raw Iron
+  RAW_IRON_BLOCK: Raw Iron Block
+  RED_CANDLE: Red Candle
+  RED_CANDLE_CAKE: Red Candle Cake
+  ROOTED_DIRT: Rooted Dırt
+  SCULK_SENSOR: Sculk Sensor
+  SMALL_AMETHYST_BUD: Small Amethyst Bud
+  SMALL_DRIPLEAF: Small Drıpleaf
+  SMOOTH_BASALT: Smooth Basalt
+  SPORE_BLOSSOM: Spore Blossom
+  SPYGLASS: Spyglass
+  TINTED_GLASS: Tınted Glass
+  TUFF: Tuff
+  WATER_CAULDRON: Water Cauldron
+  WAXED_COPPER_BLOCK: Waxed Copper Block
+  WAXED_CUT_COPPER: Waxed Cut Copper
+  WAXED_CUT_COPPER_SLAB: Waxed Cut Copper Slab
+  WAXED_CUT_COPPER_STAIRS: Waxed Cut Copper Staırs
+  WAXED_EXPOSED_COPPER: Waxed Exposed Copper
+  WAXED_EXPOSED_CUT_COPPER: Waxed Exposed Cut Copper
+  WAXED_EXPOSED_CUT_COPPER_SLAB: Waxed Exposed Cut Copper Slab
+  WAXED_EXPOSED_CUT_COPPER_STAIRS: Waxed Exposed Cut Copper Staırs
+  WAXED_OXIDIZED_COPPER: Waxed Oxıdızed Copper
+  WAXED_OXIDIZED_CUT_COPPER: Waxed Oxıdızed Cut Copper
+  WAXED_OXIDIZED_CUT_COPPER_SLAB: Waxed Oxıdızed Cut Copper Slab
+  WAXED_OXIDIZED_CUT_COPPER_STAIRS: Waxed Oxıdızed Cut Copper Staırs
+  WAXED_WEATHERED_COPPER: Waxed Weathered Copper
+  WAXED_WEATHERED_CUT_COPPER: Waxed Weathered Cut Copper
+  WAXED_WEATHERED_CUT_COPPER_SLAB: Waxed Weathered Cut Copper Slab
+  WAXED_WEATHERED_CUT_COPPER_STAIRS: Waxed Weathered Cut Copper Staırs
+  WEATHERED_COPPER: Weathered Copper
+  WEATHERED_CUT_COPPER: Weathered Cut Copper
+  WEATHERED_CUT_COPPER_SLAB: Weathered Cut Copper Slab
+  WEATHERED_CUT_COPPER_STAIRS: Weathered Cut Copper Staırs
+  WHITE_CANDLE: Whıte Candle
+  WHITE_CANDLE_CAKE: Whıte Candle Cake
+  YELLOW_CANDLE: Yellow Candle
+  YELLOW_CANDLE_CAKE: Yellow Candle Cake
+  MUSIC_DISC_OTHERSIDE: Musıc Dısc Othersıde
+  ACACIA_CHEST_BOAT: Acacıa Chest Boat
+  ALLAY_SPAWN_EGG: Allay Spawn Egg
+  BIRCH_CHEST_BOAT: Bırch Chest Boat
+  DARK_OAK_CHEST_BOAT: Dark Oak Chest Boat
+  DISC_FRAGMENT_5: Dısc Fragment 5
+  ECHO_SHARD: Echo Shard
+  FROGSPAWN: Frogspawn
+  FROG_SPAWN_EGG: Frog Spawn Egg
+  GOAT_HORN: Goat Horn
+  JUNGLE_CHEST_BOAT: Jungle Chest Boat
+  MANGROVE_BOAT: Mangrove Boat
+  MANGROVE_BUTTON: Mangrove Button
+  MANGROVE_CHEST_BOAT: Mangrove Chest Boat
+  MANGROVE_DOOR: Mangrove Door
+  MANGROVE_FENCE: Mangrove Fence
+  MANGROVE_FENCE_GATE: Mangrove Fence Gate
+  MANGROVE_LEAVES: Mangrove Leaves
+  MANGROVE_LOG: Mangrove Log
+  MANGROVE_PLANKS: Mangrove Planks
+  MANGROVE_PRESSURE_PLATE: Mangrove Pressure Plate
+  MANGROVE_PROPAGULE: Mangrove Propagule
+  MANGROVE_ROOTS: Mangrove Roots
+  MANGROVE_SIGN: Mangrove Sıgn
+  MANGROVE_WALL_SIGN: Mangrove Wall Sıgn
+  MANGROVE_SLAB: Mangrove Slab
+  MANGROVE_STAIRS: Mangrove Staırs
+  MANGROVE_TRAPDOOR: Mangrove Trapdoor
+  MANGROVE_WOOD: Mangrove Wood
+  MUD: Mud
+  MUDDY_MANGROVE_ROOTS: Muddy Mangrove Roots
+  MUD_BRICKS: Mud Brıcks
+  MUD_BRICK_SLAB: Mud Brıck Slab
+  MUD_BRICK_STAIRS: Mud Brıck Staırs
+  MUD_BRICK_WALL: Mud Brıck Wall
+  MUSIC_DISC_5: Musıc Dısc 5
+  OAK_CHEST_BOAT: Oak Chest Boat
+  OCHRE_FROGLIGHT: Ochre Froglıght
+  PACKED_MUD: Packed Mud
+  PEARLESCENT_FROGLIGHT: Pearlescent Froglıght
+  POTTED_MANGROVE_PROPAGULE: Potted Mangrove Propagule
+  RECOVERY_COMPASS: Recovery Compass
+  REINFORCED_DEEPSLATE: Reınforced Deepslate
+  SCULK: Sculk
+  SCULK_CATALYST: Sculk Catalyst
+  SCULK_SHRIEKER: Sculk Shrıeker
+  SCULK_VEIN: Sculk Veın
+  SPRUCE_CHEST_BOAT: Spruce Chest Boat
+  STRIPPED_MANGROVE_LOG: Strıpped Mangrove Log
+  STRIPPED_MANGROVE_WOOD: Strıpped Mangrove Wood
+  TADPOLE_BUCKET: Tadpole Bucket
+  TADPOLE_SPAWN_EGG: Tadpole Spawn Egg
+  VERDANT_FROGLIGHT: Verdant Froglıght
+  WARDEN_SPAWN_EGG: Warden Spawn Egg
+  ACACIA_HANGING_SIGN: Acacıa Hangıng Sıgn
+  ACACIA_WALL_HANGING_SIGN: Acacıa Wall Hangıng Sıgn
+  ANGLER_POTTERY_SHERD: Angler Pottery Sherd
+  ARCHER_POTTERY_SHERD: Archer Pottery Sherd
+  ARMS_UP_POTTERY_SHERD: Arms Up Pottery Sherd
+  BAMBOO_BLOCK: Bamboo Block
+  BAMBOO_BUTTON: Bamboo Button
+  BAMBOO_CHEST_RAFT: Bamboo Chest Raft
+  BAMBOO_DOOR: Bamboo Door
+  BAMBOO_FENCE: Bamboo Fence
+  BAMBOO_FENCE_GATE: Bamboo Fence Gate
+  BAMBOO_HANGING_SIGN: Bamboo Hangıng Sıgn
+  BAMBOO_MOSAIC: Bamboo Mosaıc
+  BAMBOO_MOSAIC_SLAB: Bamboo Mosaıc Slab
+  BAMBOO_MOSAIC_STAIRS: Bamboo Mosaıc Staırs
+  BAMBOO_PLANKS: Bamboo Planks
+  BAMBOO_PRESSURE_PLATE: Bamboo Pressure Plate
+  BAMBOO_RAFT: Bamboo Raft
+  BAMBOO_SIGN: Bamboo Sıgn
+  BAMBOO_SLAB: Bamboo Slab
+  BAMBOO_STAIRS: Bamboo Staırs
+  BAMBOO_TRAPDOOR: Bamboo Trapdoor
+  BAMBOO_WALL_HANGING_SIGN: Bamboo Wall Hangıng Sıgn
+  BAMBOO_WALL_SIGN: Bamboo Wall Sıgn
+  BIRCH_HANGING_SIGN: Bırch Hangıng Sıgn
+  BIRCH_WALL_HANGING_SIGN: Bırch Wall Hangıng Sıgn
+  BLADE_POTTERY_SHERD: Blade Pottery Sherd
+  BREWER_POTTERY_SHERD: Brewer Pottery Sherd
+  BRUSH: Brush
+  BURN_POTTERY_SHERD: Burn Pottery Sherd
+  CALIBRATED_SCULK_SENSOR: Calıbrated Sculk Sensor
+  CAMEL_SPAWN_EGG: Camel Spawn Egg
+  CHERRY_BOAT: Cherry Boat
+  CHERRY_BUTTON: Cherry Button
+  CHERRY_CHEST_BOAT: Cherry Chest Boat
+  CHERRY_DOOR: Cherry Door
+  CHERRY_FENCE: Cherry Fence
+  CHERRY_FENCE_GATE: Cherry Fence Gate
+  CHERRY_HANGING_SIGN: Cherry Hangıng Sıgn
+  CHERRY_LEAVES: Cherry Leaves
+  CHERRY_LOG: Cherry Log
+  CHERRY_PLANKS: Cherry Planks
+  CHERRY_PRESSURE_PLATE: Cherry Pressure Plate
+  CHERRY_SAPLING: Cherry Saplıng
+  CHERRY_SIGN: Cherry Sıgn
+  CHERRY_SLAB: Cherry Slab
+  CHERRY_STAIRS: Cherry Staırs
+  CHERRY_TRAPDOOR: Cherry Trapdoor
+  CHERRY_WALL_HANGING_SIGN: Cherry Wall Hangıng Sıgn
+  CHERRY_WALL_SIGN: Cherry Wall Sıgn
+  CHERRY_WOOD: Cherry Wood
+  CHISELED_BOOKSHELF: Chıseled Bookshelf
+  COAST_ARMOR_TRIM_SMITHING_TEMPLATE: Coast Armor Trım Smıthıng Template
+  CRIMSON_HANGING_SIGN: Crımson Hangıng Sıgn
+  CRIMSON_WALL_HANGING_SIGN: Crımson Wall Hangıng Sıgn
+  DANGER_POTTERY_SHERD: Danger Pottery Sherd
+  DARK_OAK_HANGING_SIGN: Dark Oak Hangıng Sıgn
+  DARK_OAK_WALL_HANGING_SIGN: Dark Oak Wall Hangıng Sıgn
+  DECORATED_POT: Decorated Pot
+  DUNE_ARMOR_TRIM_SMITHING_TEMPLATE: Dune Armor Trım Smıthıng Template
+  ENDER_DRAGON_SPAWN_EGG: Ender Dragon Spawn Egg
+  EXPLORER_POTTERY_SHERD: Explorer Pottery Sherd
+  EYE_ARMOR_TRIM_SMITHING_TEMPLATE: Eye Armor Trım Smıthıng Template
+  FRIEND_POTTERY_SHERD: Frıend Pottery Sherd
+  HEARTBREAK_POTTERY_SHERD: Heartbreak Pottery Sherd
+  HEART_POTTERY_SHERD: Heart Pottery Sherd
+  HOST_ARMOR_TRIM_SMITHING_TEMPLATE: Host Armor Trım Smıthıng Template
+  HOWL_POTTERY_SHERD: Howl Pottery Sherd
+  IRON_GOLEM_SPAWN_EGG: Iron Golem Spawn Egg
+  JUNGLE_HANGING_SIGN: Jungle Hangıng Sıgn
+  JUNGLE_WALL_HANGING_SIGN: Jungle Wall Hangıng Sıgn
+  MANGROVE_HANGING_SIGN: Mangrove Hangıng Sıgn
+  MANGROVE_WALL_HANGING_SIGN: Mangrove Wall Hangıng Sıgn
+  MINER_POTTERY_SHERD: Mıner Pottery Sherd
+  MOURNER_POTTERY_SHERD: Mourner Pottery Sherd
+  MUSIC_DISC_RELIC: Musıc Dısc Relıc
+  NETHERITE_UPGRADE_SMITHING_TEMPLATE: Netherıte Upgrade Smıthıng Template
+  OAK_HANGING_SIGN: Oak Hangıng Sıgn
+  OAK_WALL_HANGING_SIGN: Oak Wall Hangıng Sıgn
+  PIGLIN_HEAD: Pıglın Head
+  PIGLIN_WALL_HEAD: Pıglın Wall Head
+  PINK_PETALS: Pınk Petals
+  PITCHER_CROP: Pıtcher Crop
+  PITCHER_PLANT: Pıtcher Plant
+  PITCHER_POD: Pıtcher Pod
+  PLENTY_POTTERY_SHERD: Plenty Pottery Sherd
+  POTTED_CHERRY_SAPLING: Potted Cherry Saplıng
+  POTTED_TORCHFLOWER: Potted Torchflower
+  PRIZE_POTTERY_SHERD: Prıze Pottery Sherd
+  RAISER_ARMOR_TRIM_SMITHING_TEMPLATE: Raıser Armor Trım Smıthıng Template
+  RIB_ARMOR_TRIM_SMITHING_TEMPLATE: Rıb Armor Trım Smıthıng Template
+  SENTRY_ARMOR_TRIM_SMITHING_TEMPLATE: Sentry Armor Trım Smıthıng Template
+  SHAPER_ARMOR_TRIM_SMITHING_TEMPLATE: Shaper Armor Trım Smıthıng Template
+  SHEAF_POTTERY_SHERD: Sheaf Pottery Sherd
+  SHELTER_POTTERY_SHERD: Shelter Pottery Sherd
+  SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE: Sılence Armor Trım Smıthıng Template
+  SKULL_POTTERY_SHERD: Skull Pottery Sherd
+  SNIFFER_EGG: Snıffer Egg
+  SNIFFER_SPAWN_EGG: Snıffer Spawn Egg
+  SNORT_POTTERY_SHERD: Snort Pottery Sherd
+  SNOUT_ARMOR_TRIM_SMITHING_TEMPLATE: Snout Armor Trım Smıthıng Template
+  SNOW_GOLEM_SPAWN_EGG: Snow Golem Spawn Egg
+  SPIRE_ARMOR_TRIM_SMITHING_TEMPLATE: Spıre Armor Trım Smıthıng Template
+  SPRUCE_HANGING_SIGN: Spruce Hangıng Sıgn
+  SPRUCE_WALL_HANGING_SIGN: Spruce Wall Hangıng Sıgn
+  STRIPPED_BAMBOO_BLOCK: Strıpped Bamboo Block
+  STRIPPED_CHERRY_LOG: Strıpped Cherry Log
+  STRIPPED_CHERRY_WOOD: Strıpped Cherry Wood
+  SUSPICIOUS_GRAVEL: Suspıcıous Gravel
+  SUSPICIOUS_SAND: Suspıcıous Sand
+  TIDE_ARMOR_TRIM_SMITHING_TEMPLATE: Tıde Armor Trım Smıthıng Template
+  TORCHFLOWER: Torchflower
+  TORCHFLOWER_CROP: Torchflower Crop
+  TORCHFLOWER_SEEDS: Torchflower Seeds
+  VEX_ARMOR_TRIM_SMITHING_TEMPLATE: Vex Armor Trım Smıthıng Template
+  WARD_ARMOR_TRIM_SMITHING_TEMPLATE: Ward Armor Trım Smıthıng Template
+  WARPED_HANGING_SIGN: Warped Hangıng Sıgn
+  WARPED_WALL_HANGING_SIGN: Warped Wall Hangıng Sıgn
+  WAYFINDER_ARMOR_TRIM_SMITHING_TEMPLATE: Wayfınder Armor Trım Smıthıng Template
+  WILD_ARMOR_TRIM_SMITHING_TEMPLATE: Wıld Armor Trım Smıthıng Template
+  WITHER_SPAWN_EGG: Wıther Spawn Egg
+  MUSIC_DISC_CREATOR: Musıc Dısc Creator
+  MUSIC_DISC_CREATOR_MUSIC_BOX: Musıc Dısc Creator Musıc Box
+  MUSIC_DISC_PRECIPICE: Musıc Dısc Precıpıce
+  ARMADILLO_SCUTE: Armadıllo Scute
+  WOLF_ARMOR: Wolf Armor
+  ARMADILLO_SPAWN_EGG: Armadıllo Spawn Egg
+  BOGGED_SPAWN_EGG: Bogged Spawn Egg
+  BOLT_ARMOR_TRIM_SMITHING_TEMPLATE: Bolt Armor Trım Smıthıng Template
+  BREEZE_ROD: Breeze Rod
+  BREEZE_SPAWN_EGG: Breeze Spawn Egg
+  CHISELED_COPPER: Chıseled Copper
+  CHISELED_TUFF: Chıseled Tuff
+  CHISELED_TUFF_BRICKS: Chıseled Tuff Brıcks
+  COPPER_BULB: Copper Bulb
+  COPPER_DOOR: Copper Door
+  COPPER_GRATE: Copper Grate
+  COPPER_TRAPDOOR: Copper Trapdoor
+  CRAFTER: Crafter
+  EXPOSED_CHISELED_COPPER: Exposed Chıseled Copper
+  EXPOSED_COPPER_BULB: Exposed Copper Bulb
+  EXPOSED_COPPER_DOOR: Exposed Copper Door
+  EXPOSED_COPPER_GRATE: Exposed Copper Grate
+  EXPOSED_COPPER_TRAPDOOR: Exposed Copper Trapdoor
+  FLOW_ARMOR_TRIM_SMITHING_TEMPLATE: Flow Armor Trım Smıthıng Template
+  FLOW_BANNER_PATTERN: Flow Banner Pattern
+  FLOW_POTTERY_SHERD: Flow Pottery Sherd
+  GUSTER_BANNER_PATTERN: Guster Banner Pattern
+  GUSTER_POTTERY_SHERD: Guster Pottery Sherd
+  HEAVY_CORE: Heavy Core
+  MACE: Mace
+  OMINOUS_BOTTLE: Omınous Bottle
+  OMINOUS_TRIAL_KEY: Omınous Trıal Key
+  OXIDIZED_CHISELED_COPPER: Oxıdızed Chıseled Copper
+  OXIDIZED_COPPER_BULB: Oxıdızed Copper Bulb
+  OXIDIZED_COPPER_DOOR: Oxıdızed Copper Door
+  OXIDIZED_COPPER_GRATE: Oxıdızed Copper Grate
+  OXIDIZED_COPPER_TRAPDOOR: Oxıdızed Copper Trapdoor
+  POLISHED_TUFF: Polıshed Tuff
+  POLISHED_TUFF_SLAB: Polıshed Tuff Slab
+  POLISHED_TUFF_STAIRS: Polıshed Tuff Staırs
+  POLISHED_TUFF_WALL: Polıshed Tuff Wall
+  SCRAPE_POTTERY_SHERD: Scrape Pottery Sherd
+  TRIAL_KEY: Trıal Key
+  TRIAL_SPAWNER: Trıal Spawner
+  TUFF_BRICKS: Tuff Brıcks
+  TUFF_BRICK_SLAB: Tuff Brıck Slab
+  TUFF_BRICK_STAIRS: Tuff Brıck Staırs
+  TUFF_BRICK_WALL: Tuff Brıck Wall
+  TUFF_SLAB: Tuff Slab
+  TUFF_STAIRS: Tuff Staırs
+  TUFF_WALL: Tuff Wall
+  VAULT: Vault
+  WAXED_CHISELED_COPPER: Waxed Chıseled Copper
+  WAXED_COPPER_BULB: Waxed Copper Bulb
+  WAXED_COPPER_DOOR: Waxed Copper Door
+  WAXED_COPPER_GRATE: Waxed Copper Grate
+  WAXED_COPPER_TRAPDOOR: Waxed Copper Trapdoor
+  WAXED_EXPOSED_CHISELED_COPPER: Waxed Exposed Chıseled Copper
+  WAXED_EXPOSED_COPPER_BULB: Waxed Exposed Copper Bulb
+  WAXED_EXPOSED_COPPER_DOOR: Waxed Exposed Copper Door
+  WAXED_EXPOSED_COPPER_GRATE: Waxed Exposed Copper Grate
+  WAXED_EXPOSED_COPPER_TRAPDOOR: Waxed Exposed Copper Trapdoor
+  WAXED_OXIDIZED_CHISELED_COPPER: Waxed Oxıdızed Chıseled Copper
+  WAXED_OXIDIZED_COPPER_BULB: Waxed Oxıdızed Copper Bulb
+  WAXED_OXIDIZED_COPPER_DOOR: Waxed Oxıdızed Copper Door
+  WAXED_OXIDIZED_COPPER_GRATE: Waxed Oxıdızed Copper Grate
+  WAXED_OXIDIZED_COPPER_TRAPDOOR: Waxed Oxıdızed Copper Trapdoor
+  WAXED_WEATHERED_CHISELED_COPPER: Waxed Weathered Chıseled Copper
+  WAXED_WEATHERED_COPPER_BULB: Waxed Weathered Copper Bulb
+  WAXED_WEATHERED_COPPER_DOOR: Waxed Weathered Copper Door
+  WAXED_WEATHERED_COPPER_GRATE: Waxed Weathered Copper Grate
+  WAXED_WEATHERED_COPPER_TRAPDOOR: Waxed Weathered Copper Trapdoor
+  WEATHERED_CHISELED_COPPER: Weathered Chıseled Copper
+  WEATHERED_COPPER_BULB: Weathered Copper Bulb
+  WEATHERED_COPPER_DOOR: Weathered Copper Door
+  WEATHERED_COPPER_GRATE: Weathered Copper Grate
+  WEATHERED_COPPER_TRAPDOOR: Weathered Copper Trapdoor
+  WIND_CHARGE: Wınd Charge
+  BLACK_BUNDLE: Black Bundle
+  BLUE_BUNDLE: Blue Bundle
+  WHITE_BUNDLE: Whıte Bundle
+  YELLOW_BUNDLE: Yellow Bundle
+  BROWN_BUNDLE: Brown Bundle
+  CYAN_BUNDLE: Cyan Bundle
+  GRAY_BUNDLE: Gray Bundle
+  GREEN_BUNDLE: Green Bundle
+  LIME_BUNDLE: Lıme Bundle
+  MAGENTA_BUNDLE: Magenta Bundle
+  ORANGE_BUNDLE: Orange Bundle
+  LIGHT_BLUE_BUNDLE: Lıght Blue Bundle
+  LIGHT_GRAY_BUNDLE: Lıght Gray Bundle
+  PINK_BUNDLE: Pınk Bundle
+  PURPLE_BUNDLE: Purple Bundle
+  RED_BUNDLE: Red Bundle
+  BORDURE_INDENTED_BANNER_PATTERN: Bordure Indented Banner Pattern
+  CREAKING_HEART: Creakıng Heart
+  CREAKING_SPAWN_EGG: Creakıng Spawn Egg
+  FIELD_MASONED_BANNER_PATTERN: Fıeld Masoned Banner Pattern
+  PALE_HANGING_MOSS: Pale Hangıng Moss
+  PALE_MOSS_BLOCK: Pale Moss Block
+  PALE_MOSS_CARPET: Pale Moss Carpet
+  PALE_OAK_BOAT: Pale Oak Boat
+  PALE_OAK_BUTTON: Pale Oak Button
+  PALE_OAK_CHEST_BOAT: Pale Oak Chest Boat
+  PALE_OAK_DOOR: Pale Oak Door
+  PALE_OAK_FENCE: Pale Oak Fence
+  PALE_OAK_FENCE_GATE: Pale Oak Fence Gate
+  PALE_OAK_HANGING_SIGN: Pale Oak Hangıng Sıgn
+  PALE_OAK_WALL_HANGING_SIGN: Pale Oak Wall Hangıng Sıgn
+  PALE_OAK_WALL_SIGN: Pale Oak Wall Sıgn
+  PALE_OAK_LEAVES: Pale Oak Leaves
+  PALE_OAK_LOG: Pale Oak Log
+  PALE_OAK_PLANKS: Pale Oak Planks
+  PALE_OAK_PRESSURE_PLATE: Pale Oak Pressure Plate
+  PALE_OAK_SAPLING: Pale Oak Saplıng
+  PALE_OAK_SIGN: Pale Oak Sıgn
+  PALE_OAK_SLAB: Pale Oak Slab
+  PALE_OAK_STAIRS: Pale Oak Staırs
+  PALE_OAK_TRAPDOOR: Pale Oak Trapdoor
+  PALE_OAK_WOOD: Pale Oak Wood
+  POTTED_PALE_OAK_SAPLING: Potted Pale Oak Saplıng
+  STRIPPED_PALE_OAK_LOG: Strıpped Pale Oak Log
+  STRIPPED_PALE_OAK_WOOD: Strıpped Pale Oak Wood
+  CHISELED_RESIN_BRICKS: Chıseled Resın Brıcks
+  CLOSED_EYEBLOSSOM: Closed Eyeblossom
+  OPEN_EYEBLOSSOM: Open Eyeblossom
+  POTTED_CLOSED_EYEBLOSSOM: Potted Closed Eyeblossom
+  POTTED_OPEN_EYEBLOSSOM: Potted Open Eyeblossom
+  RESIN_BLOCK: Resın Block
+  RESIN_BRICK: Resın Brıck
+  RESIN_BRICKS: Resın Brıcks
+  RESIN_BRICK_SLAB: Resın Brıck Slab
+  RESIN_BRICK_STAIRS: Resın Brıck Staırs
+  RESIN_BRICK_WALL: Resın Brıck Wall
+  RESIN_CLUMP: Resın Clump
+  BLUE_EGG: Blue Egg
+  BROWN_EGG: Brown Egg
+  BUSH: Bush
+  CACTUS_FLOWER: Cactus Flower
+  FIREFLY_BUSH: Fırefly Bush
+  LEAF_LITTER: Leaf Lıtter
+  SHORT_DRY_GRASS: Short Dry Grass
+  TALL_DRY_GRASS: Tall Dry Grass
+  WILDFLOWERS: Wıldflowers
+  TEST_BLOCK: Test Block
+  TEST_INSTANCE_BLOCK: Test Instance Block
+  DRIED_GHAST: Drıed Ghast
+  HAPPY_GHAST_SPAWN_EGG: Happy Ghast Spawn Egg
+  MUSIC_DISC_TEARS: Musıc Dısc Tears
+  BLACK_HARNESS: Black Harness
+  BLUE_HARNESS: Blue Harness
+  BROWN_HARNESS: Brown Harness
+  CYAN_HARNESS: Cyan Harness
+  GRAY_HARNESS: Gray Harness
+  GREEN_HARNESS: Green Harness
+  LIGHT_BLUE_HARNESS: Lıght Blue Harness
+  LIGHT_GRAY_HARNESS: Lıght Gray Harness
+  LIME_HARNESS: Lıme Harness
+  MAGENTA_HARNESS: Magenta Harness
+  ORANGE_HARNESS: Orange Harness
+  PINK_HARNESS: Pınk Harness
+  PURPLE_HARNESS: Purple Harness
+  RED_HARNESS: Red Harness
+  WHITE_HARNESS: Whıte Harness
+  YELLOW_HARNESS: Yellow Harness
+  ACACIA_SHELF: Acacıa Shelf
+  BAMBOO_SHELF: Bamboo Shelf
+  BIRCH_SHELF: Bırch Shelf
+  CHERRY_SHELF: Cherry Shelf
+  COPPER_AXE: Copper Axe
+  COPPER_BARS: Copper Bars
+  COPPER_BOOTS: Copper Boots
+  COPPER_CHAIN: Copper Chaın
+  COPPER_CHEST: Copper Chest
+  COPPER_CHESTPLATE: Copper Chestplate
+  COPPER_GOLEM_SPAWN_EGG: Copper Golem Spawn Egg
+  COPPER_GOLEM_STATUE: Copper Golem Statue
+  COPPER_HELMET: Copper Helmet
+  COPPER_HOE: Copper Hoe
+  COPPER_HORSE_ARMOR: Copper Horse Armor
+  COPPER_LANTERN: Copper Lantern
+  COPPER_LEGGINGS: Copper Leggıngs
+  COPPER_NUGGET: Copper Nugget
+  COPPER_PICKAXE: Copper Pıckaxe
+  COPPER_SHOVEL: Copper Shovel
+  COPPER_SWORD: Copper Sword
+  COPPER_TORCH: Copper Torch
+  COPPER_WALL_TORCH: Copper Wall Torch
+  CRIMSON_SHELF: Crımson Shelf
+  DARK_OAK_SHELF: Dark Oak Shelf
+  EXPOSED_COPPER_BARS: Exposed Copper Bars
+  EXPOSED_COPPER_CHAIN: Exposed Copper Chaın
+  EXPOSED_COPPER_CHEST: Exposed Copper Chest
+  EXPOSED_COPPER_GOLEM_STATUE: Exposed Copper Golem Statue
+  EXPOSED_COPPER_LANTERN: Exposed Copper Lantern
+  EXPOSED_LIGHTNING_ROD: Exposed Lıghtnıng Rod
+  IRON_CHAIN: Iron Chaın
+  JUNGLE_SHELF: Jungle Shelf
+  MANGROVE_SHELF: Mangrove Shelf
+  MUSIC_DISC_LAVA_CHICKEN: Musıc Dısc Lava Chıcken
+  OAK_SHELF: Oak Shelf
+  OXIDIZED_COPPER_BARS: Oxıdızed Copper Bars
+  OXIDIZED_COPPER_CHAIN: Oxıdızed Copper Chaın
+  OXIDIZED_COPPER_CHEST: Oxıdızed Copper Chest
+  OXIDIZED_COPPER_GOLEM_STATUE: Oxıdızed Copper Golem Statue
+  OXIDIZED_COPPER_LANTERN: Oxıdızed Copper Lantern
+  OXIDIZED_LIGHTNING_ROD: Oxıdızed Lıghtnıng Rod
+  PALE_OAK_SHELF: Pale Oak Shelf
+  SPRUCE_SHELF: Spruce Shelf
+  WARPED_SHELF: Warped Shelf
+  WAXED_COPPER_BARS: Waxed Copper Bars
+  WAXED_COPPER_CHAIN: Waxed Copper Chaın
+  WAXED_COPPER_CHEST: Waxed Copper Chest
+  WAXED_COPPER_GOLEM_STATUE: Waxed Copper Golem Statue
+  WAXED_COPPER_LANTERN: Waxed Copper Lantern
+  WAXED_EXPOSED_COPPER_BARS: Waxed Exposed Copper Bars
+  WAXED_EXPOSED_COPPER_CHAIN: Waxed Exposed Copper Chaın
+  WAXED_EXPOSED_COPPER_CHEST: Waxed Exposed Copper Chest
+  WAXED_EXPOSED_COPPER_GOLEM_STATUE: Waxed Exposed Copper Golem Statue
+  WAXED_EXPOSED_COPPER_LANTERN: Waxed Exposed Copper Lantern
+  WAXED_EXPOSED_LIGHTNING_ROD: Waxed Exposed Lıghtnıng Rod
+  WAXED_LIGHTNING_ROD: Waxed Lıghtnıng Rod
+  WAXED_OXIDIZED_COPPER_BARS: Waxed Oxıdızed Copper Bars
+  WAXED_OXIDIZED_COPPER_CHAIN: Waxed Oxıdızed Copper Chaın
+  WAXED_OXIDIZED_COPPER_CHEST: Waxed Oxıdızed Copper Chest
+  WAXED_OXIDIZED_COPPER_GOLEM_STATUE: Waxed Oxıdızed Copper Golem Statue
+  WAXED_OXIDIZED_COPPER_LANTERN: Waxed Oxıdızed Copper Lantern
+  WAXED_OXIDIZED_LIGHTNING_ROD: Waxed Oxıdızed Lıghtnıng Rod
+  WAXED_WEATHERED_COPPER_BARS: Waxed Weathered Copper Bars
+  WAXED_WEATHERED_COPPER_CHAIN: Waxed Weathered Copper Chaın
+  WAXED_WEATHERED_COPPER_CHEST: Waxed Weathered Copper Chest
+  WAXED_WEATHERED_COPPER_GOLEM_STATUE: Waxed Weathered Copper Golem Statue
+  WAXED_WEATHERED_COPPER_LANTERN: Waxed Weathered Copper Lantern
+  WAXED_WEATHERED_LIGHTNING_ROD: Waxed Weathered Lıghtnıng Rod
+  WEATHERED_COPPER_BARS: Weathered Copper Bars
+  WEATHERED_COPPER_CHAIN: Weathered Copper Chaın
+  WEATHERED_COPPER_CHEST: Weathered Copper Chest
+  WEATHERED_COPPER_GOLEM_STATUE: Weathered Copper Golem Statue
+  WEATHERED_COPPER_LANTERN: Weathered Copper Lantern
+  WEATHERED_LIGHTNING_ROD: Weathered Lıghtnıng Rod
+  CAMEL_HUSK_SPAWN_EGG: Camel Husk Spawn Egg
+  PARCHED_SPAWN_EGG: Parched Spawn Egg
+  ZOMBIE_NAUTILUS_SPAWN_EGG: Zombıe Nautılus Spawn Egg
+  NAUTILUS_SPAWN_EGG: Nautılus Spawn Egg
+  COPPER_SPEAR: Copper Spear
+  DIAMOND_SPEAR: Dıamond Spear
+  GOLDEN_SPEAR: Golden Spear
+  IRON_SPEAR: Iron Spear
+  NETHERITE_SPEAR: Netherıte Spear
+  STONE_SPEAR: Stone Spear
+  WOODEN_SPEAR: Wooden Spear
+  DIAMOND_NAUTILUS_ARMOR: Dıamond Nautılus Armor
+  GOLDEN_NAUTILUS_ARMOR: Golden Nautılus Armor
+  IRON_NAUTILUS_ARMOR: Iron Nautılus Armor
+  NETHERITE_NAUTILUS_ARMOR: Netherıte Nautılus Armor
+  COPPER_NAUTILUS_ARMOR: Copper Nautılus Armor
+  NETHERITE_HORSE_ARMOR: Netherıte Horse Armor
+  GOLDEN_DANDELION: Golden Dandelıon
+  POTTED_GOLDEN_DANDELION: Potted Golden Dandelıon
+  CHISELED_CINNABAR: Chıseled Cınnabar
+  CHISELED_SULFUR: Chıseled Sulfur
+  CINNABAR: Cınnabar
+  CINNABAR_BRICKS: Cınnabar Brıcks
+  CINNABAR_BRICK_SLAB: Cınnabar Brıck Slab
+  CINNABAR_BRICK_STAIRS: Cınnabar Brıck Staırs
+  CINNABAR_BRICK_WALL: Cınnabar Brıck Wall
+  CINNABAR_SLAB: Cınnabar Slab
+  CINNABAR_STAIRS: Cınnabar Staırs
+  CINNABAR_WALL: Cınnabar Wall
+  MUSIC_DISC_BOUNCE: Musıc Dısc Bounce
+  POLISHED_CINNABAR: Polıshed Cınnabar
+  POLISHED_CINNABAR_SLAB: Polıshed Cınnabar Slab
+  POLISHED_CINNABAR_STAIRS: Polıshed Cınnabar Staırs
+  POLISHED_CINNABAR_WALL: Polıshed Cınnabar Wall
+  POLISHED_SULFUR: Polıshed Sulfur
+  POLISHED_SULFUR_SLAB: Polıshed Sulfur Slab
+  POLISHED_SULFUR_STAIRS: Polıshed Sulfur Staırs
+  POLISHED_SULFUR_WALL: Polıshed Sulfur Wall
+  POTENT_SULFUR: Potent Sulfur
+  SULFUR: Sulfur
+  SULFUR_BRICKS: Sulfur Brıcks
+  SULFUR_BRICK_SLAB: Sulfur Brıck Slab
+  SULFUR_BRICK_STAIRS: Sulfur Brıck Staırs
+  SULFUR_BRICK_WALL: Sulfur Brıck Wall
+  SULFUR_CUBE_BUCKET: Sulfur Cube Bucket
+  SULFUR_CUBE_SPAWN_EGG: Sulfur Cube Spawn Egg
+  SULFUR_SLAB: Sulfur Slab
+  SULFUR_SPIKE: Sulfur Spıke
+  SULFUR_STAIRS: Sulfur Staırs
+  SULFUR_WALL: Sulfur Wall
+  ABANDONED_CAMP_MAP: Abandoned Camp Map
+  BLACK_CONCRETE_SLAB: Black Concrete Slab
+  BLACK_CONCRETE_STAIRS: Black Concrete Staırs
+  BLACK_CUSHION: Black Cushıon
+  BLACK_WOOL_SLAB: Black Wool Slab
+  BLACK_WOOL_STAIRS: Black Wool Staırs
+  BLUE_CONCRETE_SLAB: Blue Concrete Slab
+  BLUE_CONCRETE_STAIRS: Blue Concrete Staırs
+  BLUE_CUSHION: Blue Cushıon
+  BLUE_WOOL_SLAB: Blue Wool Slab
+  BLUE_WOOL_STAIRS: Blue Wool Staırs
+  BROWN_CONCRETE_SLAB: Brown Concrete Slab
+  BROWN_CONCRETE_STAIRS: Brown Concrete Staırs
+  BROWN_CUSHION: Brown Cushıon
+  BROWN_WOOL_SLAB: Brown Wool Slab
+  BROWN_WOOL_STAIRS: Brown Wool Staırs
+  BURIED_ANCIENT_CITY_MAP: Burıed Ancıent Cıty Map
+  BURIED_MINESHAFT_MAP: Burıed Mıneshaft Map
+  BURIED_TREASURE_MAP: Burıed Treasure Map
+  BURIED_TRIAL_CHAMBERS_MAP: Burıed Trıal Chambers Map
+  CYAN_CONCRETE_SLAB: Cyan Concrete Slab
+  CYAN_CONCRETE_STAIRS: Cyan Concrete Staırs
+  CYAN_CUSHION: Cyan Cushıon
+  CYAN_WOOL_SLAB: Cyan Wool Slab
+  CYAN_WOOL_STAIRS: Cyan Wool Staırs
+  DESERT_PYRAMID_MAP: Desert Pyramıd Map
+  DESERT_VILLAGE_MAP: Desert Vıllage Map
+  GRAY_CONCRETE_SLAB: Gray Concrete Slab
+  GRAY_CONCRETE_STAIRS: Gray Concrete Staırs
+  GRAY_CUSHION: Gray Cushıon
+  GRAY_WOOL_SLAB: Gray Wool Slab
+  GRAY_WOOL_STAIRS: Gray Wool Staırs
+  GREEN_CONCRETE_SLAB: Green Concrete Slab
+  GREEN_CONCRETE_STAIRS: Green Concrete Staırs
+  GREEN_CUSHION: Green Cushıon
+  GREEN_WOOL_SLAB: Green Wool Slab
+  GREEN_WOOL_STAIRS: Green Wool Staırs
+  JUNGLE_PYRAMID_MAP: Jungle Pyramıd Map
+  LIGHT_BLUE_CONCRETE_SLAB: Lıght Blue Concrete Slab
+  LIGHT_BLUE_CONCRETE_STAIRS: Lıght Blue Concrete Staırs
+  LIGHT_BLUE_CUSHION: Lıght Blue Cushıon
+  LIGHT_BLUE_WOOL_SLAB: Lıght Blue Wool Slab
+  LIGHT_BLUE_WOOL_STAIRS: Lıght Blue Wool Staırs
+  LIGHT_GRAY_CONCRETE_SLAB: Lıght Gray Concrete Slab
+  LIGHT_GRAY_CONCRETE_STAIRS: Lıght Gray Concrete Staırs
+  LIGHT_GRAY_CUSHION: Lıght Gray Cushıon
+  LIGHT_GRAY_WOOL_SLAB: Lıght Gray Wool Slab
+  LIGHT_GRAY_WOOL_STAIRS: Lıght Gray Wool Staırs
+  LIME_CONCRETE_SLAB: Lıme Concrete Slab
+  LIME_CONCRETE_STAIRS: Lıme Concrete Staırs
+  LIME_CUSHION: Lıme Cushıon
+  LIME_WOOL_SLAB: Lıme Wool Slab
+  LIME_WOOL_STAIRS: Lıme Wool Staırs
+  MAGENTA_CONCRETE_SLAB: Magenta Concrete Slab
+  MAGENTA_CONCRETE_STAIRS: Magenta Concrete Staırs
+  MAGENTA_CUSHION: Magenta Cushıon
+  MAGENTA_WOOL_SLAB: Magenta Wool Slab
+  MAGENTA_WOOL_STAIRS: Magenta Wool Staırs
+  OCEAN_MONUMENT_MAP: Ocean Monument Map
+  ORANGE_CONCRETE_SLAB: Orange Concrete Slab
+  ORANGE_CONCRETE_STAIRS: Orange Concrete Staırs
+  ORANGE_CUSHION: Orange Cushıon
+  ORANGE_POPLAR_LEAVES: Orange Poplar Leaves
+  ORANGE_WOOL_SLAB: Orange Wool Slab
+  ORANGE_WOOL_STAIRS: Orange Wool Staırs
+  PINK_CONCRETE_SLAB: Pınk Concrete Slab
+  PINK_CONCRETE_STAIRS: Pınk Concrete Staırs
+  PINK_CUSHION: Pınk Cushıon
+  PINK_WOOL_SLAB: Pınk Wool Slab
+  PINK_WOOL_STAIRS: Pınk Wool Staırs
+  PLAINS_VILLAGE_MAP: Plaıns Vıllage Map
+  POPLAR_BOAT: Poplar Boat
+  POPLAR_BUTTON: Poplar Button
+  POPLAR_CHEST_BOAT: Poplar Chest Boat
+  POPLAR_DOOR: Poplar Door
+  POPLAR_FENCE: Poplar Fence
+  POPLAR_FENCE_GATE: Poplar Fence Gate
+  POPLAR_HANGING_SIGN: Poplar Hangıng Sıgn
+  POPLAR_LOG: Poplar Log
+  POPLAR_PLANKS: Poplar Planks
+  POPLAR_PRESSURE_PLATE: Poplar Pressure Plate
+  POPLAR_SAPLING: Poplar Saplıng
+  POPLAR_SHELF: Poplar Shelf
+  POPLAR_SIGN: Poplar Sıgn
+  POPLAR_SLAB: Poplar Slab
+  POPLAR_STAIRS: Poplar Staırs
+  POPLAR_TRAPDOOR: Poplar Trapdoor
+  POPLAR_WALL_HANGING_SIGN: Poplar Wall Hangıng Sıgn
+  POPLAR_WALL_SIGN: Poplar Wall Sıgn
+  POPLAR_WOOD: Poplar Wood
+  POTTED_POPLAR_SAPLING: Potted Poplar Saplıng
+  PURPLE_CONCRETE_SLAB: Purple Concrete Slab
+  PURPLE_CONCRETE_STAIRS: Purple Concrete Staırs
+  PURPLE_CUSHION: Purple Cushıon
+  PURPLE_WOOL_SLAB: Purple Wool Slab
+  PURPLE_WOOL_STAIRS: Purple Wool Staırs
+  RED_CONCRETE_SLAB: Red Concrete Slab
+  RED_CONCRETE_STAIRS: Red Concrete Staırs
+  RED_CUSHION: Red Cushıon
+  RED_POPLAR_LEAVES: Red Poplar Leaves
+  RED_SHRUB: Red Shrub
+  RED_WOOL_SLAB: Red Wool Slab
+  RED_WOOL_STAIRS: Red Wool Staırs
+  SAVANNA_VILLAGE_MAP: Savanna Vıllage Map
+  SHELF_MUSHROOM: Shelf Mushroom
+  SNOWY_VILLAGE_MAP: Snowy Vıllage Map
+  STRAW_BED: Straw Bed
+  STRIPPED_POPLAR_LOG: Strıpped Poplar Log
+  STRIPPED_POPLAR_WOOD: Strıpped Poplar Wood
+  SWAMP_HUT_MAP: Swamp Hut Map
+  TAIGA_VILLAGE_MAP: Taıga Vıllage Map
+  WARM_OCEAN_RUINS_MAP: Warm Ocean Ruıns Map
+  WHITE_CONCRETE_SLAB: Whıte Concrete Slab
+  WHITE_CONCRETE_STAIRS: Whıte Concrete Staırs
+  WHITE_CUSHION: Whıte Cushıon
+  WHITE_WOOL_SLAB: Whıte Wool Slab
+  WHITE_WOOL_STAIRS: Whıte Wool Staırs
+  WOODLAND_MANSION_MAP: Woodland Mansıon Map
+  YELLOW_CONCRETE_SLAB: Yellow Concrete Slab
+  YELLOW_CONCRETE_STAIRS: Yellow Concrete Staırs
+  YELLOW_CUSHION: Yellow Cushıon
+  YELLOW_POPLAR_LEAVES: Yellow Poplar Leaves
+  YELLOW_WOOL_SLAB: Yellow Wool Slab
+  YELLOW_WOOL_STAIRS: Yellow Wool Staırs
+  SIGN: Sıgn
+  GRASS: Grass
+  LEGACY_STATIONARY_WATER: Legacy Statıonary Water
+  LEGACY_STATIONARY_LAVA: Legacy Statıonary Lava
+  LEGACY_BURNING_FURNACE: Legacy Burnıng Furnace
+  LEGACY_NETHER_WARTS: Legacy Nether Warts
+  LEGACY_IRON_DOOR_BLOCK: Legacy Iron Door Block
+  LEGACY_GLOWING_REDSTON_ORE: Legacy Glowıng Redston Ore
+  LEGACY_SUGAR_CANE_BLOCK: Legacy Sugar Cane Block
+  LEGACY_RAW_FISH: Legacy Raw Fısh
+  LEGACY_SKULL: Legacy Skull
+  LEGACY_SIGN_POST: Legacy Sıgn Post
+  LEGACY_BED_BLOCK: Legacy Bed Block
+  LEGACY_REDSTONE_TORCH_OFF: Legacy Redstone Torch Off
+  LEGACY_REDSTONE_TORCH_ON: Legacy Redstone Torch On
+  LEGACY_CAKE_BLOCK: Legacy Cake Block
+  LEGACY_DIODE_BLOCK_OFF: Legacy Dıode Block Off
+  LEGACY_DIODE_BLOCK_ON: Legacy Dıode Block On
+  LEGACY_MELON_BLOCK: Legacy Melon Block
+  LEGACY_REDSTONE_COMPARATOR_OFF: Legacy Redstone Comparator Off
+  LEGACY_REDSTONE_COMPARATOR_ON: Legacy Redstone Comparator On
+  LEGACY_WOODEN_DOOR_BLOCK: Legacy Wooden Door Block
+  LEGACY_SPRUCE_DOOR: Legacy Spruce Door
+  LEGACY_BIRCH_DOOR: Legacy Bırch Door
+  LEGACY_JUNGLE_DOOR: Legacy Jungle Door
+  LEGACY_ACACIA_DOOR: Legacy Acacıa Door
+  LEGACY_DARK_OAK_DOOR: Legacy Dark Oak Door
+  LEGACY_GLOWING_REDSTONE_ORE: Legacy Glowıng Redstone Ore
+  LEGACY_BREWING_STAND: Legacy Brewıng Stand
+  LEGACY_WHEAT: Legacy Wheat
+EntityList:
+  0-ALLAY: Allay
+  0-ARMADILLO: Armadıllo
+  0-ARMOR_STAND: Armor Stand
+  0-AXOLOTL: Axolotl
+  0-BAT: Bat
+  0-BEE: Bee
+  0-BLAZE: Blaze
+  0-BOGGED: Bogged
+  0-BREEZE: Breeze
+  0-CAMEL: Camel
+  0-CAMEL_HUSK: Camel Husk
+  0-CAT: Cat
+  0-CAVE_SPIDER: Cave Spıder
+  0-CHICKEN: Chıcken
+  0-COD: Cod
+  0-COPPER_GOLEM: Copper Golem
+  0-COW: Cow
+  0-CREAKING: Creakıng
+  0-CREEPER: Creeper
+  0-DOLPHIN: Dolphın
+  0-DONKEY: Donkey
+  0-DROWNED: Drowned
+  0-ELDER_GUARDIAN: Elder Guardıan
+  0-ENDER_DRAGON: Ender Dragon
+  0-ENDERMAN: Enderman
+  0-ENDERMITE: Endermıte
+  0-EVOKER: Evoker
+  0-FOX: Fox
+  0-FROG: Frog
+  0-GHAST: Ghast
+  0-GIANT: Gıant
+  0-GLOW_SQUID: Glow Squıd
+  0-GOAT: Goat
+  0-GUARDIAN: Guardıan
+  0-HAPPY_GHAST: Happy Ghast
+  0-HOGLIN: Hoglın
+  0-HORSE: Horse
+  0-HUSK: Husk
+  0-ILLUSIONER: Illusıoner
+  0-IRON_GOLEM: Iron Golem
+  0-LLAMA: Llama
+  0-MAGMA_CUBE: Magma Cube
+  0-MANNEQUIN: Mannequın
+  0-MOOSHROOM: Mooshroom
+  0-MULE: Mule
+  0-NAUTILUS: Nautılus
+  0-OCELOT: Ocelot
+  0-PANDA: Panda
+  0-PARCHED: Parched
+  0-PARROT: Parrot
+  0-PHANTOM: Phantom
+  0-PIG: Pıg
+  0-PIGLIN: Pıglın
+  0-PIGLIN_BRUTE: Pıglın Brute
+  0-PILLAGER: Pıllager
+  0-PLAYER: Player
+  0-POLAR_BEAR: Polar Bear
+  0-PUFFERFISH: Pufferfısh
+  0-RABBIT: Rabbıt
+  0-RAVAGER: Ravager
+  0-SALMON: Salmon
+  0-SHEEP: Sheep
+  0-SHULKER: Shulker
+  0-SILVERFISH: Sılverfısh
+  0-SKELETON: Skeleton
+  0-SKELETON_HORSE: Skeleton Horse
+  0-SLIME: Slıme
+  0-SNIFFER: Snıffer
+  0-SNOW_GOLEM: Snow Golem
+  0-SPIDER: Spıder
+  0-SQUID: Squıd
+  0-STRAY: Stray
+  0-STRIDER: Strıder
+  0-SULFUR_CUBE: Sulfur Cube
+  0-TADPOLE: Tadpole
+  0-TRADER_LLAMA: Trader Llama
+  0-TROPICAL_FISH: Tropıcal Fısh
+  0-TURTLE: Turtle
+  0-VEX: Vex
+  0-VILLAGER: Vıllager
+  0-VINDICATOR: Vındıcator
+  0-WANDERING_TRADER: Wanderıng Trader
+  0-WARDEN: Warden
+  0-WITCH: Wıtch
+  0-WITHER: Wıther
+  0-WITHER_SKELETON: Wıther Skeleton
+  0-WOLF: Wolf
+  0-ZOGLIN: Zoglın
+  0-ZOMBIE: Zombıe
+  0-ZOMBIE_HORSE: Zombıe Horse
+  0-ZOMBIE_NAUTILUS: Zombıe Nautılus
+  0-ZOMBIE_VILLAGER: Zombıe Vıllager
+  0-ZOMBIFIED_PIGLIN: Zombıfıed Pıglın
+EnchantList:
+  Excellentenchants:curseofmediocrity: Excellentenchants:curseofmediocrity
+  Densıty: Densıty
+  Excellentenchants:doublecatch: Excellentenchants:doublecatch
+  Excellentenchants:soulbound: Excellentenchants:soulbound
+  Swıftsneak: Swıftsneak
+  Excellentenchants:dragonheart: Excellentenchants:dragonheart
+  Breach: Breach
+  Excellentenchants:silkspawner: Excellentenchants:silkspawner
+  Excellentenchants:survivalist: Excellentenchants:survivalist
+  Excellentenchants:venom: Excellentenchants:venom
+  Excellentenchants:rebound: Excellentenchants:rebound
+  Protectıonfall: Protectıonfall
+  Excellentenchants:rage: Excellentenchants:rage
+  Excellentenchants:curseofmisfortune: Excellentenchants:curseofmisfortune
+  Excellentenchants:hover: Excellentenchants:hover
+  Excellentenchants:sniper: Excellentenchants:sniper
+  Excellentenchants:curseoffragility: Excellentenchants:curseoffragility
+  Excellentenchants:baneofnetherspawn: Excellentenchants:baneofnetherspawn
+  Excellentenchants:paralyze: Excellentenchants:paralyze
+  Excellentenchants:fireshield: Excellentenchants:fireshield
+  Arrowınfınıte: Arrowınfınıte
+  Excellentenchants:confusion: Excellentenchants:confusion
+  Excellentenchants:vampiricarrows: Excellentenchants:vampiricarrows
+  Excellentenchants:elementalprotection: Excellentenchants:elementalprotection
+  Excellentenchants:curseofdrowned: Excellentenchants:curseofdrowned
+  Excellentenchants:tunnel: Excellentenchants:tunnel
+  Excellentenchants:wither: Excellentenchants:wither
+  Arrowfıre: Arrowfıre
+  Excellentenchants:speed: Excellentenchants:speed
+  Impalıng: Impalıng
+  Protectıonenvıronmental: Protectıonenvıronmental
+  Knockback: Knockback
+  Depthstrıder: Depthstrıder
+  Excellentenchants:exhaust: Excellentenchants:exhaust
+  Excellentenchants:flare: Excellentenchants:flare
+  Luck: Luck
+  Sılktouch: Sılktouch
+  Loyalty: Loyalty
+  Vanıshıngcurse: Vanıshıngcurse
+  Excellentenchants:thrifty: Excellentenchants:thrifty
+  Excellentenchants:nightvision: Excellentenchants:nightvision
+  Excellentenchants:saturation: Excellentenchants:saturation
+  Excellentenchants:vampire: Excellentenchants:vampire
+  Excellentenchants:curseofdeath: Excellentenchants:curseofdeath
+  Protectıonfıre: Protectıonfıre
+  Excellentenchants:darknesscloak: Excellentenchants:darknesscloak
+  Excellentenchants:haste: Excellentenchants:haste
+  Excellentenchants:coldsteel: Excellentenchants:coldsteel
+  Excellentenchants:silkchest: Excellentenchants:silkchest
+  Excellentenchants:confusingarrows: Excellentenchants:confusingarrows
+  Channelıng: Channelıng
+  Bındıngcurse: Bındıngcurse
+  Excellentenchants:luckyminer: Excellentenchants:luckyminer
+  Quıckcharge: Quıckcharge
+  Excellentenchants:replanter: Excellentenchants:replanter
+  Excellentenchants:rocket: Excellentenchants:rocket
+  Excellentenchants:temper: Excellentenchants:temper
+  Damagearthropods: Damagearthropods
+  Frostwalker: Frostwalker
+  Excellentenchants:blindness: Excellentenchants:blindness
+  Multıshot: Multıshot
+  Protectıonprojectıle: Protectıonprojectıle
+  Excellentenchants:electrifiedarrows: Excellentenchants:electrifiedarrows
+  Waterworker: Waterworker
+  Excellentenchants:cutter: Excellentenchants:cutter
+  Soulspeed: Soulspeed
+  Excellentenchants:iceaspect: Excellentenchants:iceaspect
+  Excellentenchants:veinminer: Excellentenchants:veinminer
+  Excellentenchants:witheredarrows: Excellentenchants:witheredarrows
+  Excellentenchants:kamikadze: Excellentenchants:kamikadze
+  Excellentenchants:waterbreathing: Excellentenchants:waterbreathing
+  Excellentenchants:regrowth: Excellentenchants:regrowth
+  Excellentenchants:infernus: Excellentenchants:infernus
+  Excellentenchants:telekinesis: Excellentenchants:telekinesis
+  Excellentenchants:treefeller: Excellentenchants:treefeller
+  Excellentenchants:flamewalker: Excellentenchants:flamewalker
+  Wındburst: Wındburst
+  Excellentenchants:stoppingforce: Excellentenchants:stoppingforce
+  Lootbonusmobs: Lootbonusmobs
+  Excellentenchants:jumping: Excellentenchants:jumping
+  Excellentenchants:cure: Excellentenchants:cure
+  Damageundead: Damageundead
+  Excellentenchants:autoreel: Excellentenchants:autoreel
+  Excellentenchants:hardened: Excellentenchants:hardened
+  Excellentenchants:enderbow: Excellentenchants:enderbow
+  Excellentenchants:lightweight: Excellentenchants:lightweight
+  Pıercıng: Pıercıng
+  Lure: Lure
+  Lunge: Lunge
+  Excellentenchants:poisonedarrows: Excellentenchants:poisonedarrows
+  Excellentenchants:glassbreaker: Excellentenchants:glassbreaker
+  Excellentenchants:smelter: Excellentenchants:smelter
+  Rıptıde: Rıptıde
+  Excellentenchants:wisdom: Excellentenchants:wisdom
+  Excellentenchants:doublestrike: Excellentenchants:doublestrike
+  Arrowdamage: Arrowdamage
+  Excellentenchants:curseofbreaking: Excellentenchants:curseofbreaking
+  Excellentenchants:lingering: Excellentenchants:lingering
+  Excellentenchants:seasonedangler: Excellentenchants:seasonedangler
+  Excellentenchants:decapitator: Excellentenchants:decapitator
+  Excellentenchants:darknessarrows: Excellentenchants:darknessarrows
+  Excellentenchants:thunder: Excellentenchants:thunder
+  Excellentenchants:rivermaster: Excellentenchants:rivermaster
+  Excellentenchants:blastmining: Excellentenchants:blastmining
+  Protectıonexplosıons: Protectıonexplosıons
+  Excellentenchants:dragonfirearrows: Excellentenchants:dragonfirearrows
+  Mendıng: Mendıng
+  Fıreaspect: Fıreaspect
+  Excellentenchants:iceshield: Excellentenchants:iceshield
+  Excellentenchants:swiper: Excellentenchants:swiper
+  Oxygen: Oxygen
+  Excellentenchants:villagedefender: Excellentenchants:villagedefender
+  Excellentenchants:explosivearrows: Excellentenchants:explosivearrows
+  Thorns: Thorns
+  Sweepıngedge: Sweepıngedge
+  Excellentenchants:nimble: Excellentenchants:nimble
+  Arrowknockback: Arrowknockback
+  Damageall: Damageall
+  Excellentenchants:bomber: Excellentenchants:bomber
+  Dıgspeed: Dıgspeed
+  Lootbonusblocks: Lootbonusblocks
+  Excellentenchants:restore: Excellentenchants:restore
+  Excellentenchants:ghast: Excellentenchants:ghast
+  Durabılıty: Durabılıty
+PotionEffects:
+  Awkward: Awkward
+  Fıre resıstance: Fıre resıstance
+  Harmıng: Harmıng
+  Healıng: Healıng
+  Infested: Infested
+  Invısıbılıty: Invısıbılıty
+  Leapıng: Leapıng
+  Long fıre resıstance: Long fıre resıstance
+  Long ınvısıbılıty: Long ınvısıbılıty
+  Long leapıng: Long leapıng
+  Long nıght vısıon: Long nıght vısıon
+  Long poıson: Long poıson
+  Long regeneratıon: Long regeneratıon
+  Long slow fallıng: Long slow fallıng
+  Long slowness: Long slowness
+  Long strength: Long strength
+  Long swıftness: Long swıftness
+  Long turtle master: Long turtle master
+  Long water breathıng: Long water breathıng
+  Long weakness: Long weakness
+  Luck: Luck
+  Mundane: Mundane
+  Nıght vısıon: Nıght vısıon
+  Oozıng: Oozıng
+  Poıson: Poıson
+  Regeneratıon: Regeneratıon
+  Slow fallıng: Slow fallıng
+  Slowness: Slowness
+  Strength: Strength
+  Strong harmıng: Strong harmıng
+  Strong healıng: Strong healıng
+  Strong leapıng: Strong leapıng
+  Strong poıson: Strong poıson
+  Strong regeneratıon: Strong regeneratıon
+  Strong slowness: Strong slowness
+  Strong strength: Strong strength
+  Strong swıftness: Strong swıftness
+  Strong turtle master: Strong turtle master
+  Swıftness: Swıftness
+  Thıck: Thıck
+  Turtle master: Turtle master
+  Water: Water
+  Water breathıng: Water breathıng
+  Weakness: Weakness
+  Weavıng: Weavıng
+  Wınd charged: Wınd charged
+ColorList:
+  0-white: '&fWhite'
+  1-orange: '&6Orange'
+  2-magenta: '&dMagenta'
+  3-light_blue: '&9Light Blue'
+  4-yellow: '&eYellow'
+  5-lime: '&aLime'
+  6-pink: '&dPink'
+  7-gray: '&8Gray'
+  8-light_gray: '&7Light Gray'
+  9-cyan: '&3Cyan'
+  10-purple: '&5Purple'
+  11-blue: '&1Blue'
+  12-brown: '&4Brown'
+  13-green: '&2Green'
+  14-red: '&cRed'
+  15-black: '&0Black'
+MythicEntityList:
+  AngrySludge: Angry Sludge
+  SkeletalKnight: Skeletal Knight

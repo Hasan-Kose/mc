@@ -1,0 +1,18 @@
+id: abyssalshard
+disabled: false
+
+item:
+  material: AMETHYST_SHARD
+  displayname: "<#9a17ec><bold>ᴅɪᴘsɪᴢ ᴘᴀʀçᴀ"
+  lore:
+    - "<i><gray>ᴅᴇɴɪᴢɪɴ ᴅᴇʀɪɴ ʙɪʀ ʏᴀʀıɢıɴᴅᴀɴ çıᴋᴀʀıʟᴅı.</gray></i>"
+    - "<i><gray>ɢüçʟü ᴠᴀʀʟıᴋʟᴀʀʟᴀ ʏᴀɴᴋıʟᴀɴᴀɴ, ʙᴜ ᴅüɴʏᴀʏᴀ</gray></i>"
+    - "<i><gray>ᴀɪᴛ ᴏʟᴍᴀʏᴀɴ ʙɪʀ ғʀᴇᴋᴀɴsʟᴀ ᴜɢᴜʟᴅᴜʏᴏʀ.</gray></i>"
+    - "<gray>"
+    - "<#9a17ec>♦ <#9a17ec>ᴅᴇsᴛᴀɴsı ʙᴀʟıᴋʟᴀʀı <white>çᴇᴋᴇʀ."
+can-be-caught: false
+catch-weight: 2
+application-weight: 35
+max-baits: 48
+rarity-modifiers:
+  Epic: '*2'

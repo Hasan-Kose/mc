@@ -1,0 +1,33 @@
+tasks:
+  craft:
+    type: "crafting"
+    amount: 50
+    item: BREAD
+display:
+  name: "&#33EEBB&lÇeşitli ▪ Ekmek Yap II"
+  lore-normal:
+    - "&r&8· &7Üretim masasında ürettiğiniz her"
+    - "&r&8· &7eşya ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF50 &fEkmek üretin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF3&f, orta zorluk seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:misc8bread_task:craft_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:misc8bread_task:craft_goal}_fullbar:&f% &#FF77FF{craft:progress}&7/&#FF77FF50 &füretildi."
+  type: "BREAD"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{craft:progress}&7/&#FF77FF50 &füretildi"
+options:
+  category: "misc"
+  requires:
+    - "misc7bread"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 8

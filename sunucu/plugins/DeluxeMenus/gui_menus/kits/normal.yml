@@ -1,0 +1,388 @@
+menu_title: '&f七七七七七七七七'
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'pvp_kit_cooldown':
+    material: IRON_SWORD
+    amount: 1
+    slot: 11
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Düelloya ya da arenaya girmeden önce'
+      - '&r&8· &7silah, zırh ve yiyecek ihtiyacınızı karşılar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fDemir kask, Koruma II göğüslük.'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fBir zincir tozluk ve altın çizme.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik II büyülü bir demir kılıç.'
+      - '&r&8▸ &#CC66FF➶ Menzil &8› &fBir adet yay ve &#FF77FF16 &fadet ok.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF16 &fadet pişmiş biftek, yol için.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &f%essentials_kit_time_until_available_pvp% &fsonra hazır olur.'
+      - ' '
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_pvp%"
+          output: "no"
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_pvp% &fbekleyin. &8(&#FFD84D⌛&8)'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] pvp_kit_preview'
+
+  'pvp_kit_available':
+    material: IRON_SWORD
+    amount: 1
+    slot: 11
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Düelloya ya da arenaya girmeden önce'
+      - '&r&8· &7silah, zırh ve yiyecek ihtiyacınızı karşılar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fDemir kask, Koruma II göğüslük.'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fBir zincir tozluk ve altın çizme.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik II büyülü bir demir kılıç.'
+      - '&r&8▸ &#CC66FF➶ Menzil &8› &fBir adet yay ve &#FF77FF16 &fadet ok.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF16 &fadet pişmiş biftek, yol için.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] essentials:kit pvp'
+      - '[message] &f PvP kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - '[close]'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] pvp_kit_preview'
+
+  'builder_kit_cooldown':
+    material: BRICKS
+    amount: 1
+    slot: 12
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Yeni yapınızın temelini atmak için gereken'
+      - '&r&8· &7tüm blokları ve aletleri hazır olarak verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#FFAA00✶ Blok &8› &f&#FF77FF64 &ftaş tuğla ve &#FF77FF64 &fmeşe tahta.'
+      - '&r&8▸ &#FFAA00✶ Süs &8› &f&#FF77FF32 &fcam ve &#FF77FF32 &ftaş basamak bloğu.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fVerimlilik I kazma ve demir balta.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF16 &fadet ekmek, uzun mesai için.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &f%essentials_kit_time_until_available_builder% &fsonra hazır olur.'
+      - ' '
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_builder%"
+          output: "no"
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_builder% &fbekleyin. &8(&#FFD84D⌛&8)'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] builder_kit_preview'
+
+  'builder_kit_available':
+    material: BRICKS
+    amount: 1
+    slot: 12
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Yeni yapınızın temelini atmak için gereken'
+      - '&r&8· &7tüm blokları ve aletleri hazır olarak verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#FFAA00✶ Blok &8› &f&#FF77FF64 &ftaş tuğla ve &#FF77FF64 &fmeşe tahta.'
+      - '&r&8▸ &#FFAA00✶ Süs &8› &f&#FF77FF32 &fcam ve &#FF77FF32 &ftaş basamak bloğu.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fVerimlilik I kazma ve demir balta.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF16 &fadet ekmek, uzun mesai için.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] essentials:kit builder'
+      - '[message] &f İnşaatçı kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - '[close]'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] builder_kit_preview'
+
+  'farmer_kit_cooldown':
+    material: WHEAT
+    amount: 1
+    slot: 13
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Yeni bir tarla kurup ilk hasadınızı almanız için'
+      - '&r&8· &7gereken tohum ve aletleri tek pakette verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fVerimlilik I büyülü demir çapa.'
+      - '&r&8▸ &#FFAA00✶ Ekin &8› &f&#FF77FF16&fşar tohum, havuç ve patates.'
+      - '&r&8▸ &#FFD27A⚗ Destek &8› &f&#FF77FF8 &fkemik tozu ve &#FF77FF2 &fboş kova.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF48 &fsaatte bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &f%essentials_kit_time_until_available_farmer% &fsonra hazır olur.'
+      - ' '
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_farmer%"
+          output: "no"
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_farmer% &fbekleyin. &8(&#FFD84D⌛&8)'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] farmer_kit_preview'
+
+  'farmer_kit_available':
+    material: WHEAT
+    amount: 1
+    slot: 13
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Yeni bir tarla kurup ilk hasadınızı almanız için'
+      - '&r&8· &7gereken tohum ve aletleri tek pakette verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fVerimlilik I büyülü demir çapa.'
+      - '&r&8▸ &#FFAA00✶ Ekin &8› &f&#FF77FF16&fşar tohum, havuç ve patates.'
+      - '&r&8▸ &#FFD27A⚗ Destek &8› &f&#FF77FF8 &fkemik tozu ve &#FF77FF2 &fboş kova.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF48 &fsaatte bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] essentials:kit farmer'
+      - '[message] &f Çiftçi kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - '[close]'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] farmer_kit_preview'
+
+  'miner_kit_cooldown':
+    material: IRON_PICKAXE
+    amount: 1
+    slot: 14
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Derin maden damarlarına ulaşıp kazıya ara'
+      - '&r&8· &7vermeden devam etmeniz için hazırlanmıştır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#FF5555⛏ Kazma &8› &fVerimlilik I, Kırılmazlık I demir kazma.'
+      - '&r&8▸ &#FF5555⛏ Kürek &8› &fKırılmazlık I büyülü demir kürek.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fTaş kılıç, mağara yaratıkları için.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF16 &fekmek ve &#FF77FF15 &fkırık taş bloğu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &f%essentials_kit_time_until_available_miner% &fsonra hazır olur.'
+      - ' '
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_miner%"
+          output: "no"
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_miner% &fbekleyin. &8(&#FFD84D⌛&8)'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] miner_kit_preview'
+
+  'miner_kit_available':
+    material: IRON_PICKAXE
+    amount: 1
+    slot: 14
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Derin maden damarlarına ulaşıp kazıya ara'
+      - '&r&8· &7vermeden devam etmeniz için hazırlanmıştır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#FF5555⛏ Kazma &8› &fVerimlilik I, Kırılmazlık I demir kazma.'
+      - '&r&8▸ &#FF5555⛏ Kürek &8› &fKırılmazlık I büyülü demir kürek.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fTaş kılıç, mağara yaratıkları için.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF16 &fekmek ve &#FF77FF15 &fkırık taş bloğu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] essentials:kit miner'
+      - '[message] &f Madenci kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - '[close]'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] miner_kit_preview'
+
+  'explorer_kit_cooldown':
+    material: LEATHER_BOOTS
+    amount: 1
+    slot: 15
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Karada ve suda yeni bölgeler keşfederken'
+      - '&r&8· &7yolunuzu bulmanız için gerekenleri sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#FF5555⚔ Teçhizat &8› &fDemir kılıç, kazma ve göğüslük.'
+      - '&r&8▸ &#FFAA00✶ Yön &8› &fPusula ve boş harita, yol bulmak için.'
+      - '&r&8▸ &#FFAA00✶ Yolculuk &8› &fMeşe tekne ve &#FF77FF16 &fadet meşale.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF22 &fadet pişmiş biftek, yolculuk için.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &f%essentials_kit_time_until_available_explorer% &fsonra hazır olur.'
+      - ' '
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_explorer%"
+          output: "no"
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_explorer% &fbekleyin. &8(&#FFD84D⌛&8)'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] explorer_kit_preview'
+
+  'explorer_kit_available':
+    material: LEATHER_BOOTS
+    amount: 1
+    slot: 15
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Karada ve suda yeni bölgeler keşfederken'
+      - '&r&8· &7yolunuzu bulmanız için gerekenleri sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#FF5555⚔ Teçhizat &8› &fDemir kılıç, kazma ve göğüslük.'
+      - '&r&8▸ &#FFAA00✶ Yön &8› &fPusula ve boş harita, yol bulmak için.'
+      - '&r&8▸ &#FFAA00✶ Yolculuk &8› &fMeşe tekne ve &#FF77FF16 &fadet meşale.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF22 &fadet pişmiş biftek, yolculuk için.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] essentials:kit explorer'
+      - '[message] &f Kâşif kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - '[close]'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] explorer_kit_preview'
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Kit türlerinin listelendiği menüye dönersiniz.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] kits'

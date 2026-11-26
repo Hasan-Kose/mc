@@ -1,0 +1,33 @@
+tasks:
+  brew:
+    type: "consume"
+    amount: 30
+    item: HONEY_BOTTLE
+display:
+  name: "&#33EEBB&lSimyacı ▪ Bal Şişesi III"
+  lore-normal:
+    - "&r&8· &7Tükettiğiniz her uygun içecek, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF30 &fBal Şişesi tüketin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF3&7/&#FF77FF3&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF1.000 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:brewer30honey_task:brew_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:brewer30honey_task:brew_goal}_fullbar:&f% &#FF77FF{brew:progress}&7/&#FF77FF30 &fiçildi."
+  type: "HONEY_BOTTLE"
+rewards:
+  - "eco give {player} 1000"
+progress-placeholders:
+  '*': "&#FF77FF{brew:progress}&7/&#FF77FF30 &fiçildi"
+options:
+  category: "brewer"
+  requires:
+    - "brewer29honey"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 30

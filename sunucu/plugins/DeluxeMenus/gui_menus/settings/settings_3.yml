@@ -1,0 +1,130 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'announcements_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 1
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴅᴜʏᴜʀᴜʟᴀʀ'
+    lore:
+      - '&r&8· &7Sohbette belirli aralıklarla çıkan otomatik'
+      - '&r&8· &7sunucu duyurularını açar veya gizler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%infiniteannouncements_toggle_announcement%"
+          output: "True"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ia toggle announcement"
+      - "[refresh]"
+  'announcements_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 1
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴅᴜʏᴜʀᴜʟᴀʀ'
+    lore:
+      - '&r&8· &7Sohbette belirli aralıklarla çıkan otomatik'
+      - '&r&8· &7sunucu duyurularını açar veya gizler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ia toggle announcement"
+      - "[refresh]"
+
+  'announcements_sounds_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 10
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴅᴜʏᴜʀᴜ sᴇsʟᴇʀɪ'
+    lore:
+      - '&r&8· &7Otomatik duyurular sohbete düştüğünde'
+      - '&r&8· &7çalan bildirim sesini açar veya kapatır.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%infiniteannouncements_toggle_sound%"
+          output: "True"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ia toggle sound"
+      - "[refresh]"
+  'announcements_sounds_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 10
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴅᴜʏᴜʀᴜ sᴇsʟᴇʀɪ'
+    lore:
+      - '&r&8· &7Otomatik duyurular sohbete düştüğünde'
+      - '&r&8· &7çalan bildirim sesini açar veya kapatır.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ia toggle sound"
+      - "[refresh]"
+
+
+
+
+
+
+  'scrollup':
+    material: PAPER
+    model_data: 62
+    amount: 1
+    slot: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&lʏᴜᴋᴀʀı ᴋᴀʏᴅıʀ ↑'
+    lore:
+      - '&r&#5CFF8A➥ &fİkinci sayfaya çıkmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] settings_2"

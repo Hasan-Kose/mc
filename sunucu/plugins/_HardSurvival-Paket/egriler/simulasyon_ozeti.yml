@@ -1,0 +1,679 @@
+# HARD SURVIVAL ◆ Simülasyon özeti — kaynak/egriler.py üretti, elle düzenlemeyin.
+aciklama: Gün 5 ajan tabanlı simülasyon (kaynak/egriler.py). Parametreler denge.yml → simulasyon, oduller, yutaklar; ödül
+  değerleri üreticinin çıktısı. Tohum sabit (deterministik).
+model:
+  oyuncu: 400
+  gun: 60
+  tohum: 7
+  katilim_gun: 30
+  medyan_gunluk_saat: 2.2
+  verim_sigma: 0.35
+  tipler:
+    ciftci: 0.25
+    savasci: 0.2
+    tuccar: 0.1
+    afkci: 0.15
+    gundelik: 0.3
+hedefler:
+  yutak_kaynak_son10:
+    deger: 0.565
+    bant:
+    - 0.7
+    - 0.95
+    tamam: false
+  haftalik_buyume_son4:
+    deger: 0.379
+    haftalar:
+    - 0.541
+    - 0.436
+    - 0.3
+    - 0.259
+    tavan: 0.12
+    tamam: false
+  ayrilan_birikim_duzeltmeli_oran_son10: 0.86
+  serbest_fazla_payi_son10: 0.14
+  reel_haftalik_buyume_son4:
+    deger: 0.249
+    haftalar:
+    - 0.334
+    - 0.296
+    - 0.206
+    - 0.165
+  kadim_payi_gun60:
+    deger: 0.01
+    tavan: 0.08
+    tamam: true
+  piramit_saglikli: true
+  netherit_kadim_medyan_sa:
+    deger: 108.5
+    gecis_sayisi: 4
+    hedef: 90
+    baglayici_kapi:
+      meslek/güç: 3
+      akçe (bedel): 1
+gun60_bakiye:
+  ortalama: 237346
+  medyan: 148378
+  toplam_para_arzi: 94938492
+cag_dagilimi_gun60:
+  1: 1
+  2: 42
+  3: 141
+  4: 160
+  5: 52
+  6: 4
+omur_boyu_yutak_kaynak_60gun: 0.547
+statik_butce_omur_boyu: 0.888
+efektif_zaman_carpani:
+  1→2: 2.12
+  2→3: 1.78
+  3→4: 1.66
+  4→5: 2.15
+  5→6: 1.81
+kaynak_kalemleri_pay:
+  Meslek (Jobs): 0.358
+  Satış (emek): 0.548
+  Otomatik çiftlik satışı: 0.056
+  Oy kasası: 0.004
+  Günlük görev: 0.006
+  Giriş ödülü: 0.006
+  Rütbe ödülü: 0.001
+  Sohbet oyunu: 0.001
+  Piñata: 0.002
+  AFK havuzu: 0.001
+  Quests + battlepass: 0.019
+  Başlangıç kodu: 0.0
+yutak_kalemleri_pay_kaynaga:
+  Çağ bedeli: 0.228
+  Kadim Tezgâh: 0.004
+  Kadim Mühür: 0.012
+  Ölüm cezası: 0.135
+  Ulaşım (/home /tpa /back /warp /pay): 0.01
+  Tamir: 0.003
+  RTP: 0.013
+  Claim bakımı: 0.019
+  Meslek vergisi: 0.029
+  Devir vergisi (mezat, takas): 0.007
+  Dükkân alışı: 0.05
+  Kozmetik: 0.036
+  İhtiyaç fazlası kozmetik: 0.0
+olcumler_S36:
+  oy_kisi_gun: 1.32
+  varsayim_oy_kisi_gun: 2
+  pinata_kisi_gun: 0.218
+  varsayim_pinata_kisi_gun: 0.5
+  voteparty_gunluk: 1.55
+  chatgames_kazanma_kisi_gun: 0.609
+  varsayim_chatgames_kisi_gun: 1
+  afk_saat_kisi_gun: 3.35
+  varsayim_afk_saat: 4
+  oyun_saati_kisi_gun: 2.86
+  olum_saatlik: 0.128
+  pinata_katilimci_basina: 110.4
+  jobs_limiti_kesinti_payi: 0.02
+  jobs_limiti_kesinti_payi_cag:
+    1: 0.022
+    2: 0.022
+    3: 0.019
+    4: 0.016
+    5: 0.024
+    6: 0.037
+  boss_oldurme: 340
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+tipler_gun60:
+  ciftci:
+    oyuncu: 100
+    gun60_bakiye_ort: 365387
+    cag_ort: 3.84
+    kadim: 0
+    muhur: 0
+  savasci:
+    oyuncu: 80
+    gun60_bakiye_ort: 257344
+    cag_ort: 4.25
+    kadim: 4
+    muhur: 3
+  tuccar:
+    oyuncu: 40
+    gun60_bakiye_ort: 494433
+    cag_ort: 4.1
+    kadim: 0
+    muhur: 0
+  afkci:
+    oyuncu: 60
+    gun60_bakiye_ort: 179546
+    cag_ort: 3.33
+    kadim: 0
+    muhur: 0
+  gundelik:
+    oyuncu: 120
+    gun60_bakiye_ort: 60517
+    cag_ort: 2.87
+    kadim: 0
+    muhur: 0
+eski_sistem:
+  gun60_bakiye: 639775
+  yutak_kaynak_son10: 0.08
+duyarlilik:
+  degisim: 0.5
+  taban_oran10: 0.565
+  parametreler:
+  - kod: olum
+    ad: PvE ölüm sıklığı
+    eksi:
+      oran10: 0.509
+      oran10_ayrilan: 0.835
+      kadim: 0.018
+      buyume: 0.394
+      net_sa: 107.1
+    arti:
+      oran10: 0.642
+      oran10_ayrilan: 0.878
+      kadim: 0.01
+      buyume: 0.365
+      net_sa: 122.9
+    etki: 0.077
+  - kod: elit_saatlik
+    ad: Elit öldürme hızı (Ruh/parça)
+    eksi:
+      oran10: 0.542
+      oran10_ayrilan: 0.79
+      kadim: 0.01
+      buyume: 0.364
+      net_sa: 108.5
+    arti:
+      oran10: 0.582
+      oran10_ayrilan: 0.858
+      kadim: 0.015
+      buyume: 0.379
+      net_sa: 136.5
+    etki: 0.023
+  - kod: kozmetik
+    ad: Kozmetik harcama payı
+    eksi:
+      oran10: 0.545
+      oran10_ayrilan: 0.849
+      kadim: 0.01
+      buyume: 0.383
+      net_sa: 108.5
+    arti:
+      oran10: 0.578
+      oran10_ayrilan: 0.869
+      kadim: 0.01
+      buyume: 0.374
+      net_sa: 108.5
+    etki: 0.02
+  - kod: dukkan
+    ad: Dükkân alış payı
+    eksi:
+      oran10: 0.546
+      oran10_ayrilan: 0.848
+      kadim: 0.01
+      buyume: 0.378
+      net_sa: 108.5
+    arti:
+      oran10: 0.585
+      oran10_ayrilan: 0.87
+      kadim: 0.01
+      buyume: 0.377
+      net_sa: 108.5
+    etki: 0.02
+  - kod: claim_sahip
+    ad: Claim sahibi payı
+    eksi:
+      oran10: 0.557
+      oran10_ayrilan: 0.856
+      kadim: 0.01
+      buyume: 0.377
+      net_sa: 108.5
+    arti:
+      oran10: 0.57
+      oran10_ayrilan: 0.864
+      kadim: 0.01
+      buyume: 0.38
+      net_sa: 108.5
+    etki: 0.008
+  - kod: otomasyon
+    ad: Otomatik çiftlik üretimi
+    eksi:
+      oran10: 0.571
+      oran10_ayrilan: 0.87
+      kadim: 0.01
+      buyume: 0.379
+      net_sa: 108.5
+    arti:
+      oran10: 0.558
+      oran10_ayrilan: 0.85
+      kadim: 0.01
+      buyume: 0.381
+      net_sa: 108.5
+    etki: 0.007
+  - kod: mezat_ciro
+    ad: Mezat cirosu payı
+    eksi:
+      oran10: 0.561
+      oran10_ayrilan: 0.862
+      kadim: 0.01
+      buyume: 0.376
+      net_sa: 108.5
+    arti:
+      oran10: 0.56
+      oran10_ayrilan: 0.853
+      kadim: 0.01
+      buyume: 0.378
+      net_sa: 108.5
+    etki: 0.005
+  - kod: home
+    ad: /home sıklığı
+    eksi:
+      oran10: 0.561
+      oran10_ayrilan: 0.859
+      kadim: 0.01
+      buyume: 0.378
+      net_sa: 108.5
+    arti:
+      oran10: 0.567
+      oran10_ayrilan: 0.861
+      kadim: 0.01
+      buyume: 0.381
+      net_sa: 108.5
+    etki: 0.004
+  - kod: oy_sitesi
+    ad: Oy sitesi sayısı (gerçek / varsayım)
+    eksi:
+      oran10: 0.567
+      oran10_ayrilan: 0.86
+      kadim: 0.01
+      buyume: 0.38
+      net_sa: 108.5
+    arti:
+      oran10: 0.562
+      oran10_ayrilan: 0.859
+      kadim: 0.01
+      buyume: 0.379
+      net_sa: 108.5
+    etki: 0.003
+  - kod: zaman_carpani
+    ad: Zaman çarpanı (meslek/güç kapısı)
+    eksi:
+      oran10: 0.568
+      oran10_ayrilan: 0.875
+      kadim: 0.018
+      buyume: 0.403
+      net_sa: 74.7
+    arti:
+      oran10: 0.563
+      oran10_ayrilan: 0.846
+      kadim: 0.005
+      buyume: 0.352
+      net_sa: 152.8
+    etki: 0.003
+  - kod: afk_saat
+    ad: AFK havuzu saati
+    eksi:
+      oran10: 0.566
+      oran10_ayrilan: 0.86
+      kadim: 0.01
+      buyume: 0.38
+      net_sa: 108.5
+    arti:
+      oran10: 0.563
+      oran10_ayrilan: 0.859
+      kadim: 0.01
+      buyume: 0.379
+      net_sa: 108.5
+    etki: 0.002
+  - kod: pinata
+    ad: Piñata sıklığı (VoteParty)
+    eksi:
+      oran10: 0.566
+      oran10_ayrilan: 0.86
+      kadim: 0.01
+      buyume: 0.38
+      net_sa: 108.5
+    arti:
+      oran10: 0.563
+      oran10_ayrilan: 0.859
+      kadim: 0.01
+      buyume: 0.379
+      net_sa: 108.5
+    etki: 0.002
+  - kod: chatgames
+    ad: Sohbet oyunu sıklığı
+    eksi:
+      oran10: 0.565
+      oran10_ayrilan: 0.86
+      kadim: 0.01
+      buyume: 0.38
+      net_sa: 108.5
+    arti:
+      oran10: 0.563
+      oran10_ayrilan: 0.86
+      kadim: 0.01
+      buyume: 0.379
+      net_sa: 108.5
+    etki: 0.002
+senaryolar:
+- kod: S26
+  ad: startermoney kapalı (taban, karar)
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237346
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S26
+  ad: startermoney açık (eski, 750 ⛃)
+  oran10: 0.561
+  oran10_ayrilan: 0.859
+  buyume: 0.378
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 238397
+  ilgili_kaynak_payi: 0.001
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.226
+  muhur: 3
+  piramit: true
+- kod: S27
+  ad: boss 4000/5000 ✧ son vuruşa (eski, canlı)
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237346
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.473
+  ruh_ilk10_payi: 0.399
+  muhur: 3
+  piramit: true
+- kod: S27
+  ad: boss 300/500 ✧ son vuruşa (taban, karar)
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237346
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S27
+  ad: boss 300/500 ✧ grupça bölüşülür
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237346
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.228
+  muhur: 3
+  piramit: true
+- kod: S27
+  ad: 'Ruh kıt (elit hızı 2): boss 4000/5000 ✧'
+  oran10: 0.542
+  oran10_ayrilan: 0.79
+  buyume: 0.364
+  kadim: 0.01
+  netherit_ve_ustu: 0.083
+  net_sa: 108.5
+  gun60_bakiye: 236047
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.642
+  ruh_ilk10_payi: 0.466
+  muhur: 3
+  piramit: true
+- kod: S27
+  ad: 'Ruh kıt (elit hızı 2): boss 300/500 ✧'
+  oran10: 0.542
+  oran10_ayrilan: 0.79
+  buyume: 0.364
+  kadim: 0.01
+  netherit_ve_ustu: 0.083
+  net_sa: 108.5
+  gun60_bakiye: 236003
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.134
+  ruh_ilk10_payi: 0.234
+  muhur: 3
+  piramit: true
+- kod: S25
+  ad: rütbe ödülü × 1,5 (taban)
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237346
+  ilgili_kaynak_payi: 0.001
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S25
+  ad: rütbe ödülü yalnızca kozmetik (× 0)
+  oran10: 0.566
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 236948
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S25
+  ad: rütbe ödülü × 3
+  oran10: 0.564
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237716
+  ilgili_kaynak_payi: 0.001
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.226
+  muhur: 3
+  piramit: true
+- kod: S30
+  ad: piñata vuruş şansı %1,5 (eski)
+  oran10: 0.566
+  oran10_ayrilan: 0.86
+  buyume: 0.38
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 236934
+  ilgili_kaynak_payi: 0.001
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S30
+  ad: piñata vuruş şansı %10 (taban, karar)
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237346
+  ilgili_kaynak_payi: 0.002
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S30
+  ad: piñata vuruş şansı %35 (canlı)
+  oran10: 0.562
+  oran10_ayrilan: 0.859
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 238353
+  ilgili_kaynak_payi: 0.004
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S38
+  ad: /pay kaldırıldı, aktarım takasla (taban, karar)
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237346
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S38
+  ad: /pay Bakır Çağında açık (eski)
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.38
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237150
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S31
+  ad: afk-fishing koruması açık (taban, paket)
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237346
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S31
+  ad: 'koruma kapalı (canlı): AFK saatinin yarısı balık çiftliğinde'
+  oran10: 0.549
+  oran10_ayrilan: 0.817
+  buyume: 0.354
+  kadim: 0.01
+  netherit_ve_ustu: 0.15
+  net_sa: 108.5
+  gun60_bakiye: 284169
+  ilgili_kaynak_payi: 0.1
+  boss_ruh_payi: 0.073
+  ruh_ilk10_payi: 0.229
+  muhur: 3
+  piramit: true
+- kod: S32
+  ad: zümrüt satılamaz (taban, paket)
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237346
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S32
+  ad: 'zümrüt satılır (canlı fiyat): otomasyoncu saatte 30 zümrüt'
+  oran10: 0.55
+  oran10_ayrilan: 0.836
+  buyume: 0.381
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 257274
+  ilgili_kaynak_payi: 0.045
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.226
+  muhur: 3
+  piramit: true
+- kod: S32
+  ad: 'zümrüt satılır (canlı fiyat): otomasyoncu saatte 100 zümrüt'
+  oran10: 0.531
+  oran10_ayrilan: 0.799
+  buyume: 0.382
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 285222
+  ilgili_kaynak_payi: 0.103
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S66
+  ad: satış çubuğu kullanılmıyor (taban, free sürüm)
+  oran10: 0.565
+  oran10_ayrilan: 0.86
+  buyume: 0.379
+  kadim: 0.01
+  netherit_ve_ustu: 0.14
+  net_sa: 108.5
+  gun60_bakiye: 237346
+  ilgili_kaynak_payi: 0.0
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S66
+  ad: 'premium: oyuncuların %10u C çubuğu ×1,5 (canlı)'
+  oran10: 0.556
+  oran10_ayrilan: 0.846
+  buyume: 0.378
+  kadim: 0.01
+  netherit_ve_ustu: 0.145
+  net_sa: 108.5
+  gun60_bakiye: 246680
+  ilgili_kaynak_payi: 0.023
+  boss_ruh_payi: 0.072
+  ruh_ilk10_payi: 0.227
+  muhur: 3
+  piramit: true
+- kod: S66
+  ad: 'premium: oyuncuların %10u çubuk ×0,9 (paket)'
+  oran10: 0.57
+  oran10_ayrilan: 0.862
+  buyume: 0.381
+  kadim: 0.01
+  netherit_ve_ustu: 0.138
+  net_sa: 108.5
+  gun60_bakiye: 235451
+  ilgili_kaynak_payi: -0.004
+  boss_ruh_payi: 0.071
+  ruh_ilk10_payi: 0.23
+  muhur: 3
+  piramit: true

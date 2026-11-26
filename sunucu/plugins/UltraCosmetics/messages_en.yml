@@ -1,0 +1,2098 @@
+No-Permission: <white> <red>ʙᴜɴᴜɴ ɪçɪɴ ʏᴇᴛᴋɪɴɪᴢ ʏᴏᴋ.
+Cosmetic-Disabled: <prefix> <bold><red>ʙᴜ ᴋᴏᴢᴍᴇᴛɪᴋ ᴅᴇᴠʀᴇ ᴅışı!
+Invalid-Gadget: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ᴏʏᴜɴᴄᴀᴋ!
+Invalid-Pet: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴ!
+Invalid-Mount: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ʙɪɴᴇᴋ!
+Invalid-Effect: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ᴇғᴇᴋᴛ!
+Invalid-Morph: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ᴅöɴüşüᴍ!
+Invalid-Hat: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ şᴀᴘᴋᴀ!
+Invalid-Suit: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ᴋᴏsᴛüᴍ!
+Invalid-Emote: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ɪғᴀᴅᴇ!
+Invalid-Menu: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ᴍᴇɴü!
+Ammo: '<gray>ᴄᴇᴘʜᴀɴᴇɴɪᴢ: </gray><yellow><ammo>'
+Purchase: <bold><green>sᴀᴛıɴ ᴀʟ
+Cancel: <bold><red>ɪᴘᴛᴀʟ
+Buy-Ammo-Description: <bold><yellow><amount> ᴀᴅᴇᴛ <gadgetname> ᴄᴇᴘʜᴀɴᴇsɪɴɪ $<price>
+  ᴋᴀʀşıʟıɢıɴᴅᴀ sᴀᴛıɴ ᴀʟıɴ.
+Buy-Cosmetic-Description: <bold><yellow><gadgetname> ᴏʏᴜɴᴄᴀɢıɴı $<price> ᴋᴀʀşıʟıɢıɴᴅᴀ
+  sᴀᴛıɴ ᴀʟıɴ.
+Right-Click-Buy-Ammo: <gray>ᴄᴇᴘʜᴀɴᴇ ᴀʟᴍᴀᴋ ɪçɪɴ sᴀɢ ᴛıᴋʟᴀʏıɴ.
+Click-To-Purchase: <yellow>$<price> ᴋᴀʀşıʟıɢıɴᴅᴀ sᴀᴛıɴ ᴀʟᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.
+Not-Enough-Money: <prefix> <bold><red>ʏᴇᴛᴇʀʟɪ ᴘᴀʀᴀɴıᴢ ʏᴏᴋ!
+Successful-Purchase: <prefix> <bold><green>sᴀᴛıɴ ᴀʟᴍᴀ ᴛᴀᴍᴀᴍʟᴀɴᴅı!
+Buy-Treasure-Key: <bold>ʜᴀᴢɪɴᴇ ᴀɴᴀʜᴛᴀʀı sᴀᴛıɴ ᴀʟ
+Treasure-Keys: <bold><gray>ʜᴀᴢɪɴᴇ ᴀɴᴀʜᴛᴀʀʟᴀʀı
+Treasure-Chests: <bold><gold>ʜᴀᴢɪɴᴇ sᴀɴᴅıᴋʟᴀʀı
+Dont-Have-Key: <bold><dark_red>ʙɪʀ ᴀɴᴀʜᴛᴀʀᴀ ɪʜᴛɪʏᴀᴄıɴıᴢ ᴠᴀʀ!
+Click-Open-Chest: <green>sᴀɴᴅıᴋ ᴀçᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.
+Click-Buy-Key: <green>ᴀɴᴀʜᴛᴀʀ sᴀᴛıɴ ᴀʟᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.
+Left-Click-Open-Chest: <green>sᴀɴᴅıᴋ ᴀçᴍᴀᴋ ɪçɪɴ sᴏʟ ᴛıᴋʟᴀʏıɴ.
+Right-Click-Simple: <green>ʏᴀʟɴıᴢᴄᴀ ᴋᴏᴢᴍᴇᴛɪᴋ ᴀʟᴍᴀᴋ ɪçɪɴ sᴀɢ ᴛıᴋʟᴀʏıɴ.
+Your-Keys: '<italic><gray>ᴀɴᴀʜᴛᴀʀʟᴀʀıɴıᴢ: </gray></italic><bold><white><keys>'
+Buy-Treasure-Key-ItemName: <bold><yellow>1 </yellow><gray>ʜᴀᴢɪɴᴇ ᴀɴᴀʜᴛᴀʀı </gray><yellow>$<price>
+You-Won-Treasure-Chests: '<prefix> <bold><white>ᴋᴀᴢᴀɴᴅıɢıɴıᴢ öᴅüʟ: <name>!'
+Treasure-Chest-Occupied: <prefix> <bold><red>ᴛüᴍ ʜᴀᴢɪɴᴇ ᴀʟᴀɴʟᴀʀı ᴅᴏʟᴜ. ʙɪʀᴀᴢ ʙᴇᴋʟᴇʏɪᴘ
+  ᴛᴇᴋʀᴀʀ ᴅᴇɴᴇʏɪɴ.
+No-Ammo: <prefix> <bold><red>ʙᴜ ᴏʏᴜɴᴄᴀᴋ ɪçɪɴ ʜɪç ᴄᴇᴘʜᴀɴᴇɴɪᴢ ʏᴏᴋ!
+Cannot-Sell-Item: <prefix> <bold><red>ʙᴜ ᴇşʏᴀʏı sᴀᴛᴀᴍᴀᴢsıɴıᴢ!
+Structure-Chests-Disabled: <prefix> <bold><red>ʏᴀᴘıʟı sᴀɴᴅıᴋʟᴀʀ ᴅᴇᴠʀᴇ ᴅışı!
+Clear:
+  Cosmetics: <bold><red>ᴋᴏᴢᴍᴇᴛɪᴋʟᴇʀɪ ᴛᴇᴍɪᴢʟᴇ
+  Gadgets: <bold><red>ᴍᴇᴠᴄᴜᴛ ᴏʏᴜɴᴄᴀɢı ᴋᴀʟᴅıʀ
+  Pets: <bold><red>ᴍᴇᴠᴄᴜᴛ ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴı ᴋᴀʟᴅıʀ
+  Mounts: <bold><red>ᴍᴇᴠᴄᴜᴛ ʙɪɴᴇɢɪ ᴋᴀʟᴅıʀ
+  Particle-Effects: <bold><red>ᴍᴇᴠᴄᴜᴛ ᴇғᴇᴋᴛɪ ᴋᴀʟᴅıʀ
+  Morphs: <bold><red>ᴍᴇᴠᴄᴜᴛ ᴅöɴüşüᴍü ᴋᴀʟᴅıʀ
+  Hats: <bold><red>ᴍᴇᴠᴄᴜᴛ şᴀᴘᴋᴀʏı ᴋᴀʟᴅıʀ
+  Suits: <bold><red>ᴍᴇᴠᴄᴜᴛ ᴋᴏsᴛüᴍü ᴋᴀʟᴅıʀ
+  Emotes: <bold><red>ᴍᴇᴠᴄᴜᴛ ɪғᴀᴅᴇʏɪ ᴋᴀʟᴅıʀ
+  Projectile-Effects: <bold><red>ᴍᴇᴠᴄᴜᴛ ғıʀʟᴀᴛᴍᴀ ᴇғᴇᴋᴛɪɴɪ ᴋᴀʟᴅıʀ
+  Death-Effects: <bold><red>ᴍᴇᴠᴄᴜᴛ öʟüᴍ ᴇғᴇᴋᴛɪɴɪ ᴋᴀʟᴅıʀ
+Menu:
+  Purchase-Rename:
+    Button:
+      Showcase: '<bold><red>ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴıɴ ᴀᴅıɴı </red><white><name> </white><red>ʏᴀᴘıɴ:
+        </red><yellow>$<price>'
+    Title: <bold>ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴı ᴀᴅʟᴀɴᴅıʀ
+  Purchase-Cosmetic:
+    Title: '<bold>sᴀᴛıɴ ᴀʟ: <cosmetic>'
+  Rename-Pet:
+    Button:
+      Name: '<bold><red>ʏᴇɴɪᴅᴇɴ ᴀᴅʟᴀɴᴅıʀᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ: <petname>'
+    Placeholder: ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴ ᴀᴅı
+    Title: ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴı ᴀᴅʟᴀɴᴅıʀ
+  Main:
+    Title: <bold>ᴀɴᴀ ᴍᴇɴü
+    Button:
+      Name: <bold><red>ᴀɴᴀ ᴍᴇɴü
+  Pets:
+    Title: <bold>ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴʟᴀʀ
+    Button:
+      Name: <bold><green>ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴʟᴀʀ
+      Lore: '<gray>ᴀçıʟᴀɴ: </gray><white><unlocked>'
+      Tooltip-Equip: <bold><aqua>çᴀɢıʀ
+      Tooltip-Unequip: <bold><red>ɢöɴᴅᴇʀ
+  Gadgets:
+    Title: <bold>ᴏʏᴜɴᴄᴀᴋʟᴀʀ
+    Button:
+      Name: <bold><blue>ᴏʏᴜɴᴄᴀᴋʟᴀʀ
+      Lore: '<gray>ᴀçıʟᴀɴ: </gray><white><unlocked>'
+      Tooltip-Equip: <bold><aqua>ᴇᴛᴋɪɴʟᴇşᴛɪʀ
+      Tooltip-Unequip: <bold><red>ᴅᴇᴠʀᴇ ᴅışı ʙıʀᴀᴋ
+  Mounts:
+    Title: <bold>ʙɪɴᴇᴋʟᴇʀ
+    Button:
+      Name: <bold><gold>ʙɪɴᴇᴋʟᴇʀ
+      Lore: '<gray>ᴀçıʟᴀɴ: </gray><white><unlocked>'
+      Tooltip-Equip: <bold><aqua>çᴀɢıʀ
+      Tooltip-Unequip: <bold><red>ɢöɴᴅᴇʀ
+  Morphs:
+    Title: <bold>ᴅöɴüşüᴍʟᴇʀ
+    Button:
+      Name: <bold><dark_green>ᴅöɴüşüᴍʟᴇʀ
+      Lore: '<gray>ᴀçıʟᴀɴ: </gray><white><unlocked>'
+      Tooltip-Equip: <bold><aqua>ᴅöɴüş
+      Tooltip-Unequip: <bold><red>ᴅöɴüşüᴍᴅᴇɴ çıᴋ
+  Hats:
+    Title: <bold>şᴀᴘᴋᴀʟᴀʀ
+    Button:
+      Name: <bold><light_purple>şᴀᴘᴋᴀʟᴀʀ
+      Lore: '<gray>ᴀçıʟᴀɴ: </gray><white><unlocked>'
+      Tooltip-Equip: <bold><aqua>ᴋᴜşᴀɴ
+      Tooltip-Unequip: <bold><red>çıᴋᴀʀ
+  Particle-Effects:
+    Title: <bold>ᴘᴀʀçᴀᴄıᴋ ᴇғᴇᴋᴛʟᴇʀɪ
+    Button:
+      Name: <bold><aqua>ᴘᴀʀçᴀᴄıᴋ ᴇғᴇᴋᴛʟᴇʀɪ
+      Lore: '<gray>ᴀçıʟᴀɴ: </gray><white><unlocked>'
+      Tooltip-Equip: <bold><aqua>ᴇᴛᴋɪɴʟᴇşᴛɪʀ
+      Tooltip-Unequip: <bold><red>ᴋᴀʟᴅıʀ
+  Suits:
+    Title: <bold>ᴋᴏsᴛüᴍʟᴇʀ
+    Button:
+      Name: <bold><dark_aqua>ᴋᴏsᴛüᴍʟᴇʀ
+      Lore: '<gray>ᴀçıʟᴀɴ: </gray><white><unlocked>'
+      Tooltip-Equip: <bold><aqua>ᴋᴜşᴀɴ
+      Tooltip-Unequip: <bold><red>çıᴋᴀʀ
+  Emotes:
+    Title: <bold>ɪғᴀᴅᴇʟᴇʀ
+    Button:
+      Name: <bold><yellow>ɪғᴀᴅᴇʟᴇʀ
+      Lore: '<gray>ᴀçıʟᴀɴ: </gray><white><unlocked>'
+      Tooltip-Equip: <bold><aqua>ᴋᴜşᴀɴ
+      Tooltip-Unequip: <bold><red>çıᴋᴀʀ
+  Projectile-Effects:
+    Title: <bold>ғıʀʟᴀᴛᴍᴀ ᴇғᴇᴋᴛʟᴇʀɪ
+    Button:
+      Name: <bold><dark_purple>ғıʀʟᴀᴛᴍᴀ ᴇғᴇᴋᴛʟᴇʀɪ
+      Lore: '<gray>ᴀçıʟᴀɴ: </gray><white><unlocked>'
+      Tooltip-Equip: <bold><aqua>ᴋᴜşᴀɴ
+      Tooltip-Unequip: <bold><red>çıᴋᴀʀ
+  Death-Effects:
+    Title: <bold>öʟüᴍ ᴇғᴇᴋᴛʟᴇʀɪ
+    Button:
+      Name: <bold><red>öʟüᴍ ᴇғᴇᴋᴛʟᴇʀɪ
+      Lore: '<gray>ᴀçıʟᴀɴ: </gray><white><unlocked>'
+      Tooltip-Equip: <bold><aqua>ᴋᴜşᴀɴ
+      Tooltip-Unequip: <bold><red>çıᴋᴀʀ
+  Buy-Ammo:
+    Title: <bold>ᴄᴇᴘʜᴀɴᴇ sᴀᴛıɴ ᴀʟ
+  Misc:
+    Button:
+      Previous-Page: <bold><red>öɴᴄᴇᴋɪ sᴀʏғᴀ
+      Next-Page: <bold><green>sᴏɴʀᴀᴋɪ sᴀʏғᴀ
+  Disabled-Button: <red>ᴅᴇᴠʀᴇ ᴅışı
+Chest-Location:
+  Not-Enough-Space: <prefix> <bold><red>ʜᴀᴢɪɴᴇ sᴀɴᴅıɢı ɪçɪɴ ʏᴇᴛᴇʀʟɪ ᴀʟᴀɴ ʏᴏᴋ!
+  Region-Disabled: <prefix> <bold><red>ʙᴜʀᴀᴅᴀ sᴀɴᴅıᴋ ᴀçᴀᴍᴀᴢsıɴıᴢ!
+  Invalid: <prefix> <bold><red>ʙᴜ ɢᴇçᴇʀʟɪ ʙɪʀ ᴋᴏɴᴜᴍ ᴅᴇɢɪʟ.
+  In-Air: <prefix> <bold><red>ʙᴜ ᴋᴏɴᴜᴍ ʏᴇʀᴅᴇ ᴅᴇɢɪʟ!
+  In-Ground: <prefix> <bold><red>ʙᴜ ᴋᴏɴᴜᴍ ᴢᴇᴍɪɴɪɴ ɪçɪɴᴅᴇ!
+  Suggestion: '<prefix> <green>ʙᴜɴᴜ ᴍᴜ ᴅᴇᴍᴇᴋ ɪsᴛᴇᴅɪɴɪᴢ: <location>?'
+  Dismount-First: <prefix> <bold><red>sᴀɴᴅıᴋ ᴀçᴍᴀᴅᴀɴ öɴᴄᴇ ʙɪɴᴅɪɢɪɴɪᴢ ᴀʀᴀçᴛᴀɴ ɪɴᴍᴇʟɪsɪɴɪᴢ.
+  Too-Close-To-Entity: <prefix> <bold><red>ʙᴀşᴋᴀ ʙɪʀ ᴠᴀʀʟıɢᴀ çᴏᴋ ʏᴀᴋıɴsıɴıᴢ!
+Active-Pet-Needed: <bold><red>ᴀᴅʟᴀɴᴅıʀᴍᴀᴋ ɪçɪɴ öɴᴄᴇ ʙɪʀ ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴ çᴀɢıʀᴍᴀʟısıɴıᴢ.
+Treasure-Chests-Loot:
+  Ammo: |-
+    <blue>ᴄᴇᴘʜᴀɴᴇ
+    <ammo> <cosmetic>
+  Money: |-
+    <yellow>ᴘᴀʀᴀ
+    <bold><yellow>$<money>
+  Nothing: <bold><red>ʜɪçʙɪʀ şᴇʏ
+  Pets: |-
+    <green>ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴ
+    <cosmetic>
+  Mounts: |-
+    <gold>ʙɪɴᴇᴋ
+    <cosmetic>
+  Particle-Effects: |-
+    <aqua>ᴘᴀʀçᴀᴄıᴋ ᴇғᴇᴋᴛɪ
+    <cosmetic>
+  Morphs: |-
+    <dark_green>ᴅöɴüşüᴍ
+    <cosmetic>
+  Hats: |-
+    <light_purple>şᴀᴘᴋᴀ
+    <cosmetic>
+  Gadgets: |-
+    <blue>ᴏʏᴜɴᴄᴀᴋ
+    <cosmetic>
+  Suits: |-
+    <dark_aqua>ᴋᴏsᴛüᴍ
+    <cosmetic>
+  Emotes: |-
+    <yellow>ɪғᴀᴅᴇ
+    <cosmetic>
+  Death-Effects: |-
+    <red>öʟüᴍ ᴇғᴇᴋᴛɪ
+    <cosmetic>
+  Projectile-Effects: |-
+    <dark_purple>ғıʀʟᴀᴛᴍᴀ ᴇғᴇᴋᴛɪ
+    <cosmetic>
+Treasure-Chests-Loot-Messages:
+  Ammo: <prefix> <bold><gold><name>, <ammo> ᴀᴅᴇᴛ <cosmetic> ᴄᴇᴘʜᴀɴᴇsɪ ʙᴜʟᴅᴜ.
+  Money: <prefix> <bold><gold><name>, $<money> ʙᴜʟᴅᴜ.
+  Pets: <prefix> <bold><gold><name>, ɴᴀᴅɪʀ <cosmetic> ʙᴜʟᴅᴜ.
+  Mounts: <prefix> <bold><gold><name>, ɴᴀᴅɪʀ <cosmetic> ʙᴜʟᴅᴜ.
+  Particle-Effects: <prefix> <bold><gold><name>, ᴇғsᴀɴᴇᴠɪ <cosmetic> ʙᴜʟᴅᴜ.
+  Morphs: <prefix> <bold><gold><name>, ᴇғsᴀɴᴇᴠɪ <cosmetic> ʙᴜʟᴅᴜ.
+  Hats: <prefix> <bold><gold><name>, ɴᴀᴅɪʀ <cosmetic> ʙᴜʟᴅᴜ.
+  Gadgets: <prefix> <bold><gold><name>, <cosmetic> ᴏʏᴜɴᴄᴀɢıɴı ʙᴜʟᴅᴜ.
+  Suits: <prefix> <bold><gold><name>, ɴᴀᴅɪʀ <cosmetic> ʙᴜʟᴅᴜ.
+  Emotes: <prefix> <bold><gold><name>, ɴᴀᴅɪʀ <cosmetic> ʙᴜʟᴅᴜ.
+  Death-Effects: <prefix> <bold><gold><name>, ɴᴀᴅɪʀ <cosmetic> ʙᴜʟᴅᴜ.
+  Projectile-Effects: <prefix> <bold><gold><name>, ɴᴀᴅɪʀ <cosmetic> ʙᴜʟᴅᴜ.
+Permission-Lore:
+  Showroom: '<gray>ʏᴇᴛᴋɪ: </gray><gold>ᴠɪᴛʀɪɴᴅᴇ ᴋᴜʟʟᴀɴıʟᴀʙɪʟɪʀ'
+  Permission-No: '<gray>ʏᴇᴛᴋɪ: </gray><bold><dark_red>ʏᴏᴋ!'
+  Permission-Yes: '<gray>ʏᴇᴛᴋɪ: </gray><bold><green>ᴠᴀʀ!'
+Disable-Gadgets: <bold><red>ᴏʏᴜɴᴄᴀᴋʟᴀʀı ᴋᴀᴘᴀᴛ
+Disable-Gadgets-Lore: <red>ᴏʏᴜɴᴄᴀᴋ ᴋᴜʟʟᴀɴıᴍıɴı ᴠᴇ ᴏʏᴜɴᴄᴀᴋʟᴀʀıɴ sɪᴢɪ ᴇᴛᴋɪʟᴇᴍᴇsɪɴɪ ᴋᴀᴘᴀᴛıʀ.
+Enable-Gadgets: <bold><green>ᴏʏᴜɴᴄᴀᴋʟᴀʀı ᴀç
+Enable-Gadgets-Lore: <green>ᴏʏᴜɴᴄᴀᴋ ᴋᴜʟʟᴀɴıᴍıɴı ᴠᴇ ᴏʏᴜɴᴄᴀᴋʟᴀʀıɴ sɪᴢɪ ᴇᴛᴋɪʟᴇᴍᴇsɪɴɪ
+  ᴀçᴀʀ.
+Disable-Third-Person-View: <bold><red>ᴅöɴüşüᴍᴅᴇ üçüɴᴄü şᴀʜıs ɢöʀüɴüᴍüɴü ᴋᴀᴘᴀᴛ
+Enable-Third-Person-View: <bold><green>ᴅöɴüşüᴍᴅᴇ üçüɴᴄü şᴀʜıs ɢöʀüɴüᴍüɴü ᴀç
+Disable-Filter-By-Owned: <bold><red>ᴛüᴍüɴü ɢösᴛᴇʀ
+Enable-Filter-By-Owned: <bold><red>ʏᴀʟɴıᴢᴄᴀ sᴀʜɪᴘ ᴏʟᴜɴᴀɴʟᴀʀı ɢösᴛᴇʀ
+Disable-Treasure-Notification: <bold><red>ʜᴀᴢɪɴᴇ ʙɪʟᴅɪʀɪᴍʟᴇʀɪ ᴋᴀᴘᴀʟı
+Enable-Treasure-Notification: <bold><red>ʜᴀᴢɪɴᴇ ʙɪʟᴅɪʀɪᴍʟᴇʀɪ ᴀçıᴋ
+Gadgets-Enabled-Needed: <prefix> <bold><red>öɴᴄᴇ ᴏʏᴜɴᴄᴀᴋʟᴀʀı ᴀçᴍᴀʟısıɴıᴢ!
+Gadgets:
+  Equip: <prefix> <blue><gadgetname> ᴋᴜşᴀɴıʟᴅı.
+  Unequip: <prefix> <blue><gadgetname> çıᴋᴀʀıʟᴅı.
+  Countdown-Message: <prefix> <bold><red><gadgetname> ᴏʏᴜɴᴄᴀɢıɴı <time> sᴀɴɪʏᴇ ʙᴏʏᴜɴᴄᴀ
+    ᴋᴜʟʟᴀɴᴀᴍᴀᴢsıɴıᴢ!
+  PaintballGun:
+    name: <bold><aqua>ᴘᴀɪɴᴛʙᴀʟʟ sɪʟᴀʜı
+    Description: ᴘɪᴜ ᴘɪᴜ ᴘɪᴜ ᴘɪᴜ!!!
+  BatBlaster:
+    name: <bold><gray>ʏᴀʀᴀsᴀ ᴛᴏᴘᴜ
+    Description: |-
+      sᴇᴠᴍᴇᴅɪɢɪɴɪᴢ ᴏʏᴜɴᴄᴜʟᴀʀᴀ
+      ʏᴀʀᴀsᴀ ᴅᴀʟɢᴀʟᴀʀı ғıʀʟᴀᴛıɴ!
+  MelonThrower:
+    name: <bold><green>ᴋᴀʀᴘᴜᴢ ғıʀʟᴀᴛıᴄı
+    Wait-For-Finish: <prefix> <bold><red>öɴᴄᴇᴋɪ ᴋᴀʀᴘᴜᴢᴜɴᴜᴢᴜɴ ᴘᴀᴛʟᴀᴍᴀsıɴıɴ ʙɪᴛᴍᴇsɪɴɪ
+      ʙᴇᴋʟᴇʏɪɴ!
+    Description: ʟᴇᴢᴢᴇᴛʟɪ ʙɪʀ ᴇɢʟᴇɴᴄᴇ!
+  EtherealPearl:
+    name: <bold><dark_purple>ʀᴜʜᴀɴɪ ɪɴᴄɪ
+    Description: |-
+      ᴋᴇɴᴅɪ ʀᴜʜᴀɴɪ ɪɴᴄɪɴɪᴢ ɪʟᴇ
+      ɢöᴋʏüᴢüɴᴅᴇ ʙɪʀ ᴛᴜʀ ᴀᴛıɴ!
+  FleshHook:
+    name: <bold><gray>ᴇᴛ ᴋᴀɴᴄᴀsı
+    Description: |-
+      ᴋᴀɴᴄᴀ ᴀᴛıɴ, ʏᴀɴıɴıᴢᴀ çᴇᴋɪɴ,
+      ʏᴇɴɪ ᴀʀᴋᴀᴅᴀşʟᴀʀ ᴇᴅɪɴɪɴ!
+  DiscoBall:
+    name: <bold><light_purple>ᴅɪsᴋᴏ ᴛᴏᴘᴜ
+    Already-Active: <bold><red>ᴢᴀᴛᴇɴ ᴇᴛᴋɪɴ ʙɪʀ ᴅɪsᴋᴏ ᴛᴏᴘᴜ ᴠᴀʀ!
+    Not-Space-Above: <bold><red>üsᴛüɴüᴢᴅᴇ ʏᴇᴛᴇʀʟɪ ᴀʟᴀɴ ʏᴏᴋ!
+    Description: ʜᴀᴅɪ ᴅᴀɴs ᴇᴅɪɴ!
+  ColorBomb:
+    name: <bold><light_purple>ʀᴇɴᴋ ʙᴏᴍʙᴀsı
+    Description: ʀᴇɴɢᴀʀᴇɴᴋ ʙɪʀ ʙᴏᴍʙᴀ!
+  Chickenator:
+    name: <bold><white>ᴛᴀᴠᴜᴋʟᴀᴛᴏʀ
+    Description: 1. ᴀᴛᴇş! 2. ʙᴜᴍ! 3. ᴋıᴢᴀʀᴍış ᴛᴀᴠᴜᴋ!
+  PortalGun:
+    name: <bold><red>ᴘᴏʀᴛᴀʟ </red><blue>sɪʟᴀʜı
+    No-Block-Range: <prefix> <bold><red>ᴍᴇɴᴢɪʟᴅᴇ ʜɪç ʙʟᴏᴋ ʏᴏᴋ!
+    Different-Worlds: <prefix> <bold><red>ᴘᴏʀᴛᴀʟʟᴀʀ ᴀʏɴı ᴅüɴʏᴀᴅᴀ ᴏʟᴍᴀʟı!
+    Description: ᴘᴀsᴛᴀ ʙɪʀ ʏᴀʟᴀɴ!
+  BlizzardBlaster:
+    name: <bold><aqua>ᴛɪᴘɪ ᴛᴏᴘᴜ
+    Description: ᴋᴀʀ ʏᴀɢsıɴ!
+  ThorHammer:
+    name: <bold><white>ᴛʜᴏʀ'ᴜɴ çᴇᴋɪᴄɪ
+    Description: ɢᴇʀçᴇᴋ ᴍᴊöʟɴɪʀ sɪᴢɪɴ ᴏʟsᴜɴ!
+  SmashDown:
+    name: <bold><red>ʏᴇʀ sᴀʀsıɴᴛısı
+    Description: ᴠᴇ ᴏɴᴜɴ ᴀᴅı... ᴊᴏʜɴ ᴄᴇɴᴀ!
+  ExplosiveSheep:
+    name: <bold><dark_red>ᴘᴀᴛʟᴀʏᴀɴ ᴋᴏʏᴜɴ
+    Already-Active: <bold><red>ᴢᴀᴛᴇɴ ᴇᴛᴋɪɴ ʙɪʀ ᴘᴀᴛʟᴀʏᴀɴ ᴋᴏʏᴜɴ ᴠᴀʀ!
+    Description: |-
+      ʙöʏʟᴇ ʏᴀɴıᴘ söɴᴍᴇsɪ
+      ɴᴏʀᴍᴀʟ ᴍɪ, ᴇᴍɪɴ ᴍɪsɪɴɪᴢ?
+  AntiGravity:
+    name: <bold><light_purple>ʏᴇʀçᴇᴋɪᴍsɪᴢʟɪᴋ
+    Description: |-
+      ʏᴇʀçᴇᴋɪᴍɪɴɪ sᴇᴠᴍɪʏᴏʀ ᴍᴜsᴜɴᴜᴢ?
+      ʙᴜ ᴏʏᴜɴᴄᴀᴋ ᴛᴀᴍ sɪᴢᴇ ɢöʀᴇ!
+  Tsunami:
+    name: <bold><blue>ᴛsᴜɴᴀᴍɪ
+    Description: |-
+      ᴛsᴜɴᴀᴍɪ!
+      ᴄᴀɴıɴıᴢı ᴋᴜʀᴛᴀʀıɴ!
+  Rocket:
+    name: <bold><dark_red>ʀᴏᴋᴇᴛ
+    Not-Enough-Space: <prefix> <bold><red>ᴇᴛʀᴀғıɴıᴢᴅᴀ ᴠᴇ üsᴛüɴüᴢᴅᴇ ʏᴇᴛᴇʀʟɪ ᴀʟᴀɴ ʏᴏᴋ!
+    Not-On-Ground: <prefix> <bold><red>ʏᴇʀᴅᴇ ᴏʟᴍᴀʟısıɴıᴢ!
+    Takeoff: <bold><dark_red>ᴋᴀʟᴋış!!
+    LaunchAborted: <bold><red>ғıʀʟᴀᴛᴍᴀ ɪᴘᴛᴀʟ ᴇᴅɪʟᴅɪ!
+    Description: ʜᴏᴜsᴛᴏɴ, ʙɪʀ sᴏʀᴜɴᴜᴍᴜᴢ ᴠᴀʀ...
+  BlackHole:
+    name: <bold><dark_blue>ᴋᴀʀᴀ ᴅᴇʟɪᴋ
+    Description: sᴀᴋıɴ ɪçɪɴᴇ çᴇᴋɪʟᴍᴇʏɪɴ!
+  TNT:
+    name: <bold><dark_red>ᴛ</dark_red><white>ɴ</white><dark_red>ᴛ
+    Description: |-
+      ᴏʀᴛᴀʟıɢı ʜᴀᴠᴀʏᴀ ᴜçᴜʀᴜɴ!
+      ᴋᴀʙᴜᴍ!
+  FunGun:
+    name: <bold><gold>ᴇɢʟᴇɴᴄᴇ sɪʟᴀʜı
+    Description: ᴠᴀʏ! ʙɪʀ sɪʟᴀʜᴛᴀ ʙᴜ ᴋᴀᴅᴀʀ ᴇɢʟᴇɴᴄᴇ!
+  Parachute:
+    name: <bold><white>ᴘᴀʀᴀşüᴛ
+    Description: ɢᴇʀᴏɴɪᴍᴏᴏᴏ!
+  QuakeGun:
+    name: <bold><dark_purple>qᴜᴀᴋᴇ </dark_purple><light_purple>sɪʟᴀʜı
+    Description: |-
+      ɢᴇʀçᴇᴋ ʙɪʀ ʀᴀɪʟ ɢᴜɴ ɪʟᴇ
+      ᴏʏᴜɴᴄᴜʟᴀʀᴀ ᴠᴇ ʏᴀʀᴀᴛıᴋʟᴀʀᴀ ᴠᴜʀᴜɴ!
+  GhostParty:
+    name: <bold><white>ʜᴀʏᴀʟᴇᴛ ᴘᴀʀᴛɪsɪ
+    Description: |-
+      ᴋɪᴍɪ ᴀʀᴀʏᴀᴄᴀᴋsıɴıᴢ?
+      ʜᴀʏᴀʟᴇᴛ ᴀᴠᴄıʟᴀʀı!
+  Firework:
+    name: <bold><red>ʜᴀᴠᴀɪ ғɪşᴇᴋ
+    Description: |-
+      ᴋᴜᴛʟᴀᴍᴀ ᴍı ʟᴀᴢıᴍ?
+      ʜᴀᴠᴀɪ ғɪşᴇᴋ ᴋᴜʟʟᴀɴıɴ!
+  ChristmasTree:
+    name: <bold><dark_green>ʏıʟʙᴀşı ᴀɢᴀᴄı
+    Click-On-Block: <prefix> <bold><red>ʟüᴛғᴇɴ ʙɪʀ ʙʟᴏɢᴀ ᴛıᴋʟᴀʏıɴ!
+    Description: |-
+      ɪşᴛᴇ sɪᴢᴇ öᴢᴇʟ
+      ʙɪʀ ʏıʟʙᴀşı ᴀɢᴀᴄı!
+  FreezeCannon:
+    name: <bold><aqua>ᴅᴏɴᴅᴜʀᴜᴄᴜ ᴛᴏᴘ
+    Description: ᴢᴇᴍɪɴɪ ʙᴜᴢ ᴘɪsᴛɪɴᴇ çᴇᴠɪʀɪɴ!
+  Snowball:
+    name: <bold><white>ᴋᴀʀ ᴛᴏᴘᴜ
+    Description: |-
+      ᴏʏᴜɴᴄᴜʟᴀʀᴀ ᴋᴀʀ ᴀᴛᴀʀᴀᴋ
+      ʙᴀʏʀᴀᴍ ᴄᴏşᴋᴜsᴜɴᴀ ᴋᴀᴛıʟıɴ!
+  PartyPopper:
+    name: <bold><yellow>ᴋᴏɴғᴇᴛɪ ᴘᴀᴛʟᴀᴛıᴄı
+    Description: |-
+      ʜᴀᴠᴀʏᴀ ᴋᴏɴғᴇᴛɪ sᴀçᴀʀᴀᴋ
+      ᴋᴜᴛʟᴀᴍᴀʏᴀ ʙᴀşʟᴀʏıɴ!
+  Trampoline:
+    name: <bold><blue>ᴛʀᴀᴍʙᴏʟɪɴ
+    Description: |-
+      sɪᴢɪ ᴠᴇ ᴀʀᴋᴀᴅᴀşʟᴀʀıɴıᴢı
+      ʜᴀᴠᴀʏᴀ ғıʀʟᴀᴛᴀɴ ʙɪʀ
+      ᴛʀᴀᴍʙᴏʟɪɴ ᴋᴜʀᴀʀ!
+  Gadget-Ready-ActionBar: <gadgetname> <bold><white>ʜᴀᴢıʀ!
+  Lore: <blue>ᴏʏᴜɴᴄᴀᴋ
+Mounts:
+  DruggedHorse:
+    menu-name: <bold><dark_green>çıʟɢıɴ ᴀᴛ
+    entity-displayname: <bold>çıʟɢıɴ ᴀᴛ (<playername>)
+    Description: ʙᴜ ᴋᴀᴅᴀʀı ᴅᴀ ғᴀᴢʟᴀ!
+  InfernalHorror:
+    menu-name: <bold><dark_red>ᴄᴇʜᴇɴɴᴇᴍ ᴅᴇʜşᴇᴛɪ
+    entity-displayname: <bold>ᴄᴇʜᴇɴɴᴇᴍ ᴅᴇʜşᴇᴛɪ (<playername>)
+    Description: ʙᴜ ʙɪɴᴇᴋ ᴅᴏɢʀᴜᴅᴀɴ... ᴄᴇʜᴇɴɴᴇᴍᴅᴇɴ ɢᴇʟɪʏᴏʀ!
+  GlacialSteed:
+    menu-name: <bold><aqua>ʙᴜᴢᴜʟ ᴀᴛı
+    entity-displayname: <bold>ʙᴜᴢᴜʟ ᴀᴛı (<playername>)
+    Description: ʙᴜ ʙɪɴᴇᴋ ᴋᴜᴢᴇʏ ᴋᴜᴛʙᴜ'ɴᴅᴀɴ ɢᴇʟɪʏᴏʀ!
+  WalkingDead:
+    menu-name: <bold><dark_green>ʏüʀüʏᴇɴ öʟü
+    entity-displayname: <bold>ʏüʀüʏᴇɴ öʟü (<playername>)
+    Description: ɢʀᴀᴀᴀᴀw...
+  MountOfFire:
+    menu-name: <bold><red>ᴀᴛᴇş ʙɪɴᴇɢɪ
+    entity-displayname: <bold>ᴀᴛᴇş ʙɪɴᴇɢɪ (<playername>)
+    Description: ʜᴀᴅᴇs'ɪɴ ʙɪɴᴇɢɪ!
+  MountOfWater:
+    menu-name: <bold><blue>sᴜ ʙɪɴᴇɢɪ
+    entity-displayname: <bold>sᴜ ʙɪɴᴇɢɪ (<playername>)
+    Description: ᴘᴏsᴇɪᴅᴏɴ'ᴜɴ ʙɪɴᴇɢɪ!
+  EcologistHorse:
+    menu-name: <bold><green>ᴅᴏɢᴀsᴇᴠᴇʀ ᴀᴛ
+    entity-displayname: <bold>ᴅᴏɢᴀsᴇᴠᴇʀ ᴀᴛ (<playername>)
+    Description: ᴅᴏɢᴀɴıɴ ᴅᴏsᴛᴜ ᴏʟᴜɴ!
+  NyanSheep:
+    menu-name: <bold><dark_red>ɴʏ</dark_red><gold>ᴀ</gold><yellow>ɴ </yellow><green>ᴋᴏ</green><aqua>ʏᴜ</aqua><light_purple>ɴ
+    entity-displayname: <bold>ɴʏᴀɴ ᴋᴏʏᴜɴ (<playername>)
+    Description: |-
+      <bold><dark_red>ɴʏᴀɴ </dark_red><gold>ɴʏᴀɴ </gold><yellow>ɴʏᴀɴ
+      <bold><green>ɴʏᴀɴ </green><dark_aqua>ɴʏᴀɴ </dark_aqua><blue>ɴʏᴀɴ
+  Snake:
+    menu-name: <bold><gold>ʏıʟᴀɴ
+    entity-displayname: <bold>ʏıʟᴀɴ (<playername>)
+    Description: ᴅɪᴋᴋᴀᴛ ᴇᴅɪɴ! ısıʀᴀʙɪʟɪʀ...
+  Dragon:
+    menu-name: <bold><dark_purple>ᴇᴊᴅᴇʀʜᴀ
+    entity-displayname: <bold>ᴇᴊᴅᴇʀʜᴀ (<playername>)
+    Description: ʙɪʀ ᴇᴊᴅᴇʀʜᴀ ʙɪɴɪᴄɪsɪ ᴏʟᴜɴ!
+  HypeCart:
+    menu-name: <bold><gray>ʜʏᴘᴇᴄᴀʀᴛ
+    entity-displayname: <bold>ʜʏᴘᴇᴄᴀʀᴛ (<playername>)
+    Description: |-
+      ʜɪç ғ1 ᴋᴜʟʟᴀɴᴍᴀᴋ ɪsᴛᴇᴅɪɴɪᴢ ᴍɪ?
+      ᴀʀᴛıᴋ ᴋᴜʟʟᴀɴᴀʙɪʟɪʀsɪɴɪᴢ!
+  Slime:
+    menu-name: <bold><green>ʙᴀʟçıᴋ
+    entity-displayname: <bold>ʙᴀʟçıᴋ (<playername>)
+    Description: şʟᴀᴘ! şʟᴀᴘ!
+  Spider:
+    menu-name: <bold><dark_gray>öʀüᴍᴄᴇᴋ
+    entity-displayname: <bold>öʀüᴍᴄᴇᴋ (<playername>)
+    Description: öʀüᴍᴄᴇᴋ ʙɪɴɪᴄɪsɪ ᴀʀᴛıᴋ sɪᴢsɪɴɪᴢ!
+  Rudolph:
+    menu-name: <bold><white>ʀᴜᴅᴏʟᴘ</white><dark_red>ʜ
+    entity-displayname: <bold>ʀᴜᴅᴏʟᴘʜ (<playername>)
+    Description: |-
+      ʀᴇɴ ɢᴇʏɪɢɪ ʀᴜᴅᴏʟᴘʜ ᴏʟᴍᴀᴅᴀɴ
+      ʏıʟʙᴀşıɴıɴ ɴᴇ ᴀɴʟᴀᴍı ᴠᴀʀ?
+  MoltenSnake:
+    menu-name: <bold><red>ᴇʀɪᴍɪş ʏıʟᴀɴ
+    entity-displayname: <bold>ᴇʀɪᴍɪş ʏıʟᴀɴ (<playername>)
+    Description: |-
+      ʏᴇʀ ʏüᴢᴇʏɪɴɪɴ ᴅᴇʀɪɴʟɪᴋʟᴇʀɪɴᴅᴇ ᴇғsᴀɴᴇᴠɪ
+      ᴇʀɪᴍɪş ʏıʟᴀɴʟᴀʀ ʏᴀşᴀʀ. ʙᴜ ʏıʟᴀɴ ᴅᴀ
+      sᴏɴsᴜᴢᴀ ᴅᴇᴋ sɪᴢᴇ ʜɪᴢᴍᴇᴛ ᴇᴅᴇᴄᴇᴋ.
+  Strider:
+    menu-name: <bold><red>ʟᴀᴠ ʏüʀüʏüᴄüsü
+    entity-displayname: <bold>ʟᴀᴠ ʏüʀüʏüᴄüsü (<playername>)
+    Description: |-
+      ʟᴀᴠıɴ üᴢᴇʀɪɴᴅᴇ ʏüʀüʏᴇʙɪʟᴇɴ
+      ɢɪᴢᴇᴍʟɪ, ᴋüᴘ ʙɪçɪᴍʟɪ ʙɪʀ ʏᴀʀᴀᴛıᴋ.
+    Held-Item-Lore: sᴏᴘᴀɴıɴ ᴜᴄᴜɴᴅᴀ ʟᴀᴠ ʏüʀüʏüᴄüsü ʏᴇᴍɪ!
+  Horse:
+    menu-name: <bold><gray>ᴀᴛ
+    entity-displayname: <bold>ᴀᴛ (<playername>)
+    Description: ʜᴇʀ ɢüɴ ɢöʀᴅüɢüɴüᴢ sıʀᴀᴅᴀɴ ʙɪʀ ᴀᴛ.
+  Donkey:
+    menu-name: <bold><dark_gray>ᴇşᴇᴋ
+    entity-displayname: <bold>ᴇşᴇᴋ (<playername>)
+    Description: ʜᴇʀ ɢüɴ ɢöʀᴅüɢüɴüᴢ sıʀᴀᴅᴀɴ ʙɪʀ ᴇşᴇᴋ.
+  Mule:
+    menu-name: <bold><dark_gray>ᴋᴀᴛıʀ
+    entity-displayname: <bold>ᴋᴀᴛıʀ (<playername>)
+    Description: ʜᴇʀ ɢüɴ ɢöʀᴅüɢüɴüᴢ sıʀᴀᴅᴀɴ ʙɪʀ ᴋᴀᴛıʀ.
+  Pig:
+    menu-name: <bold><light_purple>ᴅᴏᴍᴜᴢ
+    entity-displayname: <bold>ᴅᴏᴍᴜᴢ (<playername>)
+    Description: ᴏɪɴᴋ!
+    Held-Item-Lore: sᴏᴘᴀɴıɴ ᴜᴄᴜɴᴅᴀ ᴅᴏᴍᴜᴢ ʏᴇᴍɪ!
+  SlimeSnake:
+    menu-name: <bold><red>ʙᴀʟçıᴋ ʏıʟᴀɴı
+    entity-displayname: <bold>ʙᴀʟçıᴋ ʏıʟᴀɴı (<playername>)
+    Description: |-
+      ʙᴜ ʏıʟᴀɴ ᴛüʀü ɢɪᴢʟɪ "ʙᴀʟçıᴋʟı ʙᴀᴛᴀᴋʟıᴋʟᴀʀ"ᴅᴀɴ
+      ɢᴇʟɪʏᴏʀ. ʙᴜ ʏıʟᴀɴ ᴅᴀ sᴏɴsᴜᴢᴀ ᴅᴇᴋ
+      sɪᴢᴇ ʜɪᴢᴍᴇᴛ ᴇᴅᴇᴄᴇᴋ.
+  Camel:
+    menu-name: <bold><gold>ᴅᴇᴠᴇ
+    entity-displayname: <bold>ᴅᴇᴠᴇ (<playername>)
+    Description: ʜᴇʀ ɢüɴ ɢöʀᴅüɢüɴüᴢ sıʀᴀᴅᴀɴ ʙɪʀ ᴅᴇᴠᴇ.
+  Equip: <prefix> <blue><mountname> çᴀɢʀıʟᴅı.
+  Unequip: <prefix> <blue><mountname> ɢöɴᴅᴇʀɪʟᴅɪ.
+  Cant-Spawn: <prefix> <bold><red>ʙᴜʀᴀᴅᴀ ʏᴀʀᴀᴛıᴋʟᴀʀ ᴅᴏɢᴀᴍᴀᴢ!
+  Not-Enough-Room: <prefix> <bold><red>ʙᴜʀᴀᴅᴀ ʙɪɴᴇᴋ ɪçɪɴ ʏᴇᴛᴇʀʟɪ ᴀʟᴀɴ ʏᴏᴋ!
+Particle-Effects:
+  Equip: '<white> <green>ᴇᴛᴋɪɴʟᴇşᴛɪʀɪʟᴅɪ: <effectname>'
+  Unequip: <white> <#648DC1>ᴘᴀʀçᴀᴄıᴋ ᴇғᴇᴋᴛɪɴɪᴢ ᴋᴀʟᴅıʀıʟᴅı.
+  RainCloud:
+    name: <bold><blue>ʏᴀɢᴍᴜʀ ʙᴜʟᴜᴛᴜ
+    Description: |-
+      ʜᴀᴠᴀ ᴅᴜʀᴜᴍᴜ ʙᴀɴᴀ
+      ʏᴀɢᴍᴜʀ ʏᴀɢᴅıɢıɴı söʏʟüʏᴏʀ.
+  SnowCloud:
+    name: <bold><white>ᴋᴀʀ ʙᴜʟᴜᴛᴜ
+    Description: |-
+      ʜᴀᴠᴀ ᴅᴜʀᴜᴍᴜ ʙᴀɴᴀ
+      ᴋᴀʀ ʏᴀɢᴅıɢıɴı söʏʟüʏᴏʀ.
+  BloodHelix:
+    name: <bold><dark_red>ᴋᴀɴ sᴀʀᴍᴀʟı
+    Description: |-
+      ᴋᴀᴅɪᴍ ᴇғsᴀɴᴇʏᴇ ɢöʀᴇ ʙᴜ ʙüʏü,
+      ᴋᴜʟʟᴀɴıᴄısıɴıɴ ᴋᴀɴıɴı ɢüçʟᴇɴᴅɪʀɪᴘ
+      ᴏɴᴀ ᴛᴀɴʀısᴀʟ ɢüçʟᴇʀ ᴠᴇʀɪʀ...
+  FrostLord:
+    name: <bold><aqua>ᴀʏᴀᴢ ʟᴏʀᴅᴜ
+    Description: ʙᴇɴ ʏüᴄᴇ ᴀʏᴀᴢ ʟᴏʀᴅᴜ'ʏᴜᴍ!
+  FlameRings:
+    name: <bold><red>ᴀʟᴇᴠ ʜᴀʟᴋᴀʟᴀʀı
+    Description: ᴅɪᴋᴋᴀᴛ ᴇᴅɪɴ! çᴏᴋ sıᴄᴀᴋʟᴀʀ!
+  GreenSparks:
+    name: <bold><green>ʏᴇşɪʟ ᴋıᴠıʟᴄıᴍʟᴀʀ
+    Description: ᴍɪɴɪᴋ, ʏᴇşɪʟ, ışıʟ ışıʟ ᴋıᴠıʟᴄıᴍʟᴀʀ!
+  InLove:
+    name: <bold><red>ᴀşıᴋ
+    Description: ᴀᴍᴀɴ ᴛᴀɴʀıᴍ, ᴀşıᴋ ᴏʟᴅᴜᴍ!
+  FrozenWalk:
+    name: <bold><aqua>ᴅᴏɴᴍᴜş ᴀᴅıᴍʟᴀʀ
+    Description: ᴀʏᴀᴋʟᴀʀıᴍ ʙᴜᴢ ᴋᴇsᴛɪ!
+  Enchanted:
+    name: <bold><gray>ʙüʏüʟü
+    Description: ʏüᴄᴇ ʙɪʀ ʙüʏüᴄü ᴏʟᴜɴ!
+  Music:
+    name: <bold><blue>ᴍüᴢɪᴋ
+    Description: ʙᴏʟ ʙᴏʟ ᴍüᴢɪᴋ!
+  Inferno:
+    name: <bold><dark_red>ᴄᴇʜᴇɴɴᴇᴍ ᴀᴛᴇşɪ
+    Description: ʙɪᴢᴢᴀᴛ şᴇʏᴛᴀɴ'ıɴ ʏᴀʀᴀᴛᴛıɢı ᴇғᴇᴋᴛ!
+  AngelWings:
+    name: <bold><white>ᴍᴇʟᴇᴋ ᴋᴀɴᴀᴛʟᴀʀı
+    Description: ʙɪʀ ᴍᴇʟᴇᴋ ᴏʟᴜɴ!
+  RainbowWings:
+    name: <bold><rainbow>ɢöᴋᴋᴜşᴀɢı</rainbow> <white>ᴋᴀɴᴀᴛʟᴀʀı
+    Description: ʀᴇɴɢᴀʀᴇɴᴋ ᴋᴀɴᴀᴛʟᴀʀ!
+  SuperHero:
+    name: <bold><dark_red>süᴘᴇʀ ᴋᴀʜʀᴀᴍᴀɴ
+    Description: süᴘᴇʀᴍᴇɴ ᴏʟᴜɴ!
+  SantaHat:
+    name: <bold><dark_red>ɴᴏᴇʟ ʙᴀʙᴀ </dark_red><white>şᴀᴘᴋᴀsı
+    Description: ɴᴏᴇʟ ʙᴀʙᴀ ᴏʟᴜɴ!
+  CrushedCandyCane:
+    name: <bold><dark_red>ᴇᴢɪʟᴍɪş </dark_red><white>ʙᴀsᴛᴏɴ </white><dark_red>şᴇᴋᴇʀ
+    Description: |-
+      ʏıʟʙᴀşı şᴇᴋᴇʀɪɴɪɴ ғᴀᴢʟᴀsı ᴏʟᴍᴀᴢ.
+      ᴅɪş ʜᴇᴋɪᴍɪɴɪᴢɪ ᴅɪɴʟᴇᴍᴇʏɪɴ sᴀᴋıɴ,
+      ᴛᴀᴅıɴı çıᴋᴀʀıɴ!
+  EnderAura:
+    name: <bold><light_purple>ᴇɴᴅᴇʀ ᴀᴜʀᴀsı
+    Description: |-
+      ʙᴜ ɢɪᴢᴇᴍʟɪ ᴘᴀʀçᴀᴄıᴋʟᴀʀ ʏᴀʟɴıᴢᴄᴀ
+      ᴇɴ ᴇғsᴀɴᴇᴠɪ ᴏʏᴜɴᴄᴜʟᴀʀᴀ ᴇşʟɪᴋ ᴇᴅᴇʀ!
+  FlameFairy:
+    name: <bold><gold>ᴀʟᴇᴠ ᴘᴇʀɪsɪ
+    Description: ʜᴇʏ!!
+  MagicalRods:
+    name: <bold><dark_gray>ʙüʏüʟü ᴀsᴀʟᴀʀ
+    Description: ʙᴜ ʙüʏüʟü ᴀsᴀʟᴀʀ sɪᴢɪ ᴋᴏʀᴜsᴜɴ!
+  FireWaves:
+    name: <bold><yellow>ᴀᴛᴇş ᴅᴀʟɢᴀʟᴀʀı
+    Description: ʙᴜ ᴀᴛᴇş ᴅᴀʟɢᴀʟᴀʀıɴıɴ ᴋᴀʟᴋᴀɴ ᴏʟᴅᴜɢᴜ söʏʟᴇɴɪʀ...
+  CursedHalo:
+    name: <bold><dark_purple>ʟᴀɴᴇᴛʟɪ ʜᴀʟᴇ
+    Description: |-
+      ᴛᴀᴋᴍᴀʏᴀ ᴄᴇsᴀʀᴇᴛ ᴇᴅᴇɴ ʜᴇʀᴋᴇsᴇ
+      ʙüʏüᴋ ᴛᴀʟɪʜsɪᴢʟɪᴋ ɢᴇᴛɪʀɪʀ.
+  VolcanicHalo:
+    name: <bold><red>ᴠᴏʟᴋᴀɴɪᴋ ʜᴀʟᴇ
+    Description: |-
+      söɴᴍᴇʏᴇɴ ᴀʟᴇᴠʟᴇʀᴅᴇɴ
+      ᴏʟᴜşᴀɴ ʙɪʀ ʜᴀʟᴇ.
+  CursedFootprints:
+    name: <bold><dark_purple>ʟᴀɴᴇᴛʟɪ ᴀʏᴀᴋ ɪᴢʟᴇʀɪ
+    Description: |-
+      ᴀʀᴋᴀɴıᴢᴅᴀ ᴋᴀʀᴀɴʟıᴋ ʙɪʀ
+      ᴇɴᴇʀᴊɪ ɪᴢɪ ʙıʀᴀᴋıʀ.
+  SpringFootprints:
+    name: <bold><green>ʙᴀʜᴀʀ ᴀʏᴀᴋ ɪᴢʟᴇʀɪ
+    Description: |-
+      ᴀʀᴋᴀɴıᴢᴅᴀ ʏᴇşɪʟ ʙɪʀ
+      ᴘᴀʀçᴀᴄıᴋ ɪᴢɪ ʙıʀᴀᴋıʀ.
+  ShadowFootprints:
+    name: <bold><gray>ɢöʟɢᴇ ᴀʏᴀᴋ ɪᴢʟᴇʀɪ
+    Description: |-
+      ᴀʀᴋᴀɴıᴢᴅᴀ ʙɪʀ
+      ᴅᴜᴍᴀɴ ɪᴢɪ ʙıʀᴀᴋıʀ.
+  Notes:
+    name: <bold><gold>ɴᴏᴛᴀʟᴀʀ
+    Description: ʙᴀşıɴıᴢıɴ üᴢᴇʀɪɴᴅᴇ ɴᴏᴛᴀʟᴀʀ.
+  Hearts:
+    name: <bold><red>ᴋᴀʟᴘʟᴇʀ
+    Description: ʙᴀşıɴıᴢıɴ üᴢᴇʀɪɴᴅᴇ ᴋᴀʟᴘʟᴇʀ.
+  EnderFootprints:
+    name: <bold><light_purple>ᴇɴᴅᴇʀ ᴀʏᴀᴋ ɪᴢʟᴇʀɪ
+    Description: |-
+      ᴀʀᴋᴀɴıᴢᴅᴀ ᴇᴊᴅᴇʀʜᴀ
+      ɴᴇғᴇsɪ ɪᴢɪ ʙıʀᴀᴋıʀ.
+  ArcaneFlame:
+    name: <bold><aqua>ɢɪᴢᴇᴍʟɪ ᴀʟᴇᴠ
+    Description: ʙᴀşıɴıᴢıɴ üᴢᴇʀɪɴᴅᴇ ᴍᴀᴠɪ ᴀʟᴇᴠ.
+  DivineHalo:
+    name: <bold><yellow>ɪʟᴀʜɪ ʜᴀʟᴇ
+    Description: |-
+      ᴘᴀʀıʟᴅᴀʏᴀɴ ışıᴋᴛᴀɴ
+      ᴏʟᴜşᴀɴ ʙɪʀ ʜᴀʟᴇ.
+  SnowFootprints:
+    name: <bold><white>ᴋᴀʀ ᴀʏᴀᴋ ɪᴢʟᴇʀɪ
+    Description: |-
+      ᴀʀᴋᴀɴıᴢᴅᴀ ʙɪʀ
+      ᴋᴀʀ ɪᴢɪ ʙıʀᴀᴋıʀ.
+  SuperVillain:
+    name: <bold><dark_purple>süᴘᴇʀ ᴋöᴛü
+    Description: |-
+      ʙᴀᴛᴍᴀɴ ᴏʟᴜɴ... ʏᴀ ᴅᴀ süᴘᴇʀᴍᴇɴ'ᴅᴇɴ
+      ᴅᴀʜᴀ ᴋöᴛü ᴋɪᴍ ᴠᴀʀsᴀ ᴏ!
+  CherryFairy:
+    name: <bold><#DE3163>ᴋɪʀᴀᴢ ᴘᴇʀɪsɪ
+    Description: ᴋɪʀᴀᴢ ʙᴀʜçᴇsɪɴɪɴ ᴋᴏʀᴜʏᴜᴄᴜsᴜ.
+Pets:
+  Piggy:
+    menu-name: <light_purple>ᴅᴏᴍᴜᴢᴄᴜᴋ
+    entity-displayname: <gray>ᴅᴏᴍᴜᴢᴄᴜᴋ (<playername>)
+    Description: ᴏɪɴᴋ! ᴏɪɴᴋ!
+  Sheep:
+    menu-name: <white>ᴋᴏʏᴜɴ
+    entity-displayname: <gray>ᴋᴏʏᴜɴ (<playername>)
+    Description: ᴍᴇᴇᴇᴇ, ᴍᴇᴇ.
+  EasterBunny:
+    menu-name: <gold>ᴘᴀsᴋᴀʟʏᴀ ᴛᴀᴠşᴀɴı
+    entity-displayname: <gray>ᴘᴀsᴋᴀʟʏᴀ ᴛᴀᴠşᴀɴı (<playername>)
+    Description: ᴘᴀsᴋᴀʟʏᴀ ɢᴇʟᴅɪ ᴍɪ?
+  Cow:
+    menu-name: <red>ɪɴᴇᴋ
+    entity-displayname: <gray>ɪɴᴇᴋ (<playername>)
+    Description: ᴍöööö!
+  Kitty:
+    menu-name: <blue>ᴋᴇᴅɪᴄɪᴋ
+    entity-displayname: <gray>ᴋᴇᴅɪᴄɪᴋ (<playername>)
+    Description: ᴍɪʏᴀᴀᴀᴠ.
+  Dog:
+    menu-name: <gray>ᴋöᴘᴇᴋ
+    entity-displayname: <gray>ᴋöᴘᴇᴋ (<playername>)
+    Description: ʜᴀᴠ ʜᴀᴠ!
+  Chick:
+    menu-name: <yellow>ᴄɪᴠᴄɪᴠ
+    entity-displayname: <gray>ᴄɪᴠᴄɪᴠ (<playername>)
+    Description: ɢıᴅᴀᴀᴀᴀᴀᴋ!!
+  Wither:
+    menu-name: <dark_gray>wɪᴛʜᴇʀ
+    entity-displayname: <gray>wɪᴛʜᴇʀ (<playername>)
+    Description: ʙᴇɴᴅᴇɴ sᴀᴋıɴıɴ...
+  Pumpling:
+    menu-name: <gold>ʙᴀʟ ᴋᴀʙᴀᴋçıᴋ
+    entity-displayname: <gray>ʙᴀʟ ᴋᴀʙᴀᴋçıᴋ (<playername>)
+    Description: ʜᴀᴠᴀᴅᴀ süᴢüʟᴇɴ ᴍɪɴɪᴋ ʙɪʀ ʙᴀʟ ᴋᴀʙᴀɢı.
+  ChristmasElf:
+    menu-name: <green>ɴᴏᴇʟ ᴇʟғɪ
+    entity-displayname: <gray>ɴᴏᴇʟ ᴇʟғɪ (<playername>)
+    Description: sɪᴢᴇ ʜᴇᴅɪʏᴇʟᴇʀ ʏᴀᴘᴀʙɪʟɪʀɪᴍ!
+  Mooshroom:
+    menu-name: <dark_red>ᴍᴀɴᴛᴀʀ ɪɴᴇᴋ
+    entity-displayname: <gray>ᴍᴀɴᴛᴀʀ ɪɴᴇᴋ (<playername>)
+    Description: ᴍöööö!
+  IronGolem:
+    menu-name: <gray>ᴅᴇᴍɪʀ ɢᴏʟᴇᴍ
+    entity-displayname: <gray>ᴅᴇᴍɪʀ ɢᴏʟᴇᴍ (<playername>)
+    Description: çɪçᴇᴋʟᴇʀɪ sᴇᴠᴇʀɪᴍ.
+  Snowman:
+    menu-name: <white>ᴋᴀʀᴅᴀɴ ᴀᴅᴀᴍ
+    entity-displayname: <gray>ᴋᴀʀᴅᴀɴ ᴀᴅᴀᴍ (<playername>)
+    Description: ᴘɪᴜ ᴘɪᴜ ᴘɪᴜ.
+  Villager:
+    menu-name: <green>ᴋöʏʟü
+    entity-displayname: <gray>ᴋöʏʟü (<playername>)
+    Description: ʜıᴍᴍᴍᴍᴍᴍᴍᴍ.
+  Bat:
+    menu-name: <dark_gray>ʏᴀʀᴀsᴀ
+    entity-displayname: <gray>ʏᴀʀᴀsᴀ (<playername>)
+    Description: ᴋᴀʀᴀɴʟıᴋ ʏᴇʀʟᴇʀɪ sᴇᴠᴇʀɪᴍ.
+  PolarBear:
+    menu-name: <aqua>ᴋᴜᴛᴜᴘ ᴀʏısı
+    entity-displayname: <gray>ᴋᴜᴛᴜᴘ ᴀʏısı (<playername>)
+    Description: sᴏɢᴜᴋ ʏᴇʀʟᴇʀɪ sᴇᴠᴇʀɪᴍ.
+  Llama:
+    menu-name: <gray>ʟᴀᴍᴀ
+    entity-displayname: <gray>ʟᴀᴍᴀ (<playername>)
+    Description: ʙɪʀ şᴇʏ ᴛᴀşıᴍᴀᴍı ɪsᴛᴇʀ ᴍɪsɪɴɪᴢ?
+  Parrot:
+    menu-name: <green>ᴘᴀᴘᴀɢᴀɴ
+    entity-displayname: <gray>ᴘᴀᴘᴀɢᴀɴ (<playername>)
+    Description: ᴘᴏʟʟʏ ᴋʀᴀᴋᴇʀ ɪsᴛᴇʀ ᴍɪ?
+  Vex:
+    menu-name: <gray>ᴠᴇx
+    entity-displayname: <gray>ᴠᴇx (<playername>)
+    Description: ʏᴀᴀʜʜ ᴇʜᴇʜʜᴇʜᴇ!
+  Panda:
+    menu-name: <green>ᴘᴀɴᴅᴀ
+    entity-displayname: <gray>ᴘᴀɴᴅᴀ (<playername>)
+    Description: ʙᴀᴍʙᴜʏᴀ ʙᴀʏıʟıʀ!
+  Fox:
+    menu-name: <light_purple>ᴛɪʟᴋɪ
+    entity-displayname: <gray>ᴛɪʟᴋɪ (<playername>)
+    Description: ᴛɪʟᴋɪ ɴᴇ ᴅᴇʀ?
+  Axolotl:
+    menu-name: <dark_purple>ᴀᴋsᴏʟᴏᴛʟ
+    entity-displayname: <gray>ᴀᴋsᴏʟᴏᴛʟ (<playername>)
+    Description: çᴏᴋ ᴛᴀᴛʟııı!
+  Piglin:
+    menu-name: <gold>ᴀʟᴛıɴ ᴛüᴄᴄᴀʀı
+    entity-displayname: <gray>ᴀʟᴛıɴ ᴛüᴄᴄᴀʀı (<playername>)
+    Description: ᴀʟᴛıɴ ɪşʟᴇʀɪɴᴇ ʙᴀᴋᴀʀ!
+  Slime:
+    menu-name: <green>ʙᴀʟçıᴋ
+    entity-displayname: <gray>ʙᴀʟçıᴋ (<playername>)
+    Description: ᴠıᴄıᴋ...
+  Bee:
+    menu-name: <yellow>ᴀʀı
+    entity-displayname: <gray>ᴀʀı (<playername>)
+    Description: '*ᴠıᴢᴢᴢ* *ᴠıᴢᴢᴢ*'
+  Goat:
+    menu-name: <white>ᴋᴇçɪ
+    entity-displayname: <gray>ᴋᴇçɪ (<playername>)
+    Description: ᴍᴇᴇᴇᴇ!
+  Silverfish:
+    menu-name: <gray>ɢüᴍüşçüɴ
+    entity-displayname: <gray>ɢüᴍüşçüɴ (<playername>)
+    Description: ᴅᴜᴠᴀʀʟᴀʀıɴ ɪçɪɴᴅᴇ sᴀᴋʟᴀɴıʏᴏʀ...
+  Horse:
+    menu-name: <green>ᴀᴛ
+    entity-displayname: <gray>ᴀᴛ (<playername>)
+    Description: '*ᴘғıʀʀʀʀʀ*'
+  Blaze:
+    menu-name: <red>ʙʟᴀᴢᴇ
+    entity-displayname: <gray>ʙʟᴀᴢᴇ (<playername>)
+    Description: ᴜçᴀɴ ᴠᴇ sıᴄᴀᴋ!
+  Creeper:
+    menu-name: <green>ᴄʀᴇᴇᴘᴇʀ
+    entity-displayname: <gray>ᴄʀᴇᴇᴘᴇʀ (<playername>)
+    Description: ᴇɴ sᴇᴠᴅɪɢɪɴɪᴢ ᴇşʏᴀʟᴀʀı ᴘᴀᴛʟᴀᴛᴍᴀʏᴀ ʙᴀʏıʟıʀ...
+  Enderman:
+    menu-name: <dark_purple>ᴇɴᴅᴇʀᴍᴀɴ
+    entity-displayname: <gray>ᴇɴᴅᴇʀᴍᴀɴ (<playername>)
+    Description: ɢöᴢüɴᴇ ʙᴀᴋᴍᴀʏıɴ, ʏᴏᴋsᴀ sɪᴢɪ ᴀᴠʟᴀʀ!
+  Skeleton:
+    menu-name: <white>ɪsᴋᴇʟᴇᴛ
+    entity-displayname: <gray>ɪsᴋᴇʟᴇᴛ (<playername>)
+    Description: ᴅɪᴋᴋᴀᴛ ᴇᴅɪɴ, sɪᴢᴇ ᴏᴋ ᴀᴛᴍᴀʏᴀ çᴀʟışᴀᴄᴀᴋ!
+  Zombie:
+    menu-name: <dark_green>ᴢᴏᴍʙɪ
+    entity-displayname: <gray>ᴢᴏᴍʙɪ (<playername>)
+    Description: çᴀʙᴜᴋ! ᴋöʏʟüʟᴇʀɪɴɪᴢɪ sᴀᴋʟᴀʏıɴ!
+  Frog:
+    menu-name: <dark_green>ᴋᴜʀʙᴀɢᴀ
+    entity-displayname: <gray>ᴋᴜʀʙᴀɢᴀ (<playername>)
+    Description: ᴀᴛᴇş ʙöᴄᴇᴋʟᴇʀɪɴɪ sᴇᴠᴍᴇᴢ!
+  Warden:
+    menu-name: <dark_aqua>wᴀʀᴅᴇɴ
+    entity-displayname: <gray>wᴀʀᴅᴇɴ (<playername>)
+    Description: ᴍɪɴᴇᴄʀᴀғᴛ'ıɴ ᴇɴ ᴋᴏʀᴋᴜɴç ʏᴀʀᴀᴛıɢı!
+  Allay:
+    menu-name: <green>ᴀʟʟᴀʏ
+    entity-displayname: <gray>ᴀʟʟᴀʏ (<playername>)
+    Description: ʏᴇɴɪ ʙɪʀ ᴀʀᴋᴀᴅᴀş!
+  Cod:
+    menu-name: <gray>ᴍᴏʀɪɴᴀ
+    entity-displayname: <gray>ᴍᴏʀɪɴᴀ (<playername>)
+    Description: sᴜʏᴜ ᴋᴀʀᴀʏᴀ ᴛᴇʀᴄɪʜ ᴇᴅᴇʀ!
+  Donkey:
+    menu-name: <gray>ᴇşᴇᴋ
+    entity-displayname: <gray>ᴇşᴇᴋ (<playername>)
+    Description: ᴛüᴍ ᴇşʏᴀʟᴀʀıɴıᴢı ᴛᴀşıʏᴀʙɪʟɪʀ!
+  GlowSquid:
+    menu-name: <dark_aqua>ᴘᴀʀʟᴀʏᴀɴ ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıɢı
+    entity-displayname: <gray>ᴘᴀʀʟᴀʏᴀɴ ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıɢı (<playername>)
+    Description: ᴘᴀʀʟıʏᴏʀ!
+  Mule:
+    menu-name: <gray>ᴋᴀᴛıʀ
+    entity-displayname: <gray>ᴋᴀᴛıʀ (<playername>)
+    Description: ʙɪʟᴅɪɢɪɴɪᴢ ʙɪʀ ᴇşᴇᴋ!
+  Pufferfish:
+    menu-name: <yellow>ʙᴀʟᴏɴ ʙᴀʟıɢı
+    entity-displayname: <gray>ʙᴀʟᴏɴ ʙᴀʟıɢı (<playername>)
+    Description: ᴅᴏᴋᴜɴᴜʟᴍᴀᴋᴛᴀɴ ʜᴏşʟᴀɴᴍᴀᴢ!
+  Ocelot:
+    menu-name: <yellow>ᴏsᴇʟᴏ
+    entity-displayname: <gray>ᴏsᴇʟᴏ (<playername>)
+    Description: ᴅɪᴋᴋᴀᴛ ᴇᴅɪɴ... çᴏᴋ ᴜᴛᴀɴɢᴀçʟᴀʀ!
+  Salmon:
+    menu-name: <red>sᴏᴍᴏɴ
+    entity-displayname: <gray>sᴏᴍᴏɴ (<playername>)
+    Description: çᴏᴋ ʟᴇᴢᴢᴇᴛʟɪʟᴇʀ!
+  SkeletonHorse:
+    menu-name: <white>ɪsᴋᴇʟᴇᴛ ᴀᴛ
+    entity-displayname: <gray>ɪsᴋᴇʟᴇᴛ ᴀᴛ (<playername>)
+    Description: ʏıʟᴅıʀıᴍʟᴀʀᴀ ᴅɪᴋᴋᴀᴛ ᴇᴅɪɴ!
+  Squid:
+    menu-name: <black>ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıɢı
+    entity-displayname: <gray>ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıɢı (<playername>)
+    Description: ᴋᴏʀᴋᴜᴛᴍᴀʏıɴ, ʏᴏᴋsᴀ sᴜ ᴋᴀʀᴀʀıʀ!
+  Strider:
+    menu-name: <red>ʟᴀᴠ ʏüʀüʏüᴄüsü
+    entity-displayname: <gray>ʟᴀᴠ ʏüʀüʏüᴄüsü (<playername>)
+    Description: ʟᴀᴠıɴ üᴢᴇʀɪɴᴅᴇ ʏüʀüʀ!
+  Tadpole:
+    menu-name: <dark_gray>ɪʀɪʙᴀş
+    entity-displayname: <gray>ɪʀɪʙᴀş (<playername>)
+    Description: ʙüʏüʏüɴᴄᴇ ᴋᴜʀʙᴀɢᴀ ᴏʟᴀᴄᴀᴋ!
+  TropicalFish:
+    menu-name: <yellow>ᴛʀᴏᴘɪᴋᴀʟ ʙᴀʟıᴋ
+    entity-displayname: <gray>ᴛʀᴏᴘɪᴋᴀʟ ʙᴀʟıᴋ (<playername>)
+    Description: ʀᴇɴɢᴀʀᴇɴᴋ ʙɪʀ ʙᴀʟıᴋ!
+  Turtle:
+    menu-name: <dark_green>ᴋᴀᴘʟᴜᴍʙᴀɢᴀ
+    entity-displayname: <gray>ᴋᴀᴘʟᴜᴍʙᴀɢᴀ (<playername>)
+    Description: ʙᴀᴢıʟᴀʀı 150 ʏᴀşıɴı ɢᴇçᴇʀ!
+  WanderingTrader:
+    menu-name: <dark_blue>ɢᴇᴢɢɪɴ ᴛüᴄᴄᴀʀ
+    entity-displayname: <gray>ɢᴇᴢɢɪɴ ᴛüᴄᴄᴀʀ (<playername>)
+    Description: ᴍᴀʟʟᴀʀıɴı sᴀᴛᴍᴀᴋ ɪçɪɴ ᴏʀᴛᴀʟıᴋᴛᴀ ᴅᴏʟᴀşıʀ!
+  CaveSpider:
+    menu-name: <dark_green>ᴍᴀɢᴀʀᴀ öʀüᴍᴄᴇɢɪ
+    entity-displayname: <gray>ᴍᴀɢᴀʀᴀ öʀüᴍᴄᴇɢɪ (<playername>)
+    Description: ʙɪʀ öʀüᴍᴄᴇᴋ, ᴀᴍᴀ ᴢᴇʜɪʀʟɪ!
+  Dolphin:
+    menu-name: <aqua>ʏᴜɴᴜs
+    entity-displayname: <gray>ʏᴜɴᴜs (<playername>)
+    Description: ᴅᴇɴɪᴢʟᴇʀɪɴ ᴇɴ ᴍᴜᴛʟᴜ ᴄᴀɴʟısı!
+  Spider:
+    menu-name: <dark_gray>öʀüᴍᴄᴇᴋ
+    entity-displayname: <gray>öʀüᴍᴄᴇᴋ (<playername>)
+    Description: ᴍᴀʜᴀʟʟᴇɴɪɴ sᴇᴠɪᴍʟɪ öʀüᴍᴄᴇɢɪ!
+  ZombifiedPiglin:
+    menu-name: <light_purple>ᴢᴏᴍʙɪ ᴘɪɢʟɪɴ
+    entity-displayname: <gray>ᴢᴏᴍʙɪ ᴘɪɢʟɪɴ (<playername>)
+    Description: ᴏɴᴀ sᴀʟᴅıʀıʀsᴀɴıᴢ ʜᴇᴘsɪ ᴘᴇşɪɴɪᴢᴇ ᴅüşᴇʀ!
+  Drowned:
+    menu-name: <dark_aqua>ʙᴏɢᴜʟᴍᴜş
+    entity-displayname: <gray>ʙᴏɢᴜʟᴍᴜş (<playername>)
+    Description: sᴜ ᴀʟᴛıɴᴅᴀ ʏᴀşᴀʏᴀɴ ʙɪʀ ᴢᴏᴍʙɪ!
+  ElderGuardian:
+    menu-name: <dark_aqua>ᴋᴀᴅɪᴍ ɢᴀʀᴅɪʏᴀɴ
+    entity-displayname: <gray>ᴋᴀᴅɪᴍ ɢᴀʀᴅɪʏᴀɴ (<playername>)
+    Description: ᴋᴀᴅɪᴍ ᴛᴀᴘıɴᴀᴋʟᴀʀı ᴋᴏʀᴜʀ!
+  Endermite:
+    menu-name: <dark_purple>ᴇɴᴅᴇʀᴍɪᴛᴇ
+    entity-displayname: <gray>ᴇɴᴅᴇʀᴍɪᴛᴇ (<playername>)
+    Description: ᴇɴᴅᴇʀᴍᴀɴʟᴀʀı ᴋᴇɴᴅɪɴᴇ çᴇᴋᴇʀ!
+  Evoker:
+    menu-name: <gray>çᴀɢıʀıᴄı
+    entity-displayname: <gray>çᴀɢıʀıᴄı (<playername>)
+    Description: ɪşɪ ɢüᴄü ᴠᴇx çᴀɢıʀᴍᴀᴋ!
+  Ghast:
+    menu-name: <white>ɢʜᴀsᴛ
+    entity-displayname: <gray>ɢʜᴀsᴛ (<playername>)
+    Description: '*şᴇʏᴛᴀɴɪ çıɢʟıᴋʟᴀʀ*'
+  Guardian:
+    menu-name: <dark_aqua>ɢᴀʀᴅɪʏᴀɴ
+    entity-displayname: <gray>ɢᴀʀᴅɪʏᴀɴ (<playername>)
+    Description: ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıᴋʟᴀʀıɴᴅᴀɴ ɴᴇғʀᴇᴛ ᴇᴅᴇʀ!
+  Hoglin:
+    menu-name: <red>ʜᴏɢʟɪɴ
+    entity-displayname: <gray>ʜᴏɢʟɪɴ (<playername>)
+    Description: ʙɪʀ ᴅᴏᴍᴜᴢ, ᴀᴍᴀ öғᴋᴇʟɪ.
+  Husk:
+    menu-name: <yellow>ᴋᴜʀᴜ ᴢᴏᴍʙɪ
+    entity-displayname: <gray>ᴋᴜʀᴜ ᴢᴏᴍʙɪ (<playername>)
+    Description: ʙɪʀ ᴢᴏᴍʙɪ, ᴀᴍᴀ ᴋᴜᴍʟᴜ.
+  MagmaCube:
+    menu-name: <dark_red>ᴍᴀɢᴍᴀ ᴋüᴘü
+    entity-displayname: <gray>ᴍᴀɢᴍᴀ ᴋüᴘü (<playername>)
+    Description: çᴏᴋ sıᴄᴀᴋ ʙɪʀ ᴋüᴘ!
+  Phantom:
+    menu-name: <dark_blue>ғᴀɴᴛᴏᴍ
+    entity-displayname: <gray>ғᴀɴᴛᴏᴍ (<playername>)
+    Description: ᴜʏᴜᴍᴀʏᴀɴ ᴏʏᴜɴᴄᴜʟᴀʀᴅᴀɴ ɴᴇғʀᴇᴛ ᴇᴅᴇʀ!
+  PiglinBrute:
+    menu-name: <gold>ᴘɪɢʟɪɴ ᴠᴀʜşɪsɪ
+    entity-displayname: <gray>ᴘɪɢʟɪɴ ᴠᴀʜşɪsɪ (<playername>)
+    Description: ᴇᴘᴇʏ ᴋᴀsʟı ʙɪʀ ᴘɪɢʟɪɴ!
+  Pillager:
+    menu-name: <gray>ʏᴀɢᴍᴀᴄı
+    entity-displayname: <gray>ʏᴀɢᴍᴀᴄı (<playername>)
+    Description: ᴋöʏʟᴇʀɪ ʏᴀɢᴍᴀʟᴀᴍᴀʏı sᴇᴠᴇʀ!
+  Ravager:
+    menu-name: <dark_gray>ʏıᴋıᴄı
+    entity-displayname: <gray>ʏıᴋıᴄı (<playername>)
+    Description: ʏᴀɢᴍᴀᴄıʟᴀʀıɴ ᴇɴ sᴇᴠᴅɪɢɪ ʏᴏʟᴅᴀş!
+  Shulker:
+    menu-name: <dark_purple>sʜᴜʟᴋᴇʀ
+    entity-displayname: <gray>sʜᴜʟᴋᴇʀ (<playername>)
+    Description: sᴀᴋʟᴀɴᴍᴀʏı sᴇᴠᴇʀ!
+  Stray:
+    menu-name: <dark_gray>ʙᴀşıʙᴏş
+    entity-displayname: <gray>ʙᴀşıʙᴏş (<playername>)
+    Description: ʙᴜᴢ ɢɪʙɪ sᴏɢᴜᴋ ʙɪʀ ɪsᴋᴇʟᴇᴛ!
+  Vindicator:
+    menu-name: <gray>sᴀᴠᴜɴᴜᴄᴜ
+    entity-displayname: <gray>sᴀᴠᴜɴᴜᴄᴜ (<playername>)
+    Description: ɢüᴄüɴü sᴀᴋıɴ ᴋüçüᴍsᴇᴍᴇʏɪɴ!
+  Witch:
+    menu-name: <dark_purple>ᴄᴀᴅı
+    entity-displayname: <gray>ᴄᴀᴅı (<playername>)
+    Description: ᴋᴀʀᴀ ᴋᴇᴅɪʟᴇʀᴇ ʙᴀʏıʟıʀ!
+  WitherSkeleton:
+    menu-name: <dark_gray>wɪᴛʜᴇʀ ɪsᴋᴇʟᴇᴛɪ
+    entity-displayname: <gray>wɪᴛʜᴇʀ ɪsᴋᴇʟᴇᴛɪ (<playername>)
+    Description: ɢᴀɴɪᴍᴇᴛ ʙüʏüsüɴüɴ ᴠᴀʀ ᴏʟᴍᴀ sᴇʙᴇʙɪ.
+  Zoglin:
+    menu-name: <red>ᴢᴏɢʟɪɴ
+    entity-displayname: <gray>ᴢᴏɢʟɪɴ (<playername>)
+    Description: ᴢᴏᴍʙɪʟᴇşᴍɪş ʙɪʀ ʜᴏɢʟɪɴ!
+  ZombieVillager:
+    menu-name: <dark_green>ᴢᴏᴍʙɪ ᴋöʏʟü
+    entity-displayname: <gray>ᴢᴏᴍʙɪ ᴋöʏʟü (<playername>)
+    Description: ᴋöʏʟü ᴛɪᴄᴀʀᴇᴛçɪʟᴇʀɪɴɪɴ ʀüʏᴀsı!
+  ZombieHorse:
+    menu-name: <dark_green>ᴢᴏᴍʙɪ ᴀᴛ
+    entity-displayname: <gray>ᴢᴏᴍʙɪ ᴀᴛ (<playername>)
+    Description: ᴍɪɴᴇᴄʀᴀғᴛ'ıɴ ᴇɴ ɴᴀᴅɪʀ ᴀᴛı!
+  Illusioner:
+    menu-name: <dark_blue>ɪʟʟüᴢʏᴏɴᴄᴜ
+    entity-displayname: <gray>ɪʟʟüᴢʏᴏɴᴄᴜ (<playername>)
+    Description: ʏᴀʟɴıᴢᴄᴀ ᴋᴏᴍᴜᴛʟᴀ çᴀɢʀıʟᴀʙɪʟɪʀ!
+  Sniffer:
+    menu-name: <green>ᴋᴏᴋʟᴀʏıᴄı
+    entity-displayname: <gray>ᴋᴏᴋʟᴀʏıᴄı (<playername>)
+    Description: çöᴍʟᴇᴋʟᴇʀɪ ᴋᴏᴋʟᴀʏᴀʙɪʟɪʀ!
+  Equip: '<white> <green>ᴇᴛᴋɪɴʟᴇşᴛɪʀɪʟᴅɪ: <petname>'
+  Unequip: <white> <#648DC1>ᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴıɴıᴢ ᴋᴀʟᴅıʀıʟᴅı.
+  Armadillo:
+    menu-name: <bold><gold>ᴀʀᴍᴀᴅɪʟʟᴏ
+    entity-displayname: <bold>ᴀʀᴍᴀᴅɪʟʟᴏ (<playername>)
+    Description: |-
+      ʙᴇɴɪ ᴋᴏʀᴋᴜᴛᴍᴀʏıɴ,
+      ʏᴏᴋsᴀ ᴛᴏᴘ ᴏʟᴜʀᴜᴍ!
+Morphs:
+  Blaze:
+    name: <bold><gold>ʙʟᴀᴢᴇ
+    skill: '<yellow>ᴇɢɪʟ</yellow><gray>: </gray><green>ᴜç'
+    Description: ᴏʀᴀsı sıᴄᴀᴋ ᴏʟᴀʙɪʟɪʀ...
+  Chicken:
+    name: <bold><white>ᴛᴀᴠᴜᴋ
+    skill: '<yellow>ᴇɢɪʟ</yellow><gray>: </gray><green>ʏᴜᴍᴜʀᴛʟᴀ'
+    Description: ʙɪʀ ᴛᴀᴠᴜᴋ ᴏʟᴜɴ!
+  Slime:
+    name: <bold><green>ʙᴀʟçıᴋ
+    skill: '<yellow>ᴇɢɪʟ</yellow><gray>: </gray><green>ᴢıᴘʟᴀ'
+    Description: şʟᴀᴘ şʟᴀᴘ!
+  Pig:
+    name: <bold><light_purple>ᴅᴏᴍᴜᴢ
+    skill: '<yellow>çᴀʀᴘ</yellow><gray>: </gray><green>ᴏʏᴜɴᴄᴜʟᴀʀı sᴇᴋᴛɪʀ'
+    Description: ʜᴀᴠᴜᴄᴜɴᴜᴢᴜ ᴇʟɪɴɪᴢᴅᴇ ᴛᴜᴛᴍᴀʟısıɴıᴢ!
+  Enderman:
+    name: <bold><dark_purple>ᴇɴᴅᴇʀᴍᴀɴ
+    skill: '<yellow>çɪғᴛ ᴢıᴘʟᴀ</yellow><gray>: </gray><green>ışıɴʟᴀɴ'
+    Description: |-
+      ᴏʀᴀᴅᴀɴ ᴏʀᴀʏᴀ ɢɪᴅᴇʀɪᴍ,
+      sᴏɴʀᴀ ʙᴇɴɪ ᴋᴀʏʙᴇᴅᴇʀsɪɴɪᴢ...
+  Bat:
+    name: <bold><dark_gray>ʏᴀʀᴀsᴀ
+    skill: '<yellow>çɪғᴛ ᴢıᴘʟᴀ</yellow><gray>: </gray><green>ᴋᴀɴᴀᴛ çıʀᴘ'
+    Description: ʙɪʀ ʏᴀʀᴀsᴀ ᴏʟᴜɴ!
+  Creeper:
+    name: <bold><green>ᴄʀᴇᴇᴘᴇʀ
+    skill: '<yellow>ᴇɢɪʟ</yellow><gray>: </gray><green>ᴘᴀᴛʟᴀᴛ'
+    charging: '<bold><green>şᴀʀᴊ: <chargelevel>/100'
+    release-to-explode: <bold><white>ᴘᴀᴛʟᴀᴍᴀᴋ ɪçɪɴ ʙıʀᴀᴋıɴ!
+    Description: ʜᴇʏ, ɴ'ᴀʙᴇʀsssssss?
+  Snowman:
+    name: <bold><white>ᴋᴀʀᴅᴀɴ ᴀᴅᴀᴍ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ᴋᴀʀ ᴛᴏᴘᴜ ғıʀʟᴀᴛ'
+    Description: ᴏʟᴀғ ᴏʟᴜɴ!
+  Equip: <prefix> <blue><morphname> ᴅöɴüşüᴍüɴᴇ ɢᴇçɪʟᴅɪ.
+  Unequip: <prefix> <blue><morphname> ᴅöɴüşüᴍüɴᴅᴇɴ çıᴋıʟᴅı.
+  WitherSkeleton:
+    name: <bold><dark_gray>wɪᴛʜᴇʀ ɪsᴋᴇʟᴇᴛɪ
+    skill: '<yellow>ᴇɢɪʟ</yellow><gray>: </gray><green>ᴋᴇᴍɪᴋ ʙᴏᴍʙᴀsı'
+    Description: |-
+      sıʀᴀᴅᴀɴ ʙɪʀ ɪsᴋᴇʟᴇᴛ...
+      ᴀᴍᴀ ɴᴇᴛʜᴇʀ'ᴅᴀɴ!
+  ElderGuardian:
+    name: <bold><dark_gray>ᴋᴀᴅɪᴍ ɢᴀʀᴅɪʏᴀɴ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʟᴀᴢᴇʀ'
+    Description: ᴋᴀᴅɪᴍ ɢᴀʀᴅɪʏᴀɴ ᴏʟᴜɴ!!
+  Cow:
+    name: <bold><dark_gray>ɪɴᴇᴋ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʙöɢüʀ'
+    Description: ᴍöööö!
+  Sheep:
+    name: <bold><white>ᴋᴏʏᴜɴ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʀᴇɴᴋ ᴅᴇɢɪşᴛɪʀ'
+    Description: ᴍᴇᴇᴇᴇ, ᴍᴇᴇ.
+  Mooshroom:
+    name: <bold><red>ᴍᴀɴᴛᴀʀ ɪɴᴇᴋ
+    skill: '<yellow>ᴇɢɪʟ</yellow><gray>: </gray><green>çᴏʀʙᴀ ғıʀʟᴀᴛ'
+    Description: ᴍöööö!
+  Villager:
+    name: <bold><green>ᴋöʏʟü
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ᴢüᴍʀüᴛ ғıʀʟᴀᴛ'
+    Description: ʜıᴍᴍᴍᴍᴍᴍᴍᴍ.
+  Witch:
+    name: <bold><dark_purple>ᴄᴀᴅı
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ɪᴋsɪʀ ғıʀʟᴀᴛ'
+    Description: ᴍᴜᴀʜᴀʜᴀʜᴀʜᴀʜᴀ.
+  PolarBear:
+    name: <bold><white>ᴋᴜᴛᴜᴘ ᴀʏısı
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ᴛɪᴘɪ'
+    Description: sᴏɢᴜᴋ ʏᴇʀʟᴇʀɪ sᴇᴠᴇʀɪᴍ.
+  Llama:
+    name: <bold><dark_aqua>ʟᴀᴍᴀ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ᴛüᴋüʀ'
+    Description: ʙɪʀ şᴇʏ ᴛᴀşıᴍᴀᴍı ɪsᴛᴇʀ ᴍɪsɪɴɪᴢ?
+  Parrot:
+    name: <bold><green>ᴘᴀᴘᴀɢᴀɴ
+    skill: '<yellow>çɪғᴛ ᴢıᴘʟᴀ</yellow><gray>: </gray><green>ᴋᴀɴᴀᴛ çıʀᴘ'
+    Description: ᴘᴏʟʟʏ ᴋʀᴀᴋᴇʀ ɪsᴛᴇʀ ᴍɪ?
+  Allay:
+    name: <bold><green>ᴀʟʟᴀʏ
+    skill: '<yellow>çɪғᴛ ᴢıᴘʟᴀ</yellow><gray>: </gray><green>ᴋᴀɴᴀᴛ çıʀᴘ'
+    Description: ʏᴇɴɪ ʙɪʀ ᴀʀᴋᴀᴅᴀş!
+  Axolotl:
+    name: <bold><dark_purple>ᴀᴋsᴏʟᴏᴛʟ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ᴛᴀᴛʟı sᴇsʟᴇʀ çıᴋᴀʀ'
+    Description: çᴏᴋ ᴛᴀᴛʟııı!
+  Bee:
+    name: <bold><yellow>ᴀʀı
+    skill: '<yellow>çɪғᴛ ᴢıᴘʟᴀ</yellow><gray>: </gray><green>ᴋᴀɴᴀᴛ çıʀᴘ'
+    Description: '*ᴠıᴢᴢᴢ* *ᴠıᴢᴢᴢ*'
+  Cat:
+    name: <bold><yellow>ᴋᴇᴅɪ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ᴍɪʏᴀᴠʟᴀ'
+    Description: ʙɪʟᴅɪɢɪɴɪᴢ ᴍɪɴɪᴋ ʙɪʀ ᴋᴀᴘʟᴀɴ.
+  CaveSpider:
+    name: <bold><yellow>ᴍᴀɢᴀʀᴀ öʀüᴍᴄᴇɢɪ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: ʙɪʀ öʀüᴍᴄᴇᴋ, ᴀᴍᴀ ᴢᴇʜɪʀʟɪ!
+  Cod:
+    name: <bold><yellow>ᴍᴏʀɪɴᴀ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: sᴜʏᴜ ᴋᴀʀᴀʏᴀ ᴛᴇʀᴄɪʜ ᴇᴅᴇʀ!
+  Dolphin:
+    name: <bold><yellow>ʏᴜɴᴜs
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: ᴅᴇɴɪᴢʟᴇʀɪɴ ᴇɴ ᴍᴜᴛʟᴜ ᴄᴀɴʟısı!
+  Donkey:
+    name: <bold><gray>ᴇşᴇᴋ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: ᴛüᴍ ᴇşʏᴀʟᴀʀıɴıᴢı ᴛᴀşıʏᴀʙɪʟɪʀ!
+  Drowned:
+    name: <bold><dark_aqua>ʙᴏɢᴜʟᴍᴜş
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: sᴜ ᴀʟᴛıɴᴅᴀ ʏᴀşᴀʏᴀɴ ʙɪʀ ᴢᴏᴍʙɪ!
+  Endermite:
+    name: <bold><dark_purple>ᴇɴᴅᴇʀᴍɪᴛᴇ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: ᴇɴᴅᴇʀᴍᴀɴʟᴀʀı ᴋᴇɴᴅɪɴᴇ çᴇᴋᴇʀ!
+  Evoker:
+    name: <bold><gray>çᴀɢıʀıᴄı
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: ɪşɪ ɢüᴄü ᴠᴇx çᴀɢıʀᴍᴀᴋ!
+  Frog:
+    name: <bold><dark_green>ᴋᴜʀʙᴀɢᴀ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: ᴀᴛᴇş ʙöᴄᴇᴋʟᴇʀɪɴɪ sᴇᴠᴍᴇᴢ!
+  Fox:
+    name: <bold><light_purple>ᴛɪʟᴋɪ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: ᴛɪʟᴋɪ ɴᴇ ᴅᴇʀ?
+  GlowSquid:
+    name: <bold><dark_aqua>ᴘᴀʀʟᴀʏᴀɴ ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıɢı
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: ᴘᴀʀʟıʏᴏʀ!
+  Goat:
+    name: <bold><white>ᴋᴇçɪ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: ᴍᴇᴇᴇᴇ!
+  Guardian:
+    name: <bold><dark_aqua>ɢᴀʀᴅɪʏᴀɴ
+    skill: '<yellow>sᴏʟ ᴛıᴋ</yellow><gray>: </gray><green>ʏᴀᴋıɴᴅᴀ'
+    Description: ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıᴋʟᴀʀıɴᴅᴀɴ ɴᴇғʀᴇᴛ ᴇᴅᴇʀ!
+  Wolf:
+    name: <bold><gray>ᴋᴜʀᴛ
+    Description: ʜᴀᴠ ʜᴀᴠ!
+  IronGolem:
+    name: <bold><gray>ᴅᴇᴍɪʀ ɢᴏʟᴇᴍ
+    Description: ᴢᴏᴍʙɪʟᴇʀᴅᴇɴ ɴᴇғʀᴇᴛ ᴇᴅᴇʀ!
+  Wither:
+    name: <bold><dark_gray>wɪᴛʜᴇʀ
+    Description: ʙᴇɴᴅᴇɴ sᴀᴋıɴıɴ...
+  Skeleton:
+    name: <bold><gray>ɪsᴋᴇʟᴇᴛ
+    Description: çᴏᴋ ɪʏɪ ʙɪʀ ᴏᴋçᴜ!
+  Zombie:
+    name: <bold><dark_green>ᴢᴏᴍʙɪ
+    Description: ʙᴇʏɪɴʟᴇᴇᴇʀ!!!
+  Squid:
+    name: <bold><light_purple>ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıɢı
+    Description: ʙʟᴜᴘ ʙʟᴜᴘ!
+  Spider:
+    name: <bold><dark_gray>öʀüᴍᴄᴇᴋ
+    Description: ᴛısss...
+  Ghast:
+    name: <bold><white>ɢʜᴀsᴛ
+    Description: '*ᴛɪᴢ ʙɪʀ çıɢʟıᴋ*'
+  MagmaCube:
+    name: <bold><red>ᴍᴀɢᴍᴀ ᴋüᴘü
+    Description: çᴏᴋ sıᴄᴀᴋ ʙɪʀ ᴋüᴘ!
+  Horse:
+    name: <bold><green>ᴀᴛ
+    Description: '*ᴘғıʀʀʀʀʀ*'
+  Warden:
+    name: <bold><dark_aqua>wᴀʀᴅᴇɴ
+    Description: sᴇssɪᴢ ᴏʟᴜɴ...
+  Tadpole:
+    name: <bold><dark_gray>ɪʀɪʙᴀş
+    Description: ʙüʏüʏüɴᴄᴇ ᴋᴜʀʙᴀɢᴀ ᴏʟᴀᴄᴀᴋ!
+  Piglin:
+    name: <bold><gold>ᴘɪɢʟɪɴ
+    Description: ᴀʟᴛıɴ ɪşʟᴇʀɪɴᴇ ʙᴀᴋᴀʀ!
+  Strider:
+    name: <bold><red>ʟᴀᴠ ʏüʀüʏüᴄüsü
+    Description: sᴜᴅᴀɴ ɴᴇғʀᴇᴛ ᴇᴅᴇʀɪᴍ!
+  Hoglin:
+    name: <bold><red>ʜᴏɢʟɪɴ
+    Description: ʙɪʀ ᴅᴏᴍᴜᴢ, ᴀᴍᴀ öғᴋᴇʟɪ.
+  PiglinBrute:
+    name: <bold><gold>ᴘɪɢʟɪɴ ᴠᴀʜşɪsɪ
+    Description: ᴇᴘᴇʏ ᴋᴀsʟı ʙɪʀ ᴘɪɢʟɪɴ!
+  Zoglin:
+    name: <bold><red>ᴢᴏɢʟɪɴ
+    Description: ᴢᴏᴍʙɪʟᴇşᴍɪş ʙɪʀ ʜᴏɢʟɪɴ!
+  ZombifiedPiglin:
+    name: <bold><light_purple>ᴢᴏᴍʙɪ ᴘɪɢʟɪɴ
+    Description: ᴏɴᴀ sᴀʟᴅıʀıʀsᴀɴıᴢ ʜᴇᴘsɪ ᴘᴇşɪɴɪᴢᴇ ᴅüşᴇʀ!
+  Panda:
+    name: <bold><green>ᴘᴀɴᴅᴀ
+    Description: ʙᴀᴍʙᴜʏᴀ ʙᴀʏıʟıʀ!
+  Ocelot:
+    name: <bold><yellow>ᴏsᴇʟᴏ
+    Description: ᴏʀᴍᴀɴıɴ ᴋʀᴀʟı.
+  WanderingTrader:
+    name: <bold><dark_blue>ɢᴇᴢɢɪɴ ᴛüᴄᴄᴀʀ
+    Description: ᴍᴀʟʟᴀʀıɴı sᴀᴛᴍᴀᴋ ɪçɪɴ ᴏʀᴛᴀʟıᴋᴛᴀ ᴅᴏʟᴀşıʀ!
+  Pillager:
+    name: <bold><gray>ʏᴀɢᴍᴀᴄı
+    Description: ᴋöʏʟᴇʀɪ ʏᴀɢᴍᴀʟᴀᴍᴀʏı sᴇᴠᴇʀ!
+  Ravager:
+    name: <bold><dark_gray>ʏıᴋıᴄı
+    Description: ʏᴀɢᴍᴀᴄıʟᴀʀıɴ ᴇɴ sᴇᴠᴅɪɢɪ ʏᴏʟᴅᴀş!
+  Pufferfish:
+    name: <bold><yellow>ʙᴀʟᴏɴ ʙᴀʟıɢı
+    Description: ᴅᴏᴋᴜɴᴜʟᴍᴀᴋᴛᴀɴ ʜᴏşʟᴀɴᴍᴀᴢ!
+  Salmon:
+    name: <bold><red>sᴏᴍᴏɴ
+    Description: çᴏᴋ ʟᴇᴢᴢᴇᴛʟɪʟᴇʀ!
+  TropicalFish:
+    name: <bold><yellow>ᴛʀᴏᴘɪᴋᴀʟ ʙᴀʟıᴋ
+    Description: ʀᴇɴɢᴀʀᴇɴᴋ ʙɪʀ ʙᴀʟıᴋ!
+  Turtle:
+    name: <bold><green>ᴋᴀᴘʟᴜᴍʙᴀɢᴀ
+    Description: ᴀᴄᴇʟᴇ ᴇᴛᴍᴇʏɪɴ.
+  Phantom:
+    name: <bold><dark_blue>ғᴀɴᴛᴏᴍ
+    Description: ᴜʏᴜᴍᴀʏᴀɴ ᴏʏᴜɴᴄᴜʟᴀʀᴅᴀɴ ɴᴇғʀᴇᴛ ᴇᴅᴇʀ!
+  Illusioner:
+    name: <bold><dark_blue>ɪʟʟüᴢʏᴏɴᴄᴜ
+    Description: ʏᴀʟɴıᴢᴄᴀ ᴋᴏᴍᴜᴛʟᴀ çᴀɢʀıʟᴀʙɪʟɪʀ!
+  Vex:
+    name: <bold><gray>ᴠᴇx
+    Description: ʏᴀᴀʜʜ ᴇʜᴇʜʜᴇʜᴇ!
+  Vindicator:
+    name: <bold><gray>sᴀᴠᴜɴᴜᴄᴜ
+    Description: ɢüᴄüɴü sᴀᴋıɴ ᴋüçüᴍsᴇᴍᴇʏɪɴ!
+  Mule:
+    name: <bold><dark_gray>ᴋᴀᴛıʀ
+    Description: ʜᴇʀ ɢüɴ ɢöʀᴅüɢüɴüᴢ sıʀᴀᴅᴀɴ ʙɪʀ ᴋᴀᴛıʀ.
+  SkeletonHorse:
+    name: <bold><white>ɪsᴋᴇʟᴇᴛ ᴀᴛ
+    Description: ʏıʟᴅıʀıᴍʟᴀʀᴀ ᴅɪᴋᴋᴀᴛ ᴇᴅɪɴ!
+  ZombieHorse:
+    name: <bold><dark_green>ᴢᴏᴍʙɪ ᴀᴛ
+    Description: ᴍɪɴᴇᴄʀᴀғᴛ'ıɴ ᴇɴ ɴᴀᴅɪʀ ᴀᴛı!
+  Shulker:
+    name: <bold><dark_purple>sʜᴜʟᴋᴇʀ
+    Description: sᴀᴋʟᴀɴᴍᴀʏı sᴇᴠᴇʀ!
+  Sniffer:
+    name: <bold><green>ᴋᴏᴋʟᴀʏıᴄı
+    Description: '*ᴋᴏᴋʟᴀ ᴋᴏᴋʟᴀ*'
+Hats:
+  Equip: '<white> <green>ᴋᴜşᴀɴıʟᴅı: <hatname>'
+  Unequip: <white> <#648DC1>şᴀᴘᴋᴀɴıᴢ çıᴋᴀʀıʟᴅı.
+  Astronaut:
+    Name: <bold><gray>ᴀsᴛʀᴏɴᴏᴛ
+    Description: ʜᴏᴜsᴛᴏɴ, ʙɪʀ sᴏʀᴜɴᴜᴍᴜᴢ ᴠᴀʀ.
+  Scared:
+    Name: <bold><dark_red>ᴋᴏʀᴋᴍᴜş
+    Description: ᴀᴍᴀɴ ᴛᴀɴʀıᴍ, öᴅüᴍ ᴋᴏᴘᴛᴜ!
+  Angel:
+    Name: <bold><white>ᴍᴇʟᴇᴋ
+    Description: ᴄᴇɴɴᴇᴛᴛᴇɴ ᴅüşᴇʀᴋᴇɴ ᴄᴀɴıɴıᴢ ʏᴀɴᴅı ᴍı?
+  Embarassed:
+    Name: <bold><gray>ᴜᴛᴀɴɢᴀç
+    Description: ʙᴜɴᴅᴀɴ ʙɪʀᴀᴢ ᴜᴛᴀɴᴅıᴍ.
+  Kissy:
+    Name: <bold><red>öᴘüᴄüᴋ
+    Description: öᴘüşᴇʟɪᴍ ᴍɪ?
+  Sad:
+    Name: <bold><blue>üᴢɢüɴ
+    Description: çᴏᴋ üᴢɢüɴüᴍ.
+  Cool:
+    Name: <bold><gold>ʜᴀᴠᴀʟı
+    Description: ɴᴇ ᴋᴀᴅᴀʀ ʜᴀᴠᴀʟıʏıᴍ ᴀᴍᴀ.
+  Surprised:
+    Name: <bold><dark_red>şᴀşᴋıɴ
+    Description: ᴠᴀʏ, ʙᴜɴᴜ ʜɪç ʙᴇᴋʟᴇᴍɪʏᴏʀᴅᴜᴍ!
+  Dead:
+    Name: <bold><dark_gray>öʟü
+    Description: ғᴇɴᴀ ʏıᴋıʟᴅıᴍ.
+  Crying:
+    Name: <bold><blue>ᴀɢʟᴀʏᴀɴ
+    Description: ʜᴇʀ sᴇғᴇʀɪɴᴅᴇ ᴀɢʟıʏᴏʀᴜᴍ.
+  BigSmile:
+    Name: <bold><gold>ᴋᴏᴄᴀᴍᴀɴ ɢüʟüᴍsᴇᴍᴇ
+    Description: çüɴᴋü ɢᴇʀçᴇᴋᴛᴇɴ ᴍᴜᴛʟᴜʏᴜᴍ!
+  Wink:
+    Name: <bold><yellow>ɢöᴢ ᴋıʀᴘᴍᴀ
+    Description: ɴᴇ ᴅᴇᴍᴇᴋ ɪsᴛᴇᴅɪɢɪᴍɪ ʙɪʟɪʏᴏʀsᴜɴᴜᴢ ;)
+  Derp:
+    Name: <bold><dark_aqua>ᴀʜᴍᴀᴋ
+    Description: ʜᴇʀ ʏᴇʀᴅᴇ ᴀʜᴍᴀᴋʟıᴋ ᴠᴀʀ.
+  Smile:
+    Name: <bold><yellow>ɢüʟüᴍsᴇᴍᴇ
+    Description: çüɴᴋü ᴍᴜᴛʟᴜʏᴜᴍ.
+  Iron:
+    Name: <bold><gray>ᴅᴇᴍɪʀ
+    Description: ᴅᴇᴍɪʀ ᴋᴀᴅᴀʀ sᴀɢʟᴀᴍ!
+  Gold:
+    Name: <bold><yellow>ᴀʟᴛıɴ
+    Description: ᴋıʏᴍᴇᴛʟɪᴍᴍᴍ!
+  Diamond:
+    Name: <bold><aqua>ᴇʟᴍᴀs
+    Description: ʙᴜ ɢᴇʀçᴇᴋᴛᴇɴ çᴏᴋ ɢüçʟü!
+  CommandBlock:
+    Name: <bold><gray>ᴋᴏᴍᴜᴛ ʙʟᴏɢᴜ
+    Description: ᴏɴᴜɴʟᴀ ᴅüɴʏᴀʏı ʏöɴᴇᴛɪɴ!
+  Music:
+    Name: <bold><blue>ᴍüᴢɪᴋ
+    Description: ɴᴇ ᴋᴀᴅᴀʀ ᴅᴀ ᴍüᴢɪᴋʟɪsɪɴɪᴢ.
+  Squid:
+    Name: <bold><dark_aqua>ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıɢı
+    Description: ʙʟᴜᴘ ʙʟᴜᴘ!
+  GlowSquid:
+    Name: <bold><aqua>ᴘᴀʀʟᴀʏᴀɴ ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıɢı
+    Description: ᴏᴋʏᴀɴᴜsᴜ ᴀʏᴅıɴʟᴀᴛıɴ!
+  Chicken:
+    Name: <bold><white>ᴛᴀᴠᴜᴋ
+    Description: ɢıᴅᴀᴀᴀᴀᴀᴀᴀᴀᴀᴀᴀᴀᴋᴋᴋᴋᴋ!
+  Blaze:
+    Name: <bold><gold>ʙʟᴀᴢᴇ
+    Description: ᴀᴛᴇşᴇ ᴅɪᴋᴋᴀᴛ ᴇᴅɪɴ!
+  Piston:
+    Name: <bold><gray>ᴘɪsᴛᴏɴ
+    Description: ᴋıᴢıʟᴛᴀşıɴıᴢ ᴠᴀʀ ᴍı?
+  Sheep:
+    Name: <bold><white>ᴋᴏʏᴜɴ
+    Description: ᴍᴇᴇᴇᴇ, ᴍᴇᴇ.
+  Pig:
+    Name: <bold><light_purple>ᴅᴏᴍᴜᴢ
+    Description: ᴏɪɴᴋ ᴏɪɴᴋ!
+  Cow:
+    Name: <bold><green>ɪɴᴇᴋ
+    Description: ᴍöööö!
+  Mooshroom:
+    Name: <bold><red>ᴍᴀɴᴛᴀʀ ɪɴᴇᴋ
+    Description: ᴍöööö!
+  BrownMooshroom:
+    Name: <bold><aqua>ᴋᴀʜᴠᴇʀᴇɴɢɪ ᴍᴀɴᴛᴀʀ ɪɴᴇᴋ
+    Description: ᴍöööö!
+  Moobloom:
+    Name: <bold><yellow>çɪçᴇᴋʟɪ ɪɴᴇᴋ
+    Description: çᴏᴋ ɴᴀᴅɪʀ ʙɪʀ ɪɴᴇᴋ!
+  ChestnutHorse:
+    Name: <bold><dark_green>ᴋᴇsᴛᴀɴᴇ ᴀᴛ
+    Description: ᴇɢᴇʀɪ ᴜɴᴜᴛᴍᴀʏıɴ!
+  Golem:
+    Name: <bold><gray>ɢᴏʟᴇᴍ
+    Description: sɪᴢɪɴ ᴍᴜʜᴀғıᴢıɴıᴢıᴍ.
+  CopperGolem:
+    Name: <bold><gold>ʙᴀᴋıʀ ɢᴏʟᴇᴍ
+    Description: '%100 ʙᴀᴋıʀᴅᴀɴ ʏᴀᴘıʟᴅı.'
+  Enderman:
+    Name: <bold><dark_purple>ᴇɴᴅᴇʀᴍᴀɴ
+    Description: şɪᴍᴅɪ ʙᴜʀᴀᴅᴀʏıᴍ, şɪᴍᴅɪ ᴏʀᴀᴅᴀʏıᴍ!
+  EndermanKing:
+    Name: <bold><light_purple>ᴇɴᴅᴇʀᴍᴀɴ ᴋʀᴀʟı
+    Description: ᴇɴᴅᴇʀᴍᴀɴʟᴀʀıɴ ᴋʀᴀʟı.
+  Slime:
+    Name: <bold><green>ʙᴀʟçıᴋ
+    Description: çᴏᴋ ᴠıᴄıᴋ ᴠıᴄıᴋ.
+  Creeper:
+    Name: <bold><dark_green>ᴄʀᴇᴇᴘᴇʀ
+    Description: ᴀʀᴋᴀᴅᴀşʟᴀʀıɴıᴢı ᴋᴏʀᴋᴜᴛᴜɴ!
+  Skeleton:
+    Name: <bold><gray>ɪsᴋᴇʟᴇᴛ
+    Description: çᴏᴋ ɪʏɪ ʙɪʀ ᴏᴋçᴜ!
+  Zombie:
+    Name: <bold><dark_green>ᴢᴏᴍʙɪ
+    Description: ʙᴇʏɪɴʟᴇᴇᴇʀ!!!
+  Drowned:
+    Name: <bold><dark_aqua>ʙᴏɢᴜʟᴍᴜş
+    Description: sᴜ ᴀʟᴛıɴᴅᴀᴋɪ ᴢᴏᴍʙɪ.
+  Strider:
+    Name: <bold><red>ʟᴀᴠ ʏüʀüʏüᴄüsü
+    Description: sᴜᴅᴀɴ ɴᴇғʀᴇᴛ ᴇᴅᴇʀɪᴍ!
+  WitherSkeleton:
+    Name: <bold><gray>wɪᴛʜᴇʀ ɪsᴋᴇʟᴇᴛɪ
+    Description: ɴᴇᴛʜᴇʀ ᴋᴀʟᴇsɪɴɪɴ ᴍᴜʜᴀғıᴢı.
+  Ghast:
+    Name: <bold><white>ɢʜᴀsᴛ
+    Description: '*ᴛɪᴢ ʙɪʀ çıɢʟıᴋ*'
+  Warden:
+    Name: <bold><dark_aqua>wᴀʀᴅᴇɴ
+    Description: sᴇssɪᴢ ᴏʟᴜɴ...
+  Witch:
+    Name: <bold><dark_purple>ᴄᴀᴅı
+    Description: ʟüᴛғᴇɴ ɪᴋsɪʀɪᴍɪ ᴅᴇɴᴇʏɪɴ!
+  Guardian:
+    Name: <bold><dark_aqua>ɢᴀʀᴅɪʏᴀɴ
+    Description: ᴏᴋʏᴀɴᴜs ᴀɴıᴛʟᴀʀıɴı ᴋᴏʀᴜʏᴜɴ!
+  ShepherdVillager:
+    Name: <bold><yellow>çᴏʙᴀɴ ᴋöʏʟü
+    Description: ʏᴀʟɴıᴢ çᴏʙᴀɴ.
+  FletcherVillager:
+    Name: <bold><green>ᴏᴋçᴜ ᴋöʏʟü
+    Description: ᴏᴋ ʏᴀᴘᴀʀıᴍ.
+  LibrarianVillager:
+    Name: <bold><gold>ᴋüᴛüᴘʜᴀɴᴇᴄɪ ᴋöʏʟü
+    Description: ʙɪʟɢɪ ɢüçᴛüʀ.
+  Bee:
+    Name: <bold><yellow>ᴀʀı
+    Description: ᴅɪᴋᴋᴀᴛʟɪ ᴏʟᴜɴ!
+  Fox:
+    Name: <bold><gold>ᴛɪʟᴋɪ
+    Description: ʜıᴢʟı ᴠᴇ ᴢᴇᴋɪ!
+  SnowFox:
+    Name: <bold><white>ᴋᴀʀ ᴛɪʟᴋɪsɪ
+    Description: ᴋᴀʀʟı ʙɪʏᴏᴍʟᴀʀ ʙᴇɴɪᴍ ᴇᴠɪᴍ.
+  Ocelot:
+    Name: <bold><yellow>ᴏsᴇʟᴏ
+    Description: ᴏʀᴍᴀɴıɴ ᴋʀᴀʟı.
+  Frog:
+    Name: <bold><dark_green>ᴋᴜʀʙᴀɢᴀ
+    Description: ᴄᴀɴıɴıᴢı sıᴋᴀɴ ʙöᴄᴇᴋʟᴇʀɪ ʏᴇʀ.
+  AxolotlPink:
+    Name: <bold><light_purple>ᴘᴇᴍʙᴇ ᴀᴋsᴏʟᴏᴛʟ
+    Description: ᴇɴ ᴛᴀᴛʟı ᴀᴠᴄı.
+  AxolotlBlue:
+    Name: <bold><blue>ᴍᴀᴠɪ ᴀᴋsᴏʟᴏᴛʟ
+    Description: ᴇɴ ᴛᴀᴛʟı ᴀᴠᴄı.
+  Turtle:
+    Name: <bold><green>ᴋᴀᴘʟᴜᴍʙᴀɢᴀ
+    Description: ᴀᴄᴇʟᴇ ᴇᴛᴍᴇʏɪɴ.
+  Clownfish:
+    Name: <bold><gold>ᴘᴀʟʏᴀçᴏ ʙᴀʟıɢı
+    Description: ᴏɴᴜ ʙᴜʟᴅᴜɴᴜᴢ!
+  BlackCat:
+    Name: <bold><dark_green>ᴋᴀʀᴀ ᴋᴇᴅɪ
+    Description: ᴄᴀᴅıʟᴀʀıɴ ᴇɴ ɪʏɪ ᴅᴏsᴛᴜ.
+  Allay:
+    Name: <bold><aqua>ᴀʟʟᴀʏ
+    Description: ᴋüçüᴋ ʏᴀʀᴅıᴍᴄı.
+  Bat:
+    Name: <bold><dark_purple>ʏᴀʀᴀsᴀ
+    Description: ɢᴇᴄᴇ ʜᴀʏᴀᴛıɴıɴ ᴛᴀᴅıɴı çıᴋᴀʀıɴ.
+  Glare:
+    Name: <bold><dark_green>ɢʟᴀʀᴇ
+    Description: ᴋᴀʀᴀɴʟıᴋᴛᴀɴ ɴᴇғʀᴇᴛ ᴇᴅᴇʀ.
+  Rana:
+    Name: <bold><green>ʀᴀɴᴀ
+    Description: ᴋᴜʀʙᴀɢᴀ şᴀᴘᴋᴀ!
+  MCD-Steve:
+    Name: <bold><blue>sᴛᴇᴠᴇ
+    Description: ᴇɴ ɪʏɪ ᴋᴏsᴛüᴍ.
+  MCD-Alex:
+    Name: <bold><gold>ᴀʟᴇx
+    Description: sᴛᴇᴠᴇ'ɪɴ ᴀʀᴋᴀᴅᴀşı.
+  MCD-QuestGiver:
+    Name: <bold><dark_purple>ɢöʀᴇᴠ ᴠᴇʀᴇɴ
+    Description: sɪᴢɪɴ ɪçɪɴ ʙɪʀ ɢöʀᴇᴠɪᴍ ᴠᴀʀ.
+  MCD-LuxuryMerchant:
+    Name: <bold><gold>ʟüᴋs ᴛüᴄᴄᴀʀ
+    Description: ᴍüᴄᴇᴠʜᴇʀ sᴀᴛᴀʀıᴍ.
+  MCD-Necromancer:
+    Name: <bold><aqua>ɴᴇᴋʀᴏᴍᴀɴsöʀ
+    Description: öʟüʟᴇʀɪ ᴅɪʀɪʟᴛɪʀ!
+  MCD-NamelessOne:
+    Name: <bold><dark_green>ᴀᴅsıᴢ
+    Description: ɢüçʟü ʙɪʀ ɴᴇᴋʀᴏᴍᴀɴsöʀ.
+  MCD-StrayKnight:
+    Name: <bold><gray>ʙᴀşıʙᴏş şöᴠᴀʟʏᴇ
+    Description: ʏᴀʟɴıᴢ ʙɪʀ şöᴠᴀʟʏᴇ...
+  MCD-AncientGuardian:
+    Name: <bold><dark_purple>ᴋᴀᴅɪᴍ ᴍᴜʜᴀғıᴢ
+    Description: ᴇɴ ʏᴀşʟı ᴍᴜʜᴀғıᴢ.
+  MCD-KeyGolem:
+    Name: <bold><gold>ᴀɴᴀʜᴛᴀʀ ɢᴏʟᴇᴍ
+    Description: ʜᴇʀ ᴋᴀᴘıʏı ᴀçıɴ!
+  MCD-ArchIllager:
+    Name: <bold><dark_aqua>ʙᴀş ɪʟʟᴀɢᴇʀ
+    Description: ɪʟʟᴀɢᴇʀʟᴀʀıɴ ʟɪᴅᴇʀɪ.
+  MCD-SunkenSkeleton:
+    Name: <bold><dark_green>ʙᴀᴛıᴋ ɪsᴋᴇʟᴇᴛ
+    Description: sᴜ ᴀʟᴛıɴᴅᴀᴋɪ ɪsᴋᴇʟᴇᴛ.
+  MCD-TheWildfire:
+    Name: <bold><dark_red>ʏᴀɴɢıɴ ʀᴜʜᴜ
+    Description: ʜᴀᴠᴀᴅᴀ süᴢüʟᴇɴ ᴄᴇʜᴇɴɴᴇᴍ.
+  Mario:
+    Name: <bold><dark_red>ᴍᴀʀɪᴏ
+    Description: ʙᴇɴ ɢᴇʟᴅɪᴍ! ᴍᴀʀɪᴏ!
+  Luigi:
+    Name: <bold><dark_green>ʟᴜɪɢɪ
+    Description: ʟᴜɪɢɪ ᴢᴀᴍᴀɴı!
+  Batman:
+    Name: <bold><dark_gray>ʙᴀᴛᴍᴀɴ
+    Description: ʙᴇɴ ʙᴀᴛᴍᴀɴ'ıᴍ!
+  Chest:
+    Name: <bold><gold>sᴀɴᴅıᴋ
+    Description: ᴀçıɴ ᴠᴇ ᴋᴀᴘᴀᴛıɴ.
+  Skull:
+    Name: <bold><white>ᴋᴀғᴀᴛᴀsı
+    Description: şɪᴍᴅɪ ᴋᴀғᴀsıᴢ ᴏʟᴀɴ ᴋɪᴍ?
+  JackOLantern:
+    Name: <bold><gold>ʙᴀʟ ᴋᴀʙᴀɢı ғᴇɴᴇʀɪ
+    Description: ᴍɪɴɪᴋ ʙɪʀ ʙᴀʟ ᴋᴀʙᴀɢı.
+  Ghost:
+    Name: <bold><white>ʜᴀʏᴀʟᴇᴛ
+    Description: ғᴀᴢʟᴀ üʀᴋüᴛüᴄü.
+  ScaryClown:
+    Name: <bold><dark_red>ᴋᴏʀᴋᴜɴç ᴘᴀʟʏᴀçᴏ
+    Description: ᴜᴍᴀʀıᴍ ᴘᴀʟʏᴀçᴏʟᴀʀᴅᴀɴ ᴋᴏʀᴋᴍᴜʏᴏʀsᴜɴᴜᴢᴅᴜʀ.
+  Snowman:
+    Name: <bold><white>ᴋᴀʀᴅᴀɴ ᴀᴅᴀᴍ
+    Description: ɴᴇ ᴋᴀғᴀᴛᴀsıᴍ ᴠᴀʀ... ɴᴇ ᴅᴇ ᴋᴇᴍɪᴋʟᴇʀɪᴍ.
+  Present:
+    Name: <bold><red>ʜᴇᴅɪʏᴇ
+    Description: ɴᴏᴇʟ ʙᴀʙᴀ'ᴅᴀɴ sɪᴢᴇ!
+  Elf:
+    Name: <bold><green>ᴇʟғ
+    Description: ɴᴏᴇʟ ʙᴀʙᴀ ɪçɪɴ çᴀʟışıʏᴏʀᴜᴍ!
+  Bedrock:
+    Name: <bold><dark_gray>ᴀɴᴀ ᴋᴀʏᴀ
+    Description: ᴋıʀıʟᴍᴀᴢ!
+  RedCrewmate:
+    Name: <bold><dark_red>ᴋıʀᴍıᴢı ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: ᴋıʀᴍıᴢı şüᴘʜᴇʟɪ!
+  BlueCrewmate:
+    Name: <bold><dark_blue>ᴍᴀᴠɪ ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: ᴍᴀᴠɪ şüᴘʜᴇʟɪ!
+  GreenCrewmate:
+    Name: <bold><dark_green>ʏᴇşɪʟ ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: ʏᴇşɪʟ şüᴘʜᴇʟɪ!
+  CyanCrewmate:
+    Name: <bold><aqua>ᴄᴀᴍɢöʙᴇɢɪ ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: ᴄᴀᴍɢöʙᴇɢɪ şüᴘʜᴇʟɪ!
+  LimeCrewmate:
+    Name: <bold><green>ᴀçıᴋ ʏᴇşɪʟ ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: ᴀçıᴋ ʏᴇşɪʟ şüᴘʜᴇʟɪ!
+  YellowCrewmate:
+    Name: <bold><yellow>sᴀʀı ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: sᴀʀı şüᴘʜᴇʟɪ!
+  OrangeCrewmate:
+    Name: <bold><gold>ᴛᴜʀᴜɴᴄᴜ ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: ᴛᴜʀᴜɴᴄᴜ şüᴘʜᴇʟɪ!
+  PurpleCrewmate:
+    Name: <bold><dark_purple>ᴍᴏʀ ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: ᴍᴏʀ şüᴘʜᴇʟɪ!
+  BlackCrewmate:
+    Name: <bold><black>sɪʏᴀʜ ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: sɪʏᴀʜ şüᴘʜᴇʟɪ!
+  WhiteCrewmate:
+    Name: <bold><white>ʙᴇʏᴀᴢ ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: ʙᴇʏᴀᴢ şüᴘʜᴇʟɪ!
+  PinkCrewmate:
+    Name: <bold><light_purple>ᴘᴇᴍʙᴇ ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: ᴘᴇᴍʙᴇ şüᴘʜᴇʟɪ!
+  BrownCrewmate:
+    Name: <bold><dark_gray>ᴋᴀʜᴠᴇʀᴇɴɢɪ ᴍüʀᴇᴛᴛᴇʙᴀᴛ
+    Description: ᴋᴀʜᴠᴇʀᴇɴɢɪ şüᴘʜᴇʟɪ!
+  FrogPrince:
+    Name: <bold><dark_green>ᴋᴜʀʙᴀɢᴀ ᴘʀᴇɴs
+    Description: öᴘüɴ ʙᴇɴɪ!
+  Notch:
+    Name: <bold><white>ɴᴏᴛᴄʜ
+    Description: ᴍɪɴᴇᴄʀᴀғᴛ'ıɴ ʏᴀʀᴀᴛıᴄısı.
+  KitsuneMask:
+    Name: <bold><red>ᴋɪᴛsᴜɴᴇ ᴍᴀsᴋᴇsɪ
+    Description: ʙᴇʏᴀᴢ ᴛɪʟᴋɪ ᴍᴀsᴋᴇsɪ.
+  Goblin:
+    Name: <bold><blue>ɢᴏʙʟɪɴ
+    Description: sɪɴsɪ!
+  Unicorn:
+    Name: <bold><light_purple>ᴛᴇᴋ ʙᴏʏɴᴜᴢʟᴜ ᴀᴛ
+    Description: ʙüʏüʟü ᴏʟᴜɴ!
+  Ogre:
+    Name: <bold><dark_green>ᴅᴇᴠ
+    Description: ᴀᴄıᴋᴛıᴍ.
+  GreenDragon:
+    Name: <bold><green>ʏᴇşɪʟ ᴇᴊᴅᴇʀʜᴀ
+    Description: ʙɪʀ ᴇᴊᴅᴇʀʜᴀ ᴏʟᴜɴ.
+  GigaChad:
+    Name: <bold><gray>ɢɪɢᴀᴄʜᴀᴅ
+    Description: ᴋᴀʀɪᴢᴍᴀɴıᴢı ᴋᴏɴᴜşᴛᴜʀᴜɴ!
+  Anubis:
+    Name: <bold><gold>ᴀɴᴜʙɪs
+    Description: ᴋᴀᴅɪᴍ ᴍısıʀ ᴛᴀɴʀısı.
+  Bread:
+    Name: <bold><white>ᴇᴋᴍᴇᴋ
+    Description: ᴛᴀᴢᴇ ᴘɪşᴍɪş.
+  Cheese:
+    Name: <bold><yellow>ᴘᴇʏɴɪʀ
+    Description: ɢüʟüᴍsᴇʏɪɴ, ᴘᴇʏɴɪɪʀ!
+  Pancakes:
+    Name: <bold><white>ᴘᴀɴᴋᴇᴋ
+    Description: şᴜʀᴜᴘʟᴀ ᴅᴀʜᴀ ɢüᴢᴇʟ!
+  Cake:
+    Name: <bold><red>ᴘᴀsᴛᴀ
+    Description: ᴍᴍᴍᴍ, ᴘᴀsᴛᴀ.
+  Cookie:
+    Name: <bold><gold>ᴋᴜʀᴀʙɪʏᴇ
+    Description: ᴅᴀᴍʟᴀ çɪᴋᴏʟᴀᴛᴀʟı!
+  CandyCane:
+    Name: <bold><red>ʙᴀsᴛᴏɴ </red><white>şᴇᴋᴇʀ
+    Description: ʙɪʀᴀᴢ ᴅɪş ᴋıʀıᴄı.
+  Chocolate:
+    Name: <bold><green>çɪᴋᴏʟᴀᴛᴀ
+    Description: ʙᴜɴᴜ ᴋöᴘᴇɢɪɴɪᴢᴇ ʏᴇᴅɪʀᴍᴇʏɪɴ!
+  WhiteChocolate:
+    Name: <bold><white>ʙᴇʏᴀᴢ çɪᴋᴏʟᴀᴛᴀ
+    Description: ʙɪʀᴀᴢ ᴅᴀʜᴀ ᴋʀᴇᴍᴀᴍsı.
+  Apple:
+    Name: <bold><dark_red>ᴇʟᴍᴀ
+    Description: şɪʀᴋᴇᴛ ᴏʟᴀɴ ᴅᴇɢɪʟ.
+  Melon:
+    Name: <bold><green>ᴋᴀʀᴘᴜᴢ
+    Description: ᴋᴀғᴀɴıᴢʟᴀ ᴋıʀᴍᴀʏᴀ çᴀʟışᴍᴀʏıɴ.
+  CarvedPumpkin:
+    Name: <bold><gold>ᴏʏᴜʟᴍᴜş ʙᴀʟ ᴋᴀʙᴀɢı
+    Description: ʙᴜɴᴜ ᴋɪᴍ söɴᴅüʀᴅü?
+  Strawberry:
+    Name: <bold><red>çɪʟᴇᴋ
+    Description: ʙᴜɴʟᴀʀ ᴀɢᴀçᴛᴀ ᴍı ʏᴇᴛɪşɪʏᴏʀ?
+  Coconut:
+    Name: <bold><white>ʜɪɴᴅɪsᴛᴀɴ ᴄᴇᴠɪᴢɪ
+    Description: ᴄᴇɴɴᴇᴛ.
+  Taco:
+    Name: <bold><yellow>ᴛᴀᴋᴏ
+    Description: ʜᴀᴅɪ ᴛᴀᴋᴏ ʏᴇᴍᴇʏᴇ ɢɪᴅᴇʟɪᴍ!
+  Bacon:
+    Name: <bold><white>ᴘᴀsᴛıʀᴍᴀ
+    Description: ᴘᴀsᴛıʀᴍᴀʏʟᴀ ʜᴇʀ şᴇʏ ᴅᴀʜᴀ ɢüᴢᴇʟ.
+  Fries:
+    Name: <bold><gold>ᴘᴀᴛᴀᴛᴇs ᴋıᴢᴀʀᴛᴍᴀsı
+    Description: ʜᴀᴍʙᴜʀɢᴇʀɪɴ ᴇɴ ɪʏɪ ᴅᴏsᴛᴜ.
+  Hamburger:
+    Name: <bold><gold>ʜᴀᴍʙᴜʀɢᴇʀ
+    Description: ᴋʟᴀsɪᴋ ғᴀsᴛ ғᴏᴏᴅ!
+  Popcorn:
+    Name: <bold><gold>ᴘᴀᴛʟᴀᴍış ᴍısıʀ
+    Description: ᴋʟᴀsɪᴋ ғɪʟᴍ ᴀᴛışᴛıʀᴍᴀʟıɢı!
+  WhiteDonut:
+    Name: <bold><white>ʙᴇʏᴀᴢ ᴅᴏɴᴜᴛ
+    Description: ʙɪʀ ᴅᴏɴᴜᴛ, ᴀᴍᴀ ʙᴇʏᴀᴢ!
+  PinkDonut:
+    Name: <bold><light_purple>ᴘᴇᴍʙᴇ ᴅᴏɴᴜᴛ
+    Description: ʜᴏᴍᴇʀ'ıɴ ғᴀᴠᴏʀɪsɪ.
+  ChocolateDonut:
+    Name: <bold><green>çɪᴋᴏʟᴀᴛᴀʟı ᴅᴏɴᴜᴛ
+    Description: ᴅᴀʜᴀ ɪʏɪ ʙɪʀ ᴅᴏɴᴜᴛ!
+  Pie:
+    Name: <bold><dark_red>ᴛᴜʀᴛᴀ
+    Description: ᴛᴜʀᴛᴀʏı sᴇᴠᴇʀɪᴍ.
+  A:
+    Name: <bold><gold>A
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ʙɪʀɪɴᴄɪ ʜᴀʀғɪ!
+  B:
+    Name: <bold><dark_red>B
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ɪᴋɪɴᴄɪ ʜᴀʀғɪ!
+  C:
+    Name: <bold><dark_green>C
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ üçüɴᴄü ʜᴀʀғɪ!
+  D:
+    Name: <bold><aqua>D
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴅöʀᴅüɴᴄü ʜᴀʀғɪ!
+  E:
+    Name: <bold><yellow>E
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ʙᴇşɪɴᴄɪ ʜᴀʀғɪ!
+  F:
+    Name: <bold><dark_purple>F
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴀʟᴛıɴᴄı ʜᴀʀғɪ!
+  G:
+    Name: <bold><light_purple>G
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ʏᴇᴅɪɴᴄɪ ʜᴀʀғɪ!
+  H:
+    Name: <bold><green>H
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ sᴇᴋɪᴢɪɴᴄɪ ʜᴀʀғɪ!
+  I:
+    Name: <bold><gold>I
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴅᴏᴋᴜᴢᴜɴᴄᴜ ʜᴀʀғɪ!
+  J:
+    Name: <bold><dark_red>J
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴏɴᴜɴᴄᴜ ʜᴀʀғɪ!
+  K:
+    Name: <bold><dark_green>K
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴏɴ ʙɪʀɪɴᴄɪ ʜᴀʀғɪ!
+  L:
+    Name: <bold><aqua>L
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴏɴ ɪᴋɪɴᴄɪ ʜᴀʀғɪ!
+  M:
+    Name: <bold><yellow>M
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴏɴ üçüɴᴄü ʜᴀʀғɪ!
+  N:
+    Name: <bold><dark_purple>N
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴏɴ ᴅöʀᴅüɴᴄü ʜᴀʀғɪ!
+  O:
+    Name: <bold><light_purple>O
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴏɴ ʙᴇşɪɴᴄɪ ʜᴀʀғɪ!
+  P:
+    Name: <bold><green>P
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴏɴ ᴀʟᴛıɴᴄı ʜᴀʀғɪ!
+  Q:
+    Name: <bold><gold>Q
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴏɴ ʏᴇᴅɪɴᴄɪ ʜᴀʀғɪ!
+  R:
+    Name: <bold><dark_red>R
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴏɴ sᴇᴋɪᴢɪɴᴄɪ ʜᴀʀғɪ!
+  S:
+    Name: <bold><dark_green>S
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ᴏɴ ᴅᴏᴋᴜᴢᴜɴᴄᴜ ʜᴀʀғɪ!
+  T:
+    Name: <bold><aqua>T
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ʏɪʀᴍɪɴᴄɪ ʜᴀʀғɪ!
+  U:
+    Name: <bold><yellow>U
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ʏɪʀᴍɪ ʙɪʀɪɴᴄɪ ʜᴀʀғɪ!
+  V:
+    Name: <bold><dark_purple>V
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ʏɪʀᴍɪ ɪᴋɪɴᴄɪ ʜᴀʀғɪ!
+  W:
+    Name: <bold><light_purple>W
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ʏɪʀᴍɪ üçüɴᴄü ʜᴀʀғɪ!
+  X:
+    Name: <bold><green>X
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ʏɪʀᴍɪ ᴅöʀᴅüɴᴄü ʜᴀʀғɪ!
+  Y:
+    Name: <bold><gold>Y
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ʏɪʀᴍɪ ʙᴇşɪɴᴄɪ ʜᴀʀғɪ!
+  Z:
+    Name: <bold><dark_red>Z
+    Description: ɪɴɢɪʟɪᴢ ᴀʟғᴀʙᴇsɪɴɪɴ ʏɪʀᴍɪ ᴀʟᴛıɴᴄı ʜᴀʀғɪ!
+  Arrow:
+    Name: <bold><#badc58>ᴏᴋ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Bag:
+    Name: <bold><#badc58>çᴀɴᴛᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Basketball:
+    Name: <bold><#badc58>ʙᴀsᴋᴇᴛʙᴏʟ ᴛᴏᴘᴜ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Bottle:
+    Name: <bold><#badc58>şɪşᴇ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Aquarium:
+    Name: <bold><#badc58>ᴀᴋᴠᴀʀʏᴜᴍ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Bunny:
+    Name: <bold><#badc58>ᴛᴀᴠşᴀɴ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Carrot:
+    Name: <bold><#badc58>ʜᴀᴠᴜç
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Cat:
+    Name: <bold><#badc58>ᴋᴇᴅɪ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Catin:
+    Name: <bold><#badc58>ᴋᴜᴛᴜᴅᴀᴋɪ ᴋᴇᴅɪ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Cone:
+    Name: <bold><#badc58>ᴛʀᴀғɪᴋ ᴋᴏɴɪsɪ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Crown:
+    Name: <bold><#badc58>ᴛᴀç
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  DealWithIt:
+    Name: <bold><#badc58>ᴋᴀʙᴜʟ ᴇᴛ ᴀʀᴛıᴋ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Dimadome:
+    Name: <bold><#badc58>ᴅɪᴍᴀᴅᴏᴍᴇ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  EggBlue:
+    Name: <bold><#badc58>ᴍᴀᴠɪ ʏᴜᴍᴜʀᴛᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  EggGreen:
+    Name: <bold><#badc58>ʏᴇşɪʟ ʏᴜᴍᴜʀᴛᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  EggLightBlue:
+    Name: <bold><#badc58>ᴀçıᴋ ᴍᴀᴠɪ ʏᴜᴍᴜʀᴛᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  EggOrange:
+    Name: <bold><#badc58>ᴛᴜʀᴜɴᴄᴜ ʏᴜᴍᴜʀᴛᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  EggPink:
+    Name: <bold><#badc58>ᴘᴇᴍʙᴇ ʏᴜᴍᴜʀᴛᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  EggRed:
+    Name: <bold><#badc58>ᴋıʀᴍıᴢı ʏᴜᴍᴜʀᴛᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  EggViolet:
+    Name: <bold><#badc58>ᴍᴏʀ ʏᴜᴍᴜʀᴛᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  EggYellow:
+    Name: <bold><#badc58>sᴀʀı ʏᴜᴍᴜʀᴛᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Farmer:
+    Name: <bold><#badc58>çɪғᴛçɪ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Flower:
+    Name: <bold><#badc58>çɪçᴇᴋ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  FryingPan:
+    Name: <bold><#badc58>ᴛᴀᴠᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Halo:
+    Name: <bold><#badc58>ʜᴀʟᴇ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Miner:
+    Name: <bold><#badc58>ᴍᴀᴅᴇɴᴄɪ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Icecream:
+    Name: <bold><#badc58>ᴅᴏɴᴅᴜʀᴍᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Jolly:
+    Name: <bold><#badc58>ɴᴇşᴇʟɪ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  JollyTree:
+    Name: <bold><#badc58>ɴᴇşᴇʟɪ ᴀɢᴀç
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Leprechaun:
+    Name: <bold><#badc58>ʟᴇᴘʀɪᴋᴏɴ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Masons:
+    Name: <bold><#badc58>ᴍᴀsᴏɴʟᴀʀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Moon:
+    Name: <bold><#badc58>ᴀʏ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Party:
+    Name: <bold><#badc58>ᴘᴀʀᴛɪ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Plunger:
+    Name: <bold><#badc58>ᴘᴏᴍᴘᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushColo:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ᴄᴏʟᴏ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushExo:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ᴇxᴏ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushFran:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ғʀᴀɴ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushGwen:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ɢwᴇɴ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushIbod:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ɪʙᴏᴅ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushJohn:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ᴊᴏʜɴ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushMrBlack:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ᴍʀʙʟᴀᴄᴋ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushMrInf:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ᴍʀɪɴғ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushNed:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ɴᴇᴅ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushPr:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ᴘʀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushProf:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ᴘʀᴏғ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushWoofer:
+    Name: <bold><#badc58>ᴘᴇʟᴜş wᴏᴏғᴇʀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushYatzy:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ʏᴀᴛᴢʏ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PlushZagg:
+    Name: <bold><#badc58>ᴘᴇʟᴜş ᴢᴀɢɢ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Portal:
+    Name: <bold><#badc58>ᴘᴏʀᴛᴀʟ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  BigPropeller:
+    Name: <bold><#badc58>ʙüʏüᴋ ᴘᴇʀᴠᴀɴᴇ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Propeller:
+    Name: <bold><#badc58>ᴘᴇʀᴠᴀɴᴇ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  TechnoBlade:
+    Name: <bold><#badc58>ᴛᴇᴄʜɴᴏʙʟᴀᴅᴇ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Top:
+    Name: <bold><#badc58>sɪʟɪɴᴅɪʀ şᴀᴘᴋᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Turkey:
+    Name: <bold><#badc58>ʜɪɴᴅɪ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Ushanka:
+    Name: <bold><#badc58>ᴜşᴀɴᴋᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Valve:
+    Name: <bold><#badc58>ᴠᴀɴᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Wild:
+    Name: <bold><#badc58>ᴠᴀʜşɪ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  WingCap:
+    Name: <bold><#badc58>ᴋᴀɴᴀᴛʟı ᴋᴇᴘ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Bullet:
+    Name: <bold><#badc58>ᴍᴇʀᴍɪ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  SantaHat:
+    Name: <bold><#badc58>ɴᴏᴇʟ ʙᴀʙᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  Santa:
+    Name: <bold><dark_red>ɴᴏᴇʟ ʙᴀʙᴀ
+    Description: ʜᴏ ʜᴏ ʜᴏ! ᴍᴜᴛʟᴜ ɴᴏᴇʟʟᴇʀ!
+  TurtleHat:
+    Name: <bold><#badc58>ᴋᴀᴘʟᴜᴍʙᴀɢᴀ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+  PresentHat:
+    Name: <bold><#badc58>ʜᴇᴅɪʏᴇ
+    Description: öᴢᴇʟ ʙɪʀ şᴀᴘᴋᴀ!
+Suits:
+  Rave:
+    whole-equip: <bold><white>ᴛᴀᴍ </white><aqua>ʀ</aqua><green>ᴀ</green><yellow>ᴠ</yellow><gold>ᴇ
+      </gold><white>ᴋᴏsᴛüᴍü
+    helmet-name: <bold><aqua>ʀ</aqua><green>ᴀ</green><yellow>ᴠ</yellow><gold>ᴇ </gold><white>ᴋᴀsᴋı
+    chestplate-name: <bold><aqua>ʀ</aqua><green>ᴀ</green><yellow>ᴠ</yellow><gold>ᴇ
+      </gold><white>ɢöɢüsʟüɢü
+    leggings-name: <bold><aqua>ʀ</aqua><green>ᴀ</green><yellow>ᴠ</yellow><gold>ᴇ </gold><white>ᴘᴀɴᴛᴏʟᴏɴᴜ
+    boots-name: <bold><aqua>ʀ</aqua><green>ᴀ</green><yellow>ᴠ</yellow><gold>ᴇ </gold><white>ʙᴏᴛʟᴀʀı
+    Description: ɴᴇ ᴍᴜʜᴛᴇşᴇᴍ ʀᴇɴᴋʟᴇʀ!
+  Astronaut:
+    whole-equip: <bold><white>ᴛᴀᴍ ᴀsᴛʀᴏɴᴏᴛ ᴋᴏsᴛüᴍü
+    helmet-name: <bold><white>ᴀsᴛʀᴏɴᴏᴛ ᴋᴀsᴋı
+    chestplate-name: <bold><white>ᴀsᴛʀᴏɴᴏᴛ ɢöɢüsʟüɢü
+    leggings-name: <bold><white>ᴀsᴛʀᴏɴᴏᴛ ᴘᴀɴᴛᴏʟᴏɴᴜ
+    boots-name: <bold><white>ᴀsᴛʀᴏɴᴏᴛ ʙᴏᴛʟᴀʀı
+    Description: ʜᴏᴜsᴛᴏɴ?
+  Diamond:
+    whole-equip: <bold><white>ᴛᴀᴍ </white><aqua>ᴇʟᴍᴀs </aqua><white>ᴋᴏsᴛüᴍ
+    helmet-name: <bold><aqua>ᴇʟᴍᴀs </aqua><white>ᴋᴀsᴋ
+    chestplate-name: <bold><aqua>ᴇʟᴍᴀs </aqua><white>ɢöɢüsʟüᴋ
+    leggings-name: <bold><aqua>ᴇʟᴍᴀs </aqua><white>ᴘᴀɴᴛᴏʟᴏɴ
+    boots-name: <bold><aqua>ᴇʟᴍᴀs </aqua><white>ʙᴏᴛʟᴀʀ
+    Description: |-
+      ʙᴜ ᴍᴜʜᴛᴇşᴇᴍ ᴋıʏᴀғᴇᴛʟᴇ
+      ᴍᴀᴅᴇɴᴄɪʟɪᴋ ʏᴇᴛᴇɴᴇɢɪɴɪᴢɪ ɢösᴛᴇʀɪɴ!
+  Santa:
+    whole-equip: <bold><white>ᴛᴀᴍ </white><dark_red>ɴᴏᴇʟ ʙᴀʙᴀ </dark_red><white>ᴋᴏsᴛüᴍü
+    helmet-name: <bold><dark_red>ɴᴏᴇʟ ʙᴀʙᴀ </dark_red><white>ᴋᴀsᴋı
+    chestplate-name: <bold><dark_red>ɴᴏᴇʟ ʙᴀʙᴀ </dark_red><white>ɢöɢüsʟüɢü
+    leggings-name: <bold><dark_red>ɴᴏᴇʟ ʙᴀʙᴀ </dark_red><white>ᴘᴀɴᴛᴏʟᴏɴᴜ
+    boots-name: <bold><dark_red>ɴᴏᴇʟ ʙᴀʙᴀ </dark_red><white>ʙᴏᴛʟᴀʀı
+    Description: ɴᴏᴇʟ ʙᴀʙᴀ ᴏʟᴜɴ ᴠᴇ ʜᴇᴅɪʏᴇʟᴇʀɪ ᴅᴀɢıᴛıɴ!
+  Frozen:
+    whole-equip: <bold><white>ᴛᴀᴍ </white><aqua>ʙᴜᴢ </aqua><white>ᴋᴏsᴛüᴍü
+    helmet-name: <bold><aqua>ʙᴜᴢ </aqua><white>ᴋᴀsᴋı
+    chestplate-name: <bold><aqua>ʙᴜᴢ </aqua><white>ɢöɢüsʟüɢü
+    leggings-name: <bold><aqua>ʙᴜᴢ </aqua><white>ᴘᴀɴᴛᴏʟᴏɴᴜ
+    boots-name: <bold><aqua>ʙᴜᴢ </aqua><white>ʙᴏᴛʟᴀʀı
+    Description: |-
+      ʙᴜ ᴋᴏsᴛüᴍ ᴅᴏɴᴍᴜş
+      ᴅɪʏᴀʀʟᴀʀ'ıɴ ʟᴏʀᴅᴜ'ɴᴀ ᴀɪᴛ!
+  Cursed:
+    whole-equip: <bold><white>ᴛᴀᴍ </white><dark_purple>ʟᴀɴᴇᴛʟɪ </dark_purple><white>ᴋᴏsᴛüᴍ
+    helmet-name: <bold><dark_purple>ʟᴀɴᴇᴛʟɪ </dark_purple><white>ᴋᴀsᴋ
+    chestplate-name: <bold><dark_purple>ʟᴀɴᴇᴛʟɪ </dark_purple><white>ɢöɢüsʟüᴋ
+    leggings-name: <bold><dark_purple>ʟᴀɴᴇᴛʟɪ </dark_purple><white>ᴘᴀɴᴛᴏʟᴏɴ
+    boots-name: <bold><dark_purple>ʟᴀɴᴇᴛʟɪ </dark_purple><white>ʙᴏᴛʟᴀʀ
+    Description: ɢɪᴢᴇᴍʟɪ ᴠᴇ üʀᴋüᴛüᴄü.
+  Slime:
+    whole-equip: <bold><white>ᴛᴀᴍ </white><green>ʙᴀʟçıᴋ </green><white>ᴋᴏsᴛüᴍü
+    helmet-name: <bold><green>ʙᴀʟçıᴋ </green><white>ᴋᴀsᴋı
+    chestplate-name: <bold><green>ʙᴀʟçıᴋ </green><white>ɢöɢüsʟüɢü
+    leggings-name: <bold><green>ʙᴀʟçıᴋ </green><white>ᴘᴀɴᴛᴏʟᴏɴᴜ
+    boots-name: <bold><green>ʙᴀʟçıᴋ </green><white>ʙᴏᴛʟᴀʀı
+    Description: |-
+      ᴠıᴄıᴋ ᴠıᴄıᴋ ʏᴇşɪʟ ᴋᴏsᴛüᴍ.
+      ʙᴀʟçıᴋʟᴀʀ ʙᴜɴᴀ ʙᴀʏıʟᴀᴄᴀᴋ!
+  Equip: <prefix> <blue><suitname> ᴋᴜşᴀɴıʟᴅı!
+  Unequip: <prefix> <blue><suitname> çıᴋᴀʀıʟᴅı!
+  Suit-Part-Lore: <blue>ᴋᴏsᴛüᴍ ᴘᴀʀçᴀsı
+  Whole-Equip-Lore: <italic><gray>ᴋᴏsᴛüᴍüɴ ᴛᴀᴍᴀᴍıɴı ᴋᴜşᴀɴıɴ!
+  Must-Remove: []
+Emotes:
+  Equip: '<white> <green>ᴋᴜşᴀɴıʟᴅı: <emotename>'
+  Unequip: <white> <#648DC1>ɪғᴀᴅᴇɴɪᴢ ᴋᴀʟᴅıʀıʟᴅı.
+  Cry:
+    Name: <bold><blue>ᴀɢʟᴀ
+    Description: ɢᴇʀçᴇᴋᴛᴇɴ üᴢɢüɴ ᴍüsüɴüᴢ? :(
+  Angry:
+    Name: <bold><red>öғᴋᴇʟɪ
+    Description: öғᴋᴇɴɪᴢɪ ᴅɪɢᴇʀ ᴏʏᴜɴᴄᴜʟᴀʀᴀ ɢösᴛᴇʀɪɴ!
+  Happy:
+    Name: <bold><yellow>ᴍᴜᴛʟᴜ
+    Description: ᴅᴇʀᴛ ᴇᴛᴍᴇʏɪɴ, ᴍᴜᴛʟᴜ ᴏʟᴜɴ!
+  Cheeky:
+    Name: <bold><gold>ᴍᴜᴢɪᴘ
+    Description: ᴍᴜᴢɪᴘʟɪᴋ ᴍɪ sᴇᴠᴇʀsɪɴɪᴢ? ʙᴜ ɪғᴀᴅᴇ ᴛᴀᴍ sɪᴢᴇ ɢöʀᴇ!
+  Love:
+    Name: <bold><dark_red>ᴀşᴋ
+    Description: ɢöᴢʟᴇʀɪɴɪᴢ çᴏᴋ ɢüᴢᴇʟ, ʙɪʟɪʏᴏʀ ᴍᴜʏᴅᴜɴᴜᴢ?
+  DealWithIt:
+    Name: <bold><gray>ᴋᴀʙᴜʟ ᴇᴛ ᴀʀᴛıᴋ
+    Description: ʜᴀᴠᴀ ᴍı ᴀᴛᴍᴀᴋ ɪsᴛɪʏᴏʀsᴜɴᴜᴢ? ʙᴜ ɪғᴀᴅᴇ ᴛᴀᴍ sɪᴢᴇ ɢöʀᴇ!
+  Cool:
+    Name: <bold><blue>ʜᴀᴠᴀʟı
+    Description: sᴀᴋɪɴ ᴏʟᴜɴ ᴅᴏsᴛᴜᴍ!
+  Surprised:
+    Name: <bold><gold>şᴀşᴋıɴ
+    Description: ᴀᴍᴀɴ ᴛᴀɴʀıᴍ!!!
+  Wink:
+    Name: <bold><green>ɢöᴢ ᴋıʀᴘ
+    Description: ᴇɢʟᴇɴɪʏᴏʀ ᴍᴜsᴜɴᴜᴢ? şᴀᴋᴀʏᴀ ᴏʀᴛᴀᴋ ᴏʟᴅᴜɢᴜɴᴜᴢᴜ ʙᴇʟʟɪ ᴇᴅɪɴ!
+  RaiseEyebrows:
+    Name: <bold><dark_aqua>ᴋᴀş ᴋᴀʟᴅıʀ
+    Description: şᴀşıʀᴅıɴıᴢ ᴍı?
+  ScaryCandle:
+    Name: <bold><dark_purple>ᴋᴏʀᴋᴜɴç ᴍᴜᴍ
+    Description: ᴍᴜᴛʟᴜ ᴄᴀᴅıʟᴀʀ ʙᴀʏʀᴀᴍı!
+  GlowingPumpkin:
+    Name: <bold><gold>ᴘᴀʀʟᴀʏᴀɴ ʙᴀʟ ᴋᴀʙᴀɢı
+    Description: ᴘᴀʀʟᴀʏᴀɴ ʙᴀʟ ᴋᴀʙᴀɢı ғᴇɴᴇʀɪ.
+  LovestruckAllay:
+    Name: <bold><aqua>ᴀşıᴋ ᴀʟʟᴀʏ
+    Description: ʙɪʀʙɪʀɪᴍɪᴢᴇ ᴍɪ ᴀşıᴋ ᴏʟᴜʏᴏʀᴜᴢ?
+Projectile-Effects:
+  Equip: '<white> <green>ᴋᴜşᴀɴıʟᴅı: <projectile-effectname>'
+  Unequip: <white> <#648DC1>ᴇғᴇᴋᴛɪɴɪᴢ ᴋᴀʟᴅıʀıʟᴅı.
+  Rainbow:
+    name: <bold><rainbow>ɢöᴋᴋᴜşᴀɢı
+    Description: ɢöᴋᴋᴜşᴀɢı ʀᴇɴɢɪɴᴅᴇ ᴘᴀʀçᴀᴄıᴋʟᴀʀ.
+  Christmas:
+    name: <bold><dark_red>ʏıʟ</dark_red><white>ʙᴀşı
+    Description: ᴍᴜᴛʟᴜ ɴᴏᴇʟʟᴇʀ!
+  RedstoneHelix:
+    name: <bold><dark_red>ᴋıᴢıʟᴛᴀş sᴀʀᴍᴀʟı
+    Description: ᴅöɴᴇɴ ᴋıʀᴍıᴢı ᴘᴀʀçᴀᴄıᴋʟᴀʀ.
+  FlameHelix:
+    name: <bold><red>ᴀʟᴇᴠ sᴀʀᴍᴀʟı
+    Description: ᴅöɴᴇɴ ᴀʟᴇᴠʟᴇʀ.
+  CursedHelix:
+    name: <bold><dark_purple>ʟᴀɴᴇᴛʟɪ sᴀʀᴍᴀʟ
+    Description: ᴅöɴᴇɴ ᴍᴏʀ ᴘᴀʀçᴀᴄıᴋʟᴀʀ.
+  SoulFireHelix:
+    name: <bold><aqua>ʀᴜʜ ᴀᴛᴇşɪ sᴀʀᴍᴀʟı
+    Description: ᴅöɴᴇɴ ᴄᴀᴍɢöʙᴇɢɪ ᴀʟᴇᴠʟᴇʀ.
+  Spark:
+    name: <bold><white>ᴋıᴠıʟᴄıᴍ
+    Description: ᴘᴀʀıʟᴅᴀʏᴀɴ ʙᴇʏᴀᴢ ʏıʟᴅıᴢʟᴀʀ.
+  Redstone:
+    name: <bold><dark_red>ᴋıᴢıʟᴛᴀş
+    Description: ᴋüçüᴋ ᴋıʀᴍıᴢı ʙᴜʟᴜᴛʟᴀʀ.
+  Flame:
+    name: <bold><red>ᴀʟᴇᴠ
+    Description: ᴋüçüᴋ ᴀʟᴇᴠʟᴇʀ.
+  Water:
+    name: <bold><blue>sᴜ
+    Description: ᴍᴀᴠɪ sᴜ ᴅᴀᴍʟᴀʟᴀʀı.
+  Witch:
+    name: <bold><dark_purple>ᴄᴀᴅı
+    Description: ᴍᴏʀ çᴀʀᴘıʟᴀʀ.
+  Emerald:
+    name: <bold><dark_green>ᴢüᴍʀüᴛ
+    Description: ʏᴇşɪʟ ʏıʟᴅıᴢʟᴀʀ.
+  Note:
+    name: <bold><yellow>ɴᴏᴛᴀ
+    Description: ʀᴇɴɢᴀʀᴇɴᴋ ɴᴏᴛᴀʟᴀʀ.
+  Love:
+    name: <bold><light_purple>ᴀşᴋ
+    Description: ᴋıʀᴍıᴢı ᴋᴀʟᴘʟᴇʀ.
+  Lava:
+    name: <bold><dark_red>ʟᴀᴠ
+    Description: ʟᴀᴠ ᴋᴀʙᴀʀᴄıᴋʟᴀʀı.
+  Snow:
+    name: <bold><white>ᴋᴀʀ
+    Description: ᴋᴀʀ ᴛᴏᴘᴜ ᴘᴀʀçᴀᴄıᴋʟᴀʀı.
+  Slime:
+    name: <bold><green>ʙᴀʟçıᴋ
+    Description: ʙᴀʟçıᴋ ᴛᴏᴘᴜ ᴘᴀʀçᴀᴄıᴋʟᴀʀı.
+  Crit:
+    name: <bold><gray>ᴋʀɪᴛɪᴋ
+    Description: ᴀçıᴋ ᴋᴀʜᴠᴇʀᴇɴɢɪ çᴀʀᴘıʟᴀʀ.
+  MagicCrit:
+    name: <bold><dark_aqua>ʙüʏüʟü ᴋʀɪᴛɪᴋ
+    Description: ᴄᴀᴍɢöʙᴇɢɪ ʏıʟᴅıᴢʟᴀʀ.
+  Explosion:
+    name: <bold><dark_red>ᴘᴀᴛʟᴀᴍᴀ
+    Description: ʙᴜᴍ!
+  Cloud:
+    name: <bold><white>ʙᴜʟᴜᴛ
+    Description: ʙᴇʏᴀᴢ ʙᴜʟᴜᴛʟᴀʀ.
+  Smoke:
+    name: <bold><gray>ᴅᴜᴍᴀɴ
+    Description: ᴋüçüᴋ ɢʀɪ ʙᴜʟᴜᴛʟᴀʀ.
+  Portal:
+    name: <bold><dark_purple>ᴘᴏʀᴛᴀʟ
+    Description: ᴋüçüᴋ ᴍᴏʀ ʙᴜʟᴜᴛʟᴀʀ.
+  DragonBreath:
+    name: <bold><light_purple>ᴇᴊᴅᴇʀʜᴀ ɴᴇғᴇsɪ
+    Description: ᴋüçüᴋ ᴍᴏʀ ʙᴜʟᴜᴛʟᴀʀ.
+  SquidInk:
+    name: <bold><blue>ᴍüʀᴇᴋᴋᴇᴘ
+    Description: sɪʏᴀʜ ʙᴜʟᴜᴛʟᴀʀ.
+  SoulFireFlame:
+    name: <bold><aqua>ʀᴜʜ ᴀᴛᴇşɪ ᴀʟᴇᴠɪ
+    Description: ᴋüçüᴋ ᴄᴀᴍɢöʙᴇɢɪ ᴀʟᴇᴠʟᴇʀ.
+  Snowflake:
+    name: <bold><white>ᴋᴀʀ ᴛᴀɴᴇsɪ
+    Description: ᴋüçüᴋ ʙᴇʏᴀᴢ ʙᴜʟᴜᴛʟᴀʀ.
+  GlowSquid:
+    name: <bold><dark_aqua>ᴘᴀʀʟᴀʏᴀɴ ᴍüʀᴇᴋᴋᴇᴘ ʙᴀʟıɢı
+    Description: ᴛᴜʀᴋᴜᴀᴢ ʏıʟᴅıᴢʟᴀʀ.
+  GlowSquidInk:
+    name: <bold><dark_aqua>ᴘᴀʀʟᴀʏᴀɴ ᴍüʀᴇᴋᴋᴇᴘ
+    Description: ᴀᴋᴜᴀᴍᴀʀɪɴ ʙᴜʟᴜᴛʟᴀʀ.
+  Scrape:
+    name: <bold><dark_green>ᴋᴀᴢıᴍᴀ
+    Description: ᴛᴜʀᴋᴜᴀᴢ ʏıʟᴅıᴢʟᴀʀ.
+  WaxOff:
+    name: <bold><white>ᴄɪʟᴀ söᴋᴍᴇ
+    Description: ʙᴇʏᴀᴢ ʏıʟᴅıᴢʟᴀʀ.
+  WaxOn:
+    name: <bold><gold>ᴄɪʟᴀʟᴀᴍᴀ
+    Description: ᴛᴜʀᴜɴᴄᴜ ʏıʟᴅıᴢʟᴀʀ.
+  SculkSoul:
+    name: <bold><aqua>sᴄᴜʟᴋ ʀᴜʜᴜ
+    Description: ᴄᴀᴍɢöʙᴇɢɪ ʀᴜʜʟᴀʀ.
+Death-Effects:
+  Equip: <prefix> <blue><death-effectname> ᴋᴜşᴀɴıʟᴅı.
+  Unequip: <prefix> <blue><death-effectname> çıᴋᴀʀıʟᴅı.
+  Explosion:
+    name: <bold><dark_red>ᴘᴀᴛʟᴀᴍᴀ
+    Description: ʙᴜᴍ!
+  Firework:
+    name: <bold><gray>ʜᴀᴠᴀɪ ғɪşᴇᴋ ʀᴏᴋᴇᴛɪ
+    Description: |-
+      ᴛᴇʙʀɪᴋʟᴇʀ!
+      sɪᴢ... öʟᴅüɴüᴢ ᴍü?
+  Lightning:
+    name: <bold><white>ʏıʟᴅıʀıᴍ
+    Description: ⚡ ᴢᴀᴘ!
+  PuffOfSmoke:
+    Description: ʙɪʀ ᴅᴜᴍᴀɴ ʙᴜʟᴜᴛᴜɴᴅᴀ ᴋᴀʏʙᴏʟᴜɴ!
+    name: <bold><gray>ᴅᴜᴍᴀɴ ʙᴜʟᴜᴛᴜ
+  DragonBreath:
+    name: <bold><gray>ᴇᴊᴅᴇʀʜᴀ ɴᴇғᴇsɪ
+    Description: ᴇᴊᴅᴇʀʜᴀ sɪsɪɴᴅᴇ ᴅᴀɢıʟıᴘ ʏᴏᴋ ᴏʟᴜɴ.
+  Flames:
+    name: <bold><gold>ᴀʟᴇᴠʟᴇʀ
+    Description: ᴀᴛᴇş ᴠᴇ ᴋıᴠıʟᴄıᴍ ᴘᴀᴛʟᴀᴍᴀʟᴀʀıʏʟᴀ ɪɴғɪʟᴀᴋ ᴇᴅɪɴ!
+  ItemExplode:
+    name: <bold><light_purple>şᴇᴋᴇʀ ᴘᴀᴛʟᴀᴍᴀsı
+    Description: ᴛüᴍ (ᴛᴀᴛʟı) ʏᴇᴍᴇᴋʟᴇʀɪᴍɪᴢ ᴘᴀᴛʟıʏᴏʀ.
+Enabled-SelfMorphView: <prefix> <blue>ᴅöɴüşüᴍʟᴇʀᴅᴇ ᴋᴇɴᴅɪɴɪ ɢöʀᴍᴇ ᴀçıʟᴅı!
+Disabled-SelfMorphView: <prefix> <blue>ᴅöɴüşüᴍʟᴇʀᴅᴇ ᴋᴇɴᴅɪɴɪ ɢöʀᴍᴇ ᴋᴀᴘᴀᴛıʟᴅı!
+Enabled-Gadgets: <prefix> <blue>ᴏʏᴜɴᴄᴀᴋʟᴀʀ ᴀçıʟᴅı!
+Disabled-Gadgets: <prefix> <blue>ᴏʏᴜɴᴄᴀᴋʟᴀʀ ᴋᴀᴘᴀᴛıʟᴅı!
+Not-Allowed-From-Console: <bold><red>ʙᴜ ᴋᴏᴍᴜᴛ ᴋᴏɴsᴏʟᴅᴀɴ çᴀʟışᴛıʀıʟᴀᴍᴀᴢ!
+World-Disabled: <prefix> <bold><red>ʙᴜ ᴅüɴʏᴀᴅᴀ ᴋᴏᴢᴍᴇᴛɪᴋʟᴇʀ ᴅᴇᴠʀᴇ ᴅışı!
+Region-Disabled: <prefix> <bold><red>ʙᴜ ʙöʟɢᴇᴅᴇ ᴋᴏᴢᴍᴇᴛɪᴋʟᴇʀ ᴅᴇᴠʀᴇ ᴅışı!
+Region-Disabled-Category: <prefix> <bold><red>ʙᴜ ʙöʟɢᴇᴅᴇ <category> ᴋᴏᴢᴍᴇᴛɪᴋʟᴇʀɪ ᴅᴇᴠʀᴇ
+  ᴅışı!
+Disabled-Command-Message: <prefix> <bold><red>ᴋᴏᴢᴍᴇᴛɪᴋ ᴋᴜşᴀɴᴍışᴋᴇɴ ʙᴜ ᴋᴏᴍᴜᴛᴜ ᴋᴜʟʟᴀɴᴀᴍᴀᴢsıɴıᴢ!
+Not-Allowed-In-Vanish: <prefix> <bold><red>ɢöʀüɴᴍᴇᴢᴋᴇɴ ᴋᴏᴢᴍᴇᴛɪᴋ ᴋᴜʟʟᴀɴᴀᴍᴀᴢsıɴıᴢ!
+Too-Long: çᴏᴋ ᴜᴢᴜɴ, ᴛᴇᴋʀᴀʀ ᴅᴇɴᴇʏɪɴ.
+Cannot-Disable-Gadgets: <prefix> <bold><red>ᴏʏᴜɴᴄᴀᴋʟᴀʀı ᴋᴀᴘᴀᴛᴀᴍᴀᴢsıɴıᴢ.
+Must-Remove:
+  Hats: <prefix> <bold><red>şᴀᴘᴋᴀ ᴋᴜşᴀɴᴍᴀᴋ ɪçɪɴ ᴋᴀsᴋıɴıᴢı çıᴋᴀʀᴍᴀʟısıɴıᴢ!
+  Suits:
+    HELMET: <prefix> <bold><red>ᴋᴏsᴛüᴍ ᴋᴀsᴋı ᴋᴜşᴀɴᴍᴀᴋ ɪçɪɴ ᴋᴀsᴋıɴıᴢı çıᴋᴀʀᴍᴀʟısıɴıᴢ!
+    CHESTPLATE: <prefix> <bold><red>ᴋᴏsᴛüᴍ ɢöɢüsʟüɢü ᴋᴜşᴀɴᴍᴀᴋ ɪçɪɴ ɢöɢüsʟüɢüɴüᴢü çıᴋᴀʀᴍᴀʟısıɴıᴢ!
+    LEGGINGS: <prefix> <bold><red>ᴋᴏsᴛüᴍ ᴘᴀɴᴛᴏʟᴏɴᴜ ᴋᴜşᴀɴᴍᴀᴋ ɪçɪɴ ᴘᴀɴᴛᴏʟᴏɴᴜɴᴜᴢᴜ çıᴋᴀʀᴍᴀʟısıɴıᴢ!
+    BOOTS: <prefix> <bold><red>ᴋᴏsᴛüᴍ ʙᴏᴛᴜ ᴋᴜşᴀɴᴍᴀᴋ ɪçɪɴ ʙᴏᴛʟᴀʀıɴıᴢı çıᴋᴀʀᴍᴀʟısıɴıᴢ!
+  Emotes: <prefix> <bold><red>ɪғᴀᴅᴇ ᴋᴜşᴀɴᴍᴀᴋ ɪçɪɴ ᴋᴀsᴋıɴıᴢı çıᴋᴀʀᴍᴀʟısıɴıᴢ!
+  Gadgets: <prefix> <bold><red>ᴏʏᴜɴᴄᴀᴋ ᴋᴜşᴀɴᴍᴀᴋ ɪçɪɴ <slot>. ʜıᴢʟı ᴇʀɪşɪᴍ ʏᴜᴠᴀsıɴı
+    ʙᴏşᴀʟᴛᴍᴀʟısıɴıᴢ!
+  Mounts: <prefix> <bold><red>ʙᴜ ʙɪɴᴇɢɪ ᴋᴜşᴀɴᴍᴀᴋ ɪçɪɴ <slot>. ʜıᴢʟı ᴇʀɪşɪᴍ ʏᴜᴠᴀsıɴı
+    ʙᴏşᴀʟᴛᴍᴀʟısıɴıᴢ!
+Use-Rename-Pet-Command: <prefix> <red>ᴀᴅʟᴀɴᴅıʀᴍᴀᴋ ɪçɪɴ <yellow>/uc rename</yellow>
+  ᴋᴏᴍᴜᴛᴜɴᴜ ᴋᴜʟʟᴀɴıɴ.
+Prefix: <italic><bold>ᴋᴏᴢᴍᴇᴛɪᴋ >
+Commands-Disabled-During-Chest: <prefix> <bold><red>sᴀɴᴅıᴋ ᴀçᴀʀᴋᴇɴ ᴋᴏᴍᴜᴛ ᴋᴜʟʟᴀɴᴀᴍᴀᴢsıɴıᴢ!
+No-Buy-Key-Permission: <prefix> <red><bold>ʜᴀᴢɪɴᴇ ᴀɴᴀʜᴛᴀʀı sᴀᴛıɴ ᴀʟᴍᴀʏᴀ ʏᴇᴛᴋɪɴɪᴢ ʏᴏᴋ!
+Particles-Minimal-In-Client: <yellow>ɪsᴛᴇᴍᴄɪ ᴀʏᴀʀʟᴀʀıɴıᴢᴅᴀ ᴘᴀʀçᴀᴄıᴋʟᴀʀ "ᴀsɢᴀʀɪ" ᴏʟᴀʀᴀᴋ
+  ᴀʏᴀʀʟı, ʙᴜ ʏüᴢᴅᴇɴ ᴘᴀʀçᴀᴄıᴋʟᴀʀı ɢöʀᴇᴍᴇʏᴇᴄᴇᴋsɪɴɪᴢ.
+Cosmetics-Toggled-Off: <prefix> <blue>ᴋᴏᴢᴍᴇᴛɪᴋʟᴇʀ ᴋᴀᴘᴀᴛıʟᴅı.
+Cosmetics-Toggled-On: <prefix> <blue>ᴋᴏᴢᴍᴇᴛɪᴋʟᴇʀ ᴀçıʟᴅı.
+Invalid-Category: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ᴋᴀᴛᴇɢᴏʀɪ!
+Invalid-Cosmetic: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ᴋᴏᴢᴍᴇᴛɪᴋ!
+Invalid-Player: <prefix> <bold><red>ɢᴇçᴇʀsɪᴢ ᴏʏᴜɴᴄᴜ!
+Must-Specify-Player: <prefix> <bold><red>ʙɪʀ ᴏʏᴜɴᴄᴜ ʙᴇʟɪʀᴛᴍᴇʟɪsɪɴɪᴢ!
+Invalid-Number: '<prefix> <bold><red>ɢᴇçᴇʀsɪᴢ sᴀʏı: <value>'
+Treasure-Keys-Given: <green><playername> ᴀᴅʟı ᴏʏᴜɴᴄᴜʏᴀ <keys> ᴀɴᴀʜᴛᴀʀ ᴠᴇʀɪʟᴅɪ.
+Ammo-Given: <green><playername> ᴀᴅʟı ᴏʏᴜɴᴄᴜʏᴀ <ammo> ᴀᴅᴇᴛ <gadgetname> ᴄᴇᴘʜᴀɴᴇsɪ ᴠᴇʀɪʟᴅɪ.

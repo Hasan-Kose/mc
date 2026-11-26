@@ -1,0 +1,204 @@
+# DOCUMENTATION: https://docs.artillex-studios.com/axtrade.html
+# ITEM BUILDER: https://docs.artillex-studios.com/item-builder.html
+
+# ----- SETTINGS -----
+
+title: '&f七七七七七七七七'
+# a gui can have 1-6 rows
+rows: 6
+
+# ----- SLOTS -----
+
+# the slots where the items can be placed
+# make sure to not put decorative items or currency items in the these slots
+# the own-slots and partner-slots must have an equal amount of slots
+own-slots:
+- 9-12
+- 18-21
+- 27-30
+- 36-39
+- 45-48
+
+partner-slots:
+- 14-17
+- 23-26
+- 32-35
+- 41-44
+- 50-53
+
+# ----- ITEMS -----
+
+# items on your side
+own:
+  confirm-item:
+    slot: 0
+    # you can use these placeholders:
+    # %own-name%"
+    # %partner-name%
+    accept:
+      material: PAPER
+      custom-model-data: 63
+      # if you want, you can add head textures, like this:
+      #material: "PLAYER_HEAD"
+      #texture: "%own-head%"
+      name: '&r&a&lᴛᴀᴋᴀꜱı ᴏɴᴀʏʟᴀ'
+      lore:
+      - '&r&8· &7Her iki teklifteki eşyaları ve'
+      - '&r&8· &7miktarları son kez kontrol edin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴅᴜʀᴜᴍ'
+      - '&r&8▸ &7Onayınız &8› &c✖ Onaylanmadı'
+      - '&r&8▸ &7İki onayla geri sayım başlar.'
+      - ' '
+      - '&r&a➥ &fTakas teklifinizi onaylamak için &etıklayın&7.'
+    cancel:
+      material: PAPER
+      custom-model-data: 64
+      name: '&c&lᴏɴᴀʏı ɢᴇʀɪ ᴀʟ'
+      lore:
+      - '&r&8· &7Teklifiniz onaylandı. Eşya veya miktar'
+      - '&r&8· &7değiştirmek için onayınızı geri alın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴅᴜʀᴜᴍ'
+      - '&r&8▸ &7Onayınız &8› &a✔ Onaylandı'
+      - ' '
+      - '&r&c➥ &fOnayı geri almak için &etıklayın&7.'
+  # you can define as many currencies as you want, but make sure to copy them to the 'partner' section too!
+  currency1:
+    slot: 1
+    # you need Vault installed for this
+    currency: Vault
+    material: PAPER
+    custom-model-data: 142
+    name: '&r&a&lᴘᴀʀᴀ ᴛᴇᴋʟɪꜰɪɴɪᴢ'
+    # you can use these placeholders:
+    #  %amount% (the amount the player set)
+    #  %tax-amount% (amount after tax)
+    #  %tax-percent% (the % of tax on the currency)
+    #  %tax-fee% (amount taken because of tax)
+    lore:
+    - '&r&8· &7Karşı tarafa göndermek istediğiniz'
+    - '&r&8· &7para miktarını belirleyin.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɪşʟᴇᴍ öᴢᴇᴛɪ'
+    - '&r&8▸ &7Teklifiniz &8› &f%amount% ⛃'
+    - '&r&8▸ &7Vergi kesintisi &8› &c%tax-fee% ⛃'
+    - '&r&8▸ &7Karşı tarafa geçecek &8› &a%tax-amount% ⛃'
+    - ' '
+    - '&r&#33EEBB➥ &fPara teklifinizi düzenlemek için &etıklayın&7.'
+  currency2:
+    slot: 2
+    currency: Experience
+    material: EXPERIENCE_BOTTLE
+    name: '&r&e&lᴅᴇɴᴇʏɪᴍ ᴛᴇᴋʟɪꜰɪɴɪᴢ'
+    lore:
+    - '&r&8· &7Takas teklifinize deneyim puanı'
+    - '&r&8· &7ekleyin veya miktarı değiştirin.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɪşʟᴇᴍ öᴢᴇᴛɪ'
+    - '&r&8▸ &7Teklifiniz &8› &f%amount% puan'
+    - '&r&8▸ &7Karşı tarafa geçecek &8› &a%tax-amount% puan'
+    - ' '
+    - '&r&#33EEBB➥ &fDeneyim teklifinizi düzenlemek için &etıklayın&7.'
+
+# items on your trade partner's side
+partner:
+  confirm-item:
+    slot: 8
+    # you can also use these placeholders:
+    # %own-name%"
+    # %partner-name%
+    accept:
+      material: PAPER
+      custom-model-data: 63
+      # if you want, you can add head textures, like this:
+      #material: "PLAYER_HEAD"
+      #texture: "%partner-head%"
+      name: '&r&6&lᴏɴᴀʏ ʙᴇᴋʟᴇɴɪʏᴏʀ'
+      lore:
+      - '&r&8· &7Karşı taraf henüz onay vermedi.'
+      - '&r&8· &7Bu sırada iki teklifi de inceleyin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴅᴜʀᴜᴍ'
+      - '&r&8▸ &7Oyuncu &8› &f%partner-name%'
+      - '&r&8▸ &7Onay &8› &e(⌛) Bekleniyor'
+    cancel:
+      material: PAPER
+      custom-model-data: 64
+      name: '&a&lᴋᴀʀşı ᴛᴀʀᴀғ ᴏɴᴀʏʟᴀᴅı'
+      lore:
+      - '&r&8· &7Karşı taraf takası onayladı.'
+      - '&r&8· &7Takas için iki tarafın da onayı gerekir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴅᴜʀᴜᴍ'
+      - '&r&8▸ &7Oyuncu &8› &f%partner-name%'
+      - '&r&8▸ &7Onay &8› &a(✔) Onayladı'
+  currency1:
+    slot: 7
+    currency: Vault
+    material: PAPER
+    custom-model-data: 142
+    name: '&r&a&lᴋᴀʀşı ᴛᴀʀᴀꜰıɴ ᴘᴀʀᴀ ᴛᴇᴋʟɪꜰɪ'
+    # you can use these placeholders:
+    #  %amount% (the amount the player set)
+    #  %tax-amount% (amount after tax)
+    #  %tax-percent% (the % of tax on the currency)
+    #  %tax-fee% (amount taken because of tax)
+    lore:
+    - '&r&8· &7Karşı tarafın teklifini ve hesabınıza'
+    - '&r&8· &7geçecek tutarı buradan inceleyin.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɪşʟᴇᴍ öᴢᴇᴛɪ'
+    - '&r&8▸ &7Oyuncu &8› &f%partner-name%'
+    - '&r&8▸ &7Teklif edilen &8› &f%amount% ⛃'
+    - '&r&8▸ &7Vergi kesintisi &8› &c%tax-fee% ⛃'
+    - '&r&8▸ &7Hesabınıza geçecek &8› &a%tax-amount% ⛃'
+  currency2:
+    slot: 6
+    currency: Experience
+    material: EXPERIENCE_BOTTLE
+    name: '&r&e&lᴋᴀʀşı ᴛᴀʀᴀꜰıɴ ᴅᴇɴᴇʏɪᴍ ᴛᴇᴋʟɪꜰɪ'
+    lore:
+    - '&r&8· &7Karşı tarafın takasa eklediği deneyim'
+    - '&r&8· &7puanını buradan inceleyin.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɪşʟᴇᴍ öᴢᴇᴛɪ'
+    - '&r&8▸ &7Oyuncu &8› &f%partner-name%'
+    - '&r&8▸ &7Teklif edilen &8› &f%amount% puan'
+    - '&r&8▸ &7Size geçecek &8› &a%tax-amount% puan'
+
+decoration-own-offer:
+  slot: 3
+  material: LIME_STAINED_GLASS_PANE
+  name: '&r&a&l◀ ᴛᴇᴋʟɪꜰɪɴɪᴢ'
+  lore:
+  - '&r&8· &7Vermek istediğiniz eşyaları soldaki'
+  - '&r&8· &7boş yuvalara yerleştirin.'
+  - ''
+  - '&r&#33EEBB➥ &fPara veya deneyim eklemek için'
+  - '&r&7üst sıradaki ilgili simgeye &etıklayın&7.'
+
+decoration-partner-offer:
+  slot: 5
+  material: LIGHT_BLUE_STAINED_GLASS_PANE
+  name: '&r&b&l▶ ᴋᴀʀşı ᴛᴀʀᴀꜰıɴ ᴛᴇᴋʟɪꜰɪ'
+  lore:
+  - '&r&8· &7Karşı tarafın eşyaları sağda görünür.'
+  - '&r&8· &7Para ve deneyim teklifleri üst sıradadır.'
+  - ''
+  - '&r&#33EEBB➥ &fMiktarı görmek için simgenin üzerine gelin.'
+
+decoration-example:
+  slot:
+  - 4
+  - 13
+  - 22
+  - 31
+  - 40
+  - 49
+  material: PAPER
+  custom-model-data: 100009
+  name: ' '
+
+# do not change this
+version: 1

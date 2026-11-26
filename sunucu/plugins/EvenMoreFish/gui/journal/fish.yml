@@ -1,0 +1,149 @@
+# Configuration for the Journal GUI, shown after clicking the journal button in /emf gui, after selecting a rarity.
+
+title: <dark_blue>Balık Günlüğü
+layout:
+- '    a    '
+- ' fffffff '
+- ' fffffff '
+- ' fffffff '
+- ' fffffff '
+- '    x    '
+filler: gray_stained_glass_pane
+# The character to use for fish items
+fish-character: f
+
+# How to sort the fish. Valid options are: alphabetical, weight, index. (Default: alphabetical)
+sort-type: alphabetical
+
+# Whether to show the undiscovered-fish config below when a fish has not been caught by the player.
+hide-undiscovered-fish: true
+
+# The message to display when a fish has no data.
+# This does not support formatting.
+unknown-message: Bilinmiyor
+
+# How undiscovered fish should look
+undiscovered-fish:
+  item:
+    material: iron_bars
+    displayname: <dark_gray>Keşfedilmemiş Balık
+  lore:
+  - ''
+  - <white>Bu balığı tuttuğunuzda
+  - <white>burada açılır.
+
+# How caught fish should look. Changing the material will not work, as it always uses the fish item as a base
+fish-item:
+  item:
+    displayname: <white>{fishname}
+    lore:
+    - ''
+    - '<white>Tutulan: {times-caught}x'
+    - '<white>En büyük boy: {largest-size} cm'
+    - '<white>En küçük boy: {smallest-size} cm'
+    - '<white>Bulunma tarihi: {discover-date}'
+    - ''
+    - '<white>Keşfeden: {discoverer}'
+    - '<white>Sunucudaki en büyük: {server-largest} cm'
+    - '<white>Sunucudaki en küçük: {server-smallest} cm'
+    - '<white>Sunucuda tutulan: {server-caught}x'
+  lore:
+  - ''
+  - '<white>Tutulan: {times-caught}x'
+  - '<white>En büyük boy: {largest-size} cm'
+  - '<white>En küçük boy: {smallest-size} cm'
+  - '<white>Bulunma tarihi: {discover-date}'
+  - ''
+  - '<white>Keşfeden: {discoverer}'
+  - '<white>Sunucudaki en büyük: {server-largest} cm'
+  - '<white>Sunucudaki en küçük: {server-smallest} cm'
+  - '<white>Sunucuda tutulan: {server-caught}x'
+
+rarity-item:
+  item:
+    displayname: <white>{rarityname}
+
+info:
+  item:
+    material: book
+    displayname: <red>BİLGİ
+    lore:
+    - <yellow>Bu nadirlikte tuttuğunuz tüm balıkları
+    - <yellow>burada görebilirsiniz.
+  character: a
+  lore:
+  - <yellow>Bu nadirlikte tuttuğunuz tüm balıkları
+  - <yellow>burada görebilirsiniz.
+
+exit:
+  item:
+    material: pufferfish
+    displayname: <red>Geri Dön
+    lore:
+    - <yellow>Günlüğe dönmek için tıklayın.
+  glowing: true
+  character: x
+  click-action: open-journal-menu
+  lore:
+  - <yellow>Günlüğe dönmek için tıklayın.
+
+# Page Buttons
+next-page:
+  item:
+    material: paper
+    displayname: <aqua>Sonraki Sayfa
+    lore:
+    - <yellow>Sonraki sayfaya gidin.
+  fallback-item:
+    material: barrier
+    displayname: <aqua>Sonraki Sayfa
+    lore:
+    - <yellow>Son sayfadasınız.
+  character: n
+  page-action: next
+
+last-page:
+  item:
+    material: arrow
+    displayname: <aqua>Son Sayfa
+    lore:
+    - <yellow>Son sayfaya gidin.
+  fallback-item:
+    material: barrier
+    displayname: <aqua>Son Sayfa
+    lore:
+    - <yellow>Son sayfadasınız.
+  character: l
+  page-action: last
+
+previous-page:
+  item:
+    material: paper
+    displayname: <aqua>Önceki Sayfa
+    lore:
+    - <yellow>Önceki sayfaya gidin.
+  fallback-item:
+    material: barrier
+    displayname: <aqua>Önceki Sayfa
+    lore:
+    - <yellow>İlk sayfadasınız.
+  character: p
+  page-action: previous
+
+first-page:
+  item:
+    material: arrow
+    displayname: <aqua>İlk Sayfa
+    lore:
+    - <yellow>İlk sayfaya gidin.
+  fallback-item:
+    material: barrier
+    displayname: <aqua>İlk Sayfa
+    lore:
+    - <yellow>İlk sayfadasınız.
+  character: f
+  page-action: first
+
+# ATTENTION ATTENTION ATTENTION
+# DO NOT EDIT THIS VALUE OR THINGS WILL BREAK!!!
+version: 1

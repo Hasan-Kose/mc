@@ -1,0 +1,66 @@
+# =====================================================================
+# AT-PinataParty — Français
+#
+# Choisissez le fichier utilisé par le plugin avec « language » dans
+# config.yml. Toute clé absente de ce fichier reprend la version
+# anglaise (lang/en_US.yml).
+#
+# Mise en forme des couleurs disponible dans chaque valeur :
+#   &a, &l, &r, ...             codes de couleur/format classiques
+#   &#RRGGBB / #RRGGBB          couleur hexadécimale
+#   #{RRGGBB} / <SOLID:RRGGBB>  couleur hexadécimale, forme balise
+#   <gradient:#RRGGBB:#RRGGBB>texte</gradient>
+#   <GRADIENT:RRGGBB>texte</GRADIENT:RRGGBB>
+#   <RAINBOW>texte</RAINBOW>
+#   &s0 ... &q4                 palette nommée de 125 couleurs
+# =====================================================================
+
+# Version du schéma de langue. Le plugin s'en sert pour ajouter les
+# nouveaux messages lors d'une mise à jour. Ne PAS modifier à la main.
+lang-version: 1
+
+prefix: '&d&lPinata &7»'
+
+# Messages généraux
+no-permission: '%prefix% &cVous n''avez pas la permission de faire cela.'
+reloaded: '%prefix% &aConfiguration rechargée avec succès.'
+unknown-command: '%prefix% &cCommande inconnue. Utilisez /pp help pour de l''aide.'
+invalid-location: '%prefix% &cEmplacement « %location% » introuvable.'
+location-set: '%prefix% &aL''emplacement « %location% » a été défini sur votre position actuelle.'
+pinata-not-active: '%prefix% &cAucune Pinata Party n''est en cours.'
+pinata-spawn-failed: '%prefix% &cImpossible de faire apparaître la piñata. Vérifiez la console.'
+pinata-stopped: '%prefix% &cLa Pinata Party a été arrêtée.'
+player-only: '%prefix% &cCette commande ne peut être exécutée que par un joueur.'
+summon-success: '%prefix% &aUne piñata a été invoquée à &e%location%&a.'
+max-pinatas-reached: '%prefix% &cImpossible d''invoquer plus de piñatas ! Limite atteinte (&e%count%&c/&e%limit%&c).'
+
+# Message d'aide
+help-message:
+- '&d&lAide PinataParty'
+- '&d/pp summon <emplacement> &7- Invoque une piñata à l''emplacement indiqué.'
+- '&d/pp summonhere &7- Invoque une piñata à votre position.'
+- '&d/pp setspawn <nom> &7- Enregistre un emplacement d''apparition.'
+- '&d/pp stop &7- Arrête la Pinata Party en cours.'
+- '&d/pp reload &7- Recharge la configuration.'
+
+# Messages du compte à rebours
+pinata-spawning:
+  title: '&d&lPréparez-vous !'
+  subtitle: '&fUne piñata va bientôt apparaître !'
+  countdown: '%prefix% &eUne Pinata Party commence dans &a%time% &esecondes !'
+
+pinata-spawned: '%prefix% &aUne piñata est apparue à &b%location%&a ! Allez la trouver !'
+pinata-despawned: '%prefix% &cLa Pinata Party a été interrompue.'
+
+# Messages de coups
+pinata-hit: '%prefix% &aVous avez touché la piñata !'
+# Affiché uniquement si « pinata.broadcast-hits » est activé dans config.yml.
+pinata-hit-broadcast: '%prefix% &e%player% &aa frappé la piñata ! &7(&c%hits%&7/&c%total_hits%&7)'
+pinata-hit-miss: '%prefix% &eVous avez raté la piñata !'
+pinata-hit-cooldown: '%prefix% &cAttendez un instant avant de frapper à nouveau !'
+
+# Messages de fin
+pinata-death:
+  title: '&d&lPinata Party terminée !'
+  subtitle: '&fMerci d''avoir participé !'
+  chat: '%prefix% &aLa piñata a été détruite ! Tout le monde reçoit une récompense !'

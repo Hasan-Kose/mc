@@ -1,0 +1,1363 @@
+# Citizens NPC Storage
+last-created-npc-id: 24
+npc:
+  '1':
+    name: Rewards
+    uuid: c523ddf0-eb91-4fc0-a949-b461793a0784
+    traits:
+      type: PLAYER
+      location:
+        bodyYaw: -30.364658
+        world: lobby
+        x: 4.5
+        y: 118.0
+        z: 7.5
+        yaw: -30.3647
+        pitch: -4.8447
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      skintrait:
+        signature: EqPLIv+a+RFr7pKtveBhGNkjf8hZixqqQ09W3qMOpXivBZkAVLHENS+CAU3s3H69GdNcSnED0TNRy186JUXnk1KbtG0Q8ThMarLWf2XvC5bSUysiOSUIuRAqXcvJ0fCXjlQ70JdpvOLwEQfU2lEVv9/tyf7OivuqRNqtv44gIHtCWUJr3cBMnt09aNqaXd/CL7PHmIUlapYNNC6dCfKSRkCFk3MQBh07TsfOMS39xECb2COp5ExCogdCfy4tjrEEoVLmTKS0JM5+7LLwyrpEN3o/sWmhRxIOEX0OQbJj+WqEtCSdSZnxerlG5e1hH0+r5EWEFLKcV2R1sx9gqKcbnqLO/0HtaUnpBPal/HlO46SOS3L9tOhev1szP/q+sp+oDJ3rqbY8rDTB+95DKxGgNxzuNSHUcpflez2UH9tszcLeibd+eu7GmYtOG0b+t0xW8IZgsBgNyblSzpLEAYYl8glFTa7XIzdX7Jk2ARBAdFIuXfe5Kjkwf/2AE+ctffkqzFY973vhFwp3OmTv3hkB9I6gU6pGizhDXyqk1CQzXqk7UFL8iIjzKkIq9F7kMSujpKZ99kNyZfg+fBvPrgT+/vlvkgJsX5sU04aVY5FGQ0fMoDegnBhEIkoCvGzOOo0Nzj4LCH8SwAWsMmb9grEJ2osGyXQ3S4EwcGuo4oSVO1I=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTcyODA1NDg1OTAzNSwKICAicHJvZmlsZUlkIiA6ICJmZDM2MzE4MzZlZjU0MThmYjhiZjI1N2FkYjExY2NlNSIsCiAgInByb2ZpbGVOYW1lIiA6ICJXaXphcmQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTMxNWRjNzRiNTQxMDUxMTAxODhlZGQwYzU0MmQ4NjZhNjM3ZjE1NzUzNmNhZjAzNzhhMDZkNTRjNWI3ZWQ1MSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9
+      hologramtrait:
+        lineHeight: 0.3
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      commandtrait:
+        commands:
+        - command: rewards
+          hand: RIGHT
+          player: true
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+    metadata:
+      cached-skin-uuid: d7e1b4b3-0881-4917-afef-11beec4a2909
+      cached-skin-uuid-name: rewards
+      nameplate-visible: 'false'
+  '2':
+    name: Rtp
+    uuid: 1cbbad5c-ca91-424c-a6ec-87ae91895f3a
+    traits:
+      type: PLAYER
+      location:
+        bodyYaw: 30.520187
+        world: lobby
+        x: 16.5
+        y: 119.0
+        z: 4.5
+        yaw: 30.5202
+        pitch: -1.2211
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      skintrait:
+        skinName: 3e6cc417-e70a-46d8-891d-6a0380ee3fb8
+        signature: Iv+u1JiMG4WV1lLDUaTCrCSlM4gPkYydjNdBQ1xHZlfRXIJgFeiq/H5m2LXt7UUWNu34B+6zF8Q6qFRT47kOh4tZwez6zEEncnVyFJmvEJylyukzDkMhsOczkfKEKHSiqoKYyASptwYo40jTcy5q5ZqMBli/z82e2mOKgLI11aWXilhZKid9hY1tvCNudN9ynwn1ZFYYznQzl2jkRUiFAiXWxIhkyQYAXp1xdbvByuuyqglBHN6kHkmNEsm7EgW0H+TDsUed1cYEvX0ugRsZpPP7dalQUJZfqiInTsW7u1M5m8jtovIAmqbEnMnv/Gs0Wh5W9G0J1ZKkYX4AqQ4bgst7s0G4kSCeDTZ0lT6MdlzMRF3pYrHcnyNgjbuyDJ/40u7Ja4i0IWgU2Dua84AI7bye39XxrnHZCdXzzPK3nkqzxjFUtuwgWJZZ5zWNhIVJmcbdJvsVibEHidsK+MI341sDzaynjG78lYtuScQ13nVPBoq3dJDPGnFKOp+tNL2eA6le1X/KFFCt56PUyjAMUwwjt7n9mp8ct32ZOijYk8OCyYahqbePWm3/2HGKvdFU8l0onxPzqPyByL9xpMU1G/BLoA0EN6qVLgafrd4Ol+6JTIijMBV05TvbpZI4SXA/LbTxsY9yjuZBcSRliGjVIvUgtSUpCn4EiyL5UY48R0Y=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTczNzI1ODUzNDU5NywKICAicHJvZmlsZUlkIiA6ICJlMTNhY2EzZWRlMDQ0YmI5YmY4NGNmMmIyNTM0ZGFjNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJNckxhZ1N3aXRjaGEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGIzMzQ2NTJhZjE0ZGIzNzdhYzJkNjQ3ZTRmYzQxNjEyZWJlOTcwMmY3Y2Y0NTEzYzBhYzQzNDZjMzYxNzVjZiIKICAgIH0KICB9Cn0=
+      hologramtrait:
+        lineHeight: 0.3
+      commandtrait:
+        commands:
+        - command: rtp
+          hand: RIGHT
+          player: true
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+    metadata:
+      nameplate-visible: 'false'
+      cached-skin-uuid: cd1c8ac8-ee0d-4fab-af37-cd1f8d8007c5
+      cached-skin-uuid-name: 3e6cc417-e70a-46d8-891d-6a0380ee3fb8
+  '6':
+    name: Bounty
+    uuid: 3c5d04db-0c45-41eb-8d4d-546bc97ab0eb
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: -145.51439
+        world: lobby
+        x: -11.5
+        y: 116.0
+        z: -94.5
+        yaw: -145.5144
+        pitch: -4.3914
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+      commandtrait:
+        commands:
+          '1':
+            command: dm open bounty <p>
+            hand: RIGHT
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      type: PLAYER
+      skintrait:
+        signature: ntEecRUmRPofc8FyKGdUnSdcB3x14WPRXgbAQEifChFLo8xcy9rkEz7ncbk8cjQdxrXgsnd1foVPQx6XXxkUDv+QjtIl1/HpNZ9locvZJ6jkG5HXGYX53gQ3/u4e7mMrgPH4HLNdJpJurlDIVgWSENGFlpYhOj2MKCr6LNTSn9Aphe5SQ4IqU/Hn5sHsSzko05a1WrsEfJdSo4K2+aRi8JjW2R7vf90jDdG5uM5VeJaOzz6rVI9WfGzIq0p4NMUOc2Pjlj0STV+pDZQyaHwBPoKpRQES7aKUD7SzQAyQxBztbGf3GkMQVP1Rdfl2cyueEOCeIhGTOyvkxNxWhd2IrjRw0aIG9fTep2Hz2Y0SutcVORYfUjzXvo9fb2SYHx+P5xWBWJlPGH2TH2BmAMy/Li/ABnVbVKl814sMHqwIbqJEVG9SPeJmn/vu1KtZb+bmuL96hYvvI05uWHavsX0RWN2vH3mXpOiCwhs19JrpXBLDopcN1Xt6p3y7VVkjU2By6T/9Cc1AFs4iwvhsbMQPj56udT7EQkYUBy8hhnO3OCtIBIkVP6XKoEFx91jS+CGyuR6+sDdaWhyhB6WhT4ioWVjup+EFRYO7yYRxa13PPdCzRrIGufMn9TD0DXok+2DsOU6ubCwbPWTJyN3H2sSZdiD0ebPP4gIXSynI9cjvdrE=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYyMzg1MTk2ODI0OCwKICAicHJvZmlsZUlkIiA6ICI0NWY3YTJlNjE3ODE0YjJjODAwODM5MmRmN2IzNWY0ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJfSnVzdERvSXQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGE4NzgxZjNiNDM1ZGQyNmZkZDk5M2MwY2Q2NGI1YTE2ZGYwOGEzNmRjZWE4NDk2OWQxZDZhYTY3NGMzODMyOCIKICAgIH0KICB9Cn0=
+        skinName: c835eb72-d9c2-46ad-988a-f7f927ec5884
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+    metadata:
+      nameplate-visible: 'false'
+      cached-skin-uuid: 5e93dd3e-2dab-40c0-b0b5-71978332ebfa
+      cached-skin-uuid-name: c835eb72-d9c2-46ad-988a-f7f927ec5884
+  '4':
+    metadata:
+      cached-skin-uuid: 03ee2b5a-3429-4b16-ba97-b9c27a4dbaed
+      cached-skin-uuid-name: 9a19d8fd-7388-4de0-b77c-75a8580aa616
+      nameplate-visible: 'false'
+    name: Backpacks
+    uuid: 9e2b3689-22ff-4450-a337-70b433e4e23a
+    traits:
+      skintrait:
+        signature: tRetr81IfuZySzGGeJqfHPDMyowmneCRjA1akjQNkFH8dA0nXb4oaZi52vSG5tl3IgygIoughd9R0bUoeqDk3clRxUkkamRpbJvUrk6y/GnuWr9mkZX4b5PB5IpJvmalMTi8w6w4nthjSOvaOS070xa7ua44qBkYdyE2AYSu1TLyWXKadXl7Gpt9nBUo2f2WqNMhwf40evON+DTUp/Yt8B3S2hUdRibulii3P2jmHUaD6Ak1jbzv+dX/e3LMXVPDSX7QTPQUzAZvxSc3J511TGcPuXLrEOuIuanzyG71biAmAPKRQiGw5bi4JM7Sx60p6D/cipPV5B/1oDz3ZlZz3/9DaqUKDbRDVzYB/kBa4BeI0UeKwpE+ZYfDFKPDsgNV6TcTAgN7FaKNmjooKXDCMSFz4qThSQLbzieuG2BugGhjOJ4YtcD1a9r3GmSz55DlRPGFMRCvV7xsGubX+2yKZb3b6nq5qYz8f3IsmwKXsmzCQRt0X660ZNaozM/BL9sDs9i6PooUTwcDenEOxn7I2szdvjoTd8GFanaq/YYFYzqqmGeHGyV8e7y//azp0RgGfDh2AffrldAIB7cI+CvEMZfCc39P2AjIsMiQJ+XihtKjsu/+o1Gsh5iII69lx2IGXc6rxqD0OVou07wsoHwkFMKtfFZjtYuPV2RJmdOu7F8=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYxNTk5ODgyODI3OSwKICAicHJvZmlsZUlkIiA6ICIwNWQ0NTNiZWE0N2Y0MThiOWI2ZDUzODg0MWQxMDY2MCIsCiAgInByb2ZpbGVOYW1lIiA6ICJFY2hvcnJhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Q3NWRmOTVmODg5NmU3OGU2ZmU0YTE0NDJiNGZhODNkYzQ5ZTkzMjBlMmJhNzMxODkxY2U1YTQyNjM4OTY3ODYiCiAgICB9CiAgfQp9
+        skinName: 9a19d8fd-7388-4de0-b77c-75a8580aa616
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: -45.566025
+        world: lobby
+        x: -9.5
+        y: 118.0
+        z: -21.5
+        yaw: -45.566
+        pitch: -2.0506
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+      commandtrait:
+        commands:
+        - command: dm open backpacks <p>
+          hand: RIGHT
+      type: PLAYER
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      equipment:
+        off_hand:
+          type: flint
+          amount: 1
+          editable_components:
+            display_name: §x§B§7§8§E§1§6§lᴍᴇᴅɪᴜᴍ ʙᴀᴄᴋᴘᴀᴄᴋ
+            edited: false
+          meta: rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABXQAAj09dAAJbWV0YS10eXBldAAMZGlzcGxheS1uYW1ldAARY3VzdG9tLW1vZGVsLWRhdGF0ABJQdWJsaWNCdWtraXRWYWx1ZXN1cQB+AAYAAAAFdAAISXRlbU1ldGF0AApVTlNQRUNJRklDdACzeyJ0ZXh0IjoiIiwiZXh0cmEiOlt7InRleHQiOiLhtI3htIfhtIXJquG0nOG0jSDKmeG0gOG0hOG0i+G0mOG0gOG0hOG0iyIsImNvbG9yIjoiI0I3OEUxNiIsImJvbGQiOnRydWUsIml0YWxpYyI6ZmFsc2UsInVuZGVybGluZWQiOmZhbHNlLCJzdHJpa2V0aHJvdWdoIjpmYWxzZSwib2JmdXNjYXRlZCI6ZmFsc2V9XX1zcQB+AABzcQB+AAN1cQB+AAYAAAAFcQB+AAh0AAZmbG9hdHN0AAVmbGFnc3QAB3N0cmluZ3N0AAZjb2xvcnN1cQB+AAYAAAAFdAAPQ3VzdG9tTW9kZWxEYXRhc3IAJmphdmEudXRpbC5Db2xsZWN0aW9ucyRVbm1vZGlmaWFibGVMaXN0/A8lMbXsjhACAAFMAARsaXN0dAAQTGphdmEvdXRpbC9MaXN0O3hyACxqYXZhLnV0aWwuQ29sbGVjdGlvbnMkVW5tb2RpZmlhYmxlQ29sbGVjdGlvbhlCAIDLXvceAgABTAABY3QAFkxqYXZhL3V0aWwvQ29sbGVjdGlvbjt4cHNyABNqYXZhLnV0aWwuQXJyYXlMaXN0eIHSHZnHYZ0DAAFJAARzaXpleHAAAAABdwQAAAABc3IAD2phdmEubGFuZy5GbG9hdNrtyaLbPPDsAgABRgAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHBBAAAAeHEAfgAgc3EAfgAac3EAfgAfAAAAAHcEAAAAAHhxAH4AJXNxAH4AGnNxAH4AHwAAAAB3BAAAAAB4cQB+ACdzcgARamF2YS51dGlsLkNvbGxTZXJXjqu2OhuoEQMAAUkAA3RhZ3hwAAAABHcEAAAAAHh0AEp7CiAgICAiYmFja3BhY2twbHVzOmJhY2twYWNrdGllciI6IDIsCiAgICAiYmFja3BhY2twbHVzOmJhY2twYWNrdXNlZCI6IDAKfQ==
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,equipment,inventory,type,targetable,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '12':
+    metadata:
+      cached-skin-uuid: e57824a7-ddba-472c-93a8-43efb2f4c4e5
+      cached-skin-uuid-name: 72d5797a-b7ef-4549-a9b2-1768868b00fc
+      nameplate-visible: 'false'
+    name: AuctionHouse
+    uuid: ed5382bc-d490-47e7-8c86-3bf1c6f7a1dd
+    traits:
+      skintrait:
+        signature: pXg29dsI42NToXhXtC4nIW4H5rGx1/SrSCY5Td9VYKnSyO3NTozRdPkCpRmyRpOZlAFF6Yibd6gTncNhgkismblzRAscAxLmj8MnMjiY9sPMlQyEym9j8+K7paA+jeWlaoWrd3EVGvX2ZmRuzjprzV7szLck+KHv4yFJMgnHbxJ6fYKenQfoEdw/NbLrRCVbYJqeX5LwaZSzFXIp5ZK0EYO8HQACpnCfewEOxQ1Lcb7vdrGTbu1jSn8htX0DaQlZwUpRy2HUXZwQ/fOS2kuaa9ZuS56n+2Hi3aIiq+5K1+QKbfrF5jCcn8RPFcbQFvCb8JuIfvPyg78UlscNyA9NAmG9EFEnfZZrweZWq/d1BFx8ZW0W2VZfTsF1bTVTyEGi2p0fkxKHIeT23GzQrRTop7Oqt3m/hGlsO5bvEjfMbBx5pbTjLL8Ce5GLQGBtFn9AUAdzlYkHyV1dX0iO+zuPFkYD/PF04Mnh7JqZvrXkEQABJgehpsEY7Q2RKKXBXxE8INWaiLV1oO201KTn37tLR6ahYxn7ZXzN1qXWWRJbWr9HeSWw03KyOlgACpD/utYIdUF3u4HKs7VKd4Wv8l0U189DuoQGZ8R8ZqPDEYw4GQjxGEqbFayLGtY5RiQmonjmFebfyOlJvRZiR/BmsrQZZzqmDlnGZVkKHIuc9EU66AY=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0NjMzOTYwOTY3NCwKICAicHJvZmlsZUlkIiA6ICI3ZGEyYWIzYTkzY2E0OGVlODMwNDhhZmMzYjgwZTY4ZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJHb2xkYXBmZWwiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmRkOWRlY2ZlOGYwZWQyY2M0YmJkZjJjOWYyZThjOWU5ZTRlODM4Y2MyOGMwZmQwMTRkOTNlYmFmNDQzZjFjYiIKICAgIH0KICB9Cn0=
+        skinName: 72d5797a-b7ef-4549-a9b2-1768868b00fc
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: 85.39888
+        world: lobby
+        x: 41.5
+        y: 137.0
+        z: -71.5
+        yaw: 85.3989
+        pitch: -0.0059
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+      commandtrait:
+        commands:
+        - command: ah
+          hand: RIGHT
+          player: true
+      type: PLAYER
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,equipment,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '13':
+    metadata:
+      cached-skin-uuid: 8bfa2e2f-f041-4185-8b23-ace736dcdf29
+      cached-skin-uuid-name: d7bf89d0-0128-4fa7-8e75-a261d2b179a8
+      nameplate-visible: 'false'
+    name: Playerwarps
+    uuid: f054e74e-7512-4d37-83e8-9193258065ab
+    traits:
+      skintrait:
+        signature: Sx9x6Oasdd78EU3xyxLfAyudU4fA5CnKLB6h4W/YLxPPiBJPe44gjqF/SNgYfhhV16wXZANU9uoi1NDMggbtxZjeNSdXLSvVzxm+4CBy76X2SZ4Kve0a/ScCxHVe6PBKYKVjsDE0RDEbB+AGIV58W4hTkPDmfBAZoOW0lxB6qCXEx1tKGFIVD/3qmrp2IEzoGPMtd5iVv+B7tfuyvAscvZ8MCHKg4XWTu0vZBttCupxCANXRMnYp4I0Oj47b9gYY8nznRnBulRYtJf6AOmSc/bKQv4N7pPk01Pk5HrlDtpkUDqoswQ38YdgG2ImRvnuBbDQ7+mgQ8K/fkxhS39mfG1OjzzgiiCkA2Y8QBvyh3t3lG7CvQaC+3NwG0IC0k4JbxYO5AxhRhDSBJUZyYOxgR5g1IMfQUWOssQ38ag6yhxrCdRAutMTIqMIfex4FYNPiRUJqYWKoB7yVPrxA5EzfnlJ7xCfyOTWJdfC1Irstmb2gIs0bV9LN5fkbAZsciaEZyHuZ9eOyX+pw8RJovDjN9Q44Fc/z+i8vGWBvxBy2Gl+K90LbvSJsgKSdZ4Nk9byaGSNJgPUZ9lmptq2b9lkXa8hGmoJfyFT7VvEoUN1Mx72aoioVhUPR0YsklCQ76Kj6jvjilSDShEV/c8IivyEMZHwdHtMVElEAMD5ewl9OtX4=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTcyMjkwNjM5NzgxNiwKICAicHJvZmlsZUlkIiA6ICJkZTU3MWExMDJjYjg0ODgwOGZlN2M5ZjQ0OTZlY2RhZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNSEZfTWluZXNraW4iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzkwMGVlOTEzNDUzMjQ0MzIzYWMzYjRmY2QwYjZlMDE2ZWE1MmYzNDQ0MGU3OTVhMDUwYjFlNWIzNTVkNDg5NCIKICAgIH0KICB9Cn0=
+        skinName: d7bf89d0-0128-4fa7-8e75-a261d2b179a8
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: 11.444122
+        world: lobby
+        x: 62.5
+        y: 137.0
+        z: -124.5
+        yaw: 11.4441
+        pitch: -0.8471
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+      type: PLAYER
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      commandtrait:
+        commands:
+          '1':
+            command: pwarp
+            hand: RIGHT
+            player: true
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '8':
+    name: Farmer
+    uuid: ec7af3a5-bc22-4bdc-8efd-35707f5326ef
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: -173.22513
+        world: lobby
+        x: 64.5
+        y: 118.0
+        z: -153.5
+        yaw: -173.2251
+        pitch: -11.7277
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+      type: PLAYER
+      skintrait:
+        signature: ZFRyKAh0LSBpIkxynEsM7kvtuwSAbMvqVXE7vZFSQ76GFTQYzqQ2jiK0YG6FlZt5CzgC8wnvEKlqy2i8DW9AyIASYa2cYA+9xjqLucA9v0u3vsg5dqzK8lc04jfU1P2stipCZgzK4h5s63FLbJr8DltJgMu3f9fEmCPhk4DlsAODKSp0//xVPiSZtSXj/7cUM2KVQbeAkpKwpytrHyMqJ7RCsHDsMr+8zWW470w+335lIPwfX9R9xLkKzJCM7AarF7q/N5sNTn7QDR7J1SyHYo7dW4qOCjSCELVPZhNCu3nvVu1Gq7FMSer5VtA6KvLp+YQ6sTD75gpEtZTJRwM8w9uK3v1a6RZF4x+/VfEmMoUo6gqNzxmNtfsLM7VJjW9KiYkv+X1C+PgiAQ45KyQjh107AQG9YGC/mye+NLh424gn3Y5Mvib/uVvBPNor6YAaccrHuj87OsBX7jNSPmb7vjID8DjJGjXKeLdK/rC4cX3/XVvPxepx5uYGwZQxSxIk9EtrLiNLmy+6zVvRm2sOv967aksCykGVTmP9reoDOQGlqlIXnJlrCvvZkvDQHhttmR5rssGg7JMP3+1ydVvroPC0t/0sub0cUrkADrTo0xebEeyanvpQYX5ZNsYTNqjFetygvfFSh8cUgxIboxTWAHhnGi+Pwf+9+hQYaNZ7zyw=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTczMTE0Nzg0MzkwOSwKICAicHJvZmlsZUlkIiA6ICIwZWQ2MDFlMDhjZTM0YjRkYWUxZmI4MDljZmEwNTM5NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJOZWVkTW9yZUFjY291bnRzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2ZiMGZkNjBkNzIyNDE5YTc4NTdmNzI4NmMyM2Y3MmMyMTkzMzAzOGZjNDE0MDQ5Y2RlNjU2ZjRlODMyOGU1NDYiCiAgICB9CiAgfQp9
+        skinName: e8307a6c-1b8b-4f26-afc8-bb99318b0da8
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      commandtrait:
+        commands:
+        - command: shop menu farming
+          hand: RIGHT
+          player: true
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+    metadata:
+      cached-skin-uuid: b8f62a32-118d-4706-bc11-e4f3277ad99e
+      cached-skin-uuid-name: e8307a6c-1b8b-4f26-afc8-bb99318b0da8
+      nameplate-visible: 'false'
+  '9':
+    name: Kit
+    uuid: d38d0086-2038-44ae-a6aa-1c44ba71d935
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: 75.43271
+        world: lobby
+        x: 19.5
+        y: 118.0
+        z: 17.5
+        yaw: 75.4327
+        pitch: -3.6895
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+      commandtrait:
+        commands:
+        - command: kits
+          hand: RIGHT
+          player: true
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      type: PLAYER
+      skintrait:
+        signature: B4s7oWGXlrrLT1SysuOiQbNsDz+Mn2pGlPDNroX18oL+Ng3qb+jS//bKsD+dETOX3wYuO+XZbOemcuW+WnI3Df1ht6zLUGWIjOCTRRrVBPWEGUeknDne/j/PXW2uyE/UyERYge5G81hNodRiwNxwKPIKflu5uSvvA3w4tEtrFw90RbLSFvJEHUzyaBt3jTcPlv4GXtTMi5x1eFZe8Tx4M6cBgnyno73fNkof7BL8V1KDQqo+R/iblctYuIwJdt/ZQHFhBTuPJ96QJLALpR9R+hGwEm3PrLb3YiILMuOf4/QKz2X8zrSgs0Nb9wTgGYBzP++xoy/lf8pUN2If+gxAS/fmot8HP+wCrKwu7nDfD+3VL+MYI916E3eqmX+f7HMMrQH6eja0Ox3dlCZAtp/zgwbVUq/nkm3pELu31sVyeNLpx9iSIg9Aw5RgXAzynltHIW0xdjb2VB43yb26DiO0aD71o0hKIfMA1n/cuNS9YKj41C822CsK5Pi3U5Qki/a5ZeuX5XTn+4w2XKkzTraedkp9d5bEhAJzF+QjOyGorWWu4VSA8P0fDBmlEQmoo1D1LixiYMPY+7F2RCxT9B/8WGmzToyC/FaIehSETg3gCro9xEguNt0Q7ueTA5XVgZLrP8d3aBoSCP5BHnkeeKzohuabe80k5nV1WSZGktK8hT0=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0Njk2MTAwODY4MSwKICAicHJvZmlsZUlkIiA6ICJlMjc5NjliODYyNWY0NDg1YjkyNmM5NTBhMDljMWMwMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaVp6YVhQIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzk5M2RiNTE4YjNiY2U5NDUyY2NkNmZhYzAzYmI4OWY2NjMyOWM1ODZiYzJjNGRmYWYxZDQ1MGU4NDRiNzJhNWUiCiAgICB9CiAgfQp9
+        skinName: 40c19d2f-3230-4a63-a14d-d5f4ff0ddc62
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+    metadata:
+      nameplate-visible: 'false'
+      cached-skin-uuid: c39ad8ad-2b6f-43b0-906b-5d5ce779cbb5
+      cached-skin-uuid-name: 40c19d2f-3230-4a63-a14d-d5f4ff0ddc62
+  '11':
+    name: Jobs
+    uuid: 00d21976-d462-4d8b-9d4d-5fdce1e440b1
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: -11.832504
+        world: lobby
+        x: 12.5
+        y: 118.0
+        z: -11.5
+        yaw: -11.8325
+        pitch: 0.0
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+      type: PLAYER
+      skintrait:
+        signature: w77r+OaeMSmtK2lhl479d+EIAWKt9hPBOozBI0wEWafrU8G7EbaKVsRoEr7R+bwCwSMORs2JZptMOcRSz+hhObS3gFqkyDnWR5fdUQLLXZRyYCV17++LV74PcC9mIYH0qkLOVp2UwKUUWCjhi70TuJH8qarmhOeG1nLbR3EacF+B+/ZUXuRFzvAYfFFqLf1versq2qMRWnt0Zd7UKX0LSDFuo0cYkSJQWjdchWAOGjNkGG3QSOkuiku1ETUZT75z54kfiQPSzPEsO7k7IjqjmvE7nsc65aEHCw1ljFwexu0iENjEw2dgJUezFYZmYlRzbmNLvJu0+fd377Y2mJ25rwDrWmu0blIUhNtOYguY66zEEl2PWda2skhizaKmgVHQr80OUdmjDy3NZbIzBQpFG6TE7CV1QMSrUNDrXvq3Curif+H3wWZq8/Lg2QnUwmF0nWJlasAIWIWZSGbNt3kM3hpQr78jueHVUEcQoZ3lYf1FKm9I6eoZVSxNzM7k/KBMFVxj8GVYUHP3ONYOEx7qzu311egdYPH/dXrvxmOVxsa2fUTCfNC20NHlx0L4/vqbzvS74T9goT9f+dOmVczmNqcDb51Yx9ITM8e6hHz1zzsFeIfCfo+Mf87mD3hPm3cFrKA3sYJNymryWGT7U1+p4/HzKe8KY0IqYXx8dw4o0Es=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYyMzc2MzcxOTk3MSwKICAicHJvZmlsZUlkIiA6ICIxYWZhZjc2NWI1ZGY0NjA3YmY3ZjY1ZGYzYWIwODhhOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJMb3lfQmxvb2RBbmdlbCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mZjI2MjhjOGZhOWZjOGNkN2E4MWMzOTU4MTkwY2Y2ZGY5YWY3MjE3YWI3MDZjMjAwNzVhMThiNzEwM2JhZGZmIgogICAgfQogIH0KfQ==
+        skinName: 9011dba0-fe39-416f-b751-e120c10f1870
+      commandtrait:
+        commands:
+          '1':
+            command: dm open lumberjack_job <p>
+            hand: RIGHT
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      equipment:
+        offhand:
+          type: iron_pickaxe
+          amount: 1
+        off_hand:
+          type: iron_pickaxe
+          amount: 1
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,equipment,inventory,type,targetable,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+    metadata:
+      cached-skin-uuid: 4970e15c-1ae4-41a0-9684-7a9048ad9b7b
+      cached-skin-uuid-name: 9011dba0-fe39-416f-b751-e120c10f1870
+      nameplate-visible: 'false'
+  '10':
+    metadata:
+      nameplate-visible: 'false'
+      cached-skin-uuid-name: 26f9dcfa-6065-47bf-87cf-e0d32f9632d0
+    name: Toolskins
+    uuid: a2371926-77c5-498a-a36c-095f18cbb9fe
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: -28.820984
+        world: lobby
+        x: 32.5
+        y: 118.0
+        z: 13.5
+        yaw: -28.821
+        pitch: -6.5176
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+      type: PLAYER
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      commandtrait:
+        commands:
+          '1':
+            command: dm open toolskins_swords_1 <p>
+            hand: RIGHT
+      skintrait:
+        signature: JvcuzEh2pVtN/JVD80yWua1WnUt9m7kQNkHTYLKgmNhbdRIqKf1DqW4mm/K3+OWGremFRABGbNUoQW5Xz7StFhMUCN4uvINrP4FW9V4BMFyULNTWhYmywjSVJq/zsm01zEE/egNbt1voccNB6JcPTm4e4VaFKVMyfWZYomebBbk/r5iiG+l4izTO/68v5j71t8Y6TqHL3Xnobn6ireenWWhkGTodlWY4v8adiqVkC/LzUWDjo3JELODaQb0ASknGPFi2YOqZ6pVVl4itmMWAANYellPqtVojkTtupBmMeaQ6KW52zcSGknyouk6ZLjurKNnVGoBibodzvuo5/1Ssdx5No13W2AAqnoZOmWmrCCVQKoPolgUbGVBh8mx1XaOgh5S1lY9m78XKh8ukjqXnYEEiwTZ3sMFuLnUXgSAjLJhnYyimvUGrp81fJL1a/hpE/8Wx2qbLzolUm8A/9/hF0mFJ+6B4FJeX5OtjpW73pCm2CjJQdTNaYIvWC8SNHjDAihFZpj0T682wesmwpN4PcdP74VQQMBiQgQHmZQTHYg2sMfTl00ngkQZ5LAZlsM+lYwAPBoSCuAAZMtBbF6i6UB7MoF48TzcWht3SUBjLgCh0hWL2F9xMD0Q/lcXU08L1TmK8Wc9SNqiyCudvd0/o6Ag7YaeQDszt1/MCceWl7JY=
+        skinName: 26f9dcfa-6065-47bf-87cf-e0d32f9632d0
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTcwODQ5MDgwMzc3NCwKICAicHJvZmlsZUlkIiA6ICI0MWZlYzZlMWQzNWM0ZDIyOWYxOGQ3OGRkZjk3ZGQzNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJSaWJva2luZ190dyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS85M2ZjMmI1ZmQ3NDVjZWRhNmMwYjkxZGU2MGY4MGQyMmQ5MDBkYzM5MGE2NWU0MjIxZWJlMzljMGE1OTEyMDI3IgogICAgfQogIH0KfQ==
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '3':
+    name: Cosmetics
+    uuid: 044fcc04-5fae-4aac-9a44-79d9bb92b940
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: 139.85513
+        world: lobby
+        x: 41.5
+        y: 117.0625
+        z: -15.5
+        yaw: 148.3763
+        pitch: -5.9527
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+      commandtrait:
+        commands:
+          '1':
+            command: dm open cosmetics_emotes <p>
+            hand: RIGHT
+      type: PLAYER
+      skintrait:
+        signature: chp0pOFrz2q3IvAHshXEPdQF+a+G0eAeYdnexZuuxzJb2QJ90tY0tqyH1USKODErAduafE6aWYsx81U766yVq1zuHyv+8aLAXPKZuYd/nmGbR93kKVxve1H74gDogAP19PuHRVKT4UNZi9GskcJzr5zzjdtBluIAa2BRZdaHud9aAF1/rd3B3ZoeWmS8iuVytkcczqivCCxS8m5jc1UVCi+1MavrtNo2VKCDOz3N9nGMIDxx4RXdWP3t82bI8PL3Y+KJvkrRATLeBdwH3Mp1piY9d8CCglAUX341/G1Gsj+7xNlZvgkFYjvVYt2k3kDRx9zcWBmXUvDVZALUswCg0BWqSi5xXoNaQbm2tA7W607kjphKslAvnfQtGMMltzPzNy+Lh4nk/J7MrCIRHOWChyR00T6FZ4Jrnc44rTAncym8XRscBDUaKreGSvEqZ82HaKqTJaBLZvcX2lYzGsGpsNrzCUHkrtaTkBBYLeSx8jZBva6Beg59v25A7/Y5MHoDoViV27RsoL96YkxtZvkoIsXP4JP+UTowswArYNpn/z9KhzUy0S09T1KUNRGPA6i7K+iE7R5kp6IZ7CSFzr0Tf+unaOQ8I0lzOQO+//d/g9aEVjEATz1kSun6MbOhoJCT7X/yz4QvWNU9LOfplnH26mW2QLp8QtUTse+T2RNLkzk=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTcwNjI1Mjc0MDk3MywKICAicHJvZmlsZUlkIiA6ICIxMTM1Njg1ZTk3ZGE0ZjYyYTliNDQ3MzA0NGFiZjQ0MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJNYXJpb1dsZXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzIwMTk4M2MzYjM2YzgxM2RmNDAzYTAyYmQ0ZDFjNjA0MDBmMTI0ZGNmZTViYmEwOTFiY2QxMzkyY2VmYWQ0ZiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9
+        skinName: f72c265e-4e3f-4ec2-a207-8f44fb2cdefd
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+    metadata:
+      cached-skin-uuid: aa0db022-957c-4a80-80bf-1695e430ed60
+      cached-skin-uuid-name: f72c265e-4e3f-4ec2-a207-8f44fb2cdefd
+      nameplate-visible: 'false'
+  '5':
+    name: Shop
+    uuid: a84b465e-ff6c-4fee-aa90-ff854ee2905e
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: 89.39006
+        world: lobby
+        x: 4.5
+        y: 118.0
+        z: -39.5
+        yaw: 95.608
+        pitch: 0.0
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+      type: PLAYER
+      skintrait:
+        signature: e+8zQF50sVfgeh5zyTSmgSn9mBg4vmu/8XLH8HpergvJfG41AQr5OdMtOXHw0pDfDK09eKmd+iJay3fXOqU4BpQLoZRMIaz6DD6a8U4OlWUyQC6UOfMeI2mEyhtU9JQgjUdz2SMAs0NOglP0DdlAe8yRHd7CuZSV5j/bscmdN475TKUhx+l0fbEeqkkV4lPSGrfaGsZ/OwUBEHyc3YpWyRRuzZarCHnX4pwuBSlR8H3Aav6hxN3SwAYJcR3k6U+zMb6fbjXbbPU04s+f3hDvVlKpX27gbb5WjNX4iqVI8vxwzhJ14EJkufYTBLO8BezmxVuPEZ4i7U2qPjrDx+riyXxZf8w35W8ynNrveKhcS/87ZI+rKrMTByd/lt0uQeMiVk+Xj59Av10Qocwiws262cEf1iJinMI8QY6lj+6XTkxvLwdHLrh5pQpfNFWWJhDIk8zK2tASJNjb40B8dmZC93nG/GYppS0xkvk3pnHCcqfnlBoK3iwl1BBlHpfrGR1BqpSfh7/kg7T5hSIQZ+Ca3uJUB+6YoPq8X90CtVBvFTxNyUaCtqWAMHWEyL0ZfycmGF+7aA1dfPhhut9lVZLtnFmLTHNva1+9hf623DdSn5d0O03ls7GALH9zkLAsz8aYRFDvlcGsaWmhlAhbgpapU2ijTMqFgj/RijvxV6WZNT8=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTY0NTI3NTQzOTA0NiwKICAicHJvZmlsZUlkIiA6ICIwZWQ2MDFlMDhjZTM0YjRkYWUxZmI4MDljZmEwNTM5NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJOZWVkTW9yZUFjY291bnRzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzE0NzAyOWFkZjAwMGFhY2NkZTMxZDJiZTY2Nzc0ZGY2NTBiNTAyZjBmNGIxMDc4Y2M3M2IwY2I4NmZkNzRkNTIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==
+        skinName: ee2b087b-34c7-4ccd-b2fb-8144658fcdf5
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      shop:
+        storage: {
+          }
+      skinlayers:
+        cape: false
+      commandtrait:
+        commands:
+        - command: shop menu blocks
+          hand: RIGHT
+          player: true
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,shop,commandtrait,skinlayers,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+    metadata:
+      nameplate-visible: 'false'
+      cached-skin-uuid: 3314ad5c-083e-430c-badd-58152e418f13
+      cached-skin-uuid-name: ee2b087b-34c7-4ccd-b2fb-8144658fcdf5
+  '14':
+    metadata:
+      cached-skin-uuid: 8d6490ab-7420-4c79-8f14-3ecf0330a11b
+      cached-skin-uuid-name: fisher_man
+      nameplate-visible: 'false'
+    name: fisherman
+    uuid: 7654f912-21fe-4a46-83a0-054be07673ba
+    traits:
+      type: PLAYER
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      location:
+        bodyYaw: -130.36943
+        world: lobby
+        x: -50.5
+        y: 116.0
+        z: 43.5
+        yaw: -130.3694
+        pitch: -20.5635
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      skintrait:
+        signature: jTcxnNiYKQBmCd3aSQ3UhmPKMDSVZORkRzZs6orsFIy74AB0AQLorZtC8BZK0KTdsodyAynNp0NBKOOuFBEjzjTpXCEY8x9Fcx7xHrbsr1aZfypLcZTiRRjFd7OzF3ig//ALOx0MnEnCVwWifFgZ3/LTQuO0JKQl9RD1/vXz2vnIUSWpIHjd3UYXqzF91gau85e0dNsqz+3YOSAXCbI5HGHOjbnDU4N25yVutM71pNH925UIBv7vf2DRzsM/7+//5/RVQ17FX6EoTia/8lC1oiXYVHgGxtKjQnwfbqFJ/hOw8KxQMgs/MaZUBE4q53OQAtzKJBEtI2ftEGIwEQsvhAH1sptZQknmvJ/9cdGoHOrMVqIdFgbcWczYZosQ34mzABvj9MT5T2DA+PWonGH9XmTSWnMziKY8SXk/xoFFc+xgjsUF9xaNmfdelAF0aL9o/zK9daCQCDFx6iaM4incF15cSG6JSRyYTVv+CpzFI00ZTIl5+6SawvkNMnb7eXXWlhSYJCRmqLcJe9mn/He4d49QDfrjEw6wMOsLKkQYDx3oj/UXN8l++KMll9b6LzmDiXzXAgWuZS66wEsDuDNNGm2gSLQvoWVT6YUBHVneG8UFFA4oQl13vBUTOayDLQmcaHqN2sxtZiuxOuEObrDP3b2arJzbIpfId1EbZlaGrzc=
+        skinName: fisher_man
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTczMzM4NTk1MTQzMiwKICAicHJvZmlsZUlkIiA6ICI4ZDY0OTBhYjc0MjA0Yzc5OGYxNDNlY2YwMzMwYTExYiIsCiAgInByb2ZpbGVOYW1lIiA6ICJGaXNoZXJfbWFuIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2Q1YmE5MTQwYTFjM2Q1ZDlhOGMwZGMzNzUwMDdkMGI4MmJhYmQ4ZGFjZWJhZjliNWU0ZmU5YjZjOGY1YjQ5ZGQiCiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzIzNDBjMGUwM2RkMjRhMTFiMTVhOGIzM2MyYTdlOWUzMmFiYjIwNTFiMjQ4MWQwYmE3ZGVmZDYzNWNhN2E5MzMiCiAgICB9CiAgfQp9
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      commandtrait:
+        commands:
+        - command: dm open fishing
+          hand: RIGHT
+          player: true
+      hologramtrait:
+        lineHeight: 0.3
+      skinlayers:
+        cape: false
+      inventory:
+      - amount: 1
+        type: fishing_rod
+      equipment:
+        hand:
+          type: fishing_rod
+          amount: 1
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skinlayers,skintrait,lookclose,equipment,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '17':
+    metadata:
+      cached-skin-uuid-name: 35e417c6-493d-407b-9e7e-9c57823c5402
+      nameplate-visible: 'false'
+    name: shopFurniture
+    uuid: 0b76ea54-ecc9-4311-82e3-21f51307dae3
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      commandtrait:
+        commands:
+          '1':
+            command: dm open furniture <p>
+            hand: RIGHT
+      location:
+        bodyYaw: 30.232773
+        world: lobby
+        x: 49.5
+        y: 118.0
+        z: -199.5
+        yaw: 30.2328
+        pitch: -1.2379
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      type: PLAYER
+      skintrait:
+        signature: nNZOcGBLjPu4espjZngPONp/ql+55mNhsIUlc77gppDLgCAB6BYjygMWdnwyUNbh519LYK/EiWwGi2YsjEw0e+qNxBj+tWJL5oUP1oNUzl37GOBFpOfd900n6kfwmwAwNYOdnDatI8F+O/W6iVD/ALhcWBGznVhbjhIfQ6CTnaBCgfb+ysqFKD56cx9SZfoc6wh7yMihcJj3GYgbwFEqpBGadbVz8VOOG3cR5BbsPc+q5rHdi1ayi1L49TVkL9HSciRzNVmCAKF1VHMX0wOTBBx8YZZFAaG2eQTMvRAOuLPik/Af5dA6M9frZjuh8XkiokSiipxAeLYxyAtselkIA/VzqvpneP5X2GypiIshyoAzLqnep2GJksha9HCa7fnqpqGIIBhblx1NJJ/LS3bb0noxC7FeY7RvSpNEmw84iCy4RUqbj3ZpmkMC0mstXHACM2EOD1l9kKXsaYCH4zg35nCK9ip8iaptJ0Xs+wtbywjoLj/ZjtmmlVgReCfxUHjUKoficT72pc3e4Q1wNWDKM8ktShQwezeaBTi10y8A/TtqxbAUep+YPct+GcrxA1LsHRm5HZxrxD32KnNdygzcjKN1RUdskC09hgDgrexXSZlvfzkb7AmLVOynlgFP2j7ed+mLcLkScUlP68m4yt6IcdGgLlGABUb6FlK+uNWgBUA=
+        skinName: 35e417c6-493d-407b-9e7e-9c57823c5402
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYyMzA3NjAyNDAxNiwKICAicHJvZmlsZUlkIiA6ICJmYzUwMjkzYTVkMGI0NzViYWYwNDJhNzIwMWJhMzBkMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDVUNGTDE3IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzdlMDZjZmMzZDQzZGIxMmRhMmRiYjYwMjkzZjA0ODIxNDk0YjAwMjdiMjc3MTU0NzNmMWMxNGRiZjUzMGU4YTkiCiAgICB9CiAgfQp9
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      hologramtrait:
+        lineHeight: 0.3
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '19':
+    metadata:
+      cached-skin-uuid: 0287ee12-4bc3-4245-a0dc-47539b699384
+      cached-skin-uuid-name: 03063741-336f-476b-bc0a-8d23cc18b78d
+      nameplate-visible: 'false'
+    name: Petshop
+    uuid: ec7da643-2e27-4770-bd7f-5bd8d0655c7f
+    traits:
+      commandtrait:
+        commands:
+          '1':
+            command: dm open petshop_1 <p>
+            hand: RIGHT
+      type: PLAYER
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      skintrait:
+        signature: uSEiHoPJh4X1VA/dBMeU2Sxp7nsHEjD+bKqYENgYQnGQp5uTEed+VhMl/E4dRVBTbtAMHkWymGn9JHBavorsppntjZ6pBkUkMkI9iyEPuSo6eV8KWAqNIE3bhBFhhOuvdHw2eJIAEQ86qaMTE9Q0ZjctY8aa+cuYBdPS0IDOBom7VdrRxQTpM9sqHJUqsq7gDPokaT2vMsM67lhpwSsy3I/BCzekOxKmweiBc9Qh50pTthFRf8hD3e97IFmEgjQELEPBmGs1oerYKUMncHwRC9tgYcyTO9ZHgRkqDgtmWCGGc0dXleWtIr2OL5lf1LnW3iKWxqNVY0ybbyOIpGpOfppFK/feTSY1gpIWMbf7pivcIG9CMmG0FrOYtiNtoPYQkjzR1ceg0yRPpOQ9AfUmM6senbH/qLLJUkutXd50qD5YCnv1a/9YXeJqz/VW8lfkOxhzayltCujgNXyux8jJuahp+wqLJ1opMa6mj4EkDgXFmXEU5RuGKezD+kjuqD3m7eLeN2jhX/EC0hx7H5DaLE3F0o5Nimcv5IqeEVQ5BcSP9U7ycqAh2QBS0V2Xzj25uxC6Fh+RbnH9TqfOH0Ztj0LaCIwiEric6EE9UON4sM12FD47MCj8/WjTd9/l4LSM/GZw60sESaSNYaiFQfQB0yf8gyiGDxTznPOlUM3Ox68=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYxMjc5MDIwNzk2NCwKICAicHJvZmlsZUlkIiA6ICI0ZWQ4MjMzNzFhMmU0YmI3YTVlYWJmY2ZmZGE4NDk1NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJGaXJlYnlyZDg4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2VkYmUxNGIxMTNmODRjNDFkNDM3YjBkZWYzZWE1OTNjYTdlZTY0NDAxZWIxNDNiYjc0ZjE2ZTdkOGMxMGM3YjMiCiAgICB9CiAgfQp9
+        skinName: 03063741-336f-476b-bc0a-8d23cc18b78d
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: 139.46669
+        world: lobby
+        x: 55.5
+        y: 116.0625
+        z: 41.5
+        yaw: 135.7918
+        pitch: -11.3318
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      hologramtrait:
+        lineHeight: 0.3
+    traitnames: scoreboardtrait,spawned,owner,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,targetable,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '20':
+    metadata:
+      cached-skin-uuid: 997c2108-b046-4bbf-94ab-39a79b8ac0c0
+      cached-skin-uuid-name: 087e4aa1-4cc2-4a03-9681-01c1f9798902
+      nameplate-visible: 'false'
+    name: Skills
+    uuid: 7e2bbbb0-77ec-4650-b094-304d6711a015
+    traits:
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      type: PLAYER
+      commandtrait:
+        commands:
+        - command: skills
+          hand: RIGHT
+          player: true
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      location:
+        bodyYaw: -9.316299
+        world: lobby
+        x: 1.5629
+        y: 118.0
+        z: -6.9894
+        yaw: -9.3163
+        pitch: -4.7077
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      skintrait:
+        signature: bsHM1WF6YcarrU9v4QCUwyUfwadCy10opfPuIZUthpQCKOemUMmbR8oOtuoH0FRfGwa9FFJQPFs8pD2SopUso/Lzc6LR1K/rbvPcFCw5KWp6WBRYCdtmzMs8QAjb497Mxk6j6SL5ybzJpZSltIqDD85TJEpeBRrtKH+GQvG8h2l1P5h1FtQmakK2M5d2GQFyIcwdqPNcPmQ4P89scWABLnP7ITPEdSpl6h6m/OrZjzzShA38xdfy7GzHq4dJMVwEv8mn5pTk92wjfIIB1z+Jy1QRXXxhrd7ULZu6EJvCbVyM55NoRbs/R/LXO9FdOCrqeI6kJjkMacmLi6/VFwDOU3Rdf725uo34VRk7+/R9FxkCS5yI/CWY4G7Y6op1Umy50+N7Hsty4+B1ydOJ85NIZb5wTDQxOko3r1kD2sMKifdKIY/kqMWPfaQH/4YCuu+VLDUBjKmr6RsG658icvpKxMgnUZJrIRwRgQziqCnzykn6GhPGGsWUgBTE+MpChAqyf3zyB3nPL/xGW7mFVyxSIjpwiSoe42eMIbMopREe7DXwXPjPivLL+HlQNESKGoBKNUnl4p9mZznh7sTmaIl1GNj/a3d3/MkGVo+tea1cMN8zGurudLMwFtU8MhhLg5b1HRbJYkpZRtEVqN/nenUFJ1GdoLLxzYnGtegEbEiH8G0=
+        skinName: 087e4aa1-4cc2-4a03-9681-01c1f9798902
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0NjEwNTQ3NzE4MiwKICAicHJvZmlsZUlkIiA6ICIwODY3MjJhOTI4NWM0NzRkYTYyMWJlMGIyM2RlMDNkOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJTdGlja3ltM2xvbiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yYzRmYWQ2ZjZjN2RmNjFmODQ0ZTdkZTU2ZjdiZWNhNWMyYjQ1MWI5MzdkNGNkNzdkMGU5YjBhNjdmNjRhNzE3IgogICAgfQogIH0KfQ==
+      hologramtrait:
+        lineHeight: 0.3
+    traitnames: scoreboardtrait,spawned,owner,rotationtrait,commandtrait,skintrait,lookclose,type,inventory,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '21':
+    metadata:
+      cached-skin-uuid: 3543a274-8f61-437d-aeef-1a25ae8b6d1e
+      cached-skin-uuid-name: c8031938-e1fd-430a-9175-5aa6e888cff7
+      nameplate-visible: 'false'
+    name: battlepass
+    uuid: 62caac2f-02b8-49ac-a23c-0e204067bfd0
+    traits:
+      location:
+        bodyYaw: 87.60147
+        world: lobby
+        x: 11.5
+        y: 118.0
+        z: 18.5
+        yaw: 87.6015
+        pitch: 0.0
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      commandtrait:
+        commands:
+        - command: battlepass
+          hand: RIGHT
+          player: true
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      skintrait:
+        signature: vCmpEqfeP2n2SZ5SVZxbfQIlZKF2CYH+KnSaFgaZuRI45QOsNwM6oLEa5qCuoLXZVkHO6jESMllGvPVzZvIJzvhFEzXYXpp22YPUoKTkH8QQmnR+ug9W+oAikGGwl0fyV0N2+ON8SKn+2yLdfztSlfVuyFziv/EC+tlhxoxva8p5JQsm3ODsqnLZJxhkWM+O5WfEIY1gih0giO1d7ELkqNKPd9hw7JAq2JRy1dulUnrHxzJTAJTaSqpt+7U58HmVCHGMpXhqGT3O1xTnPZ9xV1KiM2fAGahO6WUTpkBSq/igk1f4s2sO9ejAfIdkUXBklJ82AKMzsHC1qITyz6pTDABOyCISOGd1Rc3qzbpJeChM/h/NVLq4d2fK6yVxoSfvrmisVyoOoLGhcgR5omSVlbfrvC3AL4hmYKh4EjCH0coGqDqOj+YI4dtANtqmJj1rNABNRM4Pnihl8whpf6quOk85JHLRPiLbgA1/eBgvj9rq6jWtgqdaeHLNz01JDa2mXSokor7KAIPpKHsk1HPHYcYdGIR4NAclQVR2OgSdCXDxpY6I5LpTtfw2VoFJgQKOOt9kbT06Dps851dTGUqvfO+nnZTSfod543F0xiZa2xaU9UccEy1FDgj4PrzKVTPz7D24iPbhZTLjzGmXIeDVhCO6qsZnAP7sY0cy8XpDzyM=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYyMjQzOTk4NzY0NSwKICAicHJvZmlsZUlkIiA6ICI4MmM2MDZjNWM2NTI0Yjc5OGI5MWExMmQzYTYxNjk3NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJOb3ROb3RvcmlvdXNOZW1vIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzM0MWViMTM5MjA5MjZhM2ViNmI2NDExMzUzNjZkNzVlNjQwYzgwYTJmNGZiNTliZGU1NGM0NjhhOGI4MGEwMmMiCiAgICB9CiAgfQp9
+        skinName: c8031938-e1fd-430a-9175-5aa6e888cff7
+      type: PLAYER
+      hologramtrait:
+        lineHeight: 0.3
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,inventory,type,hologramtrait,leashedtrait,location,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '23':
+    metadata:
+      cached-skin-uuid: f5043c25-3255-44ed-be84-b25dc7a53d13
+      cached-skin-uuid-name: a62fcdf5-80ca-42e4-abc1-e327a0308426
+      nameplate-visible: 'false'
+    name: Dungeons
+    uuid: 621939f1-bc8e-4d45-8c01-65fa48a1737b
+    traits:
+      skintrait:
+        signature: hVwUmkvDCvnAwDT2USnYYK3Ou1Vbkb+QYMUgjR2RcexvUokosqbgbzopY2KORnX1cvmjaQ+9LTuhktsH9Bak0wE2IpB4KcHJUNTljcr403I1QKnLGIOym/fO6thyi8VnZ2JCK4uUBMHun0/WgE7tFegbXC5JjmUJwCGimajbobMpc9c65lqQznFb8SCKqyrRVV08Q++5JAWLQ2TPgtQ56aqGG9P0WnP6ewVGbTt17+tsVEAYcg+xhFr2Ku8e7Vz3ihYkKE24P4zLSFDxHc9flL8KZsarYoC2NJJbWK5kE4/BeR9EVGt+OuMwxoenSIFOwlwBK+NlzE6eW6xykbCEyCF5QHl674fYEhFoGQACM85iedSwMEu5vlxPFbOeJjoIbQhOPnHUjfeg0KOtcrifTvdNczucqDzplxeZjeLogqvvhfXzQk00TImhvVyexRGv1xlLPmO7kLO1H+PO3csgscVYfv5Lm8XsrKpu2Npvk/fWb8sYzsDl4Ji3f4TZlUiAHxjYe9Nu9of7b+FL3GQvjd273+rqzwgaY+k4wlneW33Ex5Ao9C3qGXX0qdMacgzujXFIECzSg6Pgv633C2HRo0YDDmaOaKpI5Sj8hSAtY1pYzNnIo8/TLzXfYhJBXiz8m4w/Usk18/lJIiZoXPk/gJS8y8sKW2nl8nh/kL2FbQc=
+        skinName: a62fcdf5-80ca-42e4-abc1-e327a0308426
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc2NjI0MTAyNjA3MCwKICAicHJvZmlsZUlkIiA6ICIyYjcyZWYyYWUzMmQ0Zjc1OGEyMThlMDI4MTViYmNjZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJ2b2xrb2RhZl82MyIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8xZjdhODE1OTlkYWZkZjdhNjRhYmU5YzMxNzQ4MmJiM2FhM2NhM2I4OTE3ODM2NzM4MTNjNTQ2OTI5MWQ3YjgwIgogICAgfQogIH0KfQ==
+      location:
+        bodyYaw: -141.16107
+        world: lobby
+        x: -19.5296
+        y: 118.0
+        z: -35.1085
+        yaw: -141.1611
+        pitch: -10.2986
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      commandtrait:
+        commands:
+        - command: dungeons
+          hand: RIGHT
+          player: true
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      type: PLAYER
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,leashedtrait,location,inventory,type,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '24':
+    metadata:
+      cached-skin-uuid: cf862316-da6b-45cf-8733-d0bec746d3f8
+      cached-skin-uuid-name: 97d497f4-bd13-46b6-88d1-e0c9b3926b48
+      nameplate-visible: 'false'
+    name: Enchanter
+    uuid: 807cd7e0-a902-4918-b780-763c56bfdec7
+    traits:
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      location:
+        bodyYaw: 154.52667
+        world: lobby
+        x: 25.5
+        y: 118.0
+        z: 28.5
+        yaw: 134.5267
+        pitch: -38.3556
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      skintrait:
+        signature: sKIqQ+rOBprwOTTBDuGiUaNNJIS+SY9BARmgTsvy5NOWVBUNkQbgedr4HiP2ubl/W5xK/PD5W1DpR6dI6KMqS1N0iJtd56CoCTod0BT5wzOpO4hCGD33j8kAWps63I8+1qUITUcrZ9KDb2aAlgCyhGqRLC5K/lOcKObEAaOeB6nwiAVcWTa2GvH33zIh6mmkBMbEx05fRBOn0Sqehd04xAnd24WBkcjZ54GflLG+6d3UF4YTrL2qtEEad9eVRRdLac7Eoxhhlw0kYCairqCIh/2tqzj2J43g0xC4UZz4iP9LxpOrnPXTQjkQUH5H6H++ya67H1OSfNm4hALpUrzu3k8hD0k1HRl9RM0xiOeOpHYjKrL55/EKvF+PW/SUtOZoF3WvfUlwXqQdSz+PjgZCybfBOuqobwDghYqlkMUf4bJX5+hHUIe1pCugcilPPFOVqMCFMsq11/tbJirM9ZJp3HgmjUzAY5KVG+UXfgzm2+1hT+ZWF0Ug88lVADtaoFzPHaZwSl3y+IcLQ7wZqRwcbEdP9fMcPfduZGALWPx/xkRSVHY1x3zORBCQg6shxeCvhSAiwdkC7uJtCyXPuZItL59QjpDYK2PXV7Ga0XEckbbg2cqdCrm8n4uGpiE/RkUcQHg7bbQdPFVzyaPUaCn5aRVAfVukIYDrA2iHo7Esjps=
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc2MDMwNjk2Mzc0MiwKICAicHJvZmlsZUlkIiA6ICI0OWIzODUyNDdhMWY0NTM3YjBmN2MwZTFmMTVjMTc2NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJiY2QyMDMzYzYzZWM0YmY4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzMwNmI2MzRhYzI0ZjczYWMxODRkM2RjNTc1NDZlN2ExYWJiN2VkYTMwNjM4MDE1NzhlZDhmMTM1NmVhZTk1ZTIiCiAgICB9CiAgfQp9
+        skinName: 97d497f4-bd13-46b6-88d1-e0c9b3926b48
+      type: PLAYER
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      commandtrait:
+        commands:
+        - command: dm open enchants_armor
+          hand: RIGHT
+          player: true
+    traitnames: spawned,owner,scoreboardtrait,rotationtrait,commandtrait,skintrait,lookclose,leashedtrait,location,type,inventory,chunktickettrait
+    navigator:
+      speedmodifier: 1.0
+      avoidwater: false
+      usedefaultstuckaction: false
+  '29':
+    metadata:
+      cached-skin-uuid: 3fb7eb4d-2983-4087-b8e8-79a8a1752768
+      nameplate-visible: 'false'
+      cached-skin-uuid-name: 8f0e1b8e-2056-40bf-accb-5f6fb8b041f5
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      hologramtrait:
+        lineHeight: 0.35
+        lines:
+        - renderer:
+            seeThrough: false
+            interpolationDelay: 0
+            bgcolor: 0
+            shadowed: true
+            interpolationDuration: 0
+            billboard: CENTER
+          margin:
+            top: 0.0
+            bottom: 0.0
+          text: '&#969696▪ &#d4d4d4ɢöʀᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀ &#969696▪'
+        - renderer:
+            seeThrough: false
+            interpolationDelay: 0
+            bgcolor: 0
+            shadowed: true
+            interpolationDuration: 0
+            billboard: CENTER
+          margin:
+            top: 0.0
+            bottom: 0.0
+          text: '&f &#fd7e00%player_name%'
+      skintrait:
+        signature: TwJ4ZbYIB/14UkNpjB2xdU3y5NdrzXbJU4aWOUrk7o/Vzty120X4rdLsYnDv+kiFyk1G+tz1Iw5tCYmN55K5eKtwKR9UKguqZLWta/qwNNEgKRC3qt1CM0NGMFRCtUTAbKF2uEyA4IcGM/XnSyjGoyK9UVWGrXu2FUuSqNQ9zvIMbSoCu0ghFsxjcGC6J4U0NIPXQlo4jiOkrJDlsWcYfzpANJjFyX/GOElQxsQXF4pcbZjDWq805OVmPCLJQ7kSpv52GpEz7EfBoOfmxxyZcQN2U83CGQeeL3heImmRpLn0oAmPQEj89ADOktATyVWTNg/sCYQcxgDhlu/+/4EYz+cg3M8TQNGIrZx0zBTQK07udaGZzWKxuHrqYxHz2o2XlGbSjvoZr0G3drRSqhrwNo7XwtZ+HHczxcmWCORn0lxPYk/g1M2SodZD+JlkSBhtZ+RVU7xNhmrGab2supuo7f3KPgi2Hwj1Gi8ZW9c0MYbHVYaoTEVZkJYSfBlvOD9iJOemVPrd9kEvRUURzbS78CvpKXPyGEbhmL1ADQRSPnkYyC5Q5N5tLZN8niM31VQaOskTy3jiCKIZ8WUBgiYjHqzv3FU7qkrvQ43WCvls/bIGfNFaPs/qzbZ0+s/MDZuvgQos68hM/KU66O3DdU/XJFPrNggB+3KdxTJH5xmonCk=
+        skinName: 8f0e1b8e-2056-40bf-accb-5f6fb8b041f5
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYyMzk3ODQ4NzYwMywKICAicHJvZmlsZUlkIiA6ICI1N2IzZGZiNWY4YTY0OWUyOGI1NDRlNGZmYzYzMjU2ZiIsCiAgInByb2ZpbGVOYW1lIiA6ICJYaWthcm8iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGNhNzZmZGFiZjlhOWJlODRhMTU2ZWE2ZTlmMmMyZjMwYTA3OTIwNWE0MTcxMmQ4ZmEyZjk1MjZlYzZmMDliNyIKICAgIH0KICB9Cn0=
+      location:
+        world: lobby
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+        x: 32.5
+        y: 119.0
+        z: 7.5
+        bodyYaw: 90.0
+        pitch: 0.0
+        yaw: 90.0
+      type: PLAYER
+      commandtrait:
+        commands:
+        - command: dm open king_rank
+          hand: RIGHT
+          player: true
+    traitnames: owner,scoreboardtrait,spawned,commandtrait,hologramtrait,skintrait,leashedtrait,location,type,inventory,chunktickettrait
+    name: kingrank
+    navigator:
+      usedefaultstuckaction: false
+      speedmodifier: 1.0
+      avoidwater: false
+    uuid: b17034fa-f2a9-4e53-816c-fe0b11739d9a
+  '27':
+    metadata:
+      cached-skin-uuid: bb88d2ab-2433-4c30-bbb8-e012edc19279
+      nameplate-visible: 'false'
+      cached-skin-uuid-name: f768be36-c4ef-42dd-acd9-e003915f25f3
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      skintrait:
+        signature: ccEh826o5w6MS6iqG24gxcs2Vb8Ihw2QkHLBBqRF/Nj4mJu70zaqinPLXSATo/E/p4op1KNztMHDva4smbqv3PUao7uJ97TBksZWE6RKVS15+pVtxUxijs4dRPQ8iukX8Osa/GSC8Ob74MAPLVY2w99DDKhTBuQCbePSSZ4/3WbgJf9zxV19BM4i8e3vYouNOnu50v08L6IjVMk51apB/00Al91jNGOCsW2mnqaZdDzUoCHGHxD1fCQfmy1W/X84kuH356mgAoyGZSIsSOJ33PL0jnzYPCarLk+f6lgpFKLn7vYxylYDpnIhwA6DWqnGoMSQO5d/RQtCThh/bcoAZYL+prgqOoeTpk6dOaU6kcw+xGeabb+LTzpjYnoDK4g8rBYu0nE6JDDIqli/xep4/m8n+MUyNIef8Mdu46yiMvC//bKhcuNHJDL8ayM+4e1UCmndGqT6RQl6FWOJ625PGsNp++Q3+pZUyXSfHXpGvs7DsvhHS6qwO6+0QGMPB2GmcM/Wr1vz5dmZpmLqSClZMtMKCicFItNYp0MWSTWhfxx3lPDXxQzBL23yefQ4cYrgaOcZNnPZV05p1xtv+PQBWeGAshnxdXKzHNYW1p37Y8BhibzsEruzB+hCv3L73/6H7XGP6MZq6zxf4C1AONric2WmQ1+VbRmnOvK8C1P5pXc=
+        skinName: f768be36-c4ef-42dd-acd9-e003915f25f3
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc0NTI3NjQ3MDU1MSwKICAicHJvZmlsZUlkIiA6ICI2NDU4Mjc0MjEyNDg0MDY0YTRkMDBlNDdjZWM4ZjcyZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJUaDNtMXMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjg0NjZjOWViOThiY2VhYWFhZTVlMmE5MzdiOTA2YjUyMGVhNjk5OTZkMDE4OTViYWRmZTc1ZTUyMmMyOWU1ZSIKICAgIH0KICB9Cn0=
+      location:
+        world: lobby
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+        x: 34.5
+        y: 119.0
+        z: 1.5
+        bodyYaw: 90.0
+        pitch: 0.0
+        yaw: 90.0
+      type: PLAYER
+      hologramtrait:
+        lines:
+        - renderer:
+            seeThrough: false
+            interpolationDelay: 0
+            bgcolor: 0
+            shadowed: true
+            interpolationDuration: 0
+            billboard: CENTER
+          margin:
+            top: 0.0
+            bottom: 0.0
+          text: '&#969696▪ &#d4d4d4ɢöʀᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀ &#969696▪'
+        - renderer:
+            seeThrough: false
+            interpolationDelay: 0
+            bgcolor: 0
+            shadowed: true
+            interpolationDuration: 0
+            billboard: CENTER
+          margin:
+            top: 0.0
+            bottom: 0.0
+          text: '&f &#cd120a%player_name%'
+      commandtrait:
+        commands:
+        - command: dm open warlord_rank
+          hand: RIGHT
+          player: true
+    traitnames: owner,scoreboardtrait,spawned,commandtrait,hologramtrait,skintrait,leashedtrait,location,type,inventory,chunktickettrait
+    name: warlordrank
+    navigator:
+      usedefaultstuckaction: false
+      speedmodifier: 1.0
+      avoidwater: false
+    uuid: c40d20ef-8253-4ac5-a4a0-a6d9544b771c
+  '25':
+    metadata:
+      cached-skin-uuid: d8d5a923-7b20-43d8-883b-1150148d6955
+      nameplate-visible: 'false'
+      cached-skin-uuid-name: 1c70a35d-f697-4884-b079-4e05925d021a
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      skintrait:
+        signature: Ih+iDrccMVS8k9eOBbpPJlOadBKuz59FVdjALOaRjty6VJbMRCtIAGRYNaE7j4y2FJpbEgAJtbJLnTWJ+ujitApCPx7cTLnS0/NWpB6E/eR3uWmGvW49G+qXuPJVizVTBvbFYyDukNqqExGk35n/w+uSG7pV1UI1eV4SFkgbdk6Kw1VSyzZYvAi5UVt8wWQIEsBYIm2uc9/k27AuE8PnsNa651KvTTQ6GiWsIfatlvCspTw4j3L7MLR6WxXsKypD+XyMdA9DYz+ohXfVfTRFWwdfkvVNXEEqWnLv1i/VrhiD7KofQmGt+6k9V2fHZntglWQkvdYqT9JyMy69ZmFCZPfU5LAKlEenVWi5jfm6O7MC0gqhcfHJTiCp2F3mm00XY3edG5PDRX9SthlvKzUCOMS1XG+rZganmWzcujBGG/HCMKzExJqWoE0VQ1NXzmkxEDMXG5C/SbajLFED4hfLgcyM7OwGYqauypOIcxTzTHPnIFB14Q+LCNjzMgiks4jZPDosavDGbhyVPpncFeuMdWLJxaHU8M6N/3p63M8MwDyRFMIdPShOx40zfLW/PMndZU0wqNlcPYl1SOK/IoCYHmisK8Gz7MreVusavTTZrLxyVJ6oWYzS0OuBB6yH9Hj8zh8MbKOwTyuyYd+JBMPtOrQZhExO43Dhbqm4WsnzUyk=
+        skinName: 1c70a35d-f697-4884-b079-4e05925d021a
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3NzgxOTIyNzc4NSwKICAicHJvZmlsZUlkIiA6ICIwZWQ2MDFlMDhjZTM0YjRkYWUxZmI4MDljZmEwNTM5NiIsCiAgInByb2ZpbGVOYW1lIiA6ICJOZWVkTW9yZUFjY291bnRzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzhkOWEyOGM4NzlhMjIyZTBjNTU5Yjk5OTdhOWJmZGViOTk0NzcyYzliYzRiYjVjNDZhMWFhYzNmMTAwNjA0ZDIiCiAgICB9CiAgfQp9
+      location:
+        world: lobby
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+        x: 32.5
+        y: 119.0
+        z: -4.5
+        bodyYaw: 90.0
+        pitch: 0.0
+        yaw: 90.0
+      type: PLAYER
+      hologramtrait:
+        lines:
+        - renderer:
+            seeThrough: false
+            interpolationDelay: 0
+            bgcolor: 0
+            shadowed: true
+            interpolationDuration: 0
+            billboard: CENTER
+          margin:
+            top: 0.0
+            bottom: 0.0
+          text: '&#969696▪ &#d4d4d4ɢöʀᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀ &#969696▪'
+        - renderer:
+            seeThrough: false
+            interpolationDelay: 0
+            bgcolor: 0
+            shadowed: true
+            interpolationDuration: 0
+            billboard: CENTER
+          margin:
+            top: 0.0
+            bottom: 0.0
+          text: '&f &#2bc804%player_name%'
+      commandtrait:
+        commands:
+        - command: dm open guardian_rank
+          hand: RIGHT
+          player: true
+    traitnames: owner,scoreboardtrait,spawned,commandtrait,hologramtrait,skintrait,leashedtrait,location,type,inventory,chunktickettrait
+    name: guardianrank
+    navigator:
+      usedefaultstuckaction: false
+      speedmodifier: 1.0
+      avoidwater: false
+    uuid: aad23438-f885-441b-b33d-e17a20b1525e
+  '28':
+    metadata:
+      cached-skin-uuid: 2346fe1e-9fe7-4030-b88b-f4b82c08ba88
+      nameplate-visible: 'false'
+      cached-skin-uuid-name: 2dfd2bc8-41ca-4ff1-be46-59c9d55705e6
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      skintrait:
+        signature: FZWki/g8scGsn3Q8fqX12/gY7f8rEwblOKY2F2Psg/3/DygYP9G1ezU4IyLtUb97DotSsRePAaNZnlgrHEheoxVueG5ps4lbBv5qE0Ui52MSXR6A3lGHAmxHnmlpFxgx64EFgzUCMriVzvmBcHtXKZS7CuXec7juVDSV73tQSt0E5PcKsTyLsPLIFc64YqpCE7tRsGvF0pgJKk00hktMfqYvOqRdTP2Ogi6nX3ruCbBBvbIvLEFRh+eF8r8L93EGoNx3+Ynd83rIF/UqdTQUF6+EwnXFUyFt5w/IGznrwl7SuuyTsxDF0Ll1Vk6LrwmoTdCuZzOuBUbmDEOmskLT5WrrQAtfmuUM/kqAiLuG1Uk9A4OHEZ7FKo9y+lnk3v3NCJUEtAEfm03aCY6uw5FpGi3AfGcjHiuTeHLXg2xEAKGO910xzIqKmDGucd0w97+RafdLBwZZKhcsOi9XZ0UiQYhsROonfEym9iNsjw/wN/TwEG4J/ItV+JxzlZrbHpRN8pfPG/z/XIrOO8t+fW3qVib1sWFIlq+o2/APNDONNNbbrAKuN9/C/7EbdKrlAgpG9IjwJ0jqGmej8lWAZndq0UPjyociVVWUxnayIoyKl08kuDNrev0l+Rz0e3F0QBEoUnqR0qFC4cPzwco6lOu5MSqyaxL6jrajpfXGlaqP4QQ=
+        skinName: 2dfd2bc8-41ca-4ff1-be46-59c9d55705e6
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3NzgxOTI5OTY0OSwKICAicHJvZmlsZUlkIiA6ICIzNDY4Y2VjMWFlOTY0YWRmYWQyNjEzMGEwZGQ0NjRkYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJzdXJlZWxta18iLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmZlOWQ1YzQ5NTk4YmQ0MDVjYjExMWNjNDE5ZWQ4ZDgyYzdlMTE5YjM2MDdmZDcxMmUwYmM2NDJhODRiMmNkYiIKICAgIH0KICB9Cn0=
+      location:
+        world: lobby
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+        x: 33.5
+        y: 119.0
+        z: 4.5
+        bodyYaw: 90.0
+        pitch: 0.0
+        yaw: 90.0
+      type: PLAYER
+      hologramtrait:
+        lines:
+        - renderer:
+            seeThrough: false
+            interpolationDelay: 0
+            bgcolor: 0
+            shadowed: true
+            interpolationDuration: 0
+            billboard: CENTER
+          margin:
+            top: 0.0
+            bottom: 0.0
+          text: '&#969696▪ &#d4d4d4ɢöʀᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀ &#969696▪'
+        - renderer:
+            seeThrough: false
+            interpolationDelay: 0
+            bgcolor: 0
+            shadowed: true
+            interpolationDuration: 0
+            billboard: CENTER
+          margin:
+            top: 0.0
+            bottom: 0.0
+          text: '&f &#892bc4%player_name%'
+      commandtrait:
+        commands:
+        - command: dm open titan_rank
+          hand: RIGHT
+          player: true
+    traitnames: owner,scoreboardtrait,spawned,commandtrait,hologramtrait,skintrait,leashedtrait,location,type,inventory,chunktickettrait
+    name: titanrank
+    navigator:
+      usedefaultstuckaction: false
+      speedmodifier: 1.0
+      avoidwater: false
+    uuid: 8899a084-25da-40ca-98e6-40764702a733
+  '26':
+    metadata:
+      cached-skin-uuid: 1168c028-de65-4698-bbde-9ae674404829
+      nameplate-visible: 'false'
+      cached-skin-uuid-name: ce4b1b00-c314-4ecd-aebb-652cd6471d4d
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      skintrait:
+        signature: NAYyPbezf5sYb1Cq6l27YBMJ6NzXpFUNMKCQnx8To4jX3HCa4UT1KKnbTIIO+oV1eN/Foco/TUDU9aeVshC0NFINDtdmuA9RZE0v3/vHtyI6x3hO/OY1nC+CstVZMQDsHmgVZhHfLIfVJ/9tLI2jtKTcxWuauQXsd3BJ78S+VBtX2wju9CTlFYBn1VZCddsiSWSlDqYX3k5PuQt63fvIzawtroY1uRGx/XM8EovIehB4xlxlRZSxaqyyxdgKoZC0FbkIxixRN4PPKsY4eJ1GHI3UMrEKYZWdac3Om1eq+e/jT0+Q3ZopZ4rjycaBn4+Gfw7RAJy3PiOTVgoViVZpuhcCGb86YgQqzzMmJ7q3hv51wcdV5hQ3IkB/1gxTmKQcGgG8y9JwRdAkpdsEfhzvE/QlhgxEydkFdEgJa28DGleo1/QMqWeLGoBsqfIZMoxZbRd50jza/JIJSJj840aKO6Vl5Spcmd4q4yXms/CKpPBe3eDWuaMQ5+WFHRc+PFyUOH924IgxGurjqi3OvzSmafPB6SO/uESJFWYyYHH41ODKsCNUZBJ5SYqi24pu5/V1DUJYaAoGIScgxgGBksRmTbc3m9/y2RmuH9Vq4SXYcgRFvjr6u2dB5lX7pemFR2w1Pgui/UywPYcnlNwsg9qDOoq463nctppZ7ACsV25rHws=
+        skinName: ce4b1b00-c314-4ecd-aebb-652cd6471d4d
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYyMTcwNjM0MDgzNCwKICAicHJvZmlsZUlkIiA6ICIxYWZhZjc2NWI1ZGY0NjA3YmY3ZjY1ZGYzYWIwODhhOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJMb3lfQmxvb2RBbmdlbCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zYTM2ODQwYTFkZGM5NDdlNGE1MmU1Y2E2Yjc1NjVhOGQzMmY2ODM1YjJkYzRiNTk4NmU1MDEwMGNmNzc4ZmRiIgogICAgfQogIH0KfQ==
+      location:
+        world: lobby
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+        x: 33.5
+        y: 119.0
+        z: -1.5
+        bodyYaw: 90.0
+        pitch: 0.0
+        yaw: 90.0
+      type: PLAYER
+      hologramtrait:
+        lines:
+        - renderer:
+            seeThrough: false
+            interpolationDelay: 0
+            bgcolor: 0
+            shadowed: true
+            interpolationDuration: 0
+            billboard: CENTER
+          margin:
+            top: 0.0
+            bottom: 0.0
+          text: '&#969696▪ &#d4d4d4ɢöʀᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀ &#969696▪'
+        - renderer:
+            seeThrough: false
+            interpolationDelay: 0
+            bgcolor: 0
+            shadowed: true
+            interpolationDuration: 0
+            billboard: CENTER
+          margin:
+            top: 0.0
+            bottom: 0.0
+          text: '&f &#009ddb%player_name%'
+      commandtrait:
+        commands:
+        - command: dm open champion_rank
+          hand: RIGHT
+          player: true
+    traitnames: owner,scoreboardtrait,spawned,commandtrait,hologramtrait,skintrait,leashedtrait,location,type,inventory,chunktickettrait
+    name: championrank
+    navigator:
+      usedefaultstuckaction: false
+      speedmodifier: 1.0
+      avoidwater: false
+    uuid: b355c564-2df3-4e45-9427-43b66f4d1124
+  '30':
+    metadata:
+      cached-skin-uuid: 444a0244-5219-465b-8635-167e7820be94
+      nameplate-visible: 'false'
+      cached-skin-uuid-name: e5a471c2-fb39-41e6-84cb-8dd1d27f328b
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      commandtrait:
+        commands:
+        - command: quests
+          hand: RIGHT
+          player: true
+      skintrait:
+        signature: PvJsrITBdry/eTAWl6bfey2E4omXjCrrrzxeqq64Mp4dhAjlFVPJBTyEv1Nr4aUhmmVI0XH5Q2lPrE/ornjbqjHwaRNHK4TC3MEtMQMC0OKfYQPqPxhpK3+gZ57j2BJfS2w0u6My5hn1LLPM3PLUansr8fSIr2PQb2aSAfUxOTSSe7iaCaeyL9j1CK1vXeKxrSu4GX/82JOQvDukCzAzw1WIzgF9b127iTROWAl8N4Uepd0IDM57P0rwH7QMRG3ESgMLxK4eKilliCagVHAlPLSFucW4E9IjR8ibApW3Nk3HcnAVz9EXaQgBRiGHZQvw2p7B2jSCeXbtr5WoLS7wUTo5+DfPVjBWBg2ZhU6JWy+DaOUVFICIXY5KW59sEdvJH+ONFFd5sBm9J/Y9Krnao1ikxyhw+lRGEKMmVmz+ALDd+YD/tQGMRGLpDXsNftLaWkGvDBJh6sFQJLhEb4t9BZdbReFp3iPvwsSYLYWVcerGBLXqWjm4NmhY0DUdkZavFpg5T3IyDz9f6L+7TJQlGeIOb9hA66qtxt6BZ4wS6d7nX8v//Yq2+gXAMDwKBFdmXJacNtya14vY2Tq11mnyWC4RdE+vPdg8fgW2dH4SIK6jmxo3p1nUxcU/Ma6vcniM9QyiDGPhse/b3qjmdS1QNoJdqhFg/VdDMGWWOGGM1JA=
+        skinName: e5a471c2-fb39-41e6-84cb-8dd1d27f328b
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTYyMDg5ODU2MjYzOSwKICAicHJvZmlsZUlkIiA6ICJlZDUzZGQ4MTRmOWQ0YTNjYjRlYjY1MWRjYmE3N2U2NiIsCiAgInByb2ZpbGVOYW1lIiA6ICI0MTQxNDE0MWgiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGJjZDNlOGUxN2M3MWNiNTY0YjE4Y2IyMTc5MGRhMTZiNGIzMDlkYTUzNWQ0MzY2ZGE4YWU3N2U1YThhODhmNiIKICAgIH0KICB9Cn0=
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      location:
+        world: lobby
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+        x: 4.5
+        y: 118.0
+        z: -30.5
+        bodyYaw: 60.327744
+        pitch: -6.1516
+        yaw: 60.3277
+      type: PLAYER
+      equipment:
+        off_hand:
+          amount: 1
+          type: writable_book
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,lookclose,equipment,type,inventory,leashedtrait,location,chunktickettrait
+    name: Quests
+    navigator:
+      usedefaultstuckaction: false
+      speedmodifier: 1.0
+      avoidwater: false
+    uuid: 45248b9b-bbdc-48e3-8c11-6371f1b074c7
+  '31':
+    metadata:
+      cached-skin-uuid: e3c37e8e-8d8d-4c33-ba14-30fe8bb9643b
+      nameplate-visible: 'false'
+      cached-skin-uuid-name: 21f53075-5e18-4405-a869-c2a7877b342f
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      commandtrait:
+        commands:
+        - command: tags
+          hand: RIGHT
+          player: true
+      skintrait:
+        signature: tDBI0M1pYWav+6WcgYOxBFCEod3kb0+bQa8GeOuhLMLrgiPkbfINC9ja9bkspzmE3fuyj6vsTtDOpgw07Ye56PveaYxXS5vLVDl7B055gYkRWf97cyGLbqSfrPYUzCpvdUDzT7j9NYkqw5dJS/OVcyVut9NBs0CdgtK5jgO2tWJjYYnYBIm7X3BewAkAWBaddhIdN3Kr+CQVpNpscEHmQbCriDN0cGZ0JHBCQD0lrWCI0jSZdcefWBcQnErjEQk1IxC/Bd51BMU6gXdCSm39ocCU35NdG8wXalJGeIPbBH7ABzMRpZGbz9k/n0UfqabWy7it1gtYqmDmVHLYtPoISlrNEMhylkgfX5stUMpV/K68nB3ZZeYp4RWDdHNAUsOa/ngapj+PfcycIFh/VReikaXR7bbaT5T1KKJm/nc7Jj2MQClpvMzOCp0Ujemmt35Qawtje1tj474x8xa9W6CvInd1Xz6/JjSZce9wfGm12YnqWr+nMbjrVWV7g8YvCoR5g0fH9emq2oTL8OdAIBUB7dPh/0qkHikb43/WyzMo3vrPMauTVTZATXu3MecbnCg6cYEofAND0C+/xXeK5jcwqm9OUv3hCLBrkETM2+mRfDsGNKlk4QF33OssRQ36TSIbmolLqhRdMKwibqT2yNA0388cBZP/PI+OJFz4jsX2apE=
+        skinName: 21f53075-5e18-4405-a869-c2a7877b342f
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc1NjcxNjgyNzU4NiwKICAicHJvZmlsZUlkIiA6ICJjNTI3ZWI1ZTQ1MDE0NTRkYWQwMjhmM2Q0M2ZkZGViNiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDYWxsQmFkIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzg5OWM4ZTY2OTJjZThkYTk0NmRhMjBjNDllODUxYzBmMDBkYjgyMjU0ZDFmNDU3YTdhODJlYjQ4NWQ2ZjNmZTgiCiAgICB9CiAgfQp9
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      location:
+        world: lobby
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+        x: 42.5
+        y: 117.0
+        z: -24.5
+        bodyYaw: 88.677734
+        pitch: -5.7505
+        yaw: 95.2959
+      type: PLAYER
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,leashedtrait,lookclose,location,type,inventory,chunktickettrait
+    name: tags
+    navigator:
+      usedefaultstuckaction: false
+      speedmodifier: 1.0
+      avoidwater: false
+    uuid: 73616394-5f73-4bf1-8712-5bd9db6edb6d
+  '32':
+    metadata:
+      cached-skin-uuid: 124a2ac4-5bbe-4aac-982d-52889fe8ba63
+      nameplate-visible: 'false'
+      cached-skin-uuid-name: d2ccc46c-fae6-4c8d-9d5c-b5c829deac7d
+    traits:
+      owner:
+        uuid: 9d13fc56-342f-4a68-a50c-4f2909944d87
+      scoreboardtrait:
+        tags:
+        - CITIZENS_NPC
+      commandtrait:
+        commands:
+        - command: coinshop
+          hand: RIGHT
+          player: true
+      skintrait:
+        signature: mwusHKE1kiiIag1KuFt4fr0elUULgdNUpRoUSu4rB0oG/8WkLAgTyauT5vQzALs0lIHNqP2rhOJAx/jxAwgdWq4mZKSx7OKu/Hs6mbflO51XhMumbRmYMnUCruz6Re4xOKIDVyXDlpL1TjyCWPeVWRJSz/qUOoV7PDUuQdEMuuzp5iJS9ELhSQqE2GUP3aSdK6E/JpbAB4IS1OQqRfZW+xP982fgvzNenqBvMVi+bJo9N/v0LLi8pGkvv8+mW1CdRkGG0IEQJZYgPbGW/k4VheOum7dVgfkinfbux9NqvCjekPwH50zZ1HX/683p1BYDARWgta6qwGnkoUCw6t05k3Xn8e4DA8sre07Xpn2wZaAEIlQnOIuuq4YJKfWlBNP+9Py1QgQUwnBztz2Qr5gbjqNtQLD3rv3C7cxHos2/8BTtItMXZPgTMlxG+WbC0X+0AaWPGMcTiST1HeetlJi9LS28FYjSHdC+cD+2FFiuRvL6RgQMvdYAlifKtNRe3Dl6P6+Uxyw4oPNshH5tB8zgxIrRFLLQmf8sXoyEF3wAu2gdBdKjWfh8JhasKDRtNQqvwLBmpJKGN5zMLAQfrqE7bApaKmbw0ilQJpG0xvmaqlSduW8OB/uO7JSEIW5R1nN+nHJysVJIaiDpm2Hnv7USVKWJ8OHYu8LF1in7uacVQQw=
+        skinName: d2ccc46c-fae6-4c8d-9d5c-b5c829deac7d
+        textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTc3MzY2MzcwNjQyMiwKICAicHJvZmlsZUlkIiA6ICIzNmU5MTE1YzBjYzc0ZjhkOTdmOGFjNjA1ZGMxNGVkYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJEYXJnaVYiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTZhY2MxZjI1ZDU5YzU5OGM2MGJhMjA3Y2YzZDlhNmEzYjk0OWJhOTA1MDk0OTE3NTUwMjY5NDA0MmU4NDE3NSIKICAgIH0KICB9Cn0=
+      lookclose:
+        enabled: true
+        randomPitchRange:
+        - 0.0
+        - 0.0
+        randomYawRange:
+        - 0.0
+        - 360.0
+      location:
+        world: lobby
+        worldid: b49e33b7-a5b6-4fbf-b7b1-54cf5ff45292
+        x: 9.5
+        y: 118.0
+        z: -18.5
+        bodyYaw: -21.117584
+        pitch: -2.5638
+        yaw: -21.1176
+      type: PLAYER
+    traitnames: owner,scoreboardtrait,spawned,rotationtrait,commandtrait,skintrait,leashedtrait,lookclose,location,type,inventory,chunktickettrait
+    name: coinshop
+    navigator:
+      usedefaultstuckaction: false
+      speedmodifier: 1.0
+      avoidwater: false
+    uuid: 0e4a956a-2bcd-482c-84d6-f0b7da8dbc7b

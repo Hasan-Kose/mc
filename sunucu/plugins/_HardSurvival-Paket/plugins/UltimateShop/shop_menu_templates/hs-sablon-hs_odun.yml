@@ -1,0 +1,66 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ DÜKKÂN ŞABLONU · ORMANCILIK
+#  54'lük iskelet: bilgi 4, geri 45, önceki 48, kapat 49, sonraki 50; ürünler 10-43.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+title: '{shop-name}'
+size: 54
+open-actions:
+  1:
+    type: sound
+    sound: block.ender_chest.open
+layout:
+- '111121111'
+- '1ABCDEFG1'
+- '10HIJKL01'
+- '100000001'
+- '100000001'
+- '311161111'
+buttons:
+  '1':
+    display-item:
+      material: GRAY_STAINED_GLASS_PANE
+      name: ' '
+  '0':
+    display-item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: ' '
+  '2':
+    display-item:
+      material: BOOK
+      name: '&#33EEBB&lFiyatlar Nasıl İşler?'
+      lore:
+      - '&r&8· &7Fiyatlar gün içinde değişir; ne kadar sattığınız'
+      - '&r&8· &7ve sunucunun ne kadar aldığı fiyatları belirler.'
+      - ' '
+      - '&r&8❖ &#5CC8FF&lɴᴀsıʟ ᴏᴋᴜɴᴜʀ'
+      - '&r&8▸ &fHer satış, o günkü satış fiyatınızı düşürür.'
+      - '&r&8▸ &fBütün fiyatlar her gece &#FFD84D00:00&f''da yenilenir.'
+      - '&r&8▸ &fÇok alınan ürünlerin alış fiyatı da yükselir.'
+      - '&r&8▸ &fYarı ömür &#FF77FF1.152&f adetten &#FF77FF1.152&f adede kadar.'
+  '3':
+    display-item:
+      material: ARROW
+      name: '&#33EEBB&lGeri Dön'
+      lore:
+      - '&r&8· &7Çarşı menüsüne dönersiniz.'
+    actions:
+      1:
+        type: sound
+        sound: ui.button.click
+      2:
+        type: open_menu
+        menu: hs-carsi
+  '6':
+    display-item:
+      material: BARRIER
+      name: '&#FF5C5C&lKapat'
+      lore:
+      - '&r&8· &7Menüyü kapatırsınız.'
+    actions:
+      1:
+        type: sound
+        sound: ui.button.click
+      2:
+        type: close

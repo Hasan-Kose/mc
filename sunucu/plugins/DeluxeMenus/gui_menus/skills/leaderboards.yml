@@ -1,0 +1,2723 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'rank_1_all':
+    material: 'head-%topper_auraskillsrank;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrank;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+  'rank_1_fighting':
+    material: 'head-%topper_auraskillsrankfighting;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankfighting;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+  'rank_1_farming':
+    material: 'head-%topper_auraskillsrankfarming;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankfarming;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+  'rank_1_archery':
+    material: 'head-%topper_auraskillsrankarchery;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankarchery;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+  'rank_1_mining':
+    material: 'head-%topper_auraskillsrankmining;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankmining;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+  'rank_1_fishing':
+    material: 'head-%topper_auraskillsrankfishing;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankfishing;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+  'rank_1_foraging':
+    material: 'head-%topper_auraskillsrankforaging;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankforaging;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+  'rank_1_defense':
+    material: 'head-%topper_auraskillsrankdefense;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankdefense;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+  'rank_1_excavation':
+    material: 'head-%topper_auraskillsrankexcavation;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankexcavation;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+  'rank_1_enchanting':
+    material: 'head-%topper_auraskillsrankenchanting;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankenchanting;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+  'rank_1_alchemy':
+    material: 'head-%topper_auraskillsrankalchemy;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankalchemy;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+  'rank_1_agility':
+    material: 'head-%topper_auraskillsrankagility;top_name;1%'
+    model_data: 5
+    amount: 1
+    slot: 20
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e8ae48Sıra #1'
+    lore:
+      - '&r&8▸ &7İsim &8› &#e8ae48%topper_auraskillsrankagility;top_name;1%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+#Rank2
+  'rank_2_all':
+    material: 'head-%topper_auraskillsrank;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrank;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+  'rank_2_fighting':
+    material: 'head-%topper_auraskillsrankfighting;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankfighting;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+  'rank_2_farming':
+    material: 'head-%topper_auraskillsrankfarming;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankfarming;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+  'rank_2_archery':
+    material: 'head-%topper_auraskillsrankarchery;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankarchery;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+  'rank_2_mining':
+    material: 'head-%topper_auraskillsrankmining;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankmining;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+  'rank_2_fishing':
+    material: 'head-%topper_auraskillsrankfishing;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankfishing;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+  'rank_2_foraging':
+    material: 'head-%topper_auraskillsrankforaging;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankforaging;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+  'rank_2_defense':
+    material: 'head-%topper_auraskillsrankdefense;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankdefense;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+  'rank_2_excavation':
+    material: 'head-%topper_auraskillsrankexcavation;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankexcavation;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+  'rank_2_enchanting':
+    material: 'head-%topper_auraskillsrankenchanting;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankenchanting;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+  'rank_2_alchemy':
+    material: 'head-%topper_auraskillsrankalchemy;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankalchemy;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+  'rank_2_agility':
+    material: 'head-%topper_auraskillsrankagility;top_name;2%'
+    model_data: 6
+    amount: 1
+    slot: 28
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#b1a8b6Sıra #2'
+    lore:
+      - '&r&8▸ &7İsim &8› &#b1a8b6%topper_auraskillsrankagility;top_name;2%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+#Rank3
+  'rank_3_all':
+    material: 'head-%topper_auraskillsrank;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrank;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+  'rank_3_fighting':
+    material: 'head-%topper_auraskillsrankfighting;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankfighting;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+  'rank_3_farming':
+    material: 'head-%topper_auraskillsrankfarming;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankfarming;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+  'rank_3_archery':
+    material: 'head-%topper_auraskillsrankarchery;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankarchery;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+  'rank_3_mining':
+    material: 'head-%topper_auraskillsrankmining;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankmining;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+  'rank_3_fishing':
+    material: 'head-%topper_auraskillsrankfishing;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankfishing;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+  'rank_3_foraging':
+    material: 'head-%topper_auraskillsrankforaging;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankforaging;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+  'rank_3_defense':
+    material: 'head-%topper_auraskillsrankdefense;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankdefense;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+  'rank_3_excavation':
+    material: 'head-%topper_auraskillsrankexcavation;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankexcavation;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+  'rank_3_enchanting':
+    material: 'head-%topper_auraskillsrankenchanting;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankenchanting;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+  'rank_3_alchemy':
+    material: 'head-%topper_auraskillsrankalchemy;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankalchemy;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+  'rank_3_agility':
+    material: 'head-%topper_auraskillsrankagility;top_name;3%'
+    model_data: 7
+    amount: 1
+    slot: 30
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#dfa18bSıra #3'
+    lore:
+      - '&r&8▸ &7İsim &8› &#dfa18b%topper_auraskillsrankagility;top_name;3%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+#Rank4
+  'rank_4_all':
+    material: 'head-%topper_auraskillsrank;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrank;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+  'rank_4_fighting':
+    material: 'head-%topper_auraskillsrankfighting;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfighting;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+  'rank_4_farming':
+    material: 'head-%topper_auraskillsrankfarming;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfarming;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+  'rank_4_archery':
+    material: 'head-%topper_auraskillsrankarchery;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankarchery;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+  'rank_4_mining':
+    material: 'head-%topper_auraskillsrankmining;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankmining;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+  'rank_4_fishing':
+    material: 'head-%topper_auraskillsrankfishing;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfishing;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+  'rank_4_foraging':
+    material: 'head-%topper_auraskillsrankforaging;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankforaging;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+  'rank_4_defense':
+    material: 'head-%topper_auraskillsrankdefense;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankdefense;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+  'rank_4_excavation':
+    material: 'head-%topper_auraskillsrankexcavation;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankexcavation;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+  'rank_4_enchanting':
+    material: 'head-%topper_auraskillsrankenchanting;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankenchanting;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+  'rank_4_alchemy':
+    material: 'head-%topper_auraskillsrankalchemy;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankalchemy;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+  'rank_4_agility':
+    material: 'head-%topper_auraskillsrankagility;top_name;4%'
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #4'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankagility;top_name;4%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+#Rank5
+  'rank_5_all':
+    material: 'head-%topper_auraskillsrank;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrank;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+  'rank_5_fighting':
+    material: 'head-%topper_auraskillsrankfighting;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfighting;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+  'rank_5_farming':
+    material: 'head-%topper_auraskillsrankfarming;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfarming;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+  'rank_5_archery':
+    material: 'head-%topper_auraskillsrankarchery;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankarchery;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+  'rank_5_mining':
+    material: 'head-%topper_auraskillsrankmining;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankmining;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+  'rank_5_fishing':
+    material: 'head-%topper_auraskillsrankfishing;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfishing;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+  'rank_5_foraging':
+    material: 'head-%topper_auraskillsrankforaging;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankforaging;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+  'rank_5_defense':
+    material: 'head-%topper_auraskillsrankdefense;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankdefense;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+  'rank_5_excavation':
+    material: 'head-%topper_auraskillsrankexcavation;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankexcavation;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+  'rank_5_enchanting':
+    material: 'head-%topper_auraskillsrankenchanting;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankenchanting;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+  'rank_5_alchemy':
+    material: 'head-%topper_auraskillsrankalchemy;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankalchemy;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+  'rank_5_agility':
+    material: 'head-%topper_auraskillsrankagility;top_name;5%'
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #5'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankagility;top_name;5%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+#Rank6
+  'rank_6_all':
+    material: 'head-%topper_auraskillsrank;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrank;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+  'rank_6_fighting':
+    material: 'head-%topper_auraskillsrankfighting;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfighting;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+  'rank_6_farming':
+    material: 'head-%topper_auraskillsrankfarming;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfarming;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+  'rank_6_archery':
+    material: 'head-%topper_auraskillsrankarchery;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankarchery;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+  'rank_6_mining':
+    material: 'head-%topper_auraskillsrankmining;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankmining;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+  'rank_6_fishing':
+    material: 'head-%topper_auraskillsrankfishing;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfishing;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+  'rank_6_foraging':
+    material: 'head-%topper_auraskillsrankforaging;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankforaging;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+  'rank_6_defense':
+    material: 'head-%topper_auraskillsrankdefense;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankdefense;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+  'rank_6_excavation':
+    material: 'head-%topper_auraskillsrankexcavation;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankexcavation;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+  'rank_6_enchanting':
+    material: 'head-%topper_auraskillsrankenchanting;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankenchanting;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+  'rank_6_alchemy':
+    material: 'head-%topper_auraskillsrankalchemy;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankalchemy;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+  'rank_6_agility':
+    material: 'head-%topper_auraskillsrankagility;top_name;6%'
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #6'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankagility;top_name;6%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+#Rank7
+  'rank_7_all':
+    material: 'head-%topper_auraskillsrank;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrank;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+  'rank_7_fighting':
+    material: 'head-%topper_auraskillsrankfighting;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfighting;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+  'rank_7_farming':
+    material: 'head-%topper_auraskillsrankfarming;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfarming;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+  'rank_7_archery':
+    material: 'head-%topper_auraskillsrankarchery;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankarchery;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+  'rank_7_mining':
+    material: 'head-%topper_auraskillsrankmining;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankmining;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+  'rank_7_fishing':
+    material: 'head-%topper_auraskillsrankfishing;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfishing;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+  'rank_7_foraging':
+    material: 'head-%topper_auraskillsrankforaging;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankforaging;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+  'rank_7_defense':
+    material: 'head-%topper_auraskillsrankdefense;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankdefense;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+  'rank_7_excavation':
+    material: 'head-%topper_auraskillsrankexcavation;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankexcavation;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+  'rank_7_enchanting':
+    material: 'head-%topper_auraskillsrankenchanting;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankenchanting;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+  'rank_7_alchemy':
+    material: 'head-%topper_auraskillsrankalchemy;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankalchemy;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+  'rank_7_agility':
+    material: 'head-%topper_auraskillsrankagility;top_name;7%'
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #7'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankagility;top_name;7%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+#Rank8
+  'rank_8_all':
+    material: 'head-%topper_auraskillsrank;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrank;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+  'rank_8_fighting':
+    material: 'head-%topper_auraskillsrankfighting;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfighting;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+  'rank_8_farming':
+    material: 'head-%topper_auraskillsrankfarming;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfarming;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+  'rank_8_archery':
+    material: 'head-%topper_auraskillsrankarchery;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankarchery;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+  'rank_8_mining':
+    material: 'head-%topper_auraskillsrankmining;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankmining;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+  'rank_8_fishing':
+    material: 'head-%topper_auraskillsrankfishing;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfishing;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+  'rank_8_foraging':
+    material: 'head-%topper_auraskillsrankforaging;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankforaging;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+  'rank_8_defense':
+    material: 'head-%topper_auraskillsrankdefense;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankdefense;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+  'rank_8_excavation':
+    material: 'head-%topper_auraskillsrankexcavation;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankexcavation;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+  'rank_8_enchanting':
+    material: 'head-%topper_auraskillsrankenchanting;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankenchanting;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+  'rank_8_alchemy':
+    material: 'head-%topper_auraskillsrankalchemy;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankalchemy;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+  'rank_8_agility':
+    material: 'head-%topper_auraskillsrankagility;top_name;8%'
+    model_data: 2
+    amount: 1
+    slot: 32
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #8'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankagility;top_name;8%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+#Rank9
+  'rank_9_all':
+    material: 'head-%topper_auraskillsrank;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrank;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+  'rank_9_fighting':
+    material: 'head-%topper_auraskillsrankfighting;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfighting;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+  'rank_9_farming':
+    material: 'head-%topper_auraskillsrankfarming;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfarming;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+  'rank_9_archery':
+    material: 'head-%topper_auraskillsrankarchery;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankarchery;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+  'rank_9_mining':
+    material: 'head-%topper_auraskillsrankmining;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankmining;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+  'rank_9_fishing':
+    material: 'head-%topper_auraskillsrankfishing;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfishing;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+  'rank_9_foraging':
+    material: 'head-%topper_auraskillsrankforaging;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankforaging;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+  'rank_9_defense':
+    material: 'head-%topper_auraskillsrankdefense;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankdefense;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+  'rank_9_excavation':
+    material: 'head-%topper_auraskillsrankexcavation;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankexcavation;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+  'rank_9_enchanting':
+    material: 'head-%topper_auraskillsrankenchanting;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankenchanting;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+  'rank_9_alchemy':
+    material: 'head-%topper_auraskillsrankalchemy;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankalchemy;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+  'rank_9_agility':
+    material: 'head-%topper_auraskillsrankagility;top_name;9%'
+    model_data: 2
+    amount: 1
+    slot: 33
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #9'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankagility;top_name;9%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+#Rank10
+  'rank_10_all':
+    material: 'head-%topper_auraskillsrank;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrank;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+  'rank_10_fighting':
+    material: 'head-%topper_auraskillsrankfighting;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfighting;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+  'rank_10_farming':
+    material: 'head-%topper_auraskillsrankfarming;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfarming;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+  'rank_10_archery':
+    material: 'head-%topper_auraskillsrankarchery;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankarchery;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+  'rank_10_mining':
+    material: 'head-%topper_auraskillsrankmining;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankmining;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+  'rank_10_fishing':
+    material: 'head-%topper_auraskillsrankfishing;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankfishing;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+  'rank_10_foraging':
+    material: 'head-%topper_auraskillsrankforaging;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankforaging;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+  'rank_10_defense':
+    material: 'head-%topper_auraskillsrankdefense;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankdefense;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+  'rank_10_excavation':
+    material: 'head-%topper_auraskillsrankexcavation;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankexcavation;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+  'rank_10_enchanting':
+    material: 'head-%topper_auraskillsrankenchanting;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankenchanting;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+  'rank_10_alchemy':
+    material: 'head-%topper_auraskillsrankalchemy;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankalchemy;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+  'rank_10_agility':
+    material: 'head-%topper_auraskillsrankagility;top_name;10%'
+    model_data: 2
+    amount: 1
+    slot: 34
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cf9b74Sıra #10'
+    lore:
+      - '&r&8▸ &7İsim &8› &#cf9b74%topper_auraskillsrankagility;top_name;10%&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+
+
+  'back':
+    material: PAPER
+    model_data: 100
+    amount: 1
+    slot: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] skills"
+
+  'sort_1':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&#33EEBB▸ &fTüm yetenekler&7.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&8▸ &7Simya.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.all
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"
+  'sort_2':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&#33EEBB▸ &fDövüş&7.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&8▸ &7Simya.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fighting
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"
+  'sort_3':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&#33EEBB▸ &fÇiftçilik&7.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&8▸ &7Simya.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.farming
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"
+  'sort_4':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&#33EEBB▸ &fOkçuluk&7.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&8▸ &7Simya.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.archery
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"
+  'sort_5':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&#33EEBB▸ &fMadencilik&7.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&8▸ &7Simya.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.mining
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"
+  'sort_6':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 6
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&#33EEBB▸ &fBalıkçılık&7.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&8▸ &7Simya.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.fishing
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"
+  'sort_7':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&#33EEBB▸ &fOrmancılık&7.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&8▸ &7Simya.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.foraging
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"
+  'sort_8':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&#33EEBB▸ &fSavunma&7.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&8▸ &7Simya.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.defense
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"
+  'sort_9':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&#33EEBB▸ &fKazı&7.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&8▸ &7Simya.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.excavation
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"
+  'sort_10':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&#33EEBB▸ &fBüyücülük&7.'
+      - '&r&8▸ &7Simya.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.enchanting
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"
+  'sort_11':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&#33EEBB▸ &fSimya&7.'
+      - '&r&8▸ &7Çeviklik.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.alchemy
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility true"
+      - "[refresh]"
+  'sort_12':
+    material: PAPER
+    model_data: 101
+    amount: 1
+    slot: 18
+    priority: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sırala'
+    lore:
+      - '&r&8▸ &7Tüm yetenekler.'
+      - '&r&8▸ &7Dövüş.'
+      - '&r&8▸ &7Çiftçilik.'
+      - '&r&8▸ &7Okçuluk.'
+      - '&r&8▸ &7Madencilik.'
+      - '&r&8▸ &7Balıkçılık.'
+      - '&r&8▸ &7Ormancılık.'
+      - '&r&8▸ &7Savunma.'
+      - '&r&8▸ &7Kazı.'
+      - '&r&8▸ &7Büyücülük.'
+      - '&r&8▸ &7Simya.'
+      - '&r&#33EEBB▸ &fÇeviklik&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: leaderboards.skills.agility
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set leaderboards.skills.all true"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fighting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.farming false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.archery false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.mining false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.fishing false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.foraging false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.defense false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.excavation false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.enchanting false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.alchemy false"
+      - "[console] lp user %player_name% permission set leaderboards.skills.agility false"
+      - "[refresh]"

@@ -1,0 +1,34 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (500 → 35 ⛃, çağ 1) değişti.
+tasks:
+  craft:
+    type: "crafting"
+    amount: 1
+    item: DIAMOND_CHESTPLATE
+display:
+  name: "&#33EEBB&lDemirci ▪ Elmas Göğüslük I"
+  lore-normal:
+    - "&r&8· &7Üretim masasında ürettiğiniz her"
+    - "&r&8· &7eşya ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF1 &fElmas Göğüslük üretin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF2&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF35 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:blacksmith25diamondchestplate_task:craft_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:blacksmith25diamondchestplate_task:craft_goal}_fullbar:&f% &#FF77FF{craft:progress}&7/&#FF77FF1 &füretildi."
+  type: "DIAMOND_CHESTPLATE"
+  itemflags:
+    - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 35"
+progress-placeholders:
+  '*': "&#FF77FF{craft:progress}&7/&#FF77FF1 &füretildi"
+options:
+  category: "blacksmith"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 25

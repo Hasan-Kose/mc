@@ -1,0 +1,375 @@
+settings:
+  menu: 'example-shop-menu'
+  buy-more: true
+  shop-name: '&f七七七七七七七七'
+  hide-message: false
+
+items:
+  A:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: PURPUR_BLOCK
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '26'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '18'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  B:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: SHROOMLIGHT
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '19.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '7'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  C:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: AMETHYST_BLOCK
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '19.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '9'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  D:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: TUBE_CORAL_BLOCK
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '19.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '12'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  E:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: BRAIN_CORAL_BLOCK
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '19.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '12'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  F:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: BUBBLE_CORAL_BLOCK
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '19.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '12'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  G:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: FIRE_CORAL_BLOCK
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '19.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '12'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  H:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: HORN_CORAL_BLOCK
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '19.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '12'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  I:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: SEA_LANTERN
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '10.4'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  J:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: MAGMA_BLOCK
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '13'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  K:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: TUFF
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '6.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '1.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  L:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: SAND
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '6.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  M:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: RED_SAND
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '6.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+  N:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: PRISMARINE
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '6.5'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    sell-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2'
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+        start-apply: 0
+    
+buttons:
+  l:
+    display-item:
+      material: paper
+      custom-model-data: 118
+      name: '&f&l← öɴᴄᴇᴋɪ sᴀʏғᴀ'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'blocks'
+  c:
+    display-item:
+      material: paper
+      custom-model-data: 116
+      name: '&f&l◂ öɴᴄᴇᴋɪ ᴅüᴋᴋâɴ'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'flowers'
+  k:
+    display-item:
+      material: paper
+      custom-model-data: 117
+      name: '&f&lsᴏɴʀᴀᴋɪ ᴅüᴋᴋâɴ ▸'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'logs'
+  d:
+    display-item:
+      material: string
+      name: '&#33EEBB&lɢᴀɴɪᴍᴇᴛʟᴇʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'drops'
+  e:
+    display-item:
+      material: orange_concrete
+      name: '&#33EEBB&lʀᴇɴᴋʟɪ ʙʟᴏᴋʟᴀʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'colored'
+  f:
+    display-item:
+      material: red_tulip
+      name: '&#33EEBB&lçɪçᴇᴋʟᴇʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'flowers'
+  g:
+    display-item:
+      material: grass_block
+      name: '&#33EEBB&lʙʟᴏᴋʟᴀʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+  h:
+    display-item:
+      material: oak_log
+      name: '&#33EEBB&lᴏᴅᴜɴ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'logs'
+  i:
+    display-item:
+      material: iron_ingot
+      name: '&#33EEBB&lᴍᴀᴅᴇɴʟᴇʀ'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'minerals'
+  j:
+    display-item:
+      material: redstone
+      name: '&#33EEBB&lᴋıᴢıʟᴛᴀş'
+      lore:
+        - '&r&8· &7Bu kategorinin ürünlerini görün.'
+        - '&r&#5CFF8A➥ &fAçmak için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: 'redstone'

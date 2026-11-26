@@ -1,0 +1,84 @@
+# =====================================================================
+# AT-PinataParty — English
+#
+# Pick which file the plugin uses with "language" in config.yml.
+# Copy this file to lang/<locale>.yml to add your own translation (for
+# example de_DE.yml). Any key you leave out falls back to this English
+# file, so a half-finished translation still works.
+#
+# Color formatting supported in every value:
+#   &a, &l, &r, ...             legacy color/format codes
+#   &#RRGGBB / #RRGGBB          hex color
+#   #{RRGGBB} / <SOLID:RRGGBB>  hex color, tag forms
+#   <gradient:#RRGGBB:#RRGGBB>text</gradient>
+#   <GRADIENT:RRGGBB>text</GRADIENT:RRGGBB>
+#   <RAINBOW>text</RAINBOW>
+#   &s0 ... &q4                 125-color named palette
+#
+# Examples:
+#   prefix: "<gradient:#005bff:#00fbff>&lPinata</gradient> &7»"
+#   spawn:  "&#ffaa00Pinata spawned!"
+# =====================================================================
+
+# Language schema version. The plugin uses this to add new messages to
+# your file when you update. Do NOT edit this by hand.
+lang-version: '1'
+# =====================================================================
+# AT-PinataParty messages
+#
+# Color formatting supported:
+#   &a, &l, &r, ...           legacy color/format codes
+#   &#RRGGBB or #RRGGBB       hex RGB color (e.g. &#ff5555)
+#   <gradient:#RRGGBB:#RRGGBB>text</gradient>
+#                             two-stop linear gradient across visible
+#                             chars. Format codes inside (&l, &o, ...)
+#                             are preserved.
+#
+# Examples:
+#   prefix: "<gradient:#005bff:#00fbff>&lPinata</gradient> &7»"
+#   spawn:  "&#ffaa00Pinata spawned!"
+# =====================================================================
+prefix: ''
+
+# General Messages
+no-permission: '%prefix% &cYou don''t have permission to do that.'
+reloaded: '%prefix% &aConfiguration reloaded successfully.'
+unknown-command: '%prefix% &cUnknown command. Use /pp help for assistance.'
+invalid-location: '%prefix% &cLocation ''%location%'' not found.'
+location-set: '%prefix% &aLocation ''%location%'' has been set to your current position.'
+pinata-not-active: '%prefix% &cThere is no active Pinata Party.'
+pinata-spawn-failed: '%prefix% &cFailed to spawn the Pinata. Please check the console.'
+pinata-stopped: '%prefix% &cThe Pinata Party has been stopped.'
+player-only: '%prefix% &cThis command can only be executed by a player.'
+summon-success: ''
+max-pinatas-reached: '%prefix% &cCannot spawn more Pinatas! Limit reached (&e%count%&c/&e%limit%&c).'
+
+# Help Message
+help-message:
+- '&d&lPinataParty Help'
+- '&d/pp summon <location> &7- Summons a pinata at a specified location.'
+- '&d/pp summonhere &7- Summons a pinata at your current location.'
+- '&d/pp setspawn <name> &7- Sets a pinata spawn location.'
+- '&d/pp stop &7- Stops the current pinata party.'
+- '&d/pp reload &7- Reloads the configuration.'
+
+# Countdown Messages
+pinata-spawning:
+  title: '&d&lGet Ready!'
+  subtitle: '&fA Pinata is about to spawn!'
+  countdown: '&f &eᴀ ᴘɪɴᴀᴛᴀ ᴘᴀʀᴛʏ ᴡɪʟʟ ꜱᴛᴀʀᴛ ɪɴ &a%time% &eꜱᴇᴄᴏɴᴅꜱ!'
+
+pinata-spawned: '&f &aᴀ ᴘɪɴᴀᴛᴀ ʜᴀꜱ ꜱᴘᴀᴡɴᴇᴅ ᴀᴛ ᴄʀᴀᴛᴇꜱ! ɢᴏ ʜɪᴛ ɪᴛ!'
+pinata-despawned: '%prefix% &cThe Pinata Party has been forcefully ended.'
+
+# Hit Messages
+pinata-hit: '&f &aʏᴏᴜ ꜱᴜᴄᴄᴇꜱꜱꜰᴜʟʟʏ ʜɪᴛ ᴛʜᴇ ᴘɪɴᴀᴛᴀ!'
+pinata-hit-broadcast: '%prefix% &e%player% &ahit the Pinata! &7(&c%hits%&7/&c%total_hits%&7)'
+pinata-hit-miss: '&f &eʏᴏᴜ ᴍɪꜱꜱᴇᴅ ᴛʜᴇ ᴘɪɴᴀᴛᴀ!'
+pinata-hit-cooldown: '&f &cʏᴏᴜ ᴍᴜꜱᴛ ᴡᴀɪᴛ ᴀ ᴍᴏᴍᴇɴᴛ ʙᴇꜰᴏʀᴇ ʜɪᴛᴛɪɴɢ ᴀɢᴀɪɴ!'
+
+# Death Messages
+pinata-death:
+  title: '&d&lPinata Party Over!'
+  subtitle: '&fThanks for participating!'
+  chat: '&f &aᴛʜᴇ ᴘɪɴᴀᴛᴀ ʜᴀꜱ ʙᴇᴇɴ ᴅᴇꜰᴇᴀᴛᴇᴅ!'

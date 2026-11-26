@@ -1,0 +1,20 @@
+# Bu seçenek, dil yükleme ve ayrıştırma işlemlerinde hata ayıklamanı sağlar.
+# Ancak konsol mesajlarla dolar; bu yüzden kapalı tutman önerilir.
+debug-mode: false
+ 
+# Oyuncular istemcilerinde farklı bir dil seçmiş olsa bile hepsinin 'default-locale' dilini kullanmasını zorunlu kılar.
+# Bu seçenek, 'console-locale' seçeneğini de işlevsiz bırakır.
+enforce-default-locale: false
+ 
+# Oyuncuların dili algılanamadığında onlara gösterilecek varsayılan dildir.
+# Dil dosyası yoksa veya Spigot JAR dosyan yerel ayarları (locale) desteklemiyorsa oyuncu dili algılanamayabilir.
+default-locale: "tr_TR"
+ 
+# Sunucu konsoluna gönderilen mesajlarda kullanılacak dildir.
+console-locale: "tr_TR"
+ 
+# Dil mesajlarında PlaceholderAPI yer tutucularının kullanılmasını istiyorsan bunu true yap.
+# Yer tutucu, mesajın gönderildiği oyuncuya göre değiştirilir.
+# Mesaj oyuncu olmayan bir alıcıya gönderilirse yer tutucular değiştirilmez.
+use-placeholder-api: false
+ 

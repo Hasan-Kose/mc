@@ -1,0 +1,316 @@
+# =====================================================================
+# AT-PinataParty — Ana Yapılandırma (GRAINLORD)
+#
+# Metin değerlerinde desteklenen renk biçimleri:
+#   &a, &l, ...                       klasik renk/biçim kodları
+#   &#RRGGBB veya #RRGGBB             hex renk
+#   <gradient:#RRGGBB:#RRGGBB>...</gradient>
+#                                     iki duraklı renk geçişi
+#
+# Renk paleti (lang/tr_TR.yml ile aynı):
+#   &#FF7EB6  vurgu (pembe)     &#FFD27A  değer / sayı (altın)
+#   &#8EF0A8  başarı (yeşil)    &#FF7A7A  hata (kırmızı)
+#   &#E8E8E8  ana metin         &#9A9A9A  ikincil metin
+# =====================================================================
+
+# Yapılandırma şeması sürümü. Eklenti güncellemelerde eski ayarları
+# otomatik günceller. Elle DEĞİŞTİRMEYİNİZ.
+config-version: '7'
+
+# "lang" klasöründen okunacak dil dosyası (.yml uzantısı olmadan).
+language: tr_TR
+
+# Açılışta SpigotMC üzerinden yeni sürüm kontrolü yapar.
+# false = kontrol etme.
+update-notifier: false
+
+# ---------------------------------------------------------------------
+# Vuruş İstatistikleri
+# ---------------------------------------------------------------------
+stats:
+  enabled: true
+  retention-days: 30
+  save-interval-seconds: 300
+
+pinata:
+  # Golemin üzerinde görünen isim.
+  name: ''
+  
+  # Pinata olarak kullanılacak canlı türü (Bukkit EntityType).
+  type: IRON_GOLEM
+  
+  # Canlının blokların arkasından parlayarak görünmesi.
+  glow: true
+  
+  # Aynı anda aktif olabilecek en fazla etkinlik sayısı.
+  limit: 3
+  
+  # Gereken vuruş sayısı çarpanı (çarpan × çevrim içi oyuncu).
+  hits-multiplier: 50
+  
+  # Oyuncu başına iki vuruş arasındaki bekleme süresi (0.0 = kapalı).
+  hit-cooldown: 0.7
+  
+  # Bir vuruşun isabet etme şansı (0–100). (%35 isabet, %65 ıskalama)
+  hit-chance: 35.0
+  
+  # Her isabetli vuruşu sohbette duyurur ("pinata-hit-broadcast").
+  broadcast-hits: false
+  
+  knockback:
+    chance: 45.0
+    strength: 0.75
+    upward-strength: 0.45
+    sound: ENTITY_IRON_GOLEM_ATTACK
+    particle:
+      enabled: true
+      type: POOF
+      count: 15
+  
+  # Komuttan sonra golem çıkana kadar geçecek geri sayım (saniye).
+  spawn-cooldown: 5
+  
+  movement:
+    # Her 45 saniyede başlangıç noktasına döner.
+    teleport-back-interval: 45
+    speed: 0.35
+    interval: 20
+    speed-multiplier: 0.9
+  
+  carpet:
+    # Yalnızca LLAMA türünde çalışır; IRON_GOLEM için kapalı.
+    enabled: false
+    colors:
+    - RED_CARPET
+    - ORANGE_CARPET
+    - YELLOW_CARPET
+    - LIME_CARPET
+    - LIGHT_BLUE_CARPET
+    - BLUE_CARPET
+    - PURPLE_CARPET
+    - MAGENTA_CARPET
+    interval: 8
+  
+  hologram:
+    enabled: true
+    height: 3
+    provider: native
+    lines:
+    - '&b&k1 <gradient:#FFD84D:#FFD27A>&lɢᴀɴɪᴍᴇᴛ ɢᴏʟᴇᴍɪ</gradient> &b&k1'
+    - '&#9A9A9A▸ &#E8E8E8ᴋᴀʟᴀɴ ᴠᴜʀᴜş: &#FFD27A%hits% &#9A9A9A◂'
+
+fireworks:
+  enabled: true
+  amount: 8
+  power: 3
+  delay: 5
+  effects:
+  - BALL_LARGE,FUCHSIA,true,true
+  - STAR,YELLOW,true,true
+  - BURST,LIME,false,true
+  - BALL,AQUA,true,false
+  - STAR,ORANGE,false,true
+
+# ---------------------------------------------------------------------
+# Doğma Konumları
+# ---------------------------------------------------------------------
+locations:
+  spawn1:
+    type: FIXED
+    world: lobby
+    x: -8.5
+    y: 119.0
+    z: 1.5
+    yaw: 0.0
+    pitch: 0.0
+
+# ---------------------------------------------------------------------
+# Ödüller
+# ---------------------------------------------------------------------
+rewards:
+  hit:
+    min-rewards: 1
+    max-rewards: 1
+    
+    # --- Yiyecek ---
+    '1':
+      chance: 18.0
+      commands:
+      - give %player% cooked_beef 1
+    '2':
+      chance: 14.0
+      commands:
+      - give %player% golden_carrot 1
+    '3':
+      chance: 16.0
+      commands:
+      - give %player% baked_potato 1
+    
+    # --- Maden ---
+    '4':
+      chance: 15.0
+      commands:
+      - give %player% iron_ingot 1
+    '5':
+      chance: 10.0
+      commands:
+      - give %player% gold_ingot 1
+    '6':
+      chance: 12.0
+      commands:
+      - give %player% redstone 1
+    '7':
+      chance: 10.0
+      commands:
+      - give %player% lapis_lazuli 1
+    '8':
+      chance: 6.0
+      commands:
+      - give %player% emerald 1
+    '9':
+      chance: 2.5
+      commands:
+      - give %player% diamond 1
+    '10':
+      chance: 0.5
+      commands:
+      - give %player% ancient_debris 1
+    
+    # --- Hayatta Kalma ---
+    '11':
+      chance: 8.0
+      commands:
+      - give %player% experience_bottle 1
+    '12':
+      chance: 10.0
+      commands:
+      - give %player% arrow 1
+    '13':
+      chance: 4.0
+      commands:
+      - give %player% ender_pearl 1
+    '14':
+      chance: 2.0
+      commands:
+      - give %player% golden_apple 1
+    '15':
+      chance: 2.0
+      commands:
+      - give %player% name_tag 1
+    '16':
+      chance: 1.5
+      commands:
+      - give %player% saddle 1
+    '17':
+      chance: 0.1
+      commands:
+      - give %player% enchanted_golden_apple 1
+    
+    # --- Para ---
+    '18':
+      chance: 15.0
+      commands:
+      - eco give %player% 50
+    '19':
+      chance: 3.0
+      commands:
+      - coins give %player% 1
+  
+  death:
+    min-rewards: 1
+    max-rewards: 1
+    
+    '1':
+      chance: 25.0
+      commands:
+      - eco give %player% 100
+    '2':
+      chance: 20.0
+      commands:
+      - give %player% cooked_beef 1
+    '3':
+      chance: 12.0
+      commands:
+      - give %player% iron_block 1
+    '4':
+      chance: 8.0
+      commands:
+      - give %player% gold_block 1
+    '5':
+      chance: 12.0
+      commands:
+      - give %player% experience_bottle 1
+    '6':
+      chance: 5.0
+      commands:
+      - give %player% diamond 1
+    '7':
+      chance: 4.0
+      commands:
+      - give %player% golden_apple 1
+    '8':
+      chance: 4.0
+      commands:
+      - coins give %player% 1
+    '9':
+      chance: 1.5
+      commands:
+      - give %player% netherite_scrap 1
+    '10':
+      chance: 1.0
+      commands:
+      - give %player% totem_of_undying 1
+    '11':
+      chance: 0.2
+      commands:
+      - give %player% enchanted_golden_apple 1
+  
+  last-hit:
+    min-rewards: 1
+    max-rewards: 1
+    
+    '1':
+      chance: 15.0
+      commands:
+      - excellentcrates key give %player% sunshine 1
+    '2':
+      chance: 25.0
+      commands:
+      - excellentcrates key give %player% vote 1
+    '3':
+      chance: 5.0
+      commands:
+      - give %player% diamond_block 1
+
+# ---------------------------------------------------------------------
+# Parti Başlangıç Komutları
+# ---------------------------------------------------------------------
+party-start-commands:
+  once:
+  - broadcast &f                     <gradient:#FFD84D:#FFD27A>&lɢᴀɴɪᴍᴇᴛ ɢᴏʟᴇᴍɪ</gradient>
+  - broadcast          &#E8E8E8ɢᴀɴɪᴍᴇᴛ ɢᴏʟᴇᴍɪ sᴀɴᴅɪᴋʟᴀʀᴅᴀ ʙᴇʟɪʀᴅɪ!
+  - broadcast                      &#9A9A9Aᴠᴜʀᴜɴ, öᴅüʟʟᴇʀɪ ᴋᴀᴘɪɴ!
+  - 'broadcast  '
+  - 'broadcast               #FF7EB6&m     &r #FFD27A&lsᴀɴᴅɪᴋʟᴀʀᴀ ɪşɪɴʟᴀɴɪɴ #FF7EB6&m     '
+  per-player: []
+# ---------------------------------------------------------------------
+# Duyurular
+# ---------------------------------------------------------------------
+broadcast:
+  handle-internally: true
+  commands:
+  - broadcast
+  - bcast
+  - bc
+  - shout
+  prefix: ''
+
+# ---------------------------------------------------------------------
+# Ses Efektleri (Bukkit Sound adları). Kapatmak için "" yazınız.
+# ---------------------------------------------------------------------
+sounds:
+  spawn: ENTITY_ENDER_DRAGON_GROWL
+  hit: ENTITY_IRON_GOLEM_HURT
+  death: ENTITY_IRON_GOLEM_DEATH
+  end: UI_TOAST_CHALLENGE_COMPLETE
+  countdown: BLOCK_NOTE_BLOCK_BELL

@@ -1,0 +1,174 @@
+# ChatGames 1.4.6 — GRAINLORD Türkçe tasarım v5 · Zorluk: Kolay
+name: "trivia"
+display-name: "<aqua>Bilgi Yarışması</aqua> <dark_gray>·</dark_gray> <white>Kolay</white>"
+timeout: 40
+reward-commands:
+  - "give {player} iron_ingot {rand:2-4}"
+  - "give {player} lapis_lazuli {rand:4-8}"
+messages:
+  start: |-
+    <dark_gray></dark_gray>                      <dark_gray>━━━</dark_gray> <aqua><bold>ʙɪʟɢɪ ʏᴀʀɪşᴍᴀsɪ</bold></aqua> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>          <dark_gray>(</dark_gray><yellow>⌛</yellow><dark_gray>)</dark_gray> <gray>Soruyu ilk doğru yanıtlayan oyuncu kazanır.</gray>
+
+    <dark_gray>▪</dark_gray> <gray>Zorluk</gray> <dark_gray>»</dark_gray> <yellow>★</yellow><dark_gray>★★</dark_gray> <white>Kolay</white>
+    <dark_gray>▪</dark_gray> <gray>Süre</gray> <dark_gray>»</dark_gray> <yellow>⌛ {timeout} saniye</yellow>
+    <dark_gray>▪</dark_gray> <gray>Ödül</gray> <dark_gray>»</dark_gray> <white>2–4 Demir Külçesi</white>
+    <dark_gray>▪</dark_gray> <gray>Ek Ödül</gray> <dark_gray>»</dark_gray> <green>4–8 Lapis Lazuli</green>
+
+    <dark_gray>▪</dark_gray> <gray>Soru</gray> <dark_gray>»</dark_gray> {question}
+    <dark_gray></dark_gray>                     <dark_gray>»</dark_gray> <gray>Yanıtınızı sohbete yazınız;</gray>
+    <dark_gray></dark_gray>                 <dark_gray>»</dark_gray> <gray>sayı soruluyorsa rakam kullanınız.</gray>
+  win: |-
+    <dark_gray></dark_gray>                      <dark_gray>━━━</dark_gray> <aqua><bold>ʙɪʟɢɪ ʏᴀʀɪşᴍᴀsɪ</bold></aqua> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>                   <dark_gray>(</dark_gray><green>✔</green><dark_gray>)</dark_gray> <green>Tebrikler, doğru yanıt verildi!</green>
+
+    <dark_gray>▪</dark_gray> <gray>Kazanan</gray> <dark_gray>»</dark_gray> <white>{player}</white>
+    <dark_gray>▪</dark_gray> <gray>Doğru Yanıt</gray> <dark_gray>»</dark_gray> <#FF8EFF>{answer}</#FF8EFF>
+    <dark_gray>▪</dark_gray> <gray>Ödül</gray> <dark_gray>»</dark_gray> <white>2–4 Demir Külçesi</white>
+    <dark_gray>▪</dark_gray> <gray>Ek Ödül</gray> <dark_gray>»</dark_gray> <green>4–8 Lapis Lazuli</green>
+  timeout: |-
+    <dark_gray></dark_gray>                      <dark_gray>━━━</dark_gray> <aqua><bold>ʙɪʟɢɪ ʏᴀʀɪşᴍᴀsɪ</bold></aqua> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>              <dark_gray>(</dark_gray><red>✖</red><dark_gray>)</dark_gray> <red>Süre doldu, bu turda kazanan çıkmadı.</red>
+
+    <dark_gray>▪</dark_gray> <gray>Doğru Yanıt</gray> <dark_gray>»</dark_gray> <#FF8EFF>{answer}</#FF8EFF>
+questions:
+  - ["<#FF8EFF>Türkiye’nin başkenti neresidir?</#FF8EFF>", "Ankara"]
+  - ["<#FF8EFF>Bir haftada kaç gün vardır?</#FF8EFF>", "7"]
+  - ["<#FF8EFF>Bir yılda kaç ay vardır?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Bir saatte kaç dakika vardır?</#FF8EFF>", "60"]
+  - ["<#FF8EFF>Bir dakikada kaç saniye vardır?</#FF8EFF>", "60"]
+  - ["<#FF8EFF>Bir günde kaç saat vardır?</#FF8EFF>", "24"]
+  - ["<#FF8EFF>Bir düzine kaç tanedir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Bir üçgenin kaç kenarı vardır?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Bir altıgenin kaç kenarı vardır?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Dünya’nın tek doğal uydusunun adı nedir?</#FF8EFF>", "Ay"]
+  - ["<#FF8EFF>“Kızıl Gezegen” olarak bilinen gezegen hangisidir?</#FF8EFF>", "Mars"]
+  - ["<#FF8EFF>Kırmızı ile sarı karıştırılınca hangi renk elde edilir?</#FF8EFF>", "Turuncu"]
+  - ["<#FF8EFF>Mavi ile sarı karıştırılınca hangi renk elde edilir?</#FF8EFF>", "Yeşil"]
+  - ["<#FF8EFF>Bir futbol takımı sahaya kaç oyuncuyla çıkar?</#FF8EFF>", "11"]
+  - ["<#FF8EFF>Bir basketbol takımı sahada kaç oyuncuyla oynar?</#FF8EFF>", "5"]
+  - ["<#FF8EFF>Bir voleybol takımı sahada kaç oyuncuyla oynar?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Satrançta oyunu bitiren hamlenin adı nedir?</#FF8EFF>", "Mat"]
+  - ["<#FF8EFF>Karada yaşayan en hızlı hayvan hangisidir?</#FF8EFF>", "Çita"]
+  - ["<#FF8EFF>Bal yapan böceğin adı nedir?</#FF8EFF>", "Arı"]
+  - ["<#FF8EFF>Su kaç santigrat derecede donar?</#FF8EFF>", "0"]
+  - ["<#FF8EFF>Su, deniz seviyesinde kaç santigrat derecede kaynar?</#FF8EFF>", "100"]
+  - ["<#FF8EFF>Bir asır kaç yıldır?</#FF8EFF>", "100"]
+  - ["<#FF8EFF>Türk alfabesinde kaç harf vardır?</#FF8EFF>", "29"]
+  - ["<#FF8EFF>Türkiye kaç ilden oluşur?</#FF8EFF>", "81"]
+  - ["<#FF8EFF>Güneş sisteminde kaç gezegen vardır?</#FF8EFF>", "8"]
+  - ["<#FF8EFF>Bir yılda kaç hafta vardır?</#FF8EFF>", "52"]
+  - ["<#FF8EFF>Pandaların en sevdiği bitki hangisidir?</#FF8EFF>", "Bambu"]
+  - ["<#FF8EFF>Minecraft’ta yaklaşarak patlayan yeşil yaratığın adı nedir?</#FF8EFF>", "Creeper"]
+  - ["<#FF8EFF>Minecraft’ta kovayla süt sağılan hayvan hangisidir?</#FF8EFF>", "İnek"]
+  - ["<#FF8EFF>Minecraft’ta makasla kırkılan hayvan hangisidir?</#FF8EFF>", "Koyun"]
+  - ["<#FF8EFF>Minecraft’ta kaç boyut (dünya) vardır?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Minecraft’ta odunu en hızlı kesen alet hangisidir?</#FF8EFF>", "Balta"]
+  - ["<#FF8EFF>Minecraft’ta toprağı en hızlı kazan alet hangisidir?</#FF8EFF>", "Kürek"]
+  - ["<#FF8EFF>Minecraft’ta açlık göstergesinde en fazla kaç but simgesi bulunur?</#FF8EFF>", "10"]
+  - ["<#FF8EFF>Minecraft’ta bir eşya yığını en fazla kaç adet olabilir?</#FF8EFF>", "64"]
+  - ["<#FF8EFF>Ender incisi hangi yaratıktan düşer?</#FF8EFF>", "Enderman"]
+  - ["<#FF8EFF>Minecraft’ta yatakta uyuyunca hangi zaman dilimi atlanır?</#FF8EFF>", "Gece"]
+  - ["<#FF8EFF>Minecraft’ta güneş ışığında yanan, ok atan yaratık hangisidir?</#FF8EFF>", "İskelet"]
+  - ["<#FF8EFF>Gökkuşağında kaç renk bulunur?</#FF8EFF>", "7"]
+  - ["<#FF8EFF>Bir kilogram kaç gramdır?</#FF8EFF>", "1000"]
+  - ["<#FF8EFF>Beyaz yatak tarifini 3 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Meşe tabela tarifinin bir kez uygulanmasında kaç çubuk kullanılır?</#FF8EFF>", "1"]
+  - ["<#FF8EFF>Meşe basamak tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "8"]
+  - ["<#FF8EFF>Yay tarifinin bir kez uygulanmasında kaç i̇plik kullanılır?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Kömür bloğu tarifini 2 kez uygulamak için toplam kaç kömür gerekir?</#FF8EFF>", "18"]
+  - ["<#FF8EFF>Merdiven tarifini 3 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "21"]
+  - ["<#FF8EFF>Çalışma masası tarifini 4 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>", "16"]
+  - ["<#FF8EFF>Demir bot tarifini 3 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Kitap tarifini 4 kez uygulamak için toplam kaç kağıt gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Kitap tarifini 4 kez uygulamak için toplam kaç deri gerekir?</#FF8EFF>", "4"]
+  - ["<#FF8EFF>Cam panel tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "32"]
+  - ["<#FF8EFF>Saman balyası tarifinin bir kez uygulanmasında kaç buğday kullanılır?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Kitap tarifini 2 kez uygulamak için toplam kaç deri gerekir?</#FF8EFF>", "2"]
+  - ["<#FF8EFF>Ekmek tarifinin bir kez uygulanmasında kaç buğday kullanılır?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Meşe çit tarifini 4 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>", "16"]
+  - ["<#FF8EFF>Ekmek tarifini 2 kez uygulamak için toplam kaç buğday gerekir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Kitap tarifini 3 kez uygulamak için toplam kaç kağıt gerekir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Meşe döşeme tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Meşe tekne tarifini 3 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>", "15"]
+  - ["<#FF8EFF>Kitap tarifini 3 kez uygulamak için toplam kaç deri gerekir?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Merdiven tarifini 4 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "28"]
+  - ["<#FF8EFF>Olta tarifini 2 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Yay tarifini 4 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Meşe çit tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Demir bot tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "8"]
+  - ["<#FF8EFF>Kurabiye tarifinin bir kez uygulanmasında kaç buğday kullanılır?</#FF8EFF>", "2"]
+  - ["<#FF8EFF>Meşe tabela tarifini 4 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "4"]
+  - ["<#FF8EFF>Cam panel tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "48"]
+  - ["<#FF8EFF>Makas tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "4"]
+  - ["<#FF8EFF>Meşe döşeme tarifini 3 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Merdiven tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Meşe tabela tarifi 4 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Meşe tabela tarifini 3 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Demir miğfer tarifini 4 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "20"]
+  - ["<#FF8EFF>Meşe tabela tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Beyaz yatak tarifinin bir kez uygulanmasında kaç beyaz yün kullanılır?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Kağıt tarifini 4 kez uygulamak için toplam kaç şeker kamışı gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Meşe döşeme tarifini 4 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Demir miğfer tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "10"]
+  - ["<#FF8EFF>Kağıt tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Beyaz yatak tarifini 4 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Demir parmaklık tarifini 4 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "24"]
+  - ["<#FF8EFF>Meşe tekne tarifinin bir kez uygulanmasında kaç meşe tahtası kullanılır?</#FF8EFF>", "5"]
+  - ["<#FF8EFF>Meşe basamak tarifini 4 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>", "24"]
+  - ["<#FF8EFF>Sandık tarifinin bir kez uygulanmasında kaç tahta kullanılır?</#FF8EFF>", "8"]
+  - ["<#FF8EFF>Meşe kapı tarifini 2 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Beyaz yatak tarifini 2 kez uygulamak için toplam kaç beyaz yün gerekir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Ekmek tarifini 3 kez uygulamak için toplam kaç buğday gerekir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Olta tarifini 4 kez uygulamak için toplam kaç i̇plik gerekir?</#FF8EFF>", "8"]
+  - ["<#FF8EFF>Kurabiye tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "8"]
+  - ["<#FF8EFF>Meşe kapı tarifinin bir kez uygulanmasında kaç meşe tahtası kullanılır?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Demir parmaklık tarifinin bir kez uygulanmasında kaç demir külçesi kullanılır?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Demir parmaklık tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "32"]
+  - ["<#FF8EFF>Demir miğfer tarifinin bir kez uygulanmasında kaç demir külçesi kullanılır?</#FF8EFF>", "5"]
+  - ["<#FF8EFF>Beyaz yatak tarifinin bir kez uygulanmasında kaç tahta kullanılır?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Makas tarifini 3 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Kurabiye tarifini 4 kez uygulamak için toplam kaç kakao çekirdeği gerekir?</#FF8EFF>", "4"]
+  - ["<#FF8EFF>Kurabiye tarifini 2 kez uygulamak için toplam kaç kakao çekirdeği gerekir?</#FF8EFF>", "2"]
+  - ["<#FF8EFF>Meşe kapı tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Kova tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Meşe tabela tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Meşe çit tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Kağıt tarifi 4 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Meşe basamak tarifini 2 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Meşe kapı tarifi 4 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Kitap tarifini 2 kez uygulamak için toplam kaç kağıt gerekir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Kömür bloğu tarifini 4 kez uygulamak için toplam kaç kömür gerekir?</#FF8EFF>", "36"]
+  - ["<#FF8EFF>Merdiven tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Meşe tabela tarifini 2 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Beyaz yatak tarifini 2 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Cam panel tarifini 4 kez uygulamak için toplam kaç cam gerekir?</#FF8EFF>", "24"]
+  - ["<#FF8EFF>Kağıt tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Kağıt tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "3"]
+  - ["<#FF8EFF>Kömür bloğu tarifinin bir kez uygulanmasında kaç kömür kullanılır?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Demir bot tarifini 4 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "16"]
+  - ["<#FF8EFF>Demir parmaklık tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Yay tarifini 3 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Beyaz yatak tarifini 3 kez uygulamak için toplam kaç beyaz yün gerekir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Demir pantolon tarifini 4 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "28"]
+  - ["<#FF8EFF>Olta tarifinin bir kez uygulanmasında kaç i̇plik kullanılır?</#FF8EFF>", "2"]
+  - ["<#FF8EFF>Olta tarifini 2 kez uygulamak için toplam kaç i̇plik gerekir?</#FF8EFF>", "4"]
+  - ["<#FF8EFF>Meşe çit tarifini 4 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "8"]
+  - ["<#FF8EFF>Meşe çit tarifini 2 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "4"]
+  - ["<#FF8EFF>Demir göğüslük tarifinin bir kez uygulanmasında kaç demir külçesi kullanılır?</#FF8EFF>", "8"]
+  - ["<#FF8EFF>Kova tarifini 3 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Demir pantolon tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "14"]
+  - ["<#FF8EFF>Meşe tabela tarifini 4 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>", "24"]
+  - ["<#FF8EFF>Meşe kapı tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Kurabiye tarifinin bir kez uygulanmasında kaç kakao çekirdeği kullanılır?</#FF8EFF>", "1"]
+  - ["<#FF8EFF>Meşe tabela tarifini 2 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "2"]
+  - ["<#FF8EFF>Kağıt tarifini 2 kez uygulamak için toplam kaç şeker kamışı gerekir?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Olta tarifini 4 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Meşe çit tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "9"]
+  - ["<#FF8EFF>Demir parmaklık tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "48"]
+  - ["<#FF8EFF>Cam panel tarifinin bir kez uygulanmasında kaç cam kullanılır?</#FF8EFF>", "6"]
+  - ["<#FF8EFF>Meşe basamak tarifi 4 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "16"]
+  - ["<#FF8EFF>Demir pantolon tarifini 3 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>", "21"]
+  - ["<#FF8EFF>Kurabiye tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>", "24"]
+  - ["<#FF8EFF>Yay tarifini 4 kez uygulamak için toplam kaç i̇plik gerekir?</#FF8EFF>", "12"]
+  - ["<#FF8EFF>Kurabiye tarifini 3 kez uygulamak için toplam kaç kakao çekirdeği gerekir?</#FF8EFF>", "3"]

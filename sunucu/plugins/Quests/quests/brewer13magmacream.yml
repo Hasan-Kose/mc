@@ -1,0 +1,31 @@
+tasks:
+  brew:
+    type: "brewing"
+    amount: 5
+    ingredient: MAGMA_CREAM
+display:
+  name: "&#33EEBB&lSimyacı ▪ Magma Kremi İksiri I"
+  lore-normal:
+    - "&r&8· &7Simya standında demlediğiniz her"
+    - "&r&8· &7iksir ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &fMagma Kremi ile &#FF77FF5 &fiksir demleyin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF3&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:brewer13magmacream_task:brew_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:brewer13magmacream_task:brew_goal}_fullbar:&f% &#FF77FF{brew:progress}&7/&#FF77FF5 &fdemlendi."
+  type: "MAGMA_CREAM"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{brew:progress}&7/&#FF77FF5 &fdemlendi"
+options:
+  category: "brewer"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 13

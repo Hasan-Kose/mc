@@ -1,0 +1,31 @@
+tasks:
+  place:
+    type: "blockplace"
+    amount: 16
+    block: CRYING_OBSIDIAN
+display:
+  name: "&#33EEBB&lİnşaat ▪ Ağlayan Obsidyen I"
+  lore-normal:
+    - "&r&8· &7Yerleştirdiğiniz her uygun blok, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF16 &fAğlayan Obsidyen yerleştirin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF2&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:building51cryingobsidian_task:place_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:building51cryingobsidian_task:place_goal}_fullbar:&f% &#FF77FF{place:progress}&7/&#FF77FF16 &fyerleştirildi."
+  type: "CRYING_OBSIDIAN"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{place:progress}&7/&#FF77FF16 &fyerleştirildi"
+options:
+  category: "building"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 51

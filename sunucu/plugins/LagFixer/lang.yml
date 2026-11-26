@@ -1,0 +1,97 @@
+# ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+# ░██╗░░░░░░█████╗░░██████╗░░░███████╗██╗██╗░░██╗███████╗██████╗░░
+# ░██║░░░░░██╔══██╗██╔════╝░░░██╔════╝██║╚██╗██╔╝██╔════╝██╔══██╗░
+# ░██║░░░░░███████║██║░░██╗░░░█████╗░░██║░╚███╔╝░█████╗░░██████╔╝░
+# ░██║░░░░░██╔══██║██║░░╚██╗░░██╔══╝░░██║░██╔██╗░██╔══╝░░██╔══██╗░
+# ░███████╗██║░░██║╚██████╔╝░░██║░░░░░██║██╔╝╚██╗███████╗██║░░██║░
+# ░╚══════╝╚═╝░░╚═╝░╚═════╝░░░╚═╝░░░░░╚═╝╚═╝░░╚═╝╚══════╝╚═╝░░╚═╝░
+# ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+
+# -----------------> TUTORIALS <-----------------#
+#
+# Hex colors and gradients usage:
+# - https://docs.advntr.dev/minimessage/format.html
+#
+# (SOON) PlaceholderAPI usage:
+# - Format: <papi:[papi_placeholder]>
+# - Example: <papi:luckperms_prefix>
+#
+# -----------------> TUTORIALS <-----------------#
+
+# soon it will be possible to translate all messages
+messages:
+  Main:
+    no_access: <gradient:#ff6b6b:#ee5a6f><bold>ᴜʏᴀʀɪ</bold></gradient> <dark_gray>‣
+      <gray>ʙᴜ ᴍᴏᴅᴜʟᴜ ᴋᴜʟʟᴀɴᴍᴀᴋ ɪᴄɪɴ <gradient:#ffd700:#ffed4e><permission></gradient>
+      <gray>ʏᴇᴛᴋɪsɪɴᴇ sᴀʜɪᴘ ᴏʟᴍᴀʟɪsɪɴɪᴢ!
+    disabled_module: <gradient:#ff6b6b:#ee5a6f><bold>ᴇɴɢᴇʟ</bold></gradient> <dark_gray>‣
+      <yellow><module> <gray>ᴍᴏᴅᴜʟᴜ sᴜ ᴀɴᴅᴀ <gradient:#ff3d3d:#ff6b6b>ᴅᴇᴠʀᴇ ᴅɪsɪ</gradient><gray>!
+      ʏᴏɴᴇᴛɪᴄɪ ᴛᴀʀᴀꜰɪɴᴅᴀɴ ᴀᴋᴛɪᴠᴇʟᴇsᴛɪʀɪʟᴍᴇʟɪ.
+    player_only: <gradient:#ff6b6b:#ee5a6f><bold>ᴋɪsɪᴛ</bold></gradient> <dark_gray>‣
+      <gray>ʙᴜ ᴋᴏᴍᴜᴛ ʏᴀʟɴɪᴢᴄᴀ <gradient:#4fc3f7:#29b6f6>ᴏʏᴜɴᴄᴜʟᴀʀ</gradient> <gray>ᴛᴀʀᴀꜰɪɴᴅᴀɴ
+      ᴋᴜʟʟᴀɴɪʟᴀʙɪʟɪʀ!
+  
+  RedstoneLimiter:
+    alert: <gradient:#ff3d00:#ffa726><bold>ʀᴇᴅsᴛᴏɴᴇ ᴜʏᴀʀɪ</bold></gradient> <dark_gray>‣
+      <gradient:#c48d00:#fffb00><location></gradient> <gray>ᴋᴏɴᴜᴍᴜɴᴅᴀ <yellow><ticks>
+      ᴛɪᴄᴋ</yellow> <gradient:#ff3d3d:#ff6b6b>ʙʟᴏᴋᴇ ᴇᴅɪʟᴅɪ</gradient><gray>!
+    cooldown: <gradient:#4fc3f7:#29b6f6><bold>ʙᴇᴋʟᴇᴍᴇ</bold></gradient> <dark_gray>‣
+      <gray><material> ᴍᴀʟᴢᴇᴍᴇsɪɴɪ <gradient:#c48d00:#fffb00><cooldown>ᴍs</gradient>
+      <gray>sᴏɴʀᴀ ᴋᴜʟʟᴀɴᴀʙɪʟɪʀsɪɴɪᴢ.
+  
+  WorldCleaner:
+    # Message format -> "second=message"
+    countingdown:
+    - 15=<gradient:#fff7a8:#ffc85a><bold>ᴜʏᴀʀɪ</bold>!</gradient> <dark_gray>‣ <gray>sᴜɴᴜᴄᴜ
+      <gradient:#b38867:#d2b48c><remaining> sᴀɴɪʏᴇ</gradient> <gray>ɪᴄɪɴᴅᴇ <gradient:#ffd700:#ffaa00>ᴛᴇᴍɪᴢʟᴇɴᴇᴄᴇᴋ</gradient><gray>!
+    - 10=<gradient:#fff7a8:#ffc85a><bold>ᴜʏᴀʀɪ</bold>!</gradient> <dark_gray>‣ <gray>sᴜɴᴜᴄᴜ
+      <gradient:#b38867:#d2b48c><remaining> sᴀɴɪʏᴇ</gradient> <gray>ɪᴄɪɴᴅᴇ <gradient:#ffd700:#ffaa00>ᴛᴇᴍɪᴢʟᴇɴᴇᴄᴇᴋ</gradient><gray>!
+    - 5=<gradient:#ffc85a:#ff934e><bold>ᴅɪᴋᴋᴀᴛ</bold>!</gradient> <dark_gray>‣ <gradient:#d2b48c:#b38867><remaining>
+      sᴀɴɪʏᴇ</gradient> <gray>ɪᴄɪɴᴅᴇ <gradient:#ff7f50:#ff6347>ᴛᴇᴍɪᴢʟɪᴋ ʙᴀsʟɪʏᴏʀ</gradient><gray>!
+    - 4=<gradient:#ffc85a:#ff934e><bold>ᴅɪᴋᴋᴀᴛ</bold>!</gradient> <dark_gray>‣ <gradient:#d2b48c:#b38867><remaining>
+      sᴀɴɪʏᴇ</gradient> <gray>ɪᴄɪɴᴅᴇ <gradient:#ff7f50:#ff6347>ᴛᴇᴍɪᴢʟɪᴋ ʙᴀsʟɪʏᴏʀ</gradient><gray>!
+    - 3=<gradient:#ff934e:#ff6347><bold>sᴏɴ ᴜʏᴀʀɪ</bold>!</gradient> <dark_gray>‣
+      <gradient:#d2b48c:#b38867><remaining> sᴀɴɪʏᴇ</gradient> <gray>ɪᴄɪɴᴅᴇ <gradient:#ff7f50:#ff6347>ᴛᴇᴍɪᴢʟɪᴋ
+      ʙᴀsʟɪʏᴏʀ</gradient><gray>!
+    - 2=<gradient:#ff934e:#ff6347><bold>sᴏɴ ᴜʏᴀʀɪ</bold>!</gradient> <dark_gray>‣
+      <gradient:#d2b48c:#b38867><remaining> sᴀɴɪʏᴇ</gradient> <gray>ɪᴄɪɴᴅᴇ <gradient:#ff7f50:#ff6347>ᴛᴇᴍɪᴢʟɪᴋ
+      ʙᴀsʟɪʏᴏʀ</gradient><gray>!
+    - 1=<gradient:#ff6347:#dc143c><bold>sᴏɴ sᴀɴɪʏᴇ</bold>!</gradient> <dark_gray>‣
+      <gradient:#d2b48c:#b38867><remaining> sᴀɴɪʏᴇ</gradient> <gray>ɪᴄɪɴᴅᴇ <gradient:#ff7f50:#ff6347>ᴛᴇᴍɪᴢʟɪᴋ
+      ʙᴀsʟɪʏᴏʀ</gradient><gray>!
+    - 0=<gradient:#a2e1d7:#7fc3a3><bold>ᴛᴇᴍɪᴢʟɪᴋ ᴛᴀᴍᴀᴍʟᴀɴᴅɪ</bold>!</gradient> <dark_gray>‣
+      <gradient:#d2b48c:#b38867><items></gradient> <dark_gray>[<white>ɪᴛᴇᴍ</white><dark_gray>]
+      <gradient:#d2b48c:#b38867><creatures></gradient> <dark_gray>[<white>ʏᴀʀᴀᴛɪᴋ</white><dark_gray>]
+    
+    items:
+      # Abyss is the place where all deleted items go, and players can get them back by typing the /abyss command
+      abyss:
+        close: <gradient:#9c27b0:#673ab7>🌀 UÇURUM</gradient> <dark_gray>│ <gray>Portal
+          başarıyla <gradient:#ff3d3d:#ff6b6b>kapatıldı</gradient><gray>!
+        open: '<gradient:#9c27b0:#673ab7>🌀 UÇURUM</gradient> <dark_gray>│ <gray>Portal
+          <gradient:#4caf50:#66bb6a>açıldı</gradient><gray>! İtemlerinizi kurtarın:
+          <gradient:#ffd700:#ffed4e>/abyss</gradient>'
+        empty: <gradient:#9c27b0:#673ab7>🌀 UÇURUM</gradient> <dark_gray>│ <gray>Portal
+          şu anda <gradient:#4fc3f7:#29b6f6>boş</gradient><gray>. Sonraki açılışı
+          bekleyin...
+        closed: <gradient:#9c27b0:#673ab7>🌀 UÇURUM</gradient> <dark_gray>│ <gray>Portal
+          şu anda <gradient:#ff3d3d:#ff6b6b>kapalı</gradient><gray>. Açılmasını bekleyin...
+        opened: <gradient:#9c27b0:#673ab7>🌀 UÇURUM</gradient> <dark_gray>│ <gray>Portal
+          envanteri <gradient:#4caf50:#66bb6a>başarıyla açıldı</gradient><gray>!
+        gui:
+          name: <gradient:#9c27b0:#673ab7>⦿ UÇURUM PORTALI</gradient> <dark_gray>│
+            <white>Sayfa <gradient:#ffd700:#ffed4e>#<page></gradient>
+          previous: <dark_gray>[<gradient:#ff3d3d:#ff6b6b>« GERİ</gradient><dark_gray>]
+          next: <dark_gray>[<gradient:#4caf50:#66bb6a>İLERİ »</gradient><dark_gray>]
+  
+  TrashDisposal:
+    trash:
+      disabled_drop: <gray>Bu dünyada yere eşya atma devre dışıdır, eşyalarınızı imha
+        etmek için <yellow>/trash <gray>komutunu kullanın!
+      opened: <gray>Çöp kutusu başarıyla açıldı!
+    gui:
+      global_name: <white>Çöp Kutusu!
+      individual_name: <white><player> - Çöp Kutusu!
+  
+  AFKOptimizer:
+    afk_kick: <gray>Hareketsiz (AFK) kaldığınız için sunucudan atıldınız!

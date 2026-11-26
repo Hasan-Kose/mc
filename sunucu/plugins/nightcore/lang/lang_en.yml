@@ -1,0 +1,261 @@
+Command:
+  Argument:
+    Type:
+      Required: <lred><%name%></lred>
+      Optional: <lyellow>[%name%]</lyellow>
+    Name:
+      Generic: değer
+      Type: tür
+      Name: ad
+      Player: oyuncu
+      World: dünya
+      Amount: miktar
+      Material: malzeme
+      ItemMaterial: eşya türü
+      BlockMaterial: blok türü
+      Enchantment: büyü
+  Flag:
+    Format: <lgray>[%name%]</lgray>
+  Help:
+    List:
+    - <noprefix>
+    - ' '
+    - '  <yellow><b>%name%</b></yellow><gray> - </gray><yellow><b>Komutlar:</b></yellow>'
+    - ' '
+    - <gray>  <red><b><></b></red> - Zorunlu, <green><b>[]</b></green> - İsteğe bağlı.</gray>
+    - ' '
+    - '%entry%'
+    - ' '
+    Entry: '  <yellow>/%command_label%</yellow> <orange>%command_usage%</orange><gray> - %command_description%</gray>'
+    Desc: Yardım sayfasını gösterir.
+  CheckPerm:
+    Desc: Oyuncunun yetki bilgilerini gösterir.
+  Reload:
+    Desc: Eklentiyi yeniden yükler.
+    Done: <lgray>Eklenti <lgreen>yeniden yüklendi</lgreen>!</lgray>
+  DumpItem:
+    Desc: Eşyanın bileşen bilgilerini gösterir.
+  ArgumentName:
+    Generic: değer
+    Type: tür
+    Number: sayı
+    Name: ad
+    Amount: miktar
+    Player: oyuncu
+    World: dünya
+    ItemType: eşyaTürü
+    BlockType: blokTürü
+    Enchantment: büyü
+  Usage:
+    RequiredArgument: <soft_red><%name%></soft_red>
+    OptionalArgument: <soft_yellow>[%name%]</soft_yellow>
+    OptionalFlag: <gray>[%name%]</gray>
+  EconomyBridge:
+    Name: Economy Bridge
+    Desc: Economy Bridge komutları.
+    FromItem:
+      Desc: Eşyadan para birimi oluşturur.
+  Syntax:
+    GenericError: <gray><soft_red>%input%</soft_red> geçerli bir <soft_red>%name%</soft_red> argümanı değil!</gray>
+    NumberNotDecimal: <gray><soft_red>%name%</soft_red> argümanı ondalıklı sayı olmalı, ancak <soft_red>%input%</soft_red> girildi.</gray>
+    NumberNotInteger: <gray><soft_red>%name%</soft_red> argümanı tam sayı olmalı, ancak <soft_red>%input%</soft_red> girildi.</gray>
+    NumberAboveMax: <gray><soft_red>%name%</soft_red> argümanı <soft_red>%value%</soft_red> değerinden büyük olamaz, ancak <soft_red>%input%</soft_red> girildi.</gray>
+    NumberBelowMin: <gray><soft_red>%name%</soft_red> argümanı <soft_red>%value%</soft_red> değerinden küçük olamaz, ancak <soft_red>%input%</soft_red> girildi.</gray>
+    InvalidWorld: <gray><soft_red>%input%</soft_red> geçerli bir dünya değil!</gray>
+    InvalidItem: <gray><soft_red>%input%</soft_red> geçerli bir eşya değil!</gray>
+    InvalidBlock: <gray><soft_red>%input%</soft_red> geçerli bir blok değil!</gray>
+    InvalidEnchantment: <gray><soft_red>%input%</soft_red> geçerli bir büyü değil!</gray>
+  Execution:
+    PlayerOnly: <soft_red>Bu komutu yalnızca oyuncular kullanabilir.</soft_red>
+    NotYourself: <soft_red>Bu komutu kendi üzerinde kullanamazsın.</soft_red>
+    MissingArguments:
+    - '[prefix="false"]'
+    - ' '
+    - '<red>Hata: </red><gray>Zorunlu argümanlar eksik!</gray>'
+    - '<red>Kullanım: </red><soft_yellow>/%command%</soft_yellow>'
+    - ' '
+Time:
+  Day: '%amount%g'
+  Hour: '%amount%sa'
+  Min: '%amount%dk'
+  Sec: '%amount%sn'
+  Delimiter: ' '
+  Label:
+    Day: '%sg'
+    Hour: '%ssa'
+    Minute: '%sdk'
+    Second: '%ssn'
+Other:
+  'Yes': <green>Evet</green>
+  'No': <red>Hayır</red>
+  Enabled: <green>Açık</green>
+  Disabled: <red>Kapalı</red>
+  Any: Herhangi
+  None: Yok
+  Never: Asla
+  OneTimed: Tek Seferlik
+  Unlimited: Sınırsız
+  Infinity: ∞
+Entry:
+  Good: <green>✔</green> <gray>%entry%</gray>
+  Bad: <red>✘</red> <gray>%entry%</gray>
+  Warn: <orange>[❗]</orange> <gray>%entry%</gray>
+  Valid: <green>✔</green> <gray>%s</gray>
+  Invalid: <red>✘</red> <gray>%s</gray>
+Error:
+  Invalid_Player: <red>Geçersiz oyuncu!</red>
+  Invalid_World: <red>Geçersiz dünya!</red>
+  Invalid_Number: <red>Geçersiz sayı!</red>
+  InvalidMaterial: <red>Geçersiz malzeme!</red>
+  InvalidEnchantment: <red>Geçersiz büyü!</red>
+  NoPermission: <red>Bunu yapma yetkin yok!</red>
+  Command:
+    ParseFlag: '<lgray><lred>%name%</lred> bayrağı için geçersiz değer: <lred>%value%</lred>.</lgray>'
+    ParseArgument: '<lgray><lred>%name%</lred> argümanı için geçersiz değer: <lred>%value%</lred>.</lgray>'
+    Argument:
+      InvalidPlayer: <lgray><lred>%value% adlı oyuncu bulunamadı</lred>!</lgray>
+      InvalidWorld: <lgray><lred>%value% adlı dünya bulunamadı</lred>!</lgray>
+      InvalidNumber: <lgray><lred>%value%</lred> geçerli bir sayı değil!</lgray>
+      InvalidMaterial: <lgray><lred>%value%</lred> geçerli bir malzeme değil!</lgray>
+      InvalidEnchantment: <lgray><lred>%value%</lred> geçerli bir büyü değil!</lgray>
+    NotYourself: <red>Bu komut kendi üzerinde kullanılamaz.</red>
+    PlayerOnly: <red>Bu komutu yalnızca oyuncular kullanabilir.</red>
+    Usage:
+    - <noprefix>
+    - ' '
+    - '<red>Hata: </red><gray>Yanlış argümanlar!</gray>'
+    - '<red>Kullanım: </red><yellow>/%command_label%</yellow> <orange>%command_usage%</orange>'
+    - ' '
+  InvalidPlayer: <soft_red>Oyuncu bulunamadı!</soft_red>
+Editor:
+  Action:
+    Exit:
+    - <noprefix>
+    - ''
+    - <gray>Giriş modundan çıkmak için <click:run_command:"/#exit"><hover:show_text:'<gray>İptal etmek için tıkla</gray>'><green>[buraya]</green></hover></click> tıkla.</gray>
+  Input:
+    Header:
+      Main: <green><b>Giriş Modu</b></green>
+      Error: <red><b>HATA</b></red>
+    Error:
+      NotInteger: <gray><red>Tam</red> sayı bekleniyor!</gray>
+      Generic: <gray>Geçersiz değer!</gray>
+  Generic:
+    Close:
+      Name: <lred><b>Çıkış</b></lred>
+      Lore: []
+    Return:
+      Name: <lgray><b>Geri Dön</b></lgray>
+      Lore: []
+    NextPage:
+      Name: <lgray>Sonraki Sayfa →</lgray>
+      Lore: []
+    PreviousPage:
+      Name: <lgray>← Önceki Sayfa</lgray>
+      Lore: []
+  Button:
+    Name: <lyellow><b>%name%</b></lyellow>
+    Description: <gray>%entry%</gray>
+    Current:
+      DefaultName: Güncel
+      Info: '<lyellow>● <lgray>%name%: </lgray>%value%</lyellow>'
+    ClickKey: '<lyellow>[▶]</lyellow> <lgray>%name%: <lyellow>%value%</lyellow>.</lgray>'
+  Item:
+    Exit:
+      Name: <lred><b>Çıkış</b></lred>
+      Description: []
+      Formatted: true
+    Return:
+      Name: <lgray><b>Geri Dön</b></lgray>
+      Description: []
+      Formatted: true
+    NextPage:
+      Name: <lgray><!b>Sonraki Sayfa →</!b></lgray>
+      Description: []
+      Formatted: true
+    PreviousPage:
+      Name: <lgray><!b>← Önceki Sayfa</!b></lgray>
+      Description: []
+      Formatted: true
+Number:
+  Thousand: B
+  Million: Mn
+  Billion: Mr
+  Trillion: Tr
+  Quadrillion: Kt
+ClickKey:
+  LEFT: Sol Tık
+  RIGHT: Sağ Tık
+  SHIFT_LEFT: Shift + Sol Tık
+  SHIFT_RIGHT: Shift + Sağ Tık
+  DROP_KEY: Bırak [Q]
+  SWAP_KEY: Değiştir [F]
+  DRAG_N_DROP: Sürükle ve Bırak
+Dialog:
+  Header: <lyellow>%time%</lyellow>
+  DefaultPrompt: <lgray><lgreen>[Değer]</lgreen> gir</lgray>
+  Info:
+    Exit:
+    - <noprefix>
+    - ''
+    - <gray>Giriş modundan çıkmak için <click:run_command:"/#exit"><hover:show_text:'<gray>İptal etmek için tıkla.</gray>'><green>[buraya]</green></hover></click> tıkla.</gray>
+  Button:
+    OK:
+      Label: <green>✔</green> Tamam
+      Width: 150
+    Cancel:
+      Label: <red>✘</red> İptal
+      Width: 150
+    Back:
+      Label: <soft_yellow>←</soft_yellow> Geri
+      Width: 150
+    Apply:
+      Label: <green>✔</green> Uygula
+      Width: 150
+    Reset:
+      Label: <red>✘</red> Sıfırla
+      Width: 150
+    Confirm:
+      Label: <green>✔</green> Onayla
+      Width: 150
+HelpPage:
+  General:
+  - '[prefix="false"]'
+  - ' '
+  - <gray>  <yellow><b>%name%</b></yellow> - <yellow><b>Komutlar:</b></yellow></gray>
+  - ' '
+  - <gray>  <red><b><></b></red> - Zorunlu, <green><b>[]</b></green> - İsteğe bağlı.</gray>
+  - ' '
+  - '%entry%'
+  - ' '
+  Entry: '  <soft_yellow>/%command%</soft_yellow><gray> - %description%</gray>'
+Plugin:
+  Reloaded: <gray>Eklenti <green>yeniden yüklendi</green>!</gray>
+EconomyBridge:
+  FromItem:
+    Nothing: <red>Elinde bir eşya tutmalısın!</red>
+    Exists: <red>Bu adda bir para birimi zaten var!</red>
+    Created: <gray><yellow>%currency_name%</yellow> para birimi <yellow>%currency_id%</yellow> kimliğiyle oluşturuldu.</gray>
+States:
+  EnabledDisabled:
+    onTrue: <green>Açık</green>
+    onFalse: <red>Kapalı</red>
+  YesNo:
+    onTrue: <green>Evet</green>
+    onFalse: <red>Hayır</red>
+  OnOff:
+    onTrue: <green>AÇIK</green>
+    onFalse: <red>KAPALI</red>
+MenuItem:
+  Exit:
+    Name: <red><b>Kapat</b></red>
+    Lore: []
+  Back:
+    Name: <soft_yellow><b>Geri</b></soft_yellow>
+    Lore: []
+  NextPage:
+    Name: <white><b><u>Sonraki Sayfa</u> →</b></white>
+    Lore: []
+  PreviousPage:
+    Name: <white><b>← <u>Önceki Sayfa</u></b></white>
+    Lore: []

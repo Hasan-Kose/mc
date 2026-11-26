@@ -1,0 +1,509 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'cosmetics_1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fŞapkaları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_hats_1"
+
+  'cosmetics_2':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fOk efektlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_projectile_1"
+
+  'cosmetics_3':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fBalonları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'cosmetics_4':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fEmojileri görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_emotes"
+
+  'cosmetics_5':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fParçacık efektlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_particle_1"
+
+  'cosmetics_6':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fParlamaları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_glows"
+
+  'cosmetics_7':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fSohbet renklerini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+
+
+
+
+
+
+
+
+#Cosmetics
+
+
+  'cosmetics_toggle_1':
+    material: FLINT
+    model_data: 3
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&9&lᴍᴀᴠɪ ʙᴀʟᴏɴ'
+    lore:
+      - '&r&8· &7Bu balonu yanınızda taşıyarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fBalon&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF58.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKuşanmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: balloon.blue
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] bloons equip blue"
+      - "[close]"
+
+
+  'cosmetics_purchase_1':
+    material: FLINT
+    model_data: 3
+    amount: 1
+    slot: 19
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&9&lᴍᴀᴠɪ ʙᴀʟᴏɴ'
+    lore:
+      - '&r&8· &7Bu balonu yanınızda taşıyarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fBalon&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF58.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 58500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set balloon.blue true"
+      - "[console] eco take %player_name% 58500"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+  'cosmetics_toggle_2':
+    material: FLINT
+    model_data: 4
+    amount: 1
+    slot: 20
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lʏᴇşɪʟ ʙᴀʟᴏɴ'
+    lore:
+      - '&r&8· &7Bu balonu yanınızda taşıyarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fBalon&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF58.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKuşanmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: balloon.green
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] bloons equip green"
+      - "[close]"
+
+
+  'cosmetics_purchase_2':
+    material: FLINT
+    model_data: 4
+    amount: 1
+    slot: 20
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lʏᴇşɪʟ ʙᴀʟᴏɴ'
+    lore:
+      - '&r&8· &7Bu balonu yanınızda taşıyarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fBalon&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF58.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 58500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set balloon.green true"
+      - "[console] eco take %player_name% 58500"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+  'cosmetics_toggle_3':
+    material: FLINT
+    model_data: 5
+    amount: 1
+    slot: 21
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&d&lᴘᴇᴍʙᴇ ʙᴀʟᴏɴ'
+    lore:
+      - '&r&8· &7Bu balonu yanınızda taşıyarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fBalon&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF58.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKuşanmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: balloon.pink
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] bloons equip pink"
+      - "[close]"
+
+
+  'cosmetics_purchase_3':
+    material: FLINT
+    model_data: 5
+    amount: 1
+    slot: 21
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&d&lᴘᴇᴍʙᴇ ʙᴀʟᴏɴ'
+    lore:
+      - '&r&8· &7Bu balonu yanınızda taşıyarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fBalon&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF58.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 58500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set balloon.pink true"
+      - "[console] eco take %player_name% 58500"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+
+
+  'cosmetics_toggle_4':
+    material: FLINT
+    model_data: 6
+    amount: 1
+    slot: 22
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lsᴀʀı ʙᴀʟᴏɴ'
+    lore:
+      - '&r&8· &7Bu balonu yanınızda taşıyarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fBalon&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF58.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKuşanmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: balloon.yellow
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] bloons equip yellow"
+      - "[close]"
+
+
+  'cosmetics_purchase_4':
+    material: FLINT
+    model_data: 6
+    amount: 1
+    slot: 22
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lsᴀʀı ʙᴀʟᴏɴ'
+    lore:
+      - '&r&8· &7Bu balonu yanınızda taşıyarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fBalon&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF58.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 58500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set balloon.yellow true"
+      - "[console] eco take %player_name% 58500"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+
+
+  'cosmetics_toggle_5':
+    material: FLINT
+    model_data: 86
+    amount: 1
+    slot: 23
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lᴄʀᴇᴇᴘᴇʀ ʙᴀʟᴏɴᴜ'
+    lore:
+      - '&r&8· &7Bu balonu yanınızda taşıyarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fBalon&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF67.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKuşanmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: balloon.creeper
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] bloons equip creeper"
+      - "[close]"
+
+
+  'cosmetics_purchase_5':
+    material: FLINT
+    model_data: 86
+    amount: 1
+    slot: 23
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lᴄʀᴇᴇᴘᴇʀ ʙᴀʟᴏɴᴜ'
+    lore:
+      - '&r&8· &7Bu balonu yanınızda taşıyarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fBalon&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF67.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 67500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set balloon.creeper true"
+      - "[console] eco take %player_name% 67500"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+
+
+  'remove_button':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 52
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lʙᴀʟᴏɴᴜ çıᴋᴀʀ'
+    lore:
+      - '&r&#5CFF8A➥ &fBalonunuzu çıkarmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] bloons unequip"
+      - "[close]"

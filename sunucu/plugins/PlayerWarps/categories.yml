@@ -1,0 +1,87 @@
+categories:
+  all:
+    default: true
+    name: <#33EEBB>❖ &lᴛüᴍ ɴᴏᴋᴛᴀʟᴀʀ <#33EEBB>❖
+    position: 20
+    item: CustomModel[PAPER]{54}
+    lore:
+    - '       &r&8· <#5CC8FF>◆ Genel Liste &8› &7Tüm Kategoriler &8·'
+    - ' '
+    - '&r&8· &7Sunucudaki tüm oyunculara ait'
+    - '&r&8· &7ışınlanma noktalarını tek listede görün.'
+    - ' '
+    - '&r&8&m        &r &8· <#33EEBB>❖ &lᴋᴀᴛᴇɢᴏʀɪ ɪçᴇʀɪɢɪ &r<#33EEBB>❖ &8· &8&m        '
+    - '&r&8▸ &7Kapsam &8› &fTüm aktif ve açık noktalar listelenir.'
+    - '&r&8▸ &7Sıralama &8› &fZiyaret ve puana göre listelenir.'
+    - '&r&8▸ &7İpucu &8› &fBeğendiklerinizi favoriye ekleyin. &8(<#5CC8FF>ℹ&8)'
+    - ' '
+    - '&r&7&o"Bütün yollar yeni diyarlara açılır."'
+    - '&r&f &fTüm noktaları listelemek için <#FFD84D>sol tıklayın&7.'
+  building:
+    name: <#FFAA00>❖ &lʏᴀᴘɪʟᴀʀ <#FFAA00>❖
+    position: 21
+    item: CustomModel[PAPER]{55}
+    lore:
+    - '        &r&8· <#FFAA00>◆ Mimari Alan &8› &7Ev ve Kasabalar &8·'
+    - ' '
+    - '&r&8· &7Oyuncuların özenle kurduğu kasabaları,'
+    - '&r&8· &7kaleleri ve mimari eserleri ziyaret edin.'
+    - ' '
+    - '&r&8&m         &r &8· <#FFAA00>❖ &lᴋᴀᴛᴇɢᴏʀɪ ɪçᴇʀɪɢɪ &r<#FFAA00>❖ &8· &8&m         '
+    - '&r&8▸ &7İçerik &8› &fKasaba, kale ve şehir mimarileri.'
+    - '&r&8▸ &7Keşif &8› &fFarklı yapılardan ilham alabilirsiniz.'
+    - '&r&8▸ &7Güvenlik &8› &fYapı alanlarında hasar kapalıdır. &8(<#5CC8FF>ℹ&8)'
+    - ' '
+    - '&r&7&o"Taşla yükselen her eser emeğin izidir."'
+    - '&r&f &fYapı noktalarını açmak için <#FFD84D>sol tıklayın&7.'
+  farm:
+    name: <#5CFF8A>❖ &lçɪғᴛʟɪᴋʟᴇʀ <#5CFF8A>❖
+    position: 22
+    item: CustomModel[PAPER]{56}
+    lore:
+    - '       &r&8· <#5CFF8A>◆ Üretim Alanı &8› &7Tarım ve Kaynak &8·'
+    - ' '
+    - '&r&8· &7Tarım arazilerine, yaratık düzeneklerine'
+    - '&r&8· &7ve halka açık kaynak çiftliklerine ulaşın.'
+    - ' '
+    - '&r&8&m        &r &8· <#5CFF8A>❖ &lᴋᴀᴛᴇɢᴏʀɪ ɪçᴇʀɪɢɪ &r<#5CFF8A>❖ &8· &8&m        '
+    - '&r&8▸ &7İçerik &8› &fTarla, tecrübe ve kaynak çiftlikleri.'
+    - '&r&8▸ &7Kullanım &8› &fÇoğu alan ücretsiz kullanıma açıktır.'
+    - '&r&8▸ &7İpucu &8› &fKurallara uyarak verimli kasın. &8(<#5CC8FF>ℹ&8)'
+    - ' '
+    - '&r&7&o"Toprağı işleyen eller yaşamı besler."'
+    - '&r&f &fÇiftlik noktalarını açmak için <#FFD84D>sol tıklayın&7.'
+  shop:
+    name: <#FFC94D>❖ &lᴅüᴋᴋâɴʟᴀʀ <#FFC94D>❖
+    position: 23
+    item: CustomModel[PAPER]{58}
+    lore:
+    - '     &r&8· <#FFC94D>◆ Ticaret Alanı &8› &7Oyuncu Pazarları &8·'
+    - ' '
+    - '&r&8· &7Oyuncu dükkânlarını gezerek nadir'
+    - '&r&8· &7eşyalar alın veya kendi eşyalarınızı satın.'
+    - ' '
+    - '&r&8&m        &r &8· <#FFC94D>❖ &lᴋᴀᴛᴇɢᴏʀɪ ɪçᴇʀɪɢɪ &r<#FFC94D>❖ &8· &8&m        '
+    - '&r&8▸ &7Birim &8› &fTüm ödemeler <#FFC94D>⛃ &fakçe ile yapılır.'
+    - '&r&8▸ &7Ürünler &8› &fBüyülü eşya, maden ve erzaklar.'
+    - '&r&8▸ &7İpucu &8› &fFiyatları kıyaslayıp kâr edin. &8(<#5CC8FF>ℹ&8)'
+    - ' '
+    - '&r&7&o"Akıllı tüccar her sandıkta fırsat görür."'
+    - '&r&f &fDükkân noktalarını açmak için <#FFD84D>sol tıklayın&7.'
+  other:
+    name: <#5CC8FF>❖ &lᴅɪɢᴇʀ ɴᴏᴋᴛᴀʟᴀʀ <#5CC8FF>❖
+    position: 24
+    item: CustomModel[PAPER]{57}
+    lore:
+    - '       &r&8· <#5CC8FF>◆ Özel Alanlar &8› &7Çeşitli Bölgeler &8·'
+    - ' '
+    - '&r&8· &7Etkinlik meydanlarını, buluşma alanlarını'
+    - '&r&8· &7ve diğer tüm özel bölgeleri gezin.'
+    - ' '
+    - '&r&8&m        &r &8· <#5CC8FF>❖ &lᴋᴀᴛᴇɢᴏʀɪ ɪçᴇʀɪɢɪ &r<#5CC8FF>❖ &8· &8&m        '
+    - '&r&8▸ &7İçerik &8› &fEtkinlik, arena ve gezi noktaları.'
+    - '&r&8▸ &7Çeşitlilik &8› &fAna sınıflara girmeyen tüm alanlar.'
+    - '&r&8▸ &7Bilgi &8› &fGiriş öncesi ücreti kontrol edin. &8(<#5CC8FF>ℹ&8)'
+    - ' '
+    - '&r&7&o"Bilinmeyen yollar yeni keşiflere çıkar."'
+    - '&r&f &fDiğer noktaları açmak için <#FFD84D>sol tıklayın&7.'

@@ -1,0 +1,265 @@
+menu_title: '&f七七七七七七七七'
+open_command: warps
+register_command: true
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'arena':
+    material: PAPER
+    model_data: 100009
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '           &#FF5555❖ &#FF5555&lᴀʀᴇɴᴀ ɴᴏᴋᴛᴀsı &#FF5555❖'
+    lore:
+      - '        &r&#FF5555⚔ Savaş Bölgesi &8› &7Serbest PvP.'
+      - ' '
+      - '&r&8· &7Sunucuda PvP''nin açık olduğu tek bölgedir; ganimet'
+      - '&r&8· &7ve üstünlük için diğer oyuncularla savaşırsınız.'
+      - ' '
+      - '&r&8&m         &r &#33EEBB❖ &lʙöʟɢᴇ ʙɪʟɢɪʟᴇʀɪ &r&#33EEBB❖ &8&m         '
+      - '&r&8▸ &7PvP Durumu &8› &fOyuncular size saldırabilir. &8(&#FFA94D⚠&8)'
+      - '&r&8▸ &7Uçuş İzni &8› &f/fly komutu alanda kapalıdır. &8(&#FF5C5C✘&8)'
+      - '&r&8▸ &7Kısayol &8› &f/warp arena komutuyla doğrudan gidilir.'
+      - ' '
+      - '&r&7&oKılıcını çeken her savaşçı ganimetiyle döner.'
+      - '&r&#5CFF8A➠ &fArenaya hemen ışınlanmak için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_ENDERMAN_TELEPORT'
+      - '[player] essentials:warp Arena'
+      - '[close]'
+
+  'arcade':
+    material: PAPER
+    model_data: 100009
+    slots:
+      - 5
+      - 6
+      - 7
+      - 8
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '        &#EA6632❖ &#EA6632&lᴏʏᴜɴ sᴀʟᴏɴᴜ ɴᴏᴋᴛᴀsı &#EA6632❖'
+    lore:
+      - '      &r&#FFAA00✶ Eğlence Alanı &8› &7Mini Oyunlar.'
+      - ' '
+      - '&r&8· &7Salondaki mini oyunları oynayarak ödül kazanır'
+      - '&r&8· &7ve arkadaşlarınızla rekabet içinde yarışırsınız.'
+      - ' '
+      - '&r&8&m         &r &#33EEBB❖ &lʙöʟɢᴇ ʙɪʟɢɪʟᴇʀɪ &r&#33EEBB❖ &8&m         '
+      - '&r&8▸ &7PvP Durumu &8› &fBu alanda kimse saldıramaz. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Ödül Sistemi &8› &fKazanımlar seçilen oyuna göre değişir.'
+      - '&r&8▸ &7Kısayol &8› &f/warp arcade komutuyla doğrudan gidilir.'
+      - ' '
+      - '&r&7&oSavaşın yorgunluğunu masalarda atma vakti.'
+      - '&r&#5CFF8A➠ &fOyun salonuna ışınlanmak için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_ENDERMAN_TELEPORT'
+      - '[player] essentials:warp Arcade'
+      - '[close]'
+
+  'fish':
+    material: PAPER
+    model_data: 100009
+    slots:
+      - 9
+      - 10
+      - 11
+      - 12
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '          &#5CC8FF❖ &#5CC8FF&lʙᴀʟɪᴋçɪ ɴᴏᴋᴛᴀsı &#5CC8FF❖'
+    lore:
+      - '       &r&#FFD27A⚗ Ticaret & Meslek &8› &7Balıkçılık.'
+      - ' '
+      - '&r&8· &7Balık tuttuğunuz, özel olta yemi aldığınız ve'
+      - '&r&8· &7avlarınızı akçeye çevirdiğiniz sahil iskelesidir.'
+      - ' '
+      - '&r&8&m         &r &#33EEBB❖ &lʙöʟɢᴇ ʙɪʟɢɪʟᴇʀɪ &r&#33EEBB❖ &8&m         '
+      - '&r&8▸ &7Balıkçı NPC &8› &fToplam &#FF77FF5 &fçeşit olta yemi satılır.'
+      - '&r&8▸ &7Yem Etkisi &8› &fNadir balık yakalama şansını artırır.'
+      - '&r&8▸ &7Kısayol &8› &f/warp fisherman yazarak ulaşılır.'
+      - ' '
+      - '&r&7&oSabırla bekleyen olta, en nadir avı çeker.'
+      - '&r&#5CFF8A➠ &fBalıkçı iskelesine gitmek için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_ENDERMAN_TELEPORT'
+      - '[player] essentials:warp Fisherman'
+      - '[close]'
+
+  'dungeon':
+    material: PAPER
+    model_data: 100009
+    slots:
+      - 14
+      - 15
+      - 16
+      - 17
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '          &#E8834A❖ &#E8834A&lᴢɪɴᴅᴀɴ ɴᴏᴋᴛᴀsı &#E8834A❖'
+    lore:
+      - '       &r&#FF6B6B☠ Tehlikeli Bölge &8› &7Boss Avı.'
+      - ' '
+      - '&r&8· &7Güçlü yaratıklar ve bosslarla savaşarak ruh'
+      - '&r&8· &7kazandığınız karanlık zindanların giriş noktasıdır.'
+      - ' '
+      - '&r&8&m         &r &#33EEBB❖ &lʙöʟɢᴇ ʙɪʟɢɪʟᴇʀɪ &r&#33EEBB❖ &8&m         '
+      - '&r&8▸ &7Ganimet &8› &#7FDBFF✧ &fRuh ve düşük ihtimalle boss silahı.'
+      - '&r&8▸ &7Harcama &8› &fToplanan ruhlar özel büyü için harcanır.'
+      - '&r&8▸ &7Kısayol &8› &f/warp dungeon komutuyla doğrudan gidilir.'
+      - ' '
+      - '&r&7&oDerinliklerde yankılanan sesler cesurları çağırır.'
+      - '&r&#5CFF8A➠ &fZindan girişine ışınlanmak için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_ENDERMAN_TELEPORT'
+      - '[player] essentials:warp Dungeon'
+      - '[close]'
+
+  'crates':
+    material: PAPER
+    model_data: 100009
+    slots:
+      - 18
+      - 19
+      - 20
+      - 21
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '          &#2884B2❖ &#2884B2&lᴋᴀsᴀʟᴀʀ ɴᴏᴋᴛᴀsı &#2884B2❖'
+    lore:
+      - '       &r&#FFAA00✶ Şans & Ganimet &8› &7Ödül Alanı.'
+      - ' '
+      - '&r&8· &7Anahtarlarınızla kasaları açar, değerli eşyalar'
+      - '&r&8· &7ve sunucuya özel nadir kuponlar kazanırsınız.'
+      - ' '
+      - '&r&8&m         &r &#33EEBB❖ &lʙöʟɢᴇ ʙɪʟɢɪʟᴇʀɪ &r&#33EEBB❖ &8&m         '
+      - '&r&8▸ &7Kasa Türleri &8› &fOy, Sunshine, Blaze, Oceanic, Amethyst.'
+      - '&r&8▸ &7Anahtar Kaynağı &8› &fBattlepass, AFK havuzu ve mağaza.'
+      - '&r&8▸ &7Pinyata Etkinliği &8› &fOy hedefi dolunca burada başlar.'
+      - ' '
+      - '&r&7&oHer anahtar yeni bir sürprizin kilidini aralar.'
+      - '&r&#5CFF8A➠ &fKasalar alanına ışınlanmak için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_ENDERMAN_TELEPORT'
+      - '[player] essentials:warp Crates'
+      - '[close]'
+
+  'afk':
+    material: PAPER
+    model_data: 100009
+    slots:
+      - 23
+      - 24
+      - 25
+      - 26
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '            &#CC8B2F❖ &#CC8B2F&lᴀғᴋ ʜᴀᴠᴜᴢᴜ &#CC8B2F❖'
+    lore:
+      - '        &r&#FFD84D⌛ Pasif Kazanç &8› &7Dinlenme.'
+      - ' '
+      - '&r&8· &7Havuzda hiçbir işlem yapmadan beklediğiniz'
+      - '&r&8· &7sürece belirli aralıklarla ödül kazanırsınız.'
+      - ' '
+      - '&r&8&m          &r &#33EEBB❖ &löᴅüʟ şᴀɴsʟᴀʀɪ &r&#33EEBB❖ &8&m          '
+      - '&r&8▸ &7Yüzde &#FF77FF95 &7İhtimal &8› &#FFC94D10 ⛃ &fakçe hesabınıza eklenir.'
+      - '&r&8▸ &7Yüzde &#FF77FF5 &7İhtimal &8› &#FF77FF1 &fadet Sunshine anahtarı verilir.'
+      - '&r&8▸ &7Kısayol &8› &f/warp afk komutuyla doğrudan gidilir.'
+      - ' '
+      - '&r&7&oDurgun sular bile sabırlı olana bereket taşır.'
+      - '&r&#5CFF8A➠ &fAFK havuzuna ışınlanmak için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_ENDERMAN_TELEPORT'
+      - '[player] essentials:warp Afk'
+      - '[close]'
+
+  'furniture':
+    material: PAPER
+    model_data: 100009
+    slots:
+      - 27
+      - 28
+      - 29
+      - 30
+      - 36
+      - 37
+      - 38
+      - 39
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '          &#EA3251❖ &#EA3251&lᴍᴏʙɪʟʏᴀ ɴᴏᴋᴛᴀsı &#EA3251❖'
+    lore:
+      - '       &r&#FFAA00✶ Dekorasyon &8› &7Yapı Tasarımı.'
+      - ' '
+      - '&r&8· &7Mobilya NPC''sinden özel dekorasyon ürünleri'
+      - '&r&8· &7satın alıp evinizin iç görünümünü geliştirirsiniz.'
+      - ' '
+      - '&r&8&m         &r &#33EEBB❖ &lʙöʟɢᴇ ʙɪʟɢɪʟᴇʀɪ &r&#33EEBB❖ &8&m         '
+      - '&r&8▸ &7Ürün Çeşidi &8› &fToplam &#FF77FF28 &fçeşit özel mobilya bulunur.'
+      - '&r&8▸ &7Ödeme Birimi &8› &fTüm mobilyalar &#FFC94D⛃ &fakçe ile alınır.'
+      - '&r&8▸ &7Kısayol &8› &f/warp furniture komutuyla doğrudan gidilir.'
+      - ' '
+      - '&r&7&oDört duvarı gerçek bir yuvaya dönüştüren detaylardır.'
+      - '&r&#5CFF8A➠ &fMobilya dükkânına gitmek için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_ENDERMAN_TELEPORT'
+      - '[player] essentials:warp Furniture'
+      - '[close]'
+
+  'farmer':
+    material: PAPER
+    model_data: 100009
+    slots:
+      - 32
+      - 33
+      - 34
+      - 35
+      - 41
+      - 42
+      - 43
+      - 44
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '           &#6AEA32❖ &#6AEA32&lçɪғᴛçɪ ɴᴏᴋᴛᴀsı &#6AEA32❖'
+    lore:
+      - '       &r&#FFD27A⚗ Ticaret & Meslek &8› &7Tarım Pazarı.'
+      - ' '
+      - '&r&8· &7Tarım ürünlerini alıp sattığınız ve tarlanız'
+      - '&r&8· &7için gereken tohumları bulduğunuz pazardır.'
+      - ' '
+      - '&r&8&m         &r &#33EEBB❖ &lʙöʟɢᴇ ʙɪʟɢɪʟᴇʀɪ &r&#33EEBB❖ &8&m         '
+      - '&r&8▸ &7Ürün Alımı &8› &fTohum ve tarım malzemeleri alınır.'
+      - '&r&8▸ &7Ürün Satışı &8› &fHasat edilen ekinler &#FFC94D⛃ &fakçeye döner.'
+      - '&r&8▸ &7Kısayol &8› &f/warp farmer komutuyla doğrudan gidilir.'
+      - ' '
+      - '&r&7&oToprağa emek veren her çiftçi karşılığını alır.'
+      - '&r&#5CFF8A➠ &fÇiftçi pazarına gitmek için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_ENDERMAN_TELEPORT'
+      - '[player] essentials:warp Farmer'
+      - '[close]'

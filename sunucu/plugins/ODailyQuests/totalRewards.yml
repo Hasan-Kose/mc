@@ -1,0 +1,73 @@
+# ========================================================
+# TOTAL REWARDS CONFIGURATION
+# This configuration file defines rewards for players
+# based on the total number of quests they have completed.
+# It includes both global total rewards and category-specific
+# total rewards.
+# ========================================================
+enabled: false # Set to true to enable total rewards functionality
+
+# ========================================================
+# GLOBAL TOTAL QUEST REWARDS
+# Rewards granted when a player completes a total number
+# of quests, regardless of category.
+# ========================================================
+global_total_rewards:
+  50:
+    reward_type: COMMAND
+    message: "&aTebrikler %player%! 50 görev tamamladın ve bir ödül kazandın!"
+    commands:
+      - "eco give %player% 1000"
+  100:
+    reward_type: COMMAND
+    message: "&aTebrikler %player%! 100 görev tamamladın ve bir ödül kazandın!"
+    commands:
+      - "eco give %player% 2500"
+  200:
+    reward_type: COMMAND
+    message: "&aTebrikler %player%! 200 görev tamamladın ve bir ödül kazandın!"
+    commands:
+      - "eco give %player% 5000"
+
+# ========================================================
+# CATEGORY-SPECIFIC TOTAL QUEST REWARDS
+# Rewards granted when a player completes a total number
+# of quests within a specific category.
+# ========================================================
+category_total_rewards:
+
+  easy:
+    10:
+      reward_type: COMMAND
+      message: "&aTebrikler %player%! Kolay kategorisinde 10 görev tamamladın ve bir ödül kazandın!"
+      commands:
+        - "eco give %player% 500"
+    50:
+      reward_type: COMMAND
+      message: "&aTebrikler %player%! Kolay kategorisinde 50 görev tamamladın ve bir ödül kazandın!"
+      commands:
+        - "eco give %player% 1000"
+
+  medium:
+    10:
+      reward_type: COMMAND
+      message: "&aTebrikler %player%! Orta kategorisinde 10 görev tamamladın ve bir ödül kazandın!"
+      commands:
+        - "eco give %player% 1000"
+    50:
+      reward_type: COMMAND
+      message: "&aTebrikler %player%! Orta kategorisinde 50 görev tamamladın ve bir ödül kazandın!"
+      commands:
+        - "eco give %player% 2000"
+
+  hard:
+    10:
+      reward_type: COMMAND
+      message: "&aTebrikler %player%! Zor kategorisinde 10 görev tamamladın ve bir ödül kazandın!"
+      commands:
+        - "eco give %player% 2000"
+    50:
+      reward_type: COMMAND
+      message: "&aTebrikler %player%! Zor kategorisinde 50 görev tamamladın ve bir ödül kazandın!"
+      commands:
+        - "eco give %player% 4000"

@@ -1,0 +1,379 @@
+menu_title: '&f七七七七七七七七'
+open_command: settings
+register_command: true
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'autotools_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 1
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴏᴛᴏᴍᴀᴛɪᴋ ᴀʟᴇᴛ'
+    lore:
+      - '&r&8· &7Blok kırarken elinizdeki aleti o bloğa en'
+      - '&r&8· &7uygun aletle otomatik olarak değiştirir.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: settings.autotools.disabled
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.autotools.disabled false"
+      - "[message] &f Otomatik alet açıldı. &8(&#5CFF8A✔&8)"
+      - "[player] bt"
+      - "[refresh]"
+  'autotools_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 1
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴏᴛᴏᴍᴀᴛɪᴋ ᴀʟᴇᴛ'
+    lore:
+      - '&r&8· &7Blok kırarken elinizdeki aleti o bloğa en'
+      - '&r&8· &7uygun aletle otomatik olarak değiştirir.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.autotools.disabled true"
+      - "[message] &f Otomatik alet kapatıldı. &8(&#5CFF8A✔&8)"
+      - "[player] bt"
+      - "[refresh]"
+
+  'scoreboard_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 10
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴋᴏʀ ᴛᴀʙʟᴏsᴜ'
+    lore:
+      - '&r&8· &7Ekranın sağında sunucu ve hesap bilgilerinizi'
+      - '&r&8· &7gösteren skor tablosunu açar veya gizler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%tab_scoreboard_visible%"
+          output: "disabled"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] tab scoreboard on"
+      - "[refresh]"
+  'scoreboard_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 10
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴋᴏʀ ᴛᴀʙʟᴏsᴜ'
+    lore:
+      - '&r&8· &7Ekranın sağında sunucu ve hesap bilgilerinizi'
+      - '&r&8· &7gösteren skor tablosunu açar veya gizler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] tab scoreboard off"
+      - "[refresh]"
+
+  'jobsactionbar_batched':
+    material: PAPER
+    model_data: 129
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴇsʟᴇᴋ ʙɪʟᴅɪʀɪᴍ çᴜʙᴜɢᴜ'
+    lore:
+      - '&r&8· &7Meslek kazançlarınızın eylem çubuğunda toplu,'
+      - '&r&8· &7anlık ya da hiç gösterilmemesini seçersiniz.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fKazançlar toplu gösterilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fGösterim biçimini değiştirmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: settings.jobsactionbar.batched
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.jobsactionbar.batched false"
+      - "[console] lp user %player_name% permission set settings.jobsactionbar.disabled true"
+      - "[player] jobs:jobs toggle actionbar"
+      - "[refresh]"
+  'jobsactionbar_disabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 19
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴇsʟᴇᴋ ʙɪʟᴅɪʀɪᴍ çᴜʙᴜɢᴜ'
+    lore:
+      - '&r&8· &7Meslek kazançlarınızın eylem çubuğunda toplu,'
+      - '&r&8· &7anlık ya da hiç gösterilmemesini seçersiniz.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: settings.jobsactionbar.disabled
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.jobsactionbar.disabled false"
+      - "[console] lp user %player_name% permission set settings.jobsactionbar.rapid true"
+      - "[player] jobs:jobs toggle actionbar"
+      - "[refresh]"
+  'jobsactionbar_rapid':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 19
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴇsʟᴇᴋ ʙɪʟᴅɪʀɪᴍ çᴜʙᴜɢᴜ'
+    lore:
+      - '&r&8· &7Meslek kazançlarınızın eylem çubuğunda toplu,'
+      - '&r&8· &7anlık ya da hiç gösterilmemesini seçersiniz.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fKazançlar anlık gösterilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fGösterim biçimini değiştirmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.jobsactionbar.rapid false"
+      - "[console] lp user %player_name% permission set settings.jobsactionbar.batched true"
+      - "[player] jobs:jobs toggle actionbar"
+      - "[refresh]"
+
+  'payconfirm_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 28
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&löᴅᴇᴍᴇ ᴏɴᴀʏı'
+    lore:
+      - '&r&8· &7/pay ile akçe gönderirken, gönderim tamamlanmadan'
+      - '&r&8· &7önce sizden onay istenip istenmeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%essentials_is_pay_confirm%"
+          output: "no"
+        permission:
+          type: "has permission"
+          permission: essentials.payconfirmtoggle
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] payconfirmtoggle"
+      - "[refresh]"
+  'payconfirm_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 28
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&löᴅᴇᴍᴇ ᴏɴᴀʏı'
+    lore:
+      - '&r&8· &7/pay ile akçe gönderirken, gönderim tamamlanmadan'
+      - '&r&8· &7önce sizden onay istenip istenmeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: essentials.payconfirmtoggle
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] payconfirmtoggle"
+      - "[refresh]"
+  'payconfirm_disabled1':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 28
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&löᴅᴇᴍᴇ ᴏɴᴀʏı'
+    lore:
+      - '&r&8· &7/pay ile akçe gönderirken, gönderim tamamlanmadan'
+      - '&r&8· &7önce sizden onay istenip istenmeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - '&r&8▸ &7Erişim &8› &fBu ayar için rütbe gerekir. &8(&7⛓&8)'
+    click_commands:
+      - "[sound] ENTITY_VILLAGER_NO"
+      - "[message] &f Bu ayarı değiştirmek için bir rütbeniz olmalı. &8(&#FF5C5C✘&8)"
+      - "[refresh]"
+
+  'payments_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 37
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&löᴅᴇᴍᴇʟᴇʀ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size /pay komutuyla'
+      - '&r&8· &7akçe gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%essentials_is_pay_enabled%"
+          output: "no"
+        permission:
+          type: "has permission"
+          permission: essentials.paytoggle
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] paytoggle"
+      - "[refresh]"
+  'payments_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 37
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&löᴅᴇᴍᴇʟᴇʀ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size /pay komutuyla'
+      - '&r&8· &7akçe gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: essentials.paytoggle
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] paytoggle"
+      - "[refresh]"
+  'payments_disabled1':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 37
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&löᴅᴇᴍᴇʟᴇʀ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size /pay komutuyla'
+      - '&r&8· &7akçe gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Erişim &8› &fBu ayar için rütbe gerekir. &8(&7⛓&8)'
+    click_commands:
+      - "[sound] ENTITY_VILLAGER_NO"
+      - "[message] &f Bu ayarı değiştirmek için bir rütbeniz olmalı. &8(&#FF5C5C✘&8)"
+      - "[refresh]"
+
+
+
+
+
+
+
+  'scrolldown':
+    material: PAPER
+    model_data: 61
+    amount: 1
+    slot: 44
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&lᴀşᴀɢı ᴋᴀʏᴅıʀ ↓'
+    lore:
+      - '&r&#5CFF8A➥ &fİkinci sayfaya inmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] settings_2"

@@ -1,0 +1,126 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca %math% ödeme ifadeleri yeni meslek
+# denklemine ve taban değerlerine çevrildi (J6). Tasarımla eklenen girdiler menüde gösterilmez.
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'info1':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Tahta kılıç &8› &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.09*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_6.06*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Deri çizme &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Deri tunik &8› &#FF77FF%math_2_1.48*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_24.25*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Deri başlık &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Deri pantolon &8› &#FF77FF%math_2_1.3*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.32*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_21.22*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Demir kılıç &8› &#FF77FF%math_2_1.48*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_24.25*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Demir çizme &8› &#FF77FF%math_2_2.96*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.74*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_48.5*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Demir göğüslük &8› &#FF77FF%math_2_5.93*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.48*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_97.01*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info2':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Demir miğfer &8› &#FF77FF%math_2_3.7*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_60.63*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Demir tozluk &8› &#FF77FF%math_2_5.19*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.3*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_84.88*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Altın kılıç &8› &#FF77FF%math_2_2.22*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_36.38*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Altın çizme &8› &#FF77FF%math_2_4.44*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_72.75*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Altın göğüslük &8› &#FF77FF%math_2_8.89*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_2.22*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_145.51*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Altın miğfer &8› &#FF77FF%math_2_5.56*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.39*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_90.94*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Altın tozluk &8› &#FF77FF%math_2_7.78*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.94*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_127.32*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Elmas kılıç &8› &#FF77FF%math_2_2.96*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.74*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_48.5*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info3':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Elmas kazma &8› &#FF77FF%math_2_4.44*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_72.75*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Elmas balta &8› &#FF77FF%math_2_4.44*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_72.75*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Elmas miğfer &8› &#FF77FF%math_2_7.41*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.85*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_121.26*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Elmas göğüslük &8› &#FF77FF%math_2_11.85*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_2.96*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_194.01*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Elmas tozluk &8› &#FF77FF%math_2_10.37*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_2.59*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_169.76*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Elmas çizme &8› &#FF77FF%math_2_5.93*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.48*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_97.01*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kaplumbağa kabuğu &8› &#FF77FF%math_2_7.41*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.85*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_121.26*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info4':
+    material: ANVIL
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴛᴀᴍɪʀ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Tahta kılıç &8› &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.09*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_6.06*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Demir kılıç &8› &#FF77FF%math_2_0.74*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_12.13*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Altın kılıç &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Elmas kılıç &8› &#FF77FF%math_2_1.48*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_24.25*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info5':
+    material: BLAST_FURNACE
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴇʀɪᴛᴍᴇ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Demir külçesi &8› &#FF77FF%math_2_0.48*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.12*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_7.88*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Altın külçesi &8› &#FF77FF%math_2_1.85*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.46*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_30.31*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Elmas &8› &#FF77FF%math_2_2.59*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.65*(1+0.6*{jobsr_user_jlevel_weaponsmith}/({jobsr_user_jlevel_weaponsmith}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_42.44*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+
+  'back':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 40
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] weaponsmith_job"

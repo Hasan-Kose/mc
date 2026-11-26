@@ -1,0 +1,180 @@
+backpack-loading: '<white>sıʀᴛ çᴀɴᴛᴀsı <green>ʏüᴋʟᴇɴɪʏᴏʀ...'
+backpack-loaded: '<white>sıʀᴛ çᴀɴᴛᴀsı <green>ʏüᴋʟᴇɴᴅɪ.'
+backpack-updating: '<white>sıʀᴛ çᴀɴᴛᴀsı <green>ɢüɴᴄᴇʟʟᴇɴɪʏᴏʀ.'
+backpack-loading-error: '<white>sıʀᴛ çᴀɴᴛᴀsı ʏüᴋʟᴇɴɪʀᴋᴇɴ <red>ʙɪʀ sᴏʀᴜɴ ᴏʟᴜşᴛᴜ.<newline><white>sᴏʀᴜɴ süʀᴇʀsᴇ ʙɪʀ ʏᴇᴛᴋɪʟɪʏᴇ ʜᴀʙᴇʀ ᴠᴇʀ.'
+backpack-is-used-by-another-player: '<white>ʙᴜ sıʀᴛ çᴀɴᴛᴀsıɴı <red>ʙᴀşᴋᴀ ʙɪʀ ᴏʏᴜɴᴄᴜ ᴋᴜʟʟᴀɴıʏᴏʀ.<newline><white>ᴋᴜʟʟᴀɴıᴍ ʙɪᴛɪɴᴄᴇ ᴛᴇᴋʀᴀʀ ᴅᴇɴᴇ.'
+backpack-crafting-change: '<white>sᴇçɪʟᴇɴ sıʀᴛ çᴀɴᴛᴀsıɴıɴ üʀᴇᴛɪᴍ ᴛᴀʀɪғɪ <green>ɢüɴᴄᴇʟʟᴇɴᴅɪ.'
+backpack-crafting-cannot-change: '<white>üʀᴇᴛɪᴍ ᴛᴀʀɪғɪ <red>ᴅᴇğɪşᴛɪʀɪʟᴇᴍᴇᴅɪ.<newline><white>ᴛᴀʀɪғ ʙᴏş ᴠᴇʏᴀ öɴᴄᴇᴋɪ ᴛᴀʀɪғʟᴇ ᴀʏɴı ᴏʟᴀʙɪʟɪʀ.'
+backpack-crafting-change-cancelled: '<white>üʀᴇᴛɪᴍ ᴛᴀʀɪғɪ ᴅᴇğɪşɪᴋʟɪᴋʟᴇʀɪ <yellow>ɪᴘᴛᴀʟ ᴇᴅɪʟᴅɪ.'
+backpack-added-inventory: '<white>%player% ᴏʏᴜɴᴄᴜsᴜɴᴜɴ sıʀᴛ<newline>çᴀɴᴛᴀsı <green>ᴇɴᴠᴀɴᴛᴇʀɪɴᴇ ᴇᴋʟᴇɴᴅɪ.'
+command-no-permissions: '<white>ʙᴜ ᴋᴏᴍᴜᴛᴜ ᴋᴜʟʟᴀɴᴍᴀ <red>ʏᴇᴛᴋɪɴ ʏᴏᴋ.'
+cooldown-message: '<white>ᴛᴇᴋʀᴀʀ ᴋᴜʟʟᴀɴᴍᴀᴅᴀɴ öɴᴄᴇ <yellow>ʙᴇᴋʟᴇᴍᴇʟɪsɪɴ.'
+backpack-no-permission-use: '<white>ʙᴜ sıʀᴛ çᴀɴᴛᴀsıɴı ᴀçᴍᴀ <red>ʏᴇᴛᴋɪɴ ʏᴏᴋ.'
+loading-in-progress: '<white>ʏüᴋʟᴇɴɪʏᴏʀ... <yellow>ʟüᴛғᴇɴ ʙɪʀᴀᴢ ʙᴇᴋʟᴇ.'
+players-backpack-not-loaded: '<white>ᴏʏᴜɴᴄᴜɴᴜɴ sıʀᴛ çᴀɴᴛᴀʟᴀʀı <red>ʏüᴋʟᴇɴᴇᴍᴇᴅɪ.'
+player-not-created-backpacks: '<white>ʙᴜ ᴏʏᴜɴᴄᴜ <green>ʜᴇɴüᴢ sıʀᴛ çᴀɴᴛᴀsı üʀᴇᴛᴍᴇᴅɪ.'
+player-is-offline: '<white>%player% <red>çᴇᴠʀɪᴍᴅışı.'
+one-backpack-per-inventory: '<white>ᴇɴᴠᴀɴᴛᴇʀɪɴᴅᴇ <red>ʏᴀʟɴıᴢᴄᴀ ʙɪʀ sıʀᴛ çᴀɴᴛᴀsı <white>ᴛᴀşıʏᴀʙɪʟɪʀsɪɴ.'
+multiple-backpack-per-inventory: '<white>ᴇɴᴠᴀɴᴛᴇʀɪɴᴅᴇ ᴇɴ ғᴀᴢʟᴀ <red>%amount% sıʀᴛ çᴀɴᴛᴀsı <white>ᴛᴀşıʏᴀʙɪʟɪʀsɪɴ.'
+blocked-backpack-insert-message: '<white>ʙᴜ ᴇşʏᴀʏı <red>ʙᴜʀᴀʏᴀ ᴋᴏʏᴀᴍᴀᴢsıɴ!'
+resourcepack-loaded: '<white>ᴋᴀʏɴᴀᴋ ᴘᴀᴋᴇᴛɪ <green>ʏüᴋʟᴇɴᴅɪ.'
+resourcepack-failed-load: '<white>ᴋᴀʏɴᴀᴋ ᴘᴀᴋᴇᴛɪ <red>ʏüᴋʟᴇɴᴇᴍᴇᴅɪ.'
+command-only-player: '<white>ʙᴜ ᴋᴏᴍᴜᴛ sᴇçᴇɴᴇğɪɴɪ <red>ʏᴀʟɴıᴢᴄᴀ ᴏʏᴜɴᴄᴜʟᴀʀ <white>ᴋᴜʟʟᴀɴᴀʙɪʟɪʀ!'
+command-only-console: '<white>ʙᴜ ᴋᴏᴍᴜᴛ sᴇçᴇɴᴇğɪɴɪ <red>ʏᴀʟɴıᴢᴄᴀ ᴋᴏɴsᴏʟ <white>ᴋᴜʟʟᴀɴᴀʙɪʟɪʀ!'
+invalid-uuid: '<white>ɢɪʀᴅɪğɪɴ UUID <red>ɢᴇçᴇʀsɪᴢ.'
+item-has-blocked: '<green>ᴇşʏᴀ ᴇɴɢᴇʟʟᴇɴᴅɪ<gray>: <white>%item%'
+item-already-blocked: '<red>ᴇşʏᴀ ᴢᴀᴛᴇɴ ᴇɴɢᴇʟʟᴇɴᴍɪş<gray>: <white>%item%'
+material-has-blocked: '<green>ᴍᴀʟᴢᴇᴍᴇ ᴇɴɢᴇʟʟᴇɴᴅɪ<gray>: <white>%material%'
+material-already-blocked: '<red>ᴍᴀʟᴢᴇᴍᴇ ᴢᴀᴛᴇɴ ᴇɴɢᴇʟʟᴇɴᴍɪş<gray>: <white>%material%'
+invalid-material: '<red>ɢᴇçᴇʀsɪᴢ ᴍᴀʟᴢᴇᴍᴇ ᴀᴅı<gray>: <white>%material%'
+empty-hand: '<white>ᴇʟɪɴᴅᴇ <red>ʙɪʀ ᴇşʏᴀ ᴛᴜᴛᴍᴀʟısıɴ.'
+invalid-backpack-tier: '<red>ɢᴇçᴇʀsɪᴢ sıʀᴛ çᴀɴᴛᴀsı sᴇᴠɪʏᴇsɪ<gray>: <white>%tier%'
+backpack-added: '<white>%tier% sᴇᴠɪʏᴇsɪɴᴅᴇᴋɪ sıʀᴛ çᴀɴᴛᴀsı <green>ᴇᴋʟᴇɴᴅɪ.'
+backpack-added-player: '<white>%tier% sᴇᴠɪʏᴇsɪɴᴅᴇᴋɪ sıʀᴛ çᴀɴᴛᴀsı şᴜ<newline>ᴏʏᴜɴᴄᴜʏᴀ <green>ᴠᴇʀɪʟᴅɪ<gray>: <white>%player%'
+backpack-tier-not-found: '<white>%tier% sᴇᴠɪʏᴇsɪɴᴅᴇ sıʀᴛ çᴀɴᴛᴀsı <red>ʙᴜʟᴜɴᴀᴍᴀᴅı.'
+players-not-created-backpacks: '<white>ʜᴇɴüᴢ ʜɪçʙɪʀ ᴏʏᴜɴᴄᴜ <yellow>sıʀᴛ çᴀɴᴛᴀsı üʀᴇᴛᴍᴇᴍɪş<newline><white>ᴏʟᴀʙɪʟɪʀ ᴠᴇʏᴀ ʙɪʀ sᴏʀᴜɴ ᴏʟᴜşᴍᴜş ᴏʟᴀʙɪʟɪʀ.'
+unexpected-error: '<white>ᴋᴏᴍᴜᴛ çᴀʟışᴛıʀıʟıʀᴋᴇɴ <red>ʙᴇᴋʟᴇɴᴍᴇʏᴇɴ ʙɪʀ ʜᴀᴛᴀ ᴏʟᴜşᴛᴜ.<newline><white>ᴀʏʀıɴᴛıʟᴀʀ ɪçɪɴ ᴋᴏɴsᴏʟᴜ ᴋᴏɴᴛʀᴏʟ ᴇᴛ.'
+resourcepack-reloaded: '<white>ᴋᴀʏɴᴀᴋ ᴘᴀᴋᴇᴛɪ ɢüɴᴄᴇʟʟᴇɴᴅɪ ᴠᴇ ᴛüᴍ<newline>ᴏʏᴜɴᴄᴜʟᴀʀ ɪçɪɴ <green>ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇɴᴅɪ.'
+plugin-reloaded: '<gray>[<yellow>ʙᴀᴄᴋᴘᴀᴄᴋᴘʟᴜs<gray>] <white>ᴇᴋʟᴇɴᴛɪ <green>ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇɴᴅɪ.'
+filtered-backpack-item-not-allowed: '<white>ʙᴜ ᴇşʏᴀʏı <red>ʙᴜ sıʀᴛ çᴀɴᴛᴀsıɴᴀ ᴋᴏʏᴀᴍᴀᴢsıɴ.<newline><white>ʏᴀʟɴıᴢᴄᴀ ɪᴢɪɴ ᴠᴇʀɪʟᴇɴ ᴇşʏᴀʟᴀʀ ᴋᴀʙᴜʟ ᴇᴅɪʟɪʀ.'
+button-cooldown: '<white>ᴛᴇᴋʀᴀʀ ᴛıᴋʟᴀᴍᴀᴋ ɪçɪɴ <yellow>%time% <white>sᴀɴɪʏᴇ ᴅᴀʜᴀ ʙᴇᴋʟᴇᴍᴇʟɪsɪɴ.'
+allowed-items-gui-has-editor: '<white>ʙᴜ sıʀᴛ çᴀɴᴛᴀsıɴıɴ ɪᴢɪɴ ᴠᴇʀɪʟᴇɴ ᴇşʏᴀ ʟɪsᴛᴇsɪɴɪ<newline><red>ʙᴀşᴋᴀ ʙɪʀɪ ᴅüᴢᴇɴʟɪʏᴏʀ. <white>ᴅᴀʜᴀ sᴏɴʀᴀ ᴛᴇᴋʀᴀʀ ᴅᴇɴᴇ.'
+allowed-items-could-open: '<white>ɪᴢɪɴ ᴠᴇʀɪʟᴇɴ ᴇşʏᴀʟᴀʀ ᴍᴇɴüsü <red>ᴀçıʟᴀᴍᴀᴅı.<newline><white>ᴋᴏɴsᴏʟᴜ ᴠᴇ ʙᴜ sıʀᴛ çᴀɴᴛᴀsıɴıɴ ᴀʏᴀʀʟᴀʀıɴı ᴋᴏɴᴛʀᴏʟ ᴇᴛ.'
+not-owner: '<white>ʙᴜ sıʀᴛ çᴀɴᴛᴀsıɴıɴ <red>sᴀʜɪʙɪ ᴅᴇğɪʟsɪɴ!'
+
+crafting:
+  blocked-filled-container: '<white>ɪçɪɴᴅᴇ ᴇşʏᴀ ʙᴜʟᴜɴᴀɴ ᴅᴇᴘᴏʟᴀᴍᴀ<newline>ᴇşʏᴀʟᴀʀıɴı <red>üʀᴇᴛɪᴍᴅᴇ ᴋᴜʟʟᴀɴᴀᴍᴀᴢsıɴ!'
+
+gui:
+  crafting-edit-gui:
+    title: '<#194d33>Üretim tarifi düzenleme: %crafting%'
+    buttons:
+      cancel:
+        display-name: <#b80000><bold>ɪᴘᴛᴀʟ
+      confirm:
+        display-name: <#008b02><bold>ᴏɴᴀʏʟᴀ
+  backpack-settings-main:
+    title: '<gold>Sırt çantası ayarları <dark_gray>— <gold>Seviye <white>%tier%'
+    buttons:
+      allowed-items-button:
+        display-name: '<dark_green>İzin verilen eşyaları düzenle'
+        lore:
+          - '<gray>İzin verilen eşya sayısı<dark_gray>: <red>%size%'
+          - ' '
+          - '<gray>Listeyi açmak için <white><bold>sol tıkla'
+          - ' '
+          - '<dark_gray>Çanta türü <white>FILTERED <dark_gray>ise yalnızca listedeki eşyalar kabul edilir.'
+      edit-crafting-button:
+        display-name: '<dark_green>Üretim tarifini düzenle'
+        lore:
+          - '<white>Üretilebilir<dark_gray>: %[(isCraftable == true)<dark_gray>[<dark_green><bold>✔<dark_gray>] ~: <dark_gray>[<red><bold>❌<dark_gray>]]%'
+          - ' '
+          - '<gray>Tarifi düzenlemek için <white><bold>sol tıkla'
+          - '<gray>Üretimi %[(isCraftable == true)kapatmak ~: açmak]% için <white><bold>SHIFT + sağ tıkla'
+      change-backpack-type-button:
+        display-name: '<dark_green>Sırt çantası türünü değiştir'
+        lore:
+          - '<gray>Mevcut çanta türü<dark_gray>: <red>%type%'
+          - ' '
+          - '<white>%[(type == DEFAULT)FILTERED ~: DEFAULT]% <gray>türüne geçmek için <white><bold>sol tıkla'
+  allowed-items-gui: '<red>İzin verilen eşyalar<dark_gray>: <white>%size% <red>Seviye<dark_gray>: <white>%tier% %[(max_pages > 1)<red>Sayfa<dark_gray>: <gold>%page% <dark_gray>/ <gray>%max_pages%]%'
+  backpack-chose-crafting-gui:
+    title: '<#0047F7>Düzenlenecek sırt çantasını seç'
+    buttons:
+      select-backpack-button:
+        lore:
+          - '<white>Üretilebilir<dark_gray>: %[(isCraftable == true)<dark_gray>[<dark_green><bold>✔<dark_gray>] ~: <dark_gray>[<red><bold>❌<dark_gray>]]%'
+  backpack-chose-recipe-gui:
+    title: '<#0047F7>Tarifini görmek istediğin sırt çantasını seç'
+    buttons:
+      select-backpack-button:
+        lore:
+          - '<white>Tarifini görmek için bir sırt çantasına tıkla'
+  backpack-view-recipe-gui:
+    title: '<#0047F7>Sırt çantası tarifi<dark_gray>: %backpack_name%'
+    buttons:
+      back-to-menu:
+        name: '<white>Menüye dönmek için tıkla'
+  player-backpacks-gui:
+    title: '<red>Oyuncunun sırt çantaları<dark_gray>: <white>%playerName% %[(max_pages > 1)<red>Sayfa<dark_gray>: <gold>%page% <dark_gray>/ <gray>%max_pages%]%'
+    hover-text:
+      - '<dark_gray>▪ <white>Çanta sahibi<white>: <gold>%owner%'
+      - '<dark_gray>▪ <white>Son güncelleme<white>: <green>%lastUpdated%'
+      - '<dark_gray>▪ <white>Son kullanan oyuncu<white>: <green>%lastPlayer%'
+      - '<dark_gray>▪ <white>Çanta kimliği<white>: <green>%backpackUUID%'
+  player-backpack-gui-info:
+    displayName: '<gold>%playerName%'
+    lore:
+      - '<white>Sırt çantası sayısı<dark_gray>: <gold>%amount%'
+      - '<gray>Oyuncunun sırt çantalarını görmek için <white><bold>sol tıkla'
+  all-backpack-gui:
+    title: '<red>Sırt çantası olan oyuncular <dark_gray>· <red>Sayfa<dark_gray>: <gold>%page%'
+
+nbt:
+  nbt-item:
+    displayName: '<white>Özel NBT eşyası'
+    lore:
+      - '<dark_gray>» <gray>Eklenti adı<dark_gray>: <white>%plugin%'
+      - '<dark_gray>» <gray>Ad alanı<dark_gray>: <white>%namespace%'
+      - '<dark_gray>» <gray>Ad alanı değeri<dark_gray>: <white>%value%'
+
+items:
+  database-backpack-info:
+    lore:
+      - '<dark_gray>▪ <white>Çanta sahibi<dark_gray>: <gold>%owner%'
+      - '<dark_gray>▪ <white>Kimlik<dark_gray>: <gray>%backpackUUID%'
+      - '<dark_gray>▪ <white>Son güncelleme<dark_gray>: <green>%lastUpdate%'
+      - '<dark_gray>▪ <white>Son kullanan oyuncu<dark_gray>: <green>%lastPlayer%'
+      - ' '
+      - '<gray>Sırt çantasını açmak için <white><bold>sol tıkla'
+      - '<gray>Sırt çantasını envanterine eklemek için <white><bold>SHIFT + sağ tıkla'
+  database-backpack-no-settings:
+    display-name: '<red>⚠ Ayarları eksik sırt çantası'
+    lore:
+      - '<dark_gray>▪ <white>Çanta sahibi<dark_gray>: <gold>%owner%'
+      - '<dark_gray>▪ <white>Kimlik<dark_gray>: <gray>%backpackUUID%'
+      - '<dark_gray>▪ <white>Son güncelleme<dark_gray>: <green>%lastUpdate%'
+      - '<dark_gray>▪ <white>Son kullanan oyuncu<dark_gray>: <green>%lastPlayer%'
+      - ' '
+      - '<red>⚠ <gray>Ayarları eksik seviye<dark_gray>: <yellow>%tier%'
+      - '<red>⚠ <gray>Sırt çantasının yapılandırılması gerekiyor.'
+
+command-usage:
+  header: '<dark_gray><strikethrough>-----------------<reset> <yellow><bold>ʙᴀᴄᴋᴘᴀᴄᴋ<gray><bold>ᴘʟᴜs<reset> <dark_gray><strikethrough>-----------------'
+  backpack-crafting: '<gray>/<white>backpack <aqua>crafting<newline><dark_gray>  » <gray>sıʀᴛ çᴀɴᴛᴀsı üʀᴇᴛɪᴍ ᴍᴇɴüsüɴü ᴀçᴀʀ.'
+  backpack-backpacks: '<gray>/<white>backpack <aqua>backpacks <gray><<white>online player <gray>| <white>player uuid<gray>><newline><dark_gray>  » <gray>ᴏʏᴜɴᴄᴜɴᴜɴ üʀᴇᴛᴛɪğɪ sıʀᴛ çᴀɴᴛᴀʟᴀʀıɴı ɢösᴛᴇʀɪʀ.'
+  backpack-players: '<gray>/<white>backpack <aqua>players<newline><dark_gray>  » <gray>sıʀᴛ çᴀɴᴛᴀsı üʀᴇᴛᴍɪş ᴛüᴍ ᴏʏᴜɴᴄᴜʟᴀʀı ʟɪsᴛᴇʟᴇʀ.'
+  backpack-resourcepack: '<gray>/<white>backpack <aqua>resourcepack<newline><dark_gray>  » <gray>ᴋᴀʏɴᴀᴋ ᴘᴀᴋᴇᴛɪɴɪ ɪsᴛᴇᴍᴄɪᴅᴇ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇʀ.'
+  backpack-resourcepack-reload: '<gray>/<white>backpack <aqua>resourcepack reload<newline><dark_gray>  » <gray>ᴋᴀʏɴᴀᴋ ᴘᴀᴋᴇᴛɪɴɪ sᴜɴᴜᴄᴜᴅᴀ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇʀ.'
+  backpack-reload: '<gray>/<white>backpack <aqua>reload<newline><dark_gray>  » <gray>ᴇᴋʟᴇɴᴛɪ ᴀʏᴀʀʟᴀʀıɴı ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇʀ.'
+  backpack-give: '<gray>/<white>backpack <aqua>give <gray><<white>tier<gray>> <gray>[<<white>player<gray>>]<newline><dark_gray>  » <gray>sᴀɴᴀ ᴠᴇʏᴀ ʙᴇʟɪʀᴛɪʟᴇɴ ᴏʏᴜɴᴄᴜʏᴀ sıʀᴛ çᴀɴᴛᴀsı ᴠᴇʀɪʀ.'
+  backpack-settings: '<gray>/<white>backpack <aqua>settings <gray><<white>tier<gray>><newline><dark_gray>  » <gray>sıʀᴛ çᴀɴᴛᴀsı ᴀʏᴀʀʟᴀʀıɴı ᴀçᴀʀ.'
+  backpack-block: '<gray>/<white>backpack <aqua>block <gray><<white>hand <gray>| <white>name<gray>> <gray>[<<white>material name<gray>>]<newline><dark_gray>  » <gray>ᴇşʏᴀ ᴠᴇʏᴀ ᴍᴀʟᴢᴇᴍᴇʏɪ ᴇɴɢᴇʟʟᴇᴍᴇ ʟɪsᴛᴇsɪɴᴇ ᴇᴋʟᴇʀ.'
+  backpack-recipes: '<gray>/<white>backpack <aqua>recipes<newline><dark_gray>  » <gray>sıʀᴛ çᴀɴᴛᴀsı ᴛᴀʀɪғʟᴇʀɪɴɪ ɢösᴛᴇʀɪʀ.'
+  backpack-delete: '<gray>/<white>backpack <aqua>delete <gray><<white>backpack uuid<gray>><newline><dark_gray>  » <gray>sıʀᴛ çᴀɴᴛᴀsıɴı ᴠᴇʀɪᴛᴀʙᴀɴıɴᴅᴀɴ sɪʟᴇʀ.'
+  backpack-remove-owner: '<gray>/<white>backpack <aqua>remove owner<newline><dark_gray>  » <gray>sıʀᴛ çᴀɴᴛᴀsıɴı sᴀʜɪᴘʟɪᴋ ᴅᴇᴠʀɪɴᴇ ʜᴀᴢıʀʟᴀʀ.'
+  backpack-force-transfer-owner: '<gray>/<white>backpack <aqua>force transfer owner <gray><<white>backpack uuid<gray>> <gray><<white>player<gray>><newline><dark_gray>  » <gray>sıʀᴛ çᴀɴᴛᴀsıɴıɴ sᴀʜɪᴘʟɪğɪɴɪ ᴢᴏʀʟᴀ ᴅᴇᴠʀᴇᴅᴇʀ.'
+  backpack-info: '<gray>/<white>backpack <aqua>info<newline><dark_gray>  » <gray>ᴇʟɪɴᴅᴇᴋɪ sıʀᴛ çᴀɴᴛᴀsıɴıɴ ᴛᴇᴍᴇʟ ʙɪʟɢɪʟᴇʀɪɴɪ ɢösᴛᴇʀɪʀ.'
+  footer: '<dark_gray><strikethrough>-----------------<reset> <yellow><bold>ʙᴀᴄᴋᴘᴀᴄᴋ<gray><bold>ᴘʟᴜs<reset> <dark_gray><strikethrough>-----------------'
+
+cannot-use-in-combat: '<white>çᴀᴛışᴍᴀ sıʀᴀsıɴᴅᴀ sıʀᴛ çᴀɴᴛᴀɴı <red>ᴋᴜʟʟᴀɴᴀᴍᴀᴢsıɴ!'
+removed-backpack: '<green>sıʀᴛ çᴀɴᴛᴀsı ᴠᴇʀɪᴛᴀʙᴀɴıɴᴅᴀɴ sɪʟɪɴᴅɪ.<newline><gray>çᴀɴᴛᴀ UUID<dark_gray>: <white><backpack_uuid>'
+prepare-transfer: '<white>sıʀᴛ çᴀɴᴛᴀsı <green>sᴀʜɪᴘʟɪᴋ ᴅᴇᴠʀɪɴᴇ ʜᴀᴢıʀ.<newline><white>şɪᴍᴅɪ ʙᴀşᴋᴀ ʙɪʀ ᴏʏᴜɴᴄᴜʏᴀ ᴠᴇʀ.'
+new-ownership: '<white>ᴀʀᴛıᴋ ʙᴜ sıʀᴛ çᴀɴᴛᴀsıɴıɴ <green>sᴀʜɪʙɪsɪɴ<newline><white>ᴠᴇ çᴀɴᴛᴀʏᴀ ᴛᴀᴍ ᴇʀɪşɪᴍɪɴ ᴠᴀʀ!'
+not-backpack-in-main-hand: '<white>sıʀᴛ çᴀɴᴛᴀsıɴı <red>ᴀɴᴀ ᴇʟɪɴᴅᴇ <white>ᴛᴜᴛᴍᴀʟısıɴ.'
+backpack-not-removed: '<white>sıʀᴛ çᴀɴᴛᴀsı <red>sɪʟɪɴᴇᴍᴇᴅɪ. <white>çᴀɴᴛᴀ ᴠᴇʀɪᴛᴀʙᴀɴıɴᴅᴀ<newline>ᴏʟᴍᴀʏᴀʙɪʟɪʀ ᴠᴇʏᴀ UUID ɢᴇçᴇʀsɪᴢ ᴏʟᴀʙɪʟɪʀ.'
+admin-force-transfer-owner-success: '<white>sıʀᴛ çᴀɴᴛᴀsıɴıɴ <green>ʏᴇɴɪ sᴀʜɪʙɪ <white><player>.<newline><gray>çᴀɴᴛᴀ UUID<dark_gray>: <white><backpack_uuid>'
+admin-force-transfer-owner-failed: '<white>sıʀᴛ çᴀɴᴛᴀsıɴıɴ <red>sᴀʜɪʙɪ ᴅᴇğɪşᴛɪʀɪʟᴇᴍᴇᴅɪ.<newline><gray>çᴀɴᴛᴀ UUID<dark_gray>: <white><backpack_uuid><newline><white>ɢɪʀɪʟᴇɴ ʙɪʟɢɪʟᴇʀ ʜᴀᴛᴀʟı ᴏʟᴀʙɪʟɪʀ.'
+backpack-is-not-used: '<white>ʙᴜ sıʀᴛ çᴀɴᴛᴀsı <green>ʜᴇɴüᴢ ᴋᴜʟʟᴀɴıʟᴍᴀᴅı.'
+
+messages:
+  backpack-info:
+    - '<dark_gray><strikethrough>-------------<reset> <yellow><bold>sıʀᴛ çᴀɴᴛᴀsı ʙɪʟɢɪʟᴇʀɪ<reset> <dark_gray><strikethrough>-------------'
+    - '<dark_gray>▪ <gray>sᴀʜɪᴘ<dark_gray>: <white><owner>'
+    - '<dark_gray>▪ <gray>sᴀʜɪᴘ UUID<dark_gray>: <aqua><click:suggest_command:''<owner_uuid>''><hover:show_text:''<yellow>sᴀʜɪʙɪɴ UUID ʙɪʟɢɪsɪɴɪ sᴏʜʙᴇᴛ ᴋᴜᴛᴜsᴜɴᴀ ʏᴀᴢᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀ!''><owner_uuid></hover></click>'
+    - '<dark_gray>▪ <gray>sᴇᴠɪʏᴇ<dark_gray>: <white><tier>'
+    - '<dark_gray>▪ <gray>ᴠᴇʀɪᴛᴀʙᴀɴı<dark_gray>: <white><database>'
+    - '<dark_gray>▪ <gray>çᴀɴᴛᴀ UUID<dark_gray>: <aqua><click:suggest_command:''<backpack_uuid>''><hover:show_text:''<yellow>UUID ʙɪʟɢɪsɪɴɪ sᴏʜʙᴇᴛ ᴋᴜᴛᴜsᴜɴᴀ ʏᴀᴢᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀ!''><backpack_uuid></hover></click>'
+    - '<dark_gray><strikethrough>-------------<reset> <yellow><bold>sıʀᴛ çᴀɴᴛᴀsı ʙɪʟɢɪʟᴇʀɪ<reset> <dark_gray><strikethrough>-------------'
+backpack-delete: '<gray>/<white>backpack <aqua>delete <gray><<white>backpack uuid<gray>><newline><dark_gray>  » <gray>sıʀᴛ çᴀɴᴛᴀsıɴı ᴠᴇʀɪᴛᴀʙᴀɴıɴᴅᴀɴ sɪʟᴇʀ.'
+backpack-remove-owner: '<gray>/<white>backpack <aqua>remove owner<newline><dark_gray>  » <gray>sıʀᴛ çᴀɴᴛᴀsıɴı sᴀʜɪᴘʟɪᴋ ᴅᴇᴠʀɪɴᴇ ʜᴀᴢıʀʟᴀʀ.'

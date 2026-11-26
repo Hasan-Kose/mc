@@ -1,0 +1,74 @@
+﻿Eklenti;Dosya;Öğe;Eski;Yeni;Not
+UltimateShop;UltimateShop/sell_sticks/A.yml;multiplier;1.2;0.9;"kolaylık bedeli %10; kullanım 5 (canlıdan)"
+UltimateShop;UltimateShop/sell_sticks/B.yml;multiplier;1.3;0.9;"kolaylık bedeli %10; kullanım 50 (canlıdan)"
+UltimateShop;UltimateShop/sell_sticks/C.yml;multiplier;1.5;0.9;"kolaylık bedeli %10; kullanım sınırsız (canlıdan)"
+Essentials;Essentials/config.yml (YAMA);sethome-multiple.cag1;—;2;ekle (izin: essentials.sethome.multiple.cag1)
+Essentials;Essentials/config.yml (YAMA);sethome-multiple.cag2;—;3;ekle (izin: essentials.sethome.multiple.cag2)
+Essentials;Essentials/config.yml (YAMA);sethome-multiple.cag3;—;4;ekle (izin: essentials.sethome.multiple.cag3)
+Essentials;Essentials/config.yml (YAMA);sethome-multiple.cag4;—;5;ekle (izin: essentials.sethome.multiple.cag4)
+Essentials;Essentials/config.yml (YAMA);sethome-multiple.cag5;—;6;ekle (izin: essentials.sethome.multiple.cag5)
+Essentials;Essentials/config.yml (YAMA);sethome-multiple.cag6;—;8;ekle (izin: essentials.sethome.multiple.cag6)
+Essentials;Essentials/config.yml (YAMA);command-costs.home;—;20;0.005 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.tpa;—;35;0.01 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.tpahere;—;35;0.01 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.back;—;35;0.01 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.warp;—;20;0.005 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.pay;—;20;0.005 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.repair;—;360;0.1 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.repair-all;—;1100;0.3 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.feed;—;70;0.02 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.heal;—;360;0.1 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.hat;—;35;0.01 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.enderchest;—;35;0.01 × W(3)
+Essentials;Essentials/config.yml (YAMA);command-costs.ptime;—;20;0.005 × W(3)
+Essentials;Essentials/config.yml (YAMA);sethome-multiple.default;3;2;"S40 (a): değiştir; kararlar.S40_ev_varsayilan"
+Essentials;Essentials/config.yml (YAMA);min-money;-10000;0;"S44: değiştir; borçlanma (essentials.eco.loan) kapanır"
+PlayerAuctions;PlayerAuctions/config.yml;settings.auction.percentage-cut;-1;5;"satış vergisi %; percentage-cut-holder boş → para yakılır"
+PlayerAuctions;PlayerAuctions/config.yml;settings.auction.economy.sell-price;-1;1;ilan ücreti (sell-price-rate ile fiyatın %'si)
+PlayerAuctions;PlayerAuctions/config.yml;settings.auction.economy.sell-price-rate;False;True;
+PlayerAuctions;PlayerAuctions/config.yml;settings.auction.economy.min-sell-price-rate;0;5;asgari ilan ücreti = 0.002 × W(3)
+PlayerAuctions;PlayerAuctions/config.yml;settings.bidding.percentage-cut;-1;5;teklifli satış vergisi %
+AxTrade;AxTrade/currencies.yml;currencies.Vault.tax;10;5;"takas edilen paradan %; TaxUtils alıcıya kalanı verir, fark yakılır"
+NotBounties;NotBounties/settings/money.yml;bounty-tax;0.0;0.05;"ondalık; 100'lük ödül 105'e konur, fark yakılır"
+NotBounties;NotBounties/config.yml;bounty-whitelist.cost;10;35;"0.01 × W(3); izin cag-2 (S37)"
+PlayerWarps;PlayerWarps/config.yml;config.free-warps;1;0;
+PlayerWarps;PlayerWarps/config.yml;config.warp-pricing;FREE;FIXED;PlayerWarps 5.0.0'da CUSTOM her zaman 0 döndürür → FIXED
+PlayerWarps;PlayerWarps/config.yml;config.warp-fixed-price;0;1800;0.5 × W(3)
+PlayerWarps;PlayerWarps/config.yml;config.rename-warp-fee;0;180;
+PlayerWarps;PlayerWarps/config.yml;config.relocate-warp-fee;0;180;
+PlayerWarps;PlayerWarps/config.yml;config.feature-warp-fee;10000;7200;
+PlayerWarps;PlayerWarps/config.yml;config.max-warp-admission;100000;70;giriş ücreti ziyaretçiden sahibe vergisiz aktarılır → düşük tavan
+BetterRTP;BetterRTP/economy.yml;Economy.Price;2000;540;
+BetterRTP;BetterRTP/economy.yml;CustomWorlds.Prices;[{'world': 2000}, {'world_nether': 4500}, {'world_the_end': 10000}];[{'world': 540}, {'world_nether': 1100}, {'world_the_end': 1600}];dünya başına oran × W(ref)
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag1.world.Price;—;230;"0.15 × W(1); izin betterrtp.group.cag1"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag1.world_nether.Price;—;450;"0.3 × W(1); izin betterrtp.group.cag1"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag1.world_the_end.Price;—;680;"0.45 × W(1); izin betterrtp.group.cag1"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag2.world.Price;—;350;"0.15 × W(2); izin betterrtp.group.cag2"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag2.world_nether.Price;—;700;"0.3 × W(2); izin betterrtp.group.cag2"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag2.world_the_end.Price;—;1050;"0.45 × W(2); izin betterrtp.group.cag2"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag3.world.Price;—;540;"0.15 × W(3); izin betterrtp.group.cag3"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag3.world_nether.Price;—;1100;"0.3 × W(3); izin betterrtp.group.cag3"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag3.world_the_end.Price;—;1600;"0.45 × W(3); izin betterrtp.group.cag3"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag4.world.Price;—;840;"0.15 × W(4); izin betterrtp.group.cag4"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag4.world_nether.Price;—;1700;"0.3 × W(4); izin betterrtp.group.cag4"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag4.world_the_end.Price;—;2500;"0.45 × W(4); izin betterrtp.group.cag4"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag5.world.Price;—;1300;"0.15 × W(5); izin betterrtp.group.cag5"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag5.world_nether.Price;—;2600;"0.3 × W(5); izin betterrtp.group.cag5"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag5.world_the_end.Price;—;3900;"0.45 × W(5); izin betterrtp.group.cag5"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag6.world.Price;—;2000;"0.15 × W(6); izin betterrtp.group.cag6"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag6.world_nether.Price;—;4050;"0.3 × W(6); izin betterrtp.group.cag6"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.cag6.world_the_end.Price;—;6050;"0.45 × W(6); izin betterrtp.group.cag6"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.guardian.world;—;Priority 7, Price 540;"S43: rütbe grubu; fiyat W(3), bekleme süresi canlıdan"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.guardian.world_nether;—;Priority 7, Price 1100;"S43: rütbe grubu; fiyat W(3), bekleme süresi canlıdan"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.champion.world;—;Priority 8, Price 540;"S43: rütbe grubu; fiyat W(3), bekleme süresi canlıdan"
+BetterRTP;BetterRTP/config.yml (YAMA);PermissionGroup.Groups.champion.world_nether;—;Priority 8, Price 1100;"S43: rütbe grubu; fiyat W(3), bekleme süresi canlıdan"
+UltimateClaims;UltimateClaims/config.yml;Main.PowerCell Economy Value;1;0.0715;chunk başına dakikalık ücret = 0.2 × W(3) / 10 080
+UltimateClaims;UltimateClaims/config.yml;Main.Cost Equation;NONE;DEFAULT;DEFAULT: dakikalık ücret × claim chunk sayısı
+UltimateClaims;UltimateClaims/items.yml;items.0.value;30;43;IRON_INGOT: S0 3.06 ⛃ / 0.0715
+UltimateClaims;UltimateClaims/items.yml;items.1.value;90;427;DIAMOND: S0 30.56 ⛃ / 0.0715
+UltimateClaims;UltimateClaims/items.yml;items.2.value;270;16317;NETHERITE_INGOT: S0 1166.67 ⛃ / 0.0715
+UltraCosmetics;UltraCosmetics/config.yml;Attribute-Bonus.EMOTES.GENERIC_ARMOR;2;0;S39: para ile güç kaldırıldı (§1 ilke 3)
+UltraCosmetics;UltraCosmetics/config.yml;Attribute-Bonus.HATS.GENERIC_ARMOR;2;0;S39: para ile güç kaldırıldı (§1 ilke 3)
+NotBounties;NotBounties/language.yml;no-permission;&f &fBu komutu kullanmak için yetkiniz yok. &8(&#FF5C5C✘&8);"&f &fYetkiniz yok; kelle ödülü koymak &#E8834A◈ Bakır Çağı &file açılır. &8(&7⛓&8)";"S57 (b): genel izin metni; kelle ödülü Bakır Çağı'nda açılır"
+PlayerAuctions;PlayerAuctions/lang/tr_TR.yml;lang.no-permission.pa.purchase;—;%prefix%&fMezattan satın almak, {#E8834A}◈ Bakır Çağı &file açılır. &8(&7⛓&8);S57 (b): yeni (jar: izne özel metin)
+PlayerAuctions;PlayerAuctions/lang/tr_TR.yml;lang.no-permission.pa.bid;—;%prefix%&fMezatta teklif vermek, {#E8834A}◈ Bakır Çağı &file açılır. &8(&7⛓&8);S57 (b): yeni (jar: izne özel metin)

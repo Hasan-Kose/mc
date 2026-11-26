@@ -1,0 +1,20 @@
+# databases.yml
+# Optional database connections for storing bounties and player stats.
+# NotBounties 1.22.37 loads EVERY top-level key in this file except "auto-connect-interval"
+# as a real database connection (there is no "enabled" switch), so the shipped "example-sql"
+# entry tried to connect to localhost:3306 with the example credentials. Hard Survival uses local
+# data only, so no entry is active. To use a database, uncomment/copy one of the blocks below.
+
+# The time in seconds between connection attempts of the database - set to 0 to disable
+auto-connect-interval: 0
+
+# example-sql:
+#   type: SQL
+#   host: localhost
+#   port: 3306
+#   database: db
+#   user: username
+#   password: CHANGE_ME
+#   ssl: false
+#   refresh-interval: 300
+#   priority: 1

@@ -1,0 +1,32 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (500 → 35 ⛃, çağ 1) değişti.
+tasks:
+  kill:
+    type: "mobkilling"
+    amount: 25
+    mob: ZOMBIE
+display:
+  name: "&#33EEBB&lAvcı ▪ Zombi I"
+  lore-normal:
+    - "&r&8· &7Öldürdüğünüz her uygun yaratık, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF25 &fZombi öldürün."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF3&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF35 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:hunter1zombie_task:kill_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:hunter1zombie_task:kill_goal}_fullbar:&f% &#FF77FF{kill:progress}&7/&#FF77FF25 &földürüldü."
+  type: "ZOMBIE_SPAWN_EGG"
+rewards:
+  - "eco give {player} 35"
+progress-placeholders:
+  '*': "&#FF77FF{kill:progress}&7/&#FF77FF25 &földürüldü"
+options:
+  category: "hunter"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 1

@@ -1,0 +1,1074 @@
+# ChatGames 1.4.6 — GRAINLORD Türkçe tasarım v5 · Zorluk: Kolay
+name: "multiple-choice"
+display-name: "<green>Çoktan Seçmeli</green> <dark_gray>·</dark_gray> <white>Kolay</white>"
+timeout: 40
+cooldown: 60
+reward-commands:
+  - "give {player} iron_ingot {rand:2-4}"
+  - "give {player} arrow {rand:8-16}"
+messages:
+  start: |-
+    <dark_gray></dark_gray>                      <dark_gray>━━━</dark_gray> <green><bold>çᴏᴋᴛᴀɴ sᴇçᴍᴇʟɪ</bold></green> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>           <dark_gray>(</dark_gray><yellow>⌛</yellow><dark_gray>)</dark_gray> <gray>Doğru seçeneği ilk yazan oyuncu kazanır.</gray>
+
+    <dark_gray>▪</dark_gray> <gray>Zorluk</gray> <dark_gray>»</dark_gray> <yellow>★</yellow><dark_gray>★★</dark_gray> <white>Kolay</white>
+    <dark_gray>▪</dark_gray> <gray>Süre</gray> <dark_gray>»</dark_gray> <yellow>⌛ {timeout} saniye</yellow>
+    <dark_gray>▪</dark_gray> <gray>Ödül</gray> <dark_gray>»</dark_gray> <white>2–4 Demir Külçesi</white>
+    <dark_gray>▪</dark_gray> <gray>Ek Ödül</gray> <dark_gray>»</dark_gray> <green>8–16 Ok</green>
+
+    {question}
+    <dark_gray></dark_gray>  <dark_gray>»</dark_gray> <gray>Doğru seçeneğin harfini (A, B, C veya D) sohbete yazınız.</gray>
+  win: |-
+    <dark_gray></dark_gray>                      <dark_gray>━━━</dark_gray> <green><bold>çᴏᴋᴛᴀɴ sᴇçᴍᴇʟɪ</bold></green> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>                   <dark_gray>(</dark_gray><green>✔</green><dark_gray>)</dark_gray> <green>Tebrikler, doğru yanıt verildi!</green>
+
+    <dark_gray>▪</dark_gray> <gray>Kazanan</gray> <dark_gray>»</dark_gray> <white>{player}</white>
+    <dark_gray>▪</dark_gray> <gray>Doğru Yanıt</gray> <dark_gray>»</dark_gray> <#FF8EFF>{answer}</#FF8EFF>
+    <dark_gray>▪</dark_gray> <gray>Ödül</gray> <dark_gray>»</dark_gray> <white>2–4 Demir Külçesi</white>
+    <dark_gray>▪</dark_gray> <gray>Ek Ödül</gray> <dark_gray>»</dark_gray> <green>8–16 Ok</green>
+  timeout: |-
+    <dark_gray></dark_gray>                      <dark_gray>━━━</dark_gray> <green><bold>çᴏᴋᴛᴀɴ sᴇçᴍᴇʟɪ</bold></green> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>              <dark_gray>(</dark_gray><red>✖</red><dark_gray>)</dark_gray> <red>Süre doldu, bu turda kazanan çıkmadı.</red>
+
+    <dark_gray>▪</dark_gray> <gray>Doğru Yanıt</gray> <dark_gray>»</dark_gray> <#FF8EFF>{answer}</#FF8EFF>
+questions:
+  q1:
+    question: "<#FF8EFF>Güneş sistemindeki en büyük gezegen hangisidir?</#FF8EFF>"
+    answers:
+      - "A. <white>Jüpiter</white>"
+      - "B. <white>Mars</white>"
+      - "C. <white>Satürn</white>"
+      - "D. <white>Dünya</white>"
+    correct-answer: "A"
+  q2:
+    question: "<#FF8EFF>Minecraft Java Edition hangi programlama diliyle yazılmıştır?</#FF8EFF>"
+    answers:
+      - "A. <white>Java</white>"
+      - "B. <white>JavaScript</white>"
+      - "C. <white>Python</white>"
+      - "D. <white>C++</white>"
+    correct-answer: "A"
+  q3:
+    question: "<#FF8EFF>2 + 2 × 2 işleminin sonucu nedir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>4</white>"
+      - "C. <white>6</white>"
+      - "D. <white>8</white>"
+    correct-answer: "C"
+  q4:
+    question: "<#FF8EFF>Hangi yaratık blaze çubuğu düşürür?</#FF8EFF>"
+    answers:
+      - "A. <white>Blaze</white>"
+      - "B. <white>Ghast</white>"
+      - "C. <white>Magma Cube</white>"
+      - "D. <white>Wither Skeleton</white>"
+    correct-answer: "A"
+  q5:
+    question: "<#FF8EFF>Türkiye’nin başkenti neresidir?</#FF8EFF>"
+    answers:
+      - "A. <white>İzmir</white>"
+      - "B. <white>Bursa</white>"
+      - "C. <white>Ankara</white>"
+      - "D. <white>İstanbul</white>"
+    correct-answer: "C"
+  q6:
+    question: "<#FF8EFF>Hangi gezegen Güneş’e en yakındır?</#FF8EFF>"
+    answers:
+      - "A. <white>Venüs</white>"
+      - "B. <white>Merkür</white>"
+      - "C. <white>Mars</white>"
+      - "D. <white>Dünya</white>"
+    correct-answer: "B"
+  q7:
+    question: "<#FF8EFF>Bir üçgenin iç açıları toplamı kaç derecedir?</#FF8EFF>"
+    answers:
+      - "A. <white>90</white>"
+      - "B. <white>270</white>"
+      - "C. <white>180</white>"
+      - "D. <white>360</white>"
+    correct-answer: "C"
+  q8:
+    question: "<#FF8EFF>Bir saatin dörtte biri kaç dakikadır?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>15</white>"
+      - "C. <white>30</white>"
+      - "D. <white>20</white>"
+    correct-answer: "B"
+  q9:
+    question: "<#FF8EFF>2, 4, 8, 16 dizisinde sıradaki sayı hangisidir?</#FF8EFF>"
+    answers:
+      - "A. <white>32</white>"
+      - "B. <white>30</white>"
+      - "C. <white>24</white>"
+      - "D. <white>18</white>"
+    correct-answer: "A"
+  q10:
+    question: "<#FF8EFF>Bir düzine kaç tanedir?</#FF8EFF>"
+    answers:
+      - "A. <white>20</white>"
+      - "B. <white>15</white>"
+      - "C. <white>12</white>"
+      - "D. <white>10</white>"
+    correct-answer: "C"
+  q11:
+    question: "<#FF8EFF>Bir metrede kaç santimetre vardır?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>1000</white>"
+      - "C. <white>60</white>"
+      - "D. <white>100</white>"
+    correct-answer: "D"
+  q12:
+    question: "<#FF8EFF>Hangi sayı çifttir?</#FF8EFF>"
+    answers:
+      - "A. <white>28</white>"
+      - "B. <white>45</white>"
+      - "C. <white>31</white>"
+      - "D. <white>17</white>"
+    correct-answer: "A"
+  q13:
+    question: "<#FF8EFF>Hangi sayı asaldır?</#FF8EFF>"
+    answers:
+      - "A. <white>15</white>"
+      - "B. <white>21</white>"
+      - "C. <white>9</white>"
+      - "D. <white>13</white>"
+    correct-answer: "D"
+  q14:
+    question: "<#FF8EFF>Bir karenin kaç kenarı vardır?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>4</white>"
+      - "C. <white>3</white>"
+      - "D. <white>5</white>"
+    correct-answer: "B"
+  q15:
+    question: "<#FF8EFF>Bir yılda kaç ay vardır?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>12</white>"
+      - "C. <white>52</white>"
+      - "D. <white>24</white>"
+    correct-answer: "B"
+  q16:
+    question: "<#FF8EFF>Bir kilogram kaç gramdır?</#FF8EFF>"
+    answers:
+      - "A. <white>1000</white>"
+      - "B. <white>500</white>"
+      - "C. <white>10</white>"
+      - "D. <white>100</white>"
+    correct-answer: "A"
+  q17:
+    question: "<#FF8EFF>Satranç tahtasında kaç kare vardır?</#FF8EFF>"
+    answers:
+      - "A. <white>48</white>"
+      - "B. <white>32</white>"
+      - "C. <white>100</white>"
+      - "D. <white>64</white>"
+    correct-answer: "D"
+  q18:
+    question: "<#FF8EFF>Kuzeyin karşısındaki yön hangisidir?</#FF8EFF>"
+    answers:
+      - "A. <white>Kuzeydoğu</white>"
+      - "B. <white>Güney</white>"
+      - "C. <white>Batı</white>"
+      - "D. <white>Doğu</white>"
+    correct-answer: "B"
+  q19:
+    question: "<#FF8EFF>Bir haftada kaç gün vardır?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>6</white>"
+      - "C. <white>5</white>"
+      - "D. <white>7</white>"
+    correct-answer: "D"
+  q20:
+    question: "<#FF8EFF>Gökkuşağının geleneksel renk sayısı kaçtır?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>8</white>"
+      - "C. <white>5</white>"
+      - "D. <white>7</white>"
+    correct-answer: "D"
+  q21:
+    question: "<#FF8EFF>Hangi şeklin hiç köşesi yoktur?</#FF8EFF>"
+    answers:
+      - "A. <white>Daire</white>"
+      - "B. <white>Üçgen</white>"
+      - "C. <white>Dikdörtgen</white>"
+      - "D. <white>Kare</white>"
+    correct-answer: "A"
+  q22:
+    question: "<#FF8EFF>Roma rakamı X hangi sayıyı gösterir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>5</white>"
+      - "C. <white>50</white>"
+      - "D. <white>100</white>"
+    correct-answer: "A"
+  q23:
+    question: "<#FF8EFF>Taş kırmak için hangi alet gereklidir?</#FF8EFF>"
+    answers:
+      - "A. <white>Çapa</white>"
+      - "B. <white>Kazma</white>"
+      - "C. <white>Kürek</white>"
+      - "D. <white>Balta</white>"
+    correct-answer: "B"
+  q24:
+    question: "<#FF8EFF>Hangi hayvandan yün elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>İnek</white>"
+      - "B. <white>Koyun</white>"
+      - "C. <white>Domuz</white>"
+      - "D. <white>Tavuk</white>"
+    correct-answer: "B"
+  q25:
+    question: "<#FF8EFF>Gece yatakta uyuyunca ne olur?</#FF8EFF>"
+    answers:
+      - "A. <white>Ay doğar</white>"
+      - "B. <white>Hiçbir şey olmaz</white>"
+      - "C. <white>Sabah olur</white>"
+      - "D. <white>Yağmur başlar</white>"
+    correct-answer: "C"
+  q26:
+    question: "<#FF8EFF>Creeper’lar hangi hayvandan kaçar?</#FF8EFF>"
+    answers:
+      - "A. <white>İnek</white>"
+      - "B. <white>Tavuk</white>"
+      - "C. <white>Köpek</white>"
+      - "D. <white>Kedi</white>"
+    correct-answer: "D"
+  q27:
+    question: "<#FF8EFF>Hangi yaratık okla saldırır?</#FF8EFF>"
+    answers:
+      - "A. <white>Slime</white>"
+      - "B. <white>İskelet</white>"
+      - "C. <white>Örümcek</white>"
+      - "D. <white>Zombi</white>"
+    correct-answer: "B"
+  q28:
+    question: "<#FF8EFF>Nether portalı hangi blokla yapılır?</#FF8EFF>"
+    answers:
+      - "A. <white>Taş</white>"
+      - "B. <white>Elmas bloğu</white>"
+      - "C. <white>Obsidyen</white>"
+      - "D. <white>Ana kaya</white>"
+    correct-answer: "C"
+  q29:
+    question: "<#FF8EFF>Minecraft’ın ilk yaratıcısı kimdir?</#FF8EFF>"
+    answers:
+      - "A. <white>Steve</white>"
+      - "B. <white>Herobrine</white>"
+      - "C. <white>Jeb</white>"
+      - "D. <white>Notch</white>"
+    correct-answer: "D"
+  q30:
+    question: "<#FF8EFF>Minecraft’ın varsayılan erkek karakterinin adı nedir?</#FF8EFF>"
+    answers:
+      - "A. <white>Notch</white>"
+      - "B. <white>Alex</white>"
+      - "C. <white>Steve</white>"
+      - "D. <white>Herobrine</white>"
+    correct-answer: "C"
+  q31:
+    question: "<#FF8EFF>Meşe basamak tarifini 3 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>20</white>"
+      - "B. <white>16</white>"
+      - "C. <white>18</white>"
+      - "D. <white>19</white>"
+    correct-answer: "C"
+  q32:
+    question: "<#FF8EFF>Çalışma masası tarifini 4 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>18</white>"
+      - "B. <white>14</white>"
+      - "C. <white>19</white>"
+      - "D. <white>16</white>"
+    correct-answer: "D"
+  q33:
+    question: "<#FF8EFF>Olta tarifini 3 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>9</white>"
+      - "C. <white>7</white>"
+      - "D. <white>8</white>"
+    correct-answer: "B"
+  q34:
+    question: "<#FF8EFF>Cam panel tarifini 3 kez uygulamak için toplam kaç cam gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>17</white>"
+      - "B. <white>16</white>"
+      - "C. <white>18</white>"
+      - "D. <white>21</white>"
+    correct-answer: "C"
+  q35:
+    question: "<#FF8EFF>Demir bot tarifinin bir kez uygulanmasında kaç demir külçesi kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>4</white>"
+      - "C. <white>5</white>"
+      - "D. <white>6</white>"
+    correct-answer: "B"
+  q36:
+    question: "<#FF8EFF>Meşe çit tarifini 3 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>9</white>"
+      - "C. <white>4</white>"
+      - "D. <white>6</white>"
+    correct-answer: "D"
+  q37:
+    question: "<#FF8EFF>Meşe kapı tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>5</white>"
+      - "B. <white>4</white>"
+      - "C. <white>7</white>"
+      - "D. <white>6</white>"
+    correct-answer: "D"
+  q38:
+    question: "<#FF8EFF>Demir miğfer tarifini 4 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>18</white>"
+      - "B. <white>20</white>"
+      - "C. <white>19</white>"
+      - "D. <white>21</white>"
+    correct-answer: "B"
+  q39:
+    question: "<#FF8EFF>Merdiven tarifini 3 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>22</white>"
+      - "B. <white>23</white>"
+      - "C. <white>21</white>"
+      - "D. <white>19</white>"
+    correct-answer: "C"
+  q40:
+    question: "<#FF8EFF>Beyaz yatak tarifinin bir kez uygulanmasında kaç beyaz yün kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>3</white>"
+      - "B. <white>1</white>"
+      - "C. <white>6</white>"
+      - "D. <white>2</white>"
+    correct-answer: "A"
+  q41:
+    question: "<#FF8EFF>Olta tarifini 4 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>11</white>"
+      - "C. <white>13</white>"
+      - "D. <white>12</white>"
+    correct-answer: "D"
+  q42:
+    question: "<#FF8EFF>Demir parmaklık tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>14</white>"
+      - "B. <white>10</white>"
+      - "C. <white>11</white>"
+      - "D. <white>12</white>"
+    correct-answer: "D"
+  q43:
+    question: "<#FF8EFF>Meşe çit tarifi 4 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>11</white>"
+      - "C. <white>13</white>"
+      - "D. <white>14</white>"
+    correct-answer: "A"
+  q44:
+    question: "<#FF8EFF>Meşe kapı tarifini 4 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>27</white>"
+      - "B. <white>26</white>"
+      - "C. <white>22</white>"
+      - "D. <white>24</white>"
+    correct-answer: "D"
+  q45:
+    question: "<#FF8EFF>Kağıt tarifini 2 kez uygulamak için toplam kaç şeker kamışı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>7</white>"
+      - "C. <white>4</white>"
+      - "D. <white>9</white>"
+    correct-answer: "A"
+  q46:
+    question: "<#FF8EFF>Olta tarifini 4 kez uygulamak için toplam kaç i̇plik gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>9</white>"
+      - "C. <white>8</white>"
+      - "D. <white>6</white>"
+    correct-answer: "C"
+  q47:
+    question: "<#FF8EFF>Merdiven tarifi 4 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>10</white>"
+      - "C. <white>13</white>"
+      - "D. <white>11</white>"
+    correct-answer: "A"
+  q48:
+    question: "<#FF8EFF>Meşe tabela tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>5</white>"
+      - "B. <white>6</white>"
+      - "C. <white>7</white>"
+      - "D. <white>8</white>"
+    correct-answer: "B"
+  q49:
+    question: "<#FF8EFF>Merdiven tarifini 4 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>26</white>"
+      - "B. <white>29</white>"
+      - "C. <white>31</white>"
+      - "D. <white>28</white>"
+    correct-answer: "D"
+  q50:
+    question: "<#FF8EFF>Demir pantolon tarifini 4 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>31</white>"
+      - "B. <white>30</white>"
+      - "C. <white>26</white>"
+      - "D. <white>28</white>"
+    correct-answer: "D"
+  q51:
+    question: "<#FF8EFF>Meşe kapı tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>9</white>"
+      - "C. <white>7</white>"
+      - "D. <white>8</white>"
+    correct-answer: "B"
+  q52:
+    question: "<#FF8EFF>Ekmek tarifini 2 kez uygulamak için toplam kaç buğday gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>5</white>"
+      - "C. <white>6</white>"
+      - "D. <white>7</white>"
+    correct-answer: "C"
+  q53:
+    question: "<#FF8EFF>Kurabiye tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>6</white>"
+      - "C. <white>11</white>"
+      - "D. <white>8</white>"
+    correct-answer: "D"
+  q54:
+    question: "<#FF8EFF>Meşe basamak tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>13</white>"
+      - "B. <white>14</white>"
+      - "C. <white>11</white>"
+      - "D. <white>12</white>"
+    correct-answer: "D"
+  q55:
+    question: "<#FF8EFF>Kurabiye tarifini 3 kez uygulamak için toplam kaç buğday gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>5</white>"
+      - "B. <white>8</white>"
+      - "C. <white>6</white>"
+      - "D. <white>4</white>"
+    correct-answer: "C"
+  q56:
+    question: "<#FF8EFF>Kova tarifinin bir kez uygulanmasında kaç demir külçesi kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>2</white>"
+      - "B. <white>3</white>"
+      - "C. <white>5</white>"
+      - "D. <white>4</white>"
+    correct-answer: "B"
+  q57:
+    question: "<#FF8EFF>Meşe tabela tarifini 2 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>2</white>"
+      - "B. <white>4</white>"
+      - "C. <white>5</white>"
+      - "D. <white>3</white>"
+    correct-answer: "A"
+  q58:
+    question: "<#FF8EFF>Kitap tarifini 2 kez uygulamak için toplam kaç kağıt gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>8</white>"
+      - "C. <white>5</white>"
+      - "D. <white>9</white>"
+    correct-answer: "A"
+  q59:
+    question: "<#FF8EFF>Meşe kapı tarifinin bir kez uygulanmasında kaç meşe tahtası kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>6</white>"
+      - "C. <white>9</white>"
+      - "D. <white>7</white>"
+    correct-answer: "B"
+  q60:
+    question: "<#FF8EFF>Kova tarifini 4 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>15</white>"
+      - "B. <white>12</white>"
+      - "C. <white>14</white>"
+      - "D. <white>11</white>"
+    correct-answer: "B"
+  q61:
+    question: "<#FF8EFF>Kitap tarifini 3 kez uygulamak için toplam kaç deri gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>5</white>"
+      - "B. <white>3</white>"
+      - "C. <white>4</white>"
+      - "D. <white>1</white>"
+    correct-answer: "B"
+  q62:
+    question: "<#FF8EFF>Meşe tabela tarifini 3 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>1</white>"
+      - "B. <white>5</white>"
+      - "C. <white>3</white>"
+      - "D. <white>6</white>"
+    correct-answer: "C"
+  q63:
+    question: "<#FF8EFF>Olta tarifini 2 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>5</white>"
+      - "B. <white>6</white>"
+      - "C. <white>9</white>"
+      - "D. <white>8</white>"
+    correct-answer: "B"
+  q64:
+    question: "<#FF8EFF>Meşe basamak tarifinin bir kez uygulanmasında kaç meşe tahtası kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>8</white>"
+      - "C. <white>6</white>"
+      - "D. <white>5</white>"
+    correct-answer: "C"
+  q65:
+    question: "<#FF8EFF>Kitap tarifini 4 kez uygulamak için toplam kaç kağıt gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>13</white>"
+      - "B. <white>14</white>"
+      - "C. <white>12</white>"
+      - "D. <white>10</white>"
+    correct-answer: "C"
+  q66:
+    question: "<#FF8EFF>Kağıt tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>4</white>"
+      - "C. <white>8</white>"
+      - "D. <white>6</white>"
+    correct-answer: "D"
+  q67:
+    question: "<#FF8EFF>Beyaz yatak tarifini 3 kez uygulamak için toplam kaç beyaz yün gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>9</white>"
+      - "C. <white>10</white>"
+      - "D. <white>7</white>"
+    correct-answer: "B"
+  q68:
+    question: "<#FF8EFF>Demir parmaklık tarifini 3 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>20</white>"
+      - "B. <white>17</white>"
+      - "C. <white>18</white>"
+      - "D. <white>16</white>"
+    correct-answer: "C"
+  q69:
+    question: "<#FF8EFF>Kömür bloğu tarifinin bir kez uygulanmasında kaç kömür kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>12</white>"
+      - "C. <white>10</white>"
+      - "D. <white>11</white>"
+    correct-answer: "A"
+  q70:
+    question: "<#FF8EFF>Demir miğfer tarifinin bir kez uygulanmasında kaç demir külçesi kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>3</white>"
+      - "B. <white>8</white>"
+      - "C. <white>5</white>"
+      - "D. <white>4</white>"
+    correct-answer: "C"
+  q71:
+    question: "<#FF8EFF>Meşe çit tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>6</white>"
+      - "C. <white>4</white>"
+      - "D. <white>9</white>"
+    correct-answer: "B"
+  q72:
+    question: "<#FF8EFF>Kömür bloğu tarifini 3 kez uygulamak için toplam kaç kömür gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>30</white>"
+      - "B. <white>26</white>"
+      - "C. <white>25</white>"
+      - "D. <white>27</white>"
+    correct-answer: "D"
+  q73:
+    question: "<#FF8EFF>Çalışma masası tarifinin bir kez uygulanmasında kaç tahta kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>2</white>"
+      - "B. <white>4</white>"
+      - "C. <white>6</white>"
+      - "D. <white>5</white>"
+    correct-answer: "B"
+  q74:
+    question: "<#FF8EFF>Meşe çit tarifini 2 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>7</white>"
+      - "C. <white>8</white>"
+      - "D. <white>11</white>"
+    correct-answer: "C"
+  q75:
+    question: "<#FF8EFF>Meşe kapı tarifi 4 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>14</white>"
+      - "B. <white>10</white>"
+      - "C. <white>13</white>"
+      - "D. <white>12</white>"
+    correct-answer: "D"
+  q76:
+    question: "<#FF8EFF>Meşe tabela tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>9</white>"
+      - "C. <white>11</white>"
+      - "D. <white>7</white>"
+    correct-answer: "B"
+  q77:
+    question: "<#FF8EFF>Meşe döşeme tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>14</white>"
+      - "B. <white>10</white>"
+      - "C. <white>11</white>"
+      - "D. <white>12</white>"
+    correct-answer: "D"
+  q78:
+    question: "<#FF8EFF>Meşe tekne tarifinin bir kez uygulanmasında kaç meşe tahtası kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>6</white>"
+      - "C. <white>8</white>"
+      - "D. <white>5</white>"
+    correct-answer: "D"
+  q79:
+    question: "<#FF8EFF>Meşe döşeme tarifi 4 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>27</white>"
+      - "B. <white>24</white>"
+      - "C. <white>26</white>"
+      - "D. <white>22</white>"
+    correct-answer: "B"
+  q80:
+    question: "<#FF8EFF>Kurabiye tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>14</white>"
+      - "B. <white>16</white>"
+      - "C. <white>15</white>"
+      - "D. <white>18</white>"
+    correct-answer: "B"
+  q81:
+    question: "<#FF8EFF>Sandık tarifinin bir kez uygulanmasında kaç tahta kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>9</white>"
+      - "C. <white>8</white>"
+      - "D. <white>11</white>"
+    correct-answer: "C"
+  q82:
+    question: "<#FF8EFF>Cam panel tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>49</white>"
+      - "B. <white>51</white>"
+      - "C. <white>47</white>"
+      - "D. <white>48</white>"
+    correct-answer: "D"
+  q83:
+    question: "<#FF8EFF>Demir miğfer tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>13</white>"
+      - "B. <white>9</white>"
+      - "C. <white>8</white>"
+      - "D. <white>10</white>"
+    correct-answer: "D"
+  q84:
+    question: "<#FF8EFF>Kağıt tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>4</white>"
+      - "B. <white>3</white>"
+      - "C. <white>2</white>"
+      - "D. <white>5</white>"
+    correct-answer: "B"
+  q85:
+    question: "<#FF8EFF>Yay tarifini 3 kez uygulamak için toplam kaç i̇plik gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>10</white>"
+      - "C. <white>9</white>"
+      - "D. <white>8</white>"
+    correct-answer: "C"
+  q86:
+    question: "<#FF8EFF>Kurabiye tarifi 4 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>34</white>"
+      - "B. <white>30</white>"
+      - "C. <white>35</white>"
+      - "D. <white>32</white>"
+    correct-answer: "D"
+  q87:
+    question: "<#FF8EFF>Demir parmaklık tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>16</white>"
+      - "B. <white>18</white>"
+      - "C. <white>17</white>"
+      - "D. <white>14</white>"
+    correct-answer: "A"
+  q88:
+    question: "<#FF8EFF>Saman balyası tarifini 2 kez uygulamak için toplam kaç buğday gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>18</white>"
+      - "B. <white>20</white>"
+      - "C. <white>17</white>"
+      - "D. <white>19</white>"
+    correct-answer: "A"
+  q89:
+    question: "<#FF8EFF>Yay tarifini 2 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>4</white>"
+      - "C. <white>5</white>"
+      - "D. <white>9</white>"
+    correct-answer: "A"
+  q90:
+    question: "<#FF8EFF>Kitap tarifini 3 kez uygulamak için toplam kaç kağıt gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>9</white>"
+      - "C. <white>8</white>"
+      - "D. <white>10</white>"
+    correct-answer: "B"
+  q91:
+    question: "<#FF8EFF>Olta tarifinin bir kez uygulanmasında kaç i̇plik kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>1</white>"
+      - "B. <white>2</white>"
+      - "C. <white>4</white>"
+      - "D. <white>3</white>"
+    correct-answer: "B"
+  q92:
+    question: "<#FF8EFF>Meşe tabela tarifi 4 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>14</white>"
+      - "C. <white>11</white>"
+      - "D. <white>15</white>"
+    correct-answer: "A"
+  q93:
+    question: "<#FF8EFF>Meşe tekne tarifini 3 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>15</white>"
+      - "B. <white>13</white>"
+      - "C. <white>17</white>"
+      - "D. <white>14</white>"
+    correct-answer: "A"
+  q94:
+    question: "<#FF8EFF>Meşe çit tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>10</white>"
+      - "C. <white>11</white>"
+      - "D. <white>7</white>"
+    correct-answer: "A"
+  q95:
+    question: "<#FF8EFF>Meşe çit tarifinin bir kez uygulanmasında kaç çubuk kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>3</white>"
+      - "B. <white>5</white>"
+      - "C. <white>1</white>"
+      - "D. <white>2</white>"
+    correct-answer: "D"
+  q96:
+    question: "<#FF8EFF>Meşe tekne tarifini 2 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>13</white>"
+      - "C. <white>12</white>"
+      - "D. <white>10</white>"
+    correct-answer: "D"
+  q97:
+    question: "<#FF8EFF>Meşe kapı tarifini 2 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>14</white>"
+      - "C. <white>15</white>"
+      - "D. <white>12</white>"
+    correct-answer: "D"
+  q98:
+    question: "<#FF8EFF>Merdiven tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>4</white>"
+      - "B. <white>2</white>"
+      - "C. <white>1</white>"
+      - "D. <white>3</white>"
+    correct-answer: "D"
+  q99:
+    question: "<#FF8EFF>Meşe çit tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>5</white>"
+      - "B. <white>1</white>"
+      - "C. <white>3</white>"
+      - "D. <white>6</white>"
+    correct-answer: "C"
+  q100:
+    question: "<#FF8EFF>Beyaz yatak tarifini 2 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>5</white>"
+      - "C. <white>7</white>"
+      - "D. <white>6</white>"
+    correct-answer: "D"
+  q101:
+    question: "<#FF8EFF>Kitap tarifinin bir kez uygulanmasında kaç kağıt kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>1</white>"
+      - "B. <white>2</white>"
+      - "C. <white>4</white>"
+      - "D. <white>3</white>"
+    correct-answer: "D"
+  q102:
+    question: "<#FF8EFF>Meşe çit tarifini 4 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>19</white>"
+      - "B. <white>17</white>"
+      - "C. <white>16</white>"
+      - "D. <white>15</white>"
+    correct-answer: "C"
+  q103:
+    question: "<#FF8EFF>Beyaz yatak tarifini 4 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>13</white>"
+      - "B. <white>10</white>"
+      - "C. <white>15</white>"
+      - "D. <white>12</white>"
+    correct-answer: "D"
+  q104:
+    question: "<#FF8EFF>Demir pantolon tarifinin bir kez uygulanmasında kaç demir külçesi kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>5</white>"
+      - "C. <white>10</white>"
+      - "D. <white>7</white>"
+    correct-answer: "D"
+  q105:
+    question: "<#FF8EFF>Kurabiye tarifini 2 kez uygulamak için toplam kaç kakao çekirdeği gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>4</white>"
+      - "B. <white>5</white>"
+      - "C. <white>2</white>"
+      - "D. <white>3</white>"
+    correct-answer: "C"
+  q106:
+    question: "<#FF8EFF>Beyaz yatak tarifinin bir kez uygulanmasında kaç tahta kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>3</white>"
+      - "B. <white>4</white>"
+      - "C. <white>6</white>"
+      - "D. <white>1</white>"
+    correct-answer: "A"
+  q107:
+    question: "<#FF8EFF>Kurabiye tarifinin bir kez uygulanmasında kaç buğday kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>2</white>"
+      - "B. <white>3</white>"
+      - "C. <white>1</white>"
+      - "D. <white>5</white>"
+    correct-answer: "A"
+  q108:
+    question: "<#FF8EFF>Beyaz yatak tarifini 2 kez uygulamak için toplam kaç beyaz yün gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>4</white>"
+      - "B. <white>6</white>"
+      - "C. <white>8</white>"
+      - "D. <white>5</white>"
+    correct-answer: "B"
+  q109:
+    question: "<#FF8EFF>Makas tarifini 3 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>5</white>"
+      - "C. <white>6</white>"
+      - "D. <white>7</white>"
+    correct-answer: "C"
+  q110:
+    question: "<#FF8EFF>Kağıt tarifini 4 kez uygulamak için toplam kaç şeker kamışı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>11</white>"
+      - "C. <white>14</white>"
+      - "D. <white>15</white>"
+    correct-answer: "A"
+  q111:
+    question: "<#FF8EFF>Yay tarifini 2 kez uygulamak için toplam kaç i̇plik gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>9</white>"
+      - "C. <white>6</white>"
+      - "D. <white>4</white>"
+    correct-answer: "C"
+  q112:
+    question: "<#FF8EFF>Meşe kapı tarifi 1 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>1</white>"
+      - "B. <white>4</white>"
+      - "C. <white>3</white>"
+      - "D. <white>2</white>"
+    correct-answer: "C"
+  q113:
+    question: "<#FF8EFF>Kömür bloğu tarifini 4 kez uygulamak için toplam kaç kömür gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>37</white>"
+      - "B. <white>39</white>"
+      - "C. <white>34</white>"
+      - "D. <white>36</white>"
+    correct-answer: "D"
+  q114:
+    question: "<#FF8EFF>Demir göğüslük tarifini 3 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>26</white>"
+      - "B. <white>24</white>"
+      - "C. <white>23</white>"
+      - "D. <white>25</white>"
+    correct-answer: "B"
+  q115:
+    question: "<#FF8EFF>Yay tarifini 4 kez uygulamak için toplam kaç i̇plik gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>13</white>"
+      - "C. <white>14</white>"
+      - "D. <white>12</white>"
+    correct-answer: "D"
+  q116:
+    question: "<#FF8EFF>Saman balyası tarifinin bir kez uygulanmasında kaç buğday kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>9</white>"
+      - "C. <white>8</white>"
+      - "D. <white>7</white>"
+    correct-answer: "B"
+  q117:
+    question: "<#FF8EFF>Ekmek tarifini 4 kez uygulamak için toplam kaç buğday gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>10</white>"
+      - "C. <white>12</white>"
+      - "D. <white>13</white>"
+    correct-answer: "C"
+  q118:
+    question: "<#FF8EFF>Çalışma masası tarifini 3 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>14</white>"
+      - "C. <white>10</white>"
+      - "D. <white>15</white>"
+    correct-answer: "A"
+  q119:
+    question: "<#FF8EFF>Kurabiye tarifini 4 kez uygulamak için toplam kaç kakao çekirdeği gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>3</white>"
+      - "B. <white>2</white>"
+      - "C. <white>6</white>"
+      - "D. <white>4</white>"
+    correct-answer: "D"
+  q120:
+    question: "<#FF8EFF>Meşe kapı tarifini 3 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>19</white>"
+      - "B. <white>18</white>"
+      - "C. <white>17</white>"
+      - "D. <white>21</white>"
+    correct-answer: "B"
+  q121:
+    question: "<#FF8EFF>Makas tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>2</white>"
+      - "B. <white>7</white>"
+      - "C. <white>6</white>"
+      - "D. <white>4</white>"
+    correct-answer: "D"
+  q122:
+    question: "<#FF8EFF>Merdiven tarifini 2 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>14</white>"
+      - "B. <white>15</white>"
+      - "C. <white>12</white>"
+      - "D. <white>13</white>"
+    correct-answer: "A"
+  q123:
+    question: "<#FF8EFF>Demir parmaklık tarifi 3 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>51</white>"
+      - "B. <white>47</white>"
+      - "C. <white>50</white>"
+      - "D. <white>48</white>"
+    correct-answer: "D"
+  q124:
+    question: "<#FF8EFF>Demir göğüslük tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>14</white>"
+      - "B. <white>18</white>"
+      - "C. <white>16</white>"
+      - "D. <white>19</white>"
+    correct-answer: "C"
+  q125:
+    question: "<#FF8EFF>Merdiven tarifi 2 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>8</white>"
+      - "C. <white>6</white>"
+      - "D. <white>9</white>"
+    correct-answer: "C"
+  q126:
+    question: "<#FF8EFF>Demir bot tarifini 2 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>11</white>"
+      - "C. <white>10</white>"
+      - "D. <white>8</white>"
+    correct-answer: "D"
+  q127:
+    question: "<#FF8EFF>Yay tarifini 4 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>11</white>"
+      - "C. <white>13</white>"
+      - "D. <white>15</white>"
+    correct-answer: "A"
+  q128:
+    question: "<#FF8EFF>Demir bot tarifini 4 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>15</white>"
+      - "B. <white>18</white>"
+      - "C. <white>16</white>"
+      - "D. <white>19</white>"
+    correct-answer: "C"
+  q129:
+    question: "<#FF8EFF>Olta tarifinin bir kez uygulanmasında kaç çubuk kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>4</white>"
+      - "B. <white>2</white>"
+      - "C. <white>3</white>"
+      - "D. <white>6</white>"
+    correct-answer: "C"
+  q130:
+    question: "<#FF8EFF>Meşe tekne tarifini 4 kez uygulamak için toplam kaç meşe tahtası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>20</white>"
+      - "B. <white>18</white>"
+      - "C. <white>22</white>"
+      - "D. <white>23</white>"
+    correct-answer: "A"

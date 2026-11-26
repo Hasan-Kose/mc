@@ -1,0 +1,19 @@
+id: emberedworm
+disabled: false
+
+item:
+  material: MAGMA_CREAM
+  displayname: "<#E67E22><bold>ᴋöᴢʟü sᴏʟᴜᴄᴀɴ"
+  lore:
+    - "<i><gray>ᴍᴀɢᴍᴀʏᴀ ʙᴜʟᴀɴᴍış ᴛᴏᴘʀᴀᴋᴛᴀ ᴅᴏɢᴀɴ ᴘᴀʀʟᴀᴋ ʙɪʀ sᴏʟᴜᴄᴀɴ.</gray></i>"
+    - "<i><gray>sıʀᴀᴅᴀɴ ʙᴀʟıᴋʟᴀʀ ɪçɪɴ ғᴀᴢʟᴀ sıᴄᴀᴋ, ᴀᴍᴀ sıᴄᴀɢᴀ</gray></i>"
+    - "<i><gray>ᴠᴇ ᴛᴇʜʟɪᴋᴇʏᴇ çᴇᴋɪʟᴇɴʟᴇʀ ɪçɪɴ ᴋᴀʀşı ᴋᴏɴᴜʟᴍᴀᴢ.</gray></i>"
+    - "<gray>"
+    - "<#E67E22>♦ <#E67E22>ɴᴀᴅɪʀ ᴠᴇ ᴅᴇsᴛᴀɴsı ʙᴀʟıᴋʟᴀʀı <white>çᴇᴋᴇʀ."
+can-be-caught: false
+catch-weight: 2
+application-weight: 30
+max-baits: 64
+rarity-modifiers:
+  Rare: '*2'
+  Epic: '*2'

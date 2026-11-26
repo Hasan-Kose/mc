@@ -1,0 +1,239 @@
+menu_title: '&f七七七七七七七七'
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'enchants_purchase_1':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lsᴍᴇʟᴛᴇʀ'
+    lore:
+      - '&r&8· &7Düşen eşyaları tariflerine göre eritir.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.500 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - '&r&8▸ &7Koşul &8› &fBüyülenecek eşya elinizde olmalıdır. &8(&#FFA94D⚠&8)'
+      - ' '
+      - '&r&8▸ &7Çakıştığı büyüler &8› &fSilk Touch, Silk Spawner&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_souls% >= 2500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli ruhunuz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+        valid_tool:
+          type: regex matches
+          input: "%player_item_in_hand%"
+          regex: "^(?i)(iron_hoe|copper_hoe|golden_pickaxe|wooden_shovel|copper_shovel|copper_pickaxe|diamond_shovel|wooden_axe|iron_axe|shears|diamond_axe|iron_pickaxe|stone_pickaxe|netherite_pickaxe|golden_shovel|wooden_hoe|golden_axe|stone_shovel|wooden_pickaxe|diamond_pickaxe|diamond_hoe|netherite_axe|stone_hoe|iron_shovel|golden_hoe|copper_axe|netherite_shovel|netherite_hoe|stone_axe)$"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bu büyü elinizdeki eşyaya uygulanamıyor. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] eenchants enchant excellentenchants:smelter 1 %player_name%"
+      - "[console] souls take %player_name% 2500"
+      - "[message] &f Büyü satın alındı ve elinizdeki eşyaya uygulandı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+      - "[refresh]"
+  'enchants_purchase_2':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lsᴍᴇʟᴛᴇʀ'
+    lore:
+      - '&r&8· &7Düşen eşyaları tariflerine göre eritir.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF2&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF4.500 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - '&r&8▸ &7Koşul &8› &fBüyülenecek eşya elinizde olmalıdır. &8(&#FFA94D⚠&8)'
+      - ' '
+      - '&r&8▸ &7Çakıştığı büyüler &8› &fSilk Touch, Silk Spawner&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_souls% >= 4500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli ruhunuz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+        valid_tool:
+          type: regex matches
+          input: "%player_item_in_hand%"
+          regex: "^(?i)(iron_hoe|copper_hoe|golden_pickaxe|wooden_shovel|copper_shovel|copper_pickaxe|diamond_shovel|wooden_axe|iron_axe|shears|diamond_axe|iron_pickaxe|stone_pickaxe|netherite_pickaxe|golden_shovel|wooden_hoe|golden_axe|stone_shovel|wooden_pickaxe|diamond_pickaxe|diamond_hoe|netherite_axe|stone_hoe|iron_shovel|golden_hoe|copper_axe|netherite_shovel|netherite_hoe|stone_axe)$"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bu büyü elinizdeki eşyaya uygulanamıyor. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] eenchants enchant excellentenchants:smelter 2 %player_name%"
+      - "[console] souls take %player_name% 4500"
+      - "[message] &f Büyü satın alındı ve elinizdeki eşyaya uygulandı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+      - "[refresh]"
+  'enchants_purchase_3':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lsᴍᴇʟᴛᴇʀ'
+    lore:
+      - '&r&8· &7Düşen eşyaları tariflerine göre eritir.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF3&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF7.000 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - '&r&8▸ &7Koşul &8› &fBüyülenecek eşya elinizde olmalıdır. &8(&#FFA94D⚠&8)'
+      - ' '
+      - '&r&8▸ &7Çakıştığı büyüler &8› &fSilk Touch, Silk Spawner&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_souls% >= 7000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli ruhunuz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+        valid_tool:
+          type: regex matches
+          input: "%player_item_in_hand%"
+          regex: "^(?i)(iron_hoe|copper_hoe|golden_pickaxe|wooden_shovel|copper_shovel|copper_pickaxe|diamond_shovel|wooden_axe|iron_axe|shears|diamond_axe|iron_pickaxe|stone_pickaxe|netherite_pickaxe|golden_shovel|wooden_hoe|golden_axe|stone_shovel|wooden_pickaxe|diamond_pickaxe|diamond_hoe|netherite_axe|stone_hoe|iron_shovel|golden_hoe|copper_axe|netherite_shovel|netherite_hoe|stone_axe)$"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bu büyü elinizdeki eşyaya uygulanamıyor. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] eenchants enchant excellentenchants:smelter 3 %player_name%"
+      - "[console] souls take %player_name% 7000"
+      - "[message] &f Büyü satın alındı ve elinizdeki eşyaya uygulandı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+      - "[refresh]"
+  'enchants_purchase_4':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lsᴍᴇʟᴛᴇʀ'
+    lore:
+      - '&r&8· &7Düşen eşyaları tariflerine göre eritir.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF4&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF10.000 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - '&r&8▸ &7Koşul &8› &fBüyülenecek eşya elinizde olmalıdır. &8(&#FFA94D⚠&8)'
+      - ' '
+      - '&r&8▸ &7Çakıştığı büyüler &8› &fSilk Touch, Silk Spawner&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_souls% >= 10000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli ruhunuz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+        valid_tool:
+          type: regex matches
+          input: "%player_item_in_hand%"
+          regex: "^(?i)(iron_hoe|copper_hoe|golden_pickaxe|wooden_shovel|copper_shovel|copper_pickaxe|diamond_shovel|wooden_axe|iron_axe|shears|diamond_axe|iron_pickaxe|stone_pickaxe|netherite_pickaxe|golden_shovel|wooden_hoe|golden_axe|stone_shovel|wooden_pickaxe|diamond_pickaxe|diamond_hoe|netherite_axe|stone_hoe|iron_shovel|golden_hoe|copper_axe|netherite_shovel|netherite_hoe|stone_axe)$"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bu büyü elinizdeki eşyaya uygulanamıyor. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] eenchants enchant excellentenchants:smelter 4 %player_name%"
+      - "[console] souls take %player_name% 10000"
+      - "[message] &f Büyü satın alındı ve elinizdeki eşyaya uygulandı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+      - "[refresh]"
+  'enchants_purchase_5':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lsᴍᴇʟᴛᴇʀ'
+    lore:
+      - '&r&8· &7Düşen eşyaları tariflerine göre eritir.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF5&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF13.000 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - '&r&8▸ &7Koşul &8› &fBüyülenecek eşya elinizde olmalıdır. &8(&#FFA94D⚠&8)'
+      - ' '
+      - '&r&8▸ &7Çakıştığı büyüler &8› &fSilk Touch, Silk Spawner&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_souls% >= 13000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli ruhunuz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+        valid_tool:
+          type: regex matches
+          input: "%player_item_in_hand%"
+          regex: "^(?i)(iron_hoe|copper_hoe|golden_pickaxe|wooden_shovel|copper_shovel|copper_pickaxe|diamond_shovel|wooden_axe|iron_axe|shears|diamond_axe|iron_pickaxe|stone_pickaxe|netherite_pickaxe|golden_shovel|wooden_hoe|golden_axe|stone_shovel|wooden_pickaxe|diamond_pickaxe|diamond_hoe|netherite_axe|stone_hoe|iron_shovel|golden_hoe|copper_axe|netherite_shovel|netherite_hoe|stone_axe)$"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bu büyü elinizdeki eşyaya uygulanamıyor. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] eenchants enchant excellentenchants:smelter 5 %player_name%"
+      - "[console] souls take %player_name% 13000"
+      - "[message] &f Büyü satın alındı ve elinizdeki eşyaya uygulandı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+      - "[refresh]"
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_tools"

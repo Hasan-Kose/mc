@@ -1,0 +1,430 @@
+# ChatGames 1.4.6 — GRAINLORD Türkçe tasarım v5 · Zorluk: Kolay
+name: "reaction-tiklama-kolay"
+type: "reaction"
+display-name: "<red>Hız Yarışı</red> <dark_gray>·</dark_gray> <white>Kolay</white>"
+timeout: 30
+reward-commands:
+  - "give {player} iron_ingot {rand:2-4}"
+  - "give {player} copper_ingot {rand:3-6}"
+messages:
+  start: |-
+    <dark_gray></dark_gray>                          <dark_gray>━━━</dark_gray> <red><bold>ʜɪᴢ ʏᴀʀɪşɪ</bold></red> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>              <dark_gray>(</dark_gray><yellow>⌛</yellow><dark_gray>)</dark_gray> <gray>Görevi ilk tamamlayan oyuncu kazanır.</gray>
+
+    <dark_gray>▪</dark_gray> <gray>Zorluk</gray> <dark_gray>»</dark_gray> <yellow>★</yellow><dark_gray>★★</dark_gray> <white>Kolay</white>
+    <dark_gray>▪</dark_gray> <gray>Süre</gray> <dark_gray>»</dark_gray> <yellow>⌛ {timeout} saniye</yellow>
+    <dark_gray>▪</dark_gray> <gray>Ödül</gray> <dark_gray>»</dark_gray> <white>2–4 Demir Külçesi</white>
+    <dark_gray>▪</dark_gray> <gray>Ek Ödül</gray> <dark_gray>»</dark_gray> <green>3–6 Bakır Külçesi</green>
+
+    {question}
+  win: |-
+    <dark_gray></dark_gray>                          <dark_gray>━━━</dark_gray> <red><bold>ʜɪᴢ ʏᴀʀɪşɪ</bold></red> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>                   <dark_gray>(</dark_gray><green>✔</green><dark_gray>)</dark_gray> <green>Tebrikler, doğru yanıt verildi!</green>
+
+    <dark_gray>▪</dark_gray> <gray>Kazanan</gray> <dark_gray>»</dark_gray> <white>{player}</white>
+    <dark_gray>▪</dark_gray> <gray>Ödül</gray> <dark_gray>»</dark_gray> <white>2–4 Demir Külçesi</white>
+    <dark_gray>▪</dark_gray> <gray>Ek Ödül</gray> <dark_gray>»</dark_gray> <green>3–6 Bakır Külçesi</green>
+  timeout: |-
+    <dark_gray></dark_gray>                          <dark_gray>━━━</dark_gray> <red><bold>ʜɪᴢ ʏᴀʀɪşɪ</bold></red> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>              <dark_gray>(</dark_gray><red>✖</red><dark_gray>)</dark_gray> <red>Süre doldu, bu turda kazanan çıkmadı.</red>
+variants:
+  - name: "Tıkla: Başla"
+    challenge: |-
+      <yellow>BAŞLA seçeneğini seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>BAŞLA</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>BEKLE</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>DUR</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Yıldız"
+    challenge: |-
+      <yellow>Yıldız simgesini seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>❤</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>★</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>●</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Kalp"
+    challenge: |-
+      <yellow>Kalp simgesini seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>★</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>●</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>❤</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Elmas"
+    challenge: |-
+      <yellow>ELMAS seçeneğini seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>DEMİR</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>ALTIN</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>ELMAS</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Sonuç"
+    challenge: |-
+      <yellow>6 + 3 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>9</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>8</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>7</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Sonuç 2"
+    challenge: |-
+      <yellow>7 × 6 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>36</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>42</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>48</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Yeşil"
+    challenge: |-
+      <yellow>YEŞİL seçeneğini seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>KIRMIZI</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>YEŞİL</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>MAVİ</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Kazma"
+    challenge: |-
+      <yellow>KAZMA seçeneğini seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>BALTA</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>KÜREK</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>KAZMA</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Tamam"
+    challenge: |-
+      <yellow>TAMAM seçeneğini seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>TAMAM</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>BEKLE</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>DUR</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Nether"
+    challenge: |-
+      <yellow>Nether boyutuna ait yaratığı seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>BLAZE</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>İNEK</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>TAVUK</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: End"
+    challenge: |-
+      <yellow>End boyutuna ait yaratığı seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>ZOMBİ</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>SHULKER</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>KOYUN</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Hayvan"
+    challenge: |-
+      <yellow>Süt veren hayvanı seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>İNEK</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>DOMUZ</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>TAVUK</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Alet"
+    challenge: |-
+      <yellow>Odun kesen aleti seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>KÜREK</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>BALTA</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>ÇAPA</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Cevher"
+    challenge: |-
+      <yellow>En değerli cevheri seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>KÖMÜR</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>DEMİR</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>NETHERİT</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Sayı"
+    challenge: |-
+      <yellow>En büyük sayıyı seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>64</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>46</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>16</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 1"
+    challenge: |-
+      <yellow>2 + 3 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>4</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>6</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>5</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 2"
+    challenge: |-
+      <yellow>3 + 4 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>7</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>8</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>6</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 3"
+    challenge: |-
+      <yellow>4 + 5 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>10</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>8</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>9</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 4"
+    challenge: |-
+      <yellow>5 + 6 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>12</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>11</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>10</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 5"
+    challenge: |-
+      <yellow>6 + 7 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>14</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>12</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>13</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 6"
+    challenge: |-
+      <yellow>7 + 8 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>16</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>15</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>14</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 7"
+    challenge: |-
+      <yellow>8 + 9 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>18</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>16</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>17</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 8"
+    challenge: |-
+      <yellow>9 + 10 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>19</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>18</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>20</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 9"
+    challenge: |-
+      <yellow>10 + 3 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>13</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>12</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>14</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 10"
+    challenge: |-
+      <yellow>11 + 4 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>14</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>16</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>15</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 11"
+    challenge: |-
+      <yellow>12 + 5 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>18</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>17</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>16</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 12"
+    challenge: |-
+      <yellow>13 + 6 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>20</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>19</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>18</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 13"
+    challenge: |-
+      <yellow>14 + 7 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>22</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>21</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>20</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 14"
+    challenge: |-
+      <yellow>15 + 8 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>24</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>23</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>22</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 15"
+    challenge: |-
+      <yellow>16 + 9 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>25</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>26</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>24</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 16"
+    challenge: |-
+      <yellow>17 + 10 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>26</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>27</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>28</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 17"
+    challenge: |-
+      <yellow>18 + 3 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>21</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>22</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>20</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 18"
+    challenge: |-
+      <yellow>19 + 4 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>22</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>24</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>23</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 19"
+    challenge: |-
+      <yellow>20 + 5 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>26</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>25</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>24</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 20"
+    challenge: |-
+      <yellow>21 + 6 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>28</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>26</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>27</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 21"
+    challenge: |-
+      <yellow>22 + 7 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>29</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>30</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>28</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 22"
+    challenge: |-
+      <yellow>23 + 8 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>30</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>31</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>32</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 23"
+    challenge: |-
+      <yellow>24 + 9 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>34</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>33</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>32</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 24"
+    challenge: |-
+      <yellow>25 + 10 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>35</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>34</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>36</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 25"
+    challenge: |-
+      <yellow>26 + 3 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>29</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>28</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>30</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 26"
+    challenge: |-
+      <yellow>27 + 4 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>32</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>30</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>31</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 27"
+    challenge: |-
+      <yellow>28 + 5 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>34</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>33</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>32</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 28"
+    challenge: |-
+      <yellow>29 + 6 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>35</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>36</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>34</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 29"
+    challenge: |-
+      <yellow>30 + 7 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>38</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>37</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>36</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 30"
+    challenge: |-
+      <yellow>31 + 8 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>40</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>38</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>39</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 31"
+    challenge: |-
+      <yellow>32 + 9 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>41</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>40</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>42</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 32"
+    challenge: |-
+      <yellow>33 + 10 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>42</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>43</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>44</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 33"
+    challenge: |-
+      <yellow>34 + 3 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>37</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>36</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>38</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 34"
+    challenge: |-
+      <yellow>35 + 4 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>39</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>40</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>38</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"
+  - name: "Tıkla: Toplama 35"
+    challenge: |-
+      <yellow>36 + 5 işleminin sonucunu seçiniz.</yellow>
+
+      <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>42</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.'><dark_gray>[</dark_gray><gold>40</gold><dark_gray>]</dark_gray></button> <button hover='Bu seçeneği seçmek için tıklayınız.' win><dark_gray>[</dark_gray><gold>41</gold><dark_gray>]</dark_gray></button>
+
+      <dark_gray></dark_gray>                      <dark_gray>»</dark_gray> <gray>Doğru seçeneğe tıklayınız.</gray>
+    answer: "CLICK"

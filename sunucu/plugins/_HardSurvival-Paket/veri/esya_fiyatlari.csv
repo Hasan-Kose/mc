@@ -1,0 +1,105 @@
+﻿Eşya;Material;Kategori;Emek(sn);Yarı ömür;Değer V;Satış S0;Satış taban;Alış B0;Alış tavan;Alım çağı
+Kömür;COAL;maden;6;512;3.33;1.67;0.5;5.33;10.67;1
+Odun Kömürü;CHARCOAL;maden;5;512;2.78;1.39;0.42;-;-;-
+Bakır Külçe;COPPER_INGOT;maden;4;512;2.22;1.11;0.33;3.56;7.11;2
+Demir Külçe;IRON_INGOT;maden;11;512;6.11;3.06;0.92;9.78;19.56;3
+Altın Külçe;GOLD_INGOT;maden;25;512;13.89;6.94;2.08;22.22;44.44;3
+Kızıltaş;REDSTONE;maden;2.5;512;1.39;0.69;0.21;2.22;4.44;2
+Lal Taşı;LAPIS_LAZULI;maden;4;512;2.22;1.11;0.33;3.56;7.11;2
+Nether Kuvarsı;QUARTZ;maden;4;512;2.22;1.11;0.33;3.56;7.11;3
+Ametist Parçası;AMETHYST_SHARD;maden;4;512;2.22;1.11;0.33;-;-;-
+Elmas;DIAMOND;nadir;110;64;61.11;30.56;9.17;-;-;-
+Zümrüt;EMERALD;nadir;140;64;77.78;-;-;124.44;248.89;4
+Netherit Hurdası;NETHERITE_SCRAP;efsane;950;8;527.78;263.89;79.17;-;-;-
+Netherit Külçe;NETHERITE_INGOT;efsane;4200;8;2333.33;1166.67;350.0;-;-;-
+Ham Demir;RAW_IRON;maden;9;512;5.0;-;-;8.0;16.0;2
+Ham Bakır;RAW_COPPER;maden;3;512;1.67;-;-;2.67;5.33;1
+Buğday;WHEAT;ciftlik;2;1728;1.11;0.56;0.17;1.78;3.56;1
+Havuç;CARROT;ciftlik;1.2;1728;0.67;0.33;0.1;1.07;2.13;1
+Patates;POTATO;ciftlik;1.2;1728;0.67;0.33;0.1;1.07;2.13;1
+Pancar;BEETROOT;ciftlik;1.6;1728;0.89;0.44;0.13;1.42;2.84;1
+Karpuz Dilimi;MELON_SLICE;ciftlik;0.5;1728;0.28;0.14;0.04;-;-;-
+Bal Kabağı;PUMPKIN;ciftlik;3;1728;1.67;0.83;0.25;2.67;5.33;1
+Şeker Kamışı;SUGAR_CANE;ciftlik;0.9;1728;0.5;0.25;0.07;0.8;1.6;1
+Kaktüs;CACTUS;ciftlik;1.2;1728;0.67;0.33;0.1;1.07;2.13;1
+Bambu;BAMBOO;ciftlik;0.3;1728;0.17;0.08;0.02;0.27;0.53;1
+Kakao Çekirdeği;COCOA_BEANS;ciftlik;1.6;1728;0.89;0.44;0.13;1.42;2.84;2
+Nether Siğili;NETHER_WART;ciftlik;1.8;1728;1.0;0.5;0.15;1.6;3.2;3
+Tatlı Meyve;SWEET_BERRIES;ciftlik;1.0;1728;0.56;0.28;0.08;0.89;1.78;1
+Yosun;KELP;ciftlik;0.5;1728;0.28;0.14;0.04;-;-;-
+Bal Şişesi;HONEY_BOTTLE;ganimet;30;640;16.67;8.33;2.5;-;-;-
+Yumurta;EGG;ciftlik;6;1728;3.33;1.67;0.5;5.33;10.67;1
+Deri;LEATHER;ciftlik;14;1728;7.78;3.89;1.17;12.44;24.89;2
+Çiğ Sığır Eti;BEEF;ciftlik;10;1728;5.56;2.78;0.83;-;-;-
+Çiğ Domuz Pirzolası;PORKCHOP;ciftlik;10;1728;5.56;2.78;0.83;-;-;-
+Çiğ Tavuk;CHICKEN;ciftlik;9;1728;5.0;2.5;0.75;-;-;-
+Çiğ Koyun Eti;MUTTON;ciftlik;9;1728;5.0;2.5;0.75;-;-;-
+Beyaz Yün;WHITE_WOOL;ciftlik;6;1728;3.33;1.67;0.5;5.33;10.67;1
+Buğday Tohumu;WHEAT_SEEDS;ciftlik;0.4;1728;0.22;-;-;0.36;0.71;1
+Meşe Kütüğü;OAK_LOG;odun;2.4;1152;1.33;0.67;0.2;2.13;4.27;1
+Ladin Kütüğü;SPRUCE_LOG;odun;2.4;1152;1.33;0.67;0.2;2.13;4.27;1
+Huş Kütüğü;BIRCH_LOG;odun;2.4;1152;1.33;0.67;0.2;2.13;4.27;1
+Orman Kütüğü;JUNGLE_LOG;odun;2.6;1152;1.44;0.72;0.22;2.31;4.62;1
+Akasya Kütüğü;ACACIA_LOG;odun;2.6;1152;1.44;0.72;0.22;2.31;4.62;1
+Koyu Meşe Kütüğü;DARK_OAK_LOG;odun;2.4;1152;1.33;0.67;0.2;2.13;4.27;1
+Mangrov Kütüğü;MANGROVE_LOG;odun;2.8;1152;1.56;0.78;0.23;2.49;4.98;2
+Kiraz Kütüğü;CHERRY_LOG;odun;2.8;1152;1.56;0.78;0.23;2.49;4.98;2
+Soluk Meşe Kütüğü;PALE_OAK_LOG;odun;3.0;1152;1.67;0.83;0.25;2.67;5.33;2
+Kızıl Gövde;CRIMSON_STEM;odun;3.2;1152;1.78;0.89;0.27;2.84;5.69;3
+Çarpık Gövde;WARPED_STEM;odun;3.2;1152;1.78;0.89;0.27;2.84;5.69;3
+Meşe Fidanı;OAK_SAPLING;odun;3;1152;1.67;-;-;2.67;5.33;1
+Çürük Et;ROTTEN_FLESH;ganimet;1.5;640;0.83;0.42;0.12;-;-;-
+Kemik;BONE;ganimet;3;640;1.67;0.83;0.25;2.67;5.33;1
+Ok;ARROW;ganimet;2;640;1.11;0.56;0.17;1.78;3.56;1
+İp;STRING;ganimet;3;640;1.67;0.83;0.25;2.67;5.33;1
+Örümcek Gözü;SPIDER_EYE;ganimet;5;640;2.78;1.39;0.42;-;-;-
+Barut;GUNPOWDER;ganimet;6;640;3.33;1.67;0.5;5.33;10.67;2
+Balçık Topu;SLIME_BALL;ganimet;12;640;6.67;3.33;1.0;10.67;21.33;3
+Ender İncisi;ENDER_PEARL;ganimet;20;640;11.11;5.56;1.67;17.78;35.56;3
+Alaz Çubuğu;BLAZE_ROD;ganimet;18;640;10.0;5.0;1.5;16.0;32.0;4
+Esinti Çubuğu;BREEZE_ROD;ganimet;30;640;16.67;8.33;2.5;-;-;-
+Ghast Gözyaşı;GHAST_TEAR;nadir;70;64;38.89;19.44;5.83;-;-;-
+Magma Kremi;MAGMA_CREAM;ganimet;12;640;6.67;3.33;1.0;-;-;-
+Hayalet Zarı;PHANTOM_MEMBRANE;ganimet;25;640;13.89;6.94;2.08;22.22;44.44;3
+Prizmarin Parçası;PRISMARINE_SHARD;ganimet;8;640;4.44;2.22;0.67;-;-;-
+Prizmarin Kristali;PRISMARINE_CRYSTALS;ganimet;10;640;5.56;2.78;0.83;-;-;-
+Mürekkep Kesesi;INK_SAC;ganimet;4;640;2.22;1.11;0.33;3.56;7.11;1
+Parlayan Mürekkep Kesesi;GLOW_INK_SAC;ganimet;10;640;5.56;2.78;0.83;8.89;17.78;2
+Tüy;FEATHER;ganimet;4;640;2.22;1.11;0.33;3.56;7.11;1
+Tavşan Postu;RABBIT_HIDE;ganimet;10;640;5.56;2.78;0.83;-;-;-
+Shulker Kabuğu;SHULKER_SHELL;nadir;240;64;133.33;66.67;20.0;-;-;-
+Kaplumbağa Pulu;TURTLE_SCUTE;nadir;150;64;83.33;41.67;12.5;-;-;-
+Yankı Parçası;ECHO_SHARD;nadir;300;64;166.67;83.33;25.0;-;-;-
+Ejder Nefesi;DRAGON_BREATH;nadir;120;64;66.67;33.33;10.0;-;-;-
+Wither İskeleti Kafatası;WITHER_SKELETON_SKULL;efsane;600;8;333.33;166.67;50.0;-;-;-
+Ölümsüzlük Totemi;TOTEM_OF_UNDYING;efsane;900;8;500.0;250.0;75.0;-;-;-
+Nether Yıldızı;NETHER_STAR;efsane;6000;8;3333.33;1666.67;500.0;-;-;-
+Kırıktaş;COBBLESTONE;toplu_blok;0.8;2304;0.44;0.22;0.07;0.71;1.42;1
+Kırık Kayrak;COBBLED_DEEPSLATE;toplu_blok;1.0;2304;0.56;0.28;0.08;0.89;1.78;1
+Taş;STONE;toplu_blok;1.2;2304;0.67;0.33;0.1;1.07;2.13;1
+Toprak;DIRT;toplu_blok;0.6;2304;0.33;0.17;0.05;0.53;1.07;1
+Çakıl;GRAVEL;toplu_blok;0.8;2304;0.44;0.22;0.07;0.71;1.42;1
+Kum;SAND;toplu_blok;0.8;2304;0.44;0.22;0.07;0.71;1.42;1
+Kızıl Kum;RED_SAND;toplu_blok;1.2;2304;0.67;0.33;0.1;1.07;2.13;2
+Andezit;ANDESITE;toplu_blok;0.9;2304;0.5;0.25;0.07;0.8;1.6;1
+Diyorit;DIORITE;toplu_blok;0.9;2304;0.5;0.25;0.07;0.8;1.6;1
+Granit;GRANITE;toplu_blok;0.9;2304;0.5;0.25;0.07;0.8;1.6;1
+Tüf;TUFF;toplu_blok;1.0;2304;0.56;0.28;0.08;0.89;1.78;1
+Kalsit;CALCITE;toplu_blok;3;2304;1.67;0.83;0.25;2.67;5.33;2
+Kil Topu;CLAY_BALL;toplu_blok;1.5;2304;0.83;0.42;0.12;1.33;2.67;1
+Çamur;MUD;toplu_blok;1.5;2304;0.83;0.42;0.12;1.33;2.67;2
+Yosun Bloğu;MOSS_BLOCK;toplu_blok;3;2304;1.67;0.83;0.25;2.67;5.33;2
+Buz;ICE;toplu_blok;2;2304;1.11;0.56;0.17;1.78;3.56;2
+Sıkışık Buz;PACKED_ICE;maden;18;512;10.0;5.0;1.5;16.0;32.0;3
+Mavi Buz;BLUE_ICE;nadir;160;64;88.89;44.44;13.33;142.22;284.44;4
+Obsidyen;OBSIDIAN;maden;12;512;6.67;3.33;1.0;10.67;21.33;3
+Ağlayan Obsidyen;CRYING_OBSIDIAN;maden;25;512;13.89;6.94;2.08;22.22;44.44;4
+Netherrak;NETHERRACK;toplu_blok;0.4;2304;0.22;0.11;0.03;0.36;0.71;3
+Karataş;BLACKSTONE;toplu_blok;1.4;2304;0.78;0.39;0.12;1.24;2.49;3
+Bazalt;BASALT;toplu_blok;1.2;2304;0.67;0.33;0.1;1.07;2.13;3
+Ruh Kumu;SOUL_SAND;toplu_blok;1.2;2304;0.67;0.33;0.1;1.07;2.13;3
+Işıktaşı Tozu;GLOWSTONE_DUST;maden;3;512;1.67;0.83;0.25;2.67;5.33;3
+End Taşı;END_STONE;toplu_blok;1.5;2304;0.83;0.42;0.12;1.33;2.67;5
+Cam;GLASS;toplu_blok;1.6;2304;0.89;-;-;1.42;2.84;1
+Tuğla;BRICKS;toplu_blok;7;2304;3.89;-;-;6.22;12.44;2
+Pişmiş Toprak;TERRACOTTA;toplu_blok;2.5;2304;1.39;-;-;2.22;4.44;2

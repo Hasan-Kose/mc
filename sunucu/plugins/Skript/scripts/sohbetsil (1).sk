@@ -1,0 +1,299 @@
+# ==============================================================================
+#  Sohbet Temizleme Sistemi (sohbetsil.sk) · Hard Survival / GRAINLORD
+# ==============================================================================
+#  Sürüm      : 1.2 (Paper 1.21.x · Skript 2.8+)
+#  Bağımlılık : Yok (yalnızca Skript)
+#
+#  Komutlar:
+#    /sohbetsil              - Genel sohbeti temizler (muaf yetkililer korunur).
+#    /sohbetsil herkes       - Muaf yetkililer dahil herkesin sohbetini temizler.
+#    /sohbetsil sessiz       - Duyuru göndermeden genel sohbeti temizler.
+#    /sohbetsil kendim       - Yalnızca kendi sohbet pencerenizi temizler.
+#    /sohbetsil yardim       - Komut kullanım özetini gösterir.
+#    /sohbetim               - Oyuncuların kendi sohbetini temizlemesi içindir.
+#
+#  İzinler:
+#    grainlord.sohbetsil.kullan     - /sohbetsil, sessiz ve yardim kullanımı.
+#    grainlord.sohbetsil.herkes     - /sohbetsil herkes kullanımı.
+#    grainlord.sohbetsil.kendim     - /sohbetim ve /sohbetsil kendim kullanımı.
+#    grainlord.sohbetsil.muaf       - Genel temizlikte sohbeti korunur.
+#    grainlord.sohbetsil.beklemesiz - Temizlik bekleme süresinden muafiyet.
+# ==============================================================================
+
+options:
+    # --- Palet Renkleri (Skript options içinde '#' kaçışı için '##' kullanılır) ---
+    renk-vurgu: <##33EEBB>
+    renk-olumlu: <##5CFF8A>
+    renk-olumsuz: <##FF5C5C>
+    renk-sure: <##FFD84D>
+    renk-uyari: <##FFA94D>
+    renk-bilgi: <##5CC8FF>
+
+    # --- Durum Bazlı Prefixler ---
+    prefix-basari: &8[<##5CFF8A>&lsᴏʜʙᴇᴛ&8] &8›
+    prefix-hata: &8[<##FF5C5C>&lsᴏʜʙᴇᴛ&8] &8›
+    prefix-uyari: &8[<##FFA94D>&lsᴏʜʙᴇᴛ&8] &8›
+    prefix-bilgi: &8[<##5CC8FF>&lsᴏʜʙᴇᴛ&8] &8›
+
+    # --- Ses Sözlüğü (Paper 1.21) ---
+    ses-duyuru: block.note_block.pling
+    ses-onay: entity.experience_orb.pickup
+    ses-red: entity.villager.no
+    ses-bekleme: block.note_block.bass
+
+    # --- Genel Ayarlar ---
+    bos-satir-sayisi: 120
+    ayirici-uzunluk: 65
+    bekleme-suresi: 15 seconds
+    yetkili-goster: true
+    konsol-adi: Konsol
+
+    # --- Çerçeveli Duyuru (154 px merkeze göre ortalanır) ---
+    duyuru-baslik: <##33EEBB>❖ &lsᴏʜʙᴇᴛ ᴛᴇᴍɪᴢʟᴇɴᴅɪ &r<##33EEBB>❖
+    duyuru-satir-1: &7Sunucu sohbeti bir yetkili tarafından temizlendi.
+    duyuru-satir-2: &7Lütfen kurallara uygun ve saygılı bir dil kullanın.
+
+    # --- Yardım Ekranı ---
+    yardim-baslik: <##33EEBB>❖ &lsᴏʜʙᴇᴛ sɪʟᴍᴇ ᴋᴏᴍᴜᴛʟᴀʀɪ &r<##33EEBB>❖
+
+    # --- Kişisel Bildirimler (sola hizalı, <= 320 px) ---
+    mesaj-yetki-yok: &8[<##FF5C5C>&lsᴏʜʙᴇᴛ&8] &8› &fBu komutu kullanmak için yetkiniz yok. &8(<##FF5C5C>✘&8)
+    mesaj-kendi-temiz: &8[<##5CFF8A>&lsᴏʜʙᴇᴛ&8] &8› &fKendi sohbetiniz başarıyla temizlendi. &8(<##5CFF8A>✔&8)
+    mesaj-sessiz-onay: &8[<##5CFF8A>&lsᴏʜʙᴇᴛ&8] &8› &fSohbet duyuru olmadan sessizce temizlendi. &8(<##5CFF8A>✔&8)
+    mesaj-muaf-bilgi: &8[<##5CC8FF>&lsᴏʜʙᴇᴛ&8] &8› &fSohbet temizlendi, muafiyetiniz korundu. &8(<##5CC8FF>ℹ&8)
+    mesaj-gecersiz: &8[<##FF5C5C>&lsᴏʜʙᴇᴛ&8] &8› &fKullanım için &7/sohbetsil yardim &fyazın. &8(<##FF5C5C>✘&8)
+    mesaj-konsol-kendim: &8[<##FF5C5C>&lsᴏʜʙᴇᴛ&8] &8› &fBu alt komut yalnızca oyuncular içindir. &8(<##FF5C5C>✘&8)
+
+
+# ==============================================================================
+#  Komutlar
+# ==============================================================================
+
+command /sohbetsil [<text>]:
+    aliases: /ss, /cc, /clearchat, /sohbettemizle
+    permission: grainlord.sohbetsil.kullan
+    executable by: players and console
+    trigger:
+        set {_arg} to lowercase arg-1
+
+        # Yardım ekranı
+        if {_arg} is "yardim" or "yardım" or "help" or "?":
+            sohbetYardimGonder(sender)
+            if sender is a player:
+                play sound "{@ses-duyuru}" with volume 0.6 and pitch 1.2 to player
+            stop
+
+        # Kendi sohbetini temizleme
+        if {_arg} is "kendim" or "ben" or "me":
+            if sender is not a player:
+                send "{@mesaj-konsol-kendim}" to sender
+                stop
+            if player does not have permission "grainlord.sohbetsil.kendim":
+                send "{@mesaj-yetki-yok}" to player
+                play sound "{@ses-red}" with volume 0.7 and pitch 1.0 to player
+                stop
+            sohbetBosalt(player)
+            send "{@mesaj-kendi-temiz}" to player
+            play sound "{@ses-onay}" with volume 0.7 and pitch 1.1 to player
+            stop
+
+        # Geçersiz argüman kontrolü
+        if {_arg} is set:
+            if {_arg} is not "herkes" or "sessiz":
+                send "{@mesaj-gecersiz}" to sender
+                if sender is a player:
+                    play sound "{@ses-red}" with volume 0.7 and pitch 1.0 to player
+                stop
+
+        # Herkes alt komutu için ek yetki kontrolü
+        if {_arg} is "herkes":
+            if sender is a player:
+                if player does not have permission "grainlord.sohbetsil.herkes":
+                    send "{@mesaj-yetki-yok}" to player
+                    play sound "{@ses-red}" with volume 0.7 and pitch 1.0 to player
+                    stop
+
+        # Bekleme süresi kontrolü (bitiş zamanı bazlı, UUID ile)
+        if sender is a player:
+            if player does not have permission "grainlord.sohbetsil.beklemesiz":
+                set {_bitis} to {sohbetsil::bekleme::%uuid of player%}
+                if {_bitis} is set:
+                    if now < {_bitis}:
+                        set {_kalan} to sohbetSureBicimle(difference between now and {_bitis})
+                        send "{@prefix-uyari} &fYeni bir temizlik için {@renk-sure}%{_kalan}% &fbekleyin. &8({@renk-sure}⌛&8)" to player
+                        play sound "{@ses-bekleme}" with volume 0.7 and pitch 0.9 to player
+                        stop
+                    else:
+                        delete {sohbetsil::bekleme::%uuid of player%}
+                set {_yeniBitis} to now
+                add {@bekleme-suresi} to {_yeniBitis}
+                set {sohbetsil::bekleme::%uuid of player%} to {_yeniBitis}
+
+        # Yetkili adını belirle
+        if sender is a player:
+            set {_yetkili} to name of player
+        else:
+            set {_yetkili} to "{@konsol-adi}"
+
+        # Temizlik modunu çalıştır
+        if {_arg} is "herkes":
+            sohbetGenelTemizle({_yetkili}, true, false)
+        else if {_arg} is "sessiz":
+            sohbetGenelTemizle({_yetkili}, false, true)
+            send "{@mesaj-sessiz-onay}" to sender
+            if sender is a player:
+                play sound "{@ses-onay}" with volume 0.7 and pitch 1.1 to player
+        else:
+            sohbetGenelTemizle({_yetkili}, false, false)
+
+        # Konsol bilgilendirmesi (boşluksuz düz satır)
+        send "{@prefix-bilgi} {@renk-vurgu}%{_yetkili}% &fsohbeti temizledi. &8({@renk-bilgi}ℹ&8)" to console
+
+
+command /sohbetim:
+    aliases: /kendisohbetim, /ccme
+    permission: grainlord.sohbetsil.kendim
+    executable by: players
+    trigger:
+        sohbetBosalt(player)
+        send "{@mesaj-kendi-temiz}" to player
+        play sound "{@ses-onay}" with volume 0.7 and pitch 1.1 to player
+
+
+# ==============================================================================
+#  Olay Dinleyicileri
+# ==============================================================================
+
+on quit:
+    set {_bitis} to {sohbetsil::bekleme::%uuid of player%}
+    if {_bitis} is set:
+        if now >= {_bitis}:
+            delete {sohbetsil::bekleme::%uuid of player%}
+
+
+# ==============================================================================
+#  Yardımcı Fonksiyonlar
+# ==============================================================================
+
+function sohbetGenelTemizle(yetkili: text, herkesDahil: boolean, sessiz: boolean):
+    loop all players:
+        if {_herkesDahil} is false:
+            if loop-player has permission "grainlord.sohbetsil.muaf":
+                send "{@mesaj-muaf-bilgi}" to loop-player
+                play sound "{@ses-duyuru}" with volume 0.5 and pitch 1.2 to loop-player
+                continue
+        sohbetBosalt(loop-player)
+        if {_sessiz} is false:
+            sohbetDuyuruGonder(loop-player, {_yetkili})
+
+function sohbetBosalt(hedef: player):
+    loop {@bos-satir-sayisi} times:
+        send " " to {_hedef}
+
+function sohbetAyirici() :: text:
+    set {_cizgi} to "&8&m"
+    loop {@ayirici-uzunluk} times:
+        set {_cizgi} to "%{_cizgi}% "
+    return sohbetOrtala({_cizgi})
+
+function sohbetDuyuruGonder(hedef: player, yetkili: text):
+    set {_ayirici} to sohbetAyirici()
+    send " " to {_hedef}
+    send {_ayirici} to {_hedef}
+    send sohbetOrtala("{@duyuru-baslik}") to {_hedef}
+    set {_yetkiliGoster} to {@yetkili-goster}
+    if {_yetkiliGoster} is true:
+        send sohbetOrtala("&7Sohbet {@renk-vurgu}%{_yetkili}% &7tarafından temizlendi.") to {_hedef}
+    else:
+        send sohbetOrtala("{@duyuru-satir-1}") to {_hedef}
+    send sohbetOrtala("{@duyuru-satir-2}") to {_hedef}
+    send {_ayirici} to {_hedef}
+    send " " to {_hedef}
+    play sound "{@ses-duyuru}" with volume 0.7 and pitch 1.15 to {_hedef}
+
+function sohbetYardimGonder(alici: command sender):
+    set {_ayirici} to sohbetAyirici()
+    send " " to {_alici}
+    send {_ayirici} to {_alici}
+    send sohbetOrtala("{@yardim-baslik}") to {_alici}
+    send "&8▸ &f/sohbetsil &8› &7Genel sohbeti temizler, muafiyetleri korur." to {_alici}
+    send "&8▸ &f/sohbetsil herkes &8› &7Muaf yetkililer dahil herkesi temizler." to {_alici}
+    send "&8▸ &f/sohbetsil sessiz &8› &7Duyuru olmadan genel sohbeti temizler." to {_alici}
+    send "&8▸ &f/sohbetsil kendim &8› &7Yalnızca kendi sohbetinizi temizler." to {_alici}
+    send "&8▸ &f/sohbetim &8› &7Oyuncular için kişisel sohbet temizliği." to {_alici}
+    send {_ayirici} to {_alici}
+    send " " to {_alici}
+
+function sohbetSureBicimle(sure: timespan) :: text:
+    set {_toplam} to floor(seconds of {_sure})
+    if {_toplam} < 1:
+        return "1 sn"
+    set {_dakika} to floor({_toplam} / 60)
+    set {_saniye} to mod({_toplam}, 60)
+    if {_dakika} > 0:
+        if {_saniye} > 0:
+            return "%{_dakika}% dk %{_saniye}% sn"
+        return "%{_dakika}% dk"
+    return "%{_saniye}% sn"
+
+# Minecraft varsayılan 320 px sohbet genişliğinde 154 px merkeze göre
+# gerçek piksel genişliği hesaplayarak çalışma anında ortalama yapar.
+function sohbetOrtala(metin: text) :: text:
+    set {_genislik} to sohbetPikselGenislik({_metin})
+    set {_yarisi} to floor({_genislik} / 2)
+    set {_boslukPx} to 154 - {_yarisi}
+    if {_boslukPx} <= 0:
+        return {_metin}
+    set {_adet} to floor({_boslukPx} / 4)
+    set {_dolgu} to ""
+    loop {_adet} times:
+        set {_dolgu} to "%{_dolgu}% "
+    return "%{_dolgu}%%{_metin}%"
+
+function sohbetPikselGenislik(metin: text) :: number:
+    set {_toplam} to 0
+    set {_kalin} to false
+    set {_len} to length of {_metin}
+    set {_i} to 1
+    while {_i} <= {_len}:
+        set {_c} to subtext of {_metin} from character {_i} to character {_i}
+        # Skript HEX renk etiketi: <#RRGGBB>
+        if {_c} is "<":
+            if {_i} + 8 <= {_len}:
+                set {_parca} to subtext of {_metin} from character {_i} to character ({_i} + 8)
+                if first 2 characters of {_parca} is "<#":
+                    if last character of {_parca} is ">":
+                        set {_kalin} to false
+                        add 9 to {_i}
+                        continue
+        # Klasik renk/biçim kodu: &x
+        if {_c} is "&" or "§":
+            if {_i} + 1 <= {_len}:
+                set {_kod} to lowercase subtext of {_metin} from character ({_i} + 1) to character ({_i} + 1)
+                if {_kod} is "l":
+                    set {_kalin} to true
+                else if {_kod} is "0" or "1" or "2" or "3" or "4" or "5" or "6" or "7" or "8" or "9" or "a" or "b" or "c" or "d" or "e" or "f" or "r":
+                    set {_kalin} to false
+                add 2 to {_i}
+                continue
+        # Karakter piksel genişliği (+1 px aralık)
+        if {_c} is " ":
+            add 4 to {_toplam}
+            add 1 to {_i}
+            continue
+        set {_taban} to 5
+        if {_c} is "i" or "l" or "ı" or "!" or ":" or ";" or "'" or "|" or "." or ",":
+            set {_taban} to 1
+        else if {_c} is "`":
+            set {_taban} to 2
+        else if {_c} is "I" or "İ" or """" or "[" or "]":
+            set {_taban} to 3
+        else if {_c} is "f" or "k" or "t" or "(" or ")" or "{" or "}" or "<" or ">":
+            set {_taban} to 4
+        else if {_c} is "@" or "❖" or "▸" or "›" or "✔" or "✘" or "⌛" or "ℹ" or "ᴀ" or "ʙ" or "ᴄ" or "ᴅ" or "ᴇ" or "ғ" or "ɢ" or "ʜ" or "ɪ" or "ᴊ" or "ᴋ" or "ʟ" or "ᴍ" or "ɴ" or "ᴏ" or "ᴘ" or "ʀ" or "ᴛ" or "ᴜ" or "ᴠ" or "ʏ" or "ᴢ":
+            set {_taban} to 6
+        add ({_taban} + 1) to {_toplam}
+        if {_kalin} is true:
+            add 1 to {_toplam}
+        add 1 to {_i}
+    return {_toplam}

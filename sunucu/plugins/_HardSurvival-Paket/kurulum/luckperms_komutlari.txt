@@ -1,0 +1,87 @@
+# HARD SURVIVAL ◆ LuckPerms kurulum komutları (konsola sırayla yapıştırın)
+lp creategroup cag-1
+lp group cag-1 permission set hs.cag.1 true
+lp group cag-1 setweight 11
+lp creategroup cag-2
+lp group cag-2 parent add cag-1
+lp group cag-2 permission set hs.cag.2 true
+lp group cag-2 setweight 12
+lp creategroup cag-3
+lp group cag-3 parent add cag-2
+lp group cag-3 permission set hs.cag.3 true
+lp group cag-3 setweight 13
+lp creategroup cag-4
+lp group cag-4 parent add cag-3
+lp group cag-4 permission set hs.cag.4 true
+lp group cag-4 setweight 14
+lp creategroup cag-5
+lp group cag-5 parent add cag-4
+lp group cag-5 permission set hs.cag.5 true
+lp group cag-5 setweight 15
+lp creategroup cag-6
+lp group cag-6 parent add cag-5
+lp group cag-6 permission set hs.cag.6 true
+lp group cag-6 setweight 16
+lp createtrack cag
+lp track cag append cag-1
+lp track cag append cag-2
+lp track cag append cag-3
+lp track cag append cag-4
+lp track cag append cag-5
+lp track cag append cag-6
+lp group cag-1 permission set essentials.sethome.multiple.cag1 true
+lp group cag-2 permission set essentials.sethome.multiple.cag2 true
+lp group cag-3 permission set essentials.sethome.multiple.cag3 true
+lp group cag-4 permission set essentials.sethome.multiple.cag4 true
+lp group cag-5 permission set essentials.sethome.multiple.cag5 true
+lp group cag-6 permission set essentials.sethome.multiple.cag6 true
+lp group cag-2 permission set axtrade.trade true
+lp group cag-2 permission set pa.purchase true
+lp group cag-2 permission set pa.bid true
+lp group cag-2 permission set notbounties.set true
+lp group cag-2 permission set notbounties.whitelist true
+# S38 (b): /pay kapalı; para aktarımı takasla. Önceki kurulumdan kalan cag-2 iznini kaldırır (yoksa zararsız).
+lp group cag-2 permission unset essentials.pay
+lp group cag-3 permission set jobs.max.3 true
+lp group default permission set essentials.pay false
+lp group default permission set axtrade.trade false
+lp group default permission set pa.purchase false
+lp group default permission set pa.bid false
+lp group default permission set notbounties.set false
+lp group default permission set notbounties.whitelist false
+# S44: borçlanma izni. ÖNCE bakın: lp group default permission info (essentials.eco.loan var mı?);
+# min-money 0 olduğundan izin etkisizdir, yine de açıkça kapatılır.
+lp group default permission set essentials.eco.loan false
+lp group default permission set jobs.nearspawner.-0.85 true
+lp group default permission set jobs.max.2 true
+# ── Gün 4: gider kapıları ve çağa bağlı sınırlar (denge.yml → yutaklar) ──
+# Mezat ilan hakkı (PlayerAuctions pa.limit.N; izin yoksa sınır 0 → Çakıl'da mezata ilan verilemez).
+# ÖNCE default grupta pa.limit.* olmadığını doğrulayın: lp group default permission info
+lp group cag-2 permission set pa.limit.3 true
+lp group cag-3 permission set pa.limit.5 true
+lp group cag-4 permission set pa.limit.7 true
+lp group cag-5 permission set pa.limit.9 true
+lp group cag-6 permission set pa.limit.12 true
+# Oyuncu warpı sayısı (PlayerWarps playerwarps.limit.N, varsayılan default-limit-size).
+lp group cag-1 permission set playerwarps.limit.1 true
+lp group cag-2 permission set playerwarps.limit.1 true
+lp group cag-3 permission set playerwarps.limit.2 true
+lp group cag-4 permission set playerwarps.limit.2 true
+lp group cag-5 permission set playerwarps.limit.3 true
+lp group cag-6 permission set playerwarps.limit.4 true
+# Claim büyüklüğü (UltimateClaims ultimateclaims.maxclaims.N = en fazla chunk).
+lp group cag-1 permission set ultimateclaims.maxclaims.4 true
+lp group cag-2 permission set ultimateclaims.maxclaims.4 true
+lp group cag-3 permission set ultimateclaims.maxclaims.6 true
+lp group cag-4 permission set ultimateclaims.maxclaims.8 true
+lp group cag-5 permission set ultimateclaims.maxclaims.10 true
+lp group cag-6 permission set ultimateclaims.maxclaims.12 true
+# Rastgele ışınlanma fiyat grubu (BetterRTP betterrtp.group.<grup>; BetterRTP/config.YAMA.yml).
+lp group cag-1 permission set betterrtp.group.cag1 true
+lp group cag-2 permission set betterrtp.group.cag2 true
+lp group cag-3 permission set betterrtp.group.cag3 true
+lp group cag-4 permission set betterrtp.group.cag4 true
+lp group cag-5 permission set betterrtp.group.cag5 true
+lp group cag-6 permission set betterrtp.group.cag6 true
+# Mevcut oyuncuları çağa atamak için: lp user <ad> parent settrack cag cag-N
+# (bulkupdate KULLANMAYIN: default grubunu düşürür. Ayrıntı: docs/GECIS.md)

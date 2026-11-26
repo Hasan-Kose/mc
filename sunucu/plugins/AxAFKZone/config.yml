@@ -1,0 +1,42 @@
+# DOKÜMANTASYON: https://docs.artillex-studios.com/axafkzone.html
+
+prefix: '&f <dark_gray>› <gray>'
+
+# Süre gösterim biçimi (kısa ve metin biçimlerinde birimler lang.yml dosyasındaki time bölümünden gelir):
+# 1 - SS:DD:SN biçimi, örneğin 01:25:35
+# 2 - kısa biçim, örneğin 20dk
+# 3 - metin biçimi, örneğin 01sa 25dk 35sn
+timer-format: 1
+
+# En az 1 tane tanımlamalısınız.
+# Güncellenmesi için sunucunun yeniden başlatılması gerekir.
+# Komut adları yalnızca standart ASCII karakterlerden oluşmalıdır.
+command-aliases:
+- afkhavuzu
+- afkbolge
+- afkbolgesi
+
+# Oyuncu AFK bölgesi ödüllerini aldıktan sonra sayaç sıfırlansın mı?
+# Bu ayar yalnızca placeholder değerlerini etkiler, işleyişi değiştirmez.
+reset-after-reward: false
+
+# Aynı IP adresinden kaç oyuncu tek bir bölgeden aynı anda ödül kazanabilir?
+# Sınırsız için -1 yazın.
+# Çoklu hesapla ödül kasmayı engellemek için 1 olarak ayarlanmıştır.
+zone-per-ip-limit: 1
+
+# Bossbar ilerlemesi dolu mu yoksa boş mu başlasın?
+# Yönler:
+# 0 - azalan değer (dolu başlar)
+# 1 - artan değer (boş başlar)
+bossbar-direction: 0
+
+# Yeni bir sürüm çıktığında eklenti sizi bilgilendirsin mi?
+update-notifier:
+  # Etkinse, mesaj konsolda görüntülenir.
+  enabled: true
+  # Etkinse, güncelleme mesajı eklenti adı + .update-notify yetkisine (örneğin axafkzone.update-notify) sahip tüm oyunculara gönderilir.
+  on-join: true
+
+# Bu değeri değiştirmeyiniz.
+version: 2

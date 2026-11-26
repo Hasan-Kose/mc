@@ -1,0 +1,18 @@
+id: gildedscale
+disabled: false
+
+item:
+  material: PRISMARINE_SHARD
+  displayname: "<#12CBC4><bold>ʏᴀʟᴅıᴢʟı ᴘᴜʟ"
+  lore:
+    - "<i><gray>ɴᴇʜɪʀ ʏᴀᴛᴀɢıɴᴅᴀ ᴘᴀʀıʟᴅᴀʏᴀɴ ʙɪʀ ᴘᴜʟ.</gray></i>"
+    - "<i><gray>ʏᴀʟɴıᴢᴄᴀ sᴀʏısıᴢ sᴀᴠᴀşᴛᴀɴ sᴀɢ çıᴋᴍış</gray></i>"
+    - "<i><gray>ʙᴀʟıᴋʟᴀʀᴅᴀɴ ᴅüşᴛüɢü söʏʟᴇɴɪʀ.</gray></i>"
+    - "<gray>"
+    - "<#12CBC4>♦ <#12CBC4>ɴᴀᴅɪʀ ʙᴀʟıᴋʟᴀʀı <white>çᴇᴋᴇʀ."
+can-be-caught: false
+catch-weight: 2
+application-weight: 40
+max-baits: 64
+rarity-modifiers:
+  Rare: '*2'

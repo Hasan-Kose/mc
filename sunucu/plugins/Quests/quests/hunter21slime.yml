@@ -1,0 +1,33 @@
+tasks:
+  kill:
+    type: "mobkilling"
+    amount: 100
+    mob: SLIME
+display:
+  name: "&#33EEBB&lAvcı ▪ Balçık III"
+  lore-normal:
+    - "&r&8· &7Öldürdüğünüz her uygun yaratık, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF100 &fBalçık öldürün."
+    - "&r&8▸ &7Kademe &8› &#FF77FF3&7/&#FF77FF3&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF3.500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:hunter21slime_task:kill_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:hunter21slime_task:kill_goal}_fullbar:&f% &#FF77FF{kill:progress}&7/&#FF77FF100 &földürüldü."
+  type: "SLIME_SPAWN_EGG"
+rewards:
+  - "eco give {player} 3500"
+progress-placeholders:
+  '*': "&#FF77FF{kill:progress}&7/&#FF77FF100 &földürüldü"
+options:
+  category: "hunter"
+  requires:
+    - "hunter20slime"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 21

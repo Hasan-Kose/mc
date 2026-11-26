@@ -1,0 +1,208 @@
+title: "&8Cezalandır (&f{target}&8)"
+size: 27
+
+fillItems:
+  enabled: true
+  material: BLACK_STAINED_GLASS_PANE
+  name: "&f"
+  lore: []
+
+items:
+  targetInformation:
+    material: head;{target}
+    name: "&#33EEBB&l{target} Bilgileri &8(&#5CC8FFℹ&8)"
+    slots: [ 4 ]
+    glowing: false
+    hideAttributes: false
+    customModelData: 0
+    onlyVisitor: false
+    onlyOwner: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - "&r&8· &7Seçilen oyuncunun anlık profil özetidir."
+      - "&r&8· &7Konum ve hareket bilgisini incelersiniz."
+      - " "
+      - "&r&8❖ &#33EEBB&lᴛᴇᴍᴇʟ ʙɪʟɢɪʟᴇʀ"
+      - "&r&8▸ &7Profil Durumu &8› &f{target_status} olarak görünür."
+      - "&r&8▸ &7Can Değeri &8› &#FF77FF{target_health} &fcan puanı bulunuyor."
+      - "&r&8▸ &7Deneyim &8› &#FF77FF{target_level} &fseviye, &#FF77FF{target_exp} &fpuanı var."
+      - "&r&8▸ &7Bulunduğu Dünya &8› &f{target_world} bölgesindedir."
+      - " "
+      - "&r&8❖ &#33EEBB&lᴀɴʟıᴋ ᴅᴜʀᴜᴍ ᴠᴇ ᴀɢ"
+      - "&r&8▸ &7Uçuş ve Eğilme &8› &f%player_is_flying% &8/ &f%player_is_sneaking% durumdadır."
+      - "&r&8▸ &7Koşu ve Yetki &8› &f%player_is_sprinting% &8/ &fOP durumu &f%player_is_op%."
+      - "&r&8▸ &7Ağ Gecikmesi &8› &#FF77FF%player_ping% &fms bağlantı süresi. &8(&#5CC8FFℹ&8)"
+    leftClickCommands: []
+    rightClickCommands: []
+
+  kickPlayer:
+    material: GOLDEN_BOOTS
+    name: "&#FFA94D&lOyuncuyu At &8(&#FFA94D⚠&8)"
+    slots: [ 11 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 0
+    onlyVisitor: false
+    onlyOwner: false
+    usePermission: true
+    permission: "playerprofiles.kick"
+    lore:
+      - "&r&8· &7Hedef oyuncunun sunucu bağlantısını keser."
+      - "&r&8· &7Oyuncu dilediği zaman yeniden giriş yapabilir."
+      - " "
+      - "&r&8❖ &#33EEBB&lɪşʟᴇᴍ ʙɪʟɢɪʟᴇʀɪ"
+      - "&r&8▸ &7Hedef Oyuncu &8› &f{target} sunucudan çıkarılır."
+      - "&r&8▸ &7Komut İşlemi &8› &f/kick {target} hemen uygulanır."
+      - "&r&8▸ &7Yaptırım Türü &8› &fAnlık bağlantı kesme işlemi. &8(&#FFA94D⚠&8)"
+      - " "
+      - "&r&7&o\"Küçük bir uyarı, büyük ihlalleri önler.\""
+      - "&r&#5CFF8A➥ &fOyuncuyu sunucudan atmak için &#FFD84Dsol tıklayın&7."
+    leftClickCommands:
+      - "[CONSOLE] kick {target}"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{target} &7adlı oyuncuyu sunucudan attınız. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+    rightClickCommands:
+      - "[CONSOLE] kick {target}"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{target} &7adlı oyuncuyu sunucudan attınız. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+
+  banPlayer:
+    material: DIAMOND_AXE
+    name: "&#FF5C5C&lOyuncuyu Yasakla &8(&#FF5C5C✘&8)"
+    slots: [ 12 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 0
+    onlyVisitor: false
+    onlyOwner: false
+    usePermission: true
+    permission: "playerprofiles.ban"
+    lore:
+      - "&r&8· &7Hedef oyuncuyu sunucudan kalıcı uzaklaştırır."
+      - "&r&8· &7Yasak kaldırılana kadar tekrar giriş yapamaz."
+      - " "
+      - "&r&8❖ &#33EEBB&lɪşʟᴇᴍ ʙɪʟɢɪʟᴇʀɪ"
+      - "&r&8▸ &7Hedef Oyuncu &8› &f{target} sunucudan yasaklanır."
+      - "&r&8▸ &7Komut İşlemi &8› &f/ban {target} hemen uygulanır."
+      - "&r&8▸ &7Yaptırım Türü &8› &fSüresiz erişim engellemesi. &8(&#FF5C5C✘&8)"
+      - " "
+      - "&r&7&o\"Düzeni korumak, adil oyunun temelidir.\""
+      - "&r&#5CFF8A➥ &fOyuncuyu yasaklamak için hemen &#FFD84Dsol tıklayın&7."
+    leftClickCommands:
+      - "[CONSOLE] ban {target}"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{target} &7adlı oyuncuyu sunucudan yasakladınız. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+    rightClickCommands:
+      - "[CONSOLE] ban {target}"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{target} &7adlı oyuncuyu sunucudan yasakladınız. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+
+  mutePlayer:
+    material: RED_CARPET
+    name: "&#FFD84D&lOyuncuyu Sustur &8(&#FFD84D⌛&8)"
+    slots: [ 13 ]
+    glowing: false
+    hideAttributes: false
+    customModelData: 0
+    onlyVisitor: false
+    onlyOwner: false
+    usePermission: true
+    permission: "playerprofiles.mute"
+    lore:
+      - "&r&8· &7Hedef oyuncunun sohbette yazmasını kısıtlar."
+      - "&r&8· &7Süre bitene dek sohbette mesaj gönderemez."
+      - " "
+      - "&r&8❖ &#33EEBB&lɪşʟᴇᴍ ʙɪʟɢɪʟᴇʀɪ"
+      - "&r&8▸ &7Hedef Oyuncu &8› &f{target} sohbette susturulur."
+      - "&r&8▸ &7Ceza Süresi &8› &#FFD84D5 &fdakika boyunca sürer. &8(&#FFD84D⌛&8)"
+      - "&r&8▸ &7Komut İşlemi &8› &f/mute {target} 5m uygulanır."
+      - " "
+      - "&r&7&o\"Sükûnet, gergin tartışmaları yatıştırır.\""
+      - "&r&#5CFF8A➥ &fOyuncuyu 5 dakika susturmak için &#FFD84Dsol tıklayın&7."
+    leftClickCommands:
+      - "[CONSOLE] mute {target} 5m"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{target} &7adlı oyuncuyu &#FFD84D5 &7dakika susturdunuz. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+    rightClickCommands:
+      - "[CONSOLE] mute {target} 5m"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{target} &7adlı oyuncuyu &#FFD84D5 &7dakika susturdunuz. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+
+  killPlayer:
+    material: DIAMOND_SWORD
+    name: "&#FF5555&lOyuncuyu Öldür &8(&#FFA94D⚠&8)"
+    slots: [ 14 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 0
+    onlyVisitor: false
+    onlyOwner: false
+    usePermission: true
+    permission: "playerprofiles.kill"
+    lore:
+      - "&r&8· &7Hedef oyuncuyu bulunduğu yerde öldürür."
+      - "&r&8· &7Oyuncu doğma noktasında yeniden doğar."
+      - " "
+      - "&r&8❖ &#33EEBB&lɪşʟᴇᴍ ʙɪʟɢɪʟᴇʀɪ"
+      - "&r&8▸ &7Hedef Oyuncu &8› &f{target} bulunduğu yerde ölür."
+      - "&r&8▸ &7Komut İşlemi &8› &f/kill {target} hemen uygulanır."
+      - "&r&8▸ &7İşlem Sonucu &8› &fCan değeri sıfıra indirilir. &8(&#FFA94D⚠&8)"
+      - " "
+      - "&r&7&o\"Keskin müdahale, kural ihlalini durdurur.\""
+      - "&r&#5CFF8A➥ &fOyuncuyu hemen öldürmek için &#FFD84Dsol tıklayın&7."
+    leftClickCommands:
+      - "[CONSOLE] kill {target}"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{target} &7adlı oyuncuyu anında öldürdünüz. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+    rightClickCommands:
+      - "[CONSOLE] kill {target}"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{target} &7adlı oyuncuyu anında öldürdünüz. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+
+  clearInventory:
+    material: CHEST
+    name: "&#FFAA00&lEnvanteri Temizle &8(&#FFA94D⚠&8)"
+    slots: [ 15 ]
+    glowing: false
+    hideAttributes: false
+    customModelData: 0
+    onlyVisitor: false
+    onlyOwner: false
+    usePermission: true
+    permission: "playerprofiles.clearinventory"
+    lore:
+      - "&r&8· &7Hedef oyuncunun üzerindeki eşyaları siler."
+      - "&r&8· &7Silinen eşyalar hiçbir şekilde geri alınamaz."
+      - " "
+      - "&r&8❖ &#33EEBB&lɪşʟᴇᴍ ʙɪʟɢɪʟᴇʀɪ"
+      - "&r&8▸ &7Hedef Oyuncu &8› &f{target} envanteri sıfırlanır."
+      - "&r&8▸ &7Komut İşlemi &8› &f/clear {target} hemen uygulanır."
+      - "&r&8▸ &7Uyarı Notu &8› &fSilinen eşya geri gelmez. &8(&#FFA94D⚠&8)"
+      - " "
+      - "&r&7&o\"Haksız kazanç, envanterde barınamaz.\""
+      - "&r&#5CFF8A➥ &fEnvanteri tamamen silmek için &#FFD84Dsol tıklayın&7."
+    leftClickCommands:
+      - "[CONSOLE] clear {target}"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{target} &7adlı oyuncunun envanterini temizlediniz. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+    rightClickCommands:
+      - "[CONSOLE] clear {target}"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{target} &7adlı oyuncunun envanterini temizlediniz. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+
+  backButton:
+    material: head;eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWMwNjQ2YTI4YjQ1MWRhNzQzOTRlNjk4YjA0ZmFjOTM1YmExOTc1ZjQyODI5MDY3YTBmYmZlZDE4MWEzNjU5NCJ9fX0=
+    name: "&#FF5C5C&lGeri Dön"
+    slots: [ 18 ]
+    glowing: false
+    hideAttributes: false
+    customModelData: 0
+    onlyVisitor: false
+    onlyOwner: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - "&r&8· &7Oyuncu profil menüsüne geri dönersiniz."
+    leftClickCommands:
+      - "[CONSOLE] playerprofiles openprofile {target} {player}"

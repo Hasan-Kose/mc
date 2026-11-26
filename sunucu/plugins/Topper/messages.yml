@@ -1,0 +1,6 @@
+success: '&aBaşarılı'
+number-required: '&cBir sayı girmelisin.'
+illegal-from-to-index: '&cBaşlangıç sırası, bitiş sırasından küçük olmalı.'
+top-empty: '&cSıralamada kayıt yok.'
+top-holder-not-found: '&cSıralama kaynağı bulunamadı.'
+prefix: '&7[&&7] &r'

@@ -1,0 +1,31 @@
+tasks:
+  mine:
+    type: "blockbreak"
+    amount: 250
+    block: END_STONE
+    reverse-if-placed: true
+display:
+  name: "&#33EEBB&lMadencilik ▪ End Taşı I"
+  lore-normal:
+    - "&r&8· &7Kazmanızla kırdığınız her uygun blok"
+    - "&r&8· &7sayılır; koyduğunuz bloklar sayılmaz."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF250 &fEnd Taşı kazın."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:mining42endstone_task:mine_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:mining42endstone_task:mine_goal}_fullbar:&f% &#FF77FF{mine:progress}&7/&#FF77FF250 &fkazıldı."
+  type: "END_STONE"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{mine:progress}&7/&#FF77FF250 &fkazıldı"
+options:
+  category: "mining"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 42

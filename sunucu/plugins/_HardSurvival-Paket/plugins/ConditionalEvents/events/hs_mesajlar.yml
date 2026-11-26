@@ -1,0 +1,178 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ TİCARET KİLİDİ VE KOMUT ÜCRETİ MESAJLARI
+#  Gün 3-4 kapıları: Bakır Çağı kilidi reddi, komut ücreti bildirimi.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+#  Atlanan kilitler (alt komutlara bağlı; eklentinin kendi izin mesajı çıkar; S57: PlayerAuctions/NotBounties dil dosyası Bakır Çağı'na yönlendirir): pa.purchase, pa.bid, notbounties.set, notbounties.whitelist
+#  S38 (b): /pay hiçbir çağda açılmaz; reddi takasa yönlendirir (essentials.pay izni olan yetkili hariç).
+#  Ücret bildirimi 5 dakikada bir gösterilir (cooldown: 300). /repair all (essentials.repair.all izniyle)
+#  ayrı bildirilir; izni olmayanın /repair all komutu eldeki eşyayı onarır ve /repair ücretini öder.
+Events:
+  hs_kilit_pay:
+    type: player_command
+    conditions:
+    - '%main_command% == /pay or %main_command% == /epay'
+    - '%player_has_permission_essentials.pay% == no'
+    - '%player_has_permission_hs.cag.2% == yes'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fPara aktarımı için takas kullanın: &f/takas&f. &8(&#FF5C5C✘&8)'
+      - 'playsound: ENTITY_VILLAGER_NO;10;1'
+  hs_kilit_pay_cakil:
+    type: player_command
+    conditions:
+    - '%main_command% == /pay or %main_command% == /epay'
+    - '%player_has_permission_essentials.pay% == no'
+    - '%player_has_permission_hs.cag.2% == no'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/pay kapalı; takas &#E8834A◈ Bakır Çağı &file açılır. &8(&7⛓&8)'
+      - 'playsound: ENTITY_VILLAGER_NO;10;1'
+  hs_kilit_axtrade:
+    type: player_command
+    conditions:
+    - '%main_command% == /axtrade or %main_command% == /takas or %main_command% == /trade'
+    - '%player_has_permission_hs.cag.2% == no'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fOyuncu takası, &#E8834A◈ Bakır Çağı &file açılır. &8(&7⛓&8)'
+      - 'playsound: ENTITY_VILLAGER_NO;10;1'
+  hs_ucret_back:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /back or %main_command% == /eback or %main_command% == /return or %main_command% == /ereturn'
+    - '%vault_eco_balance% >= 35'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/back komutunun ücreti &#FFC94D35 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_enderchest:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /enderchest or %main_command% == /echest or %main_command% == /eechest or %main_command% == /eenderchest or %main_command% == /endersee or %main_command% == /eendersee or %main_command% == /ec or %main_command% == /eec'
+    - '%vault_eco_balance% >= 35'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/enderchest komutunun ücreti &#FFC94D35 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_feed:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /feed or %main_command% == /eat or %main_command% == /eeat or %main_command% == /efeed'
+    - '%vault_eco_balance% >= 70'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/feed komutunun ücreti &#FFC94D70 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_hat:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /hat or %main_command% == /ehat or %main_command% == /head or %main_command% == /ehead'
+    - '%vault_eco_balance% >= 35'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/hat komutunun ücreti &#FFC94D35 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_heal:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /heal or %main_command% == /eheal'
+    - '%vault_eco_balance% >= 360'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/heal komutunun ücreti &#FFC94D360 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_home:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /home or %main_command% == /ehome or %main_command% == /homes or %main_command% == /ehomes'
+    - '%vault_eco_balance% >= 20'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/home komutunun ücreti &#FFC94D20 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_pay:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /pay or %main_command% == /epay'
+    - '%vault_eco_balance% >= 20'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    - '%player_has_permission_hs.cag.2% == yes'
+    - '%player_has_permission_essentials.pay% == yes'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/pay komutunun ücreti &#FFC94D20 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_ptime:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /ptime or %main_command% == /playertime or %main_command% == /eplayertime or %main_command% == /eptime'
+    - '%vault_eco_balance% >= 20'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/ptime komutunun ücreti &#FFC94D20 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_repair:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /repair or %main_command% == /fix or %main_command% == /efix or %main_command% == /erepair'
+    - '%arg_1% !equalsIgnoreCase all or %player_has_permission_essentials.repair.all% == no'
+    - '%vault_eco_balance% >= 360'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/repair komutunun ücreti &#FFC94D360 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_repair_all:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /repair or %main_command% == /fix or %main_command% == /efix or %main_command% == /erepair'
+    - '%arg_1% equalsIgnoreCase all'
+    - '%player_has_permission_essentials.repair.all% == yes'
+    - '%vault_eco_balance% >= 1100'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/repair all komutunun ücreti &#FFC94D1.100 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_tpa:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /tpa or %main_command% == /call or %main_command% == /ecall or %main_command% == /etpa or %main_command% == /tpask or %main_command% == /etpask'
+    - '%vault_eco_balance% >= 35'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/tpa komutunun ücreti &#FFC94D35 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_tpahere:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /tpahere or %main_command% == /etpahere'
+    - '%vault_eco_balance% >= 35'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/tpahere komutunun ücreti &#FFC94D35 ⛃&f. &8(&#5CC8FFℹ&8)'
+  hs_ucret_warp:
+    type: player_command
+    cooldown: 300
+    conditions:
+    - '%main_command% == /warp or %main_command% == /ewarp or %main_command% == /warps or %main_command% == /ewarps'
+    - '%vault_eco_balance% >= 20'
+    - '%player_has_permission_essentials.nocommandcost.all% == no'
+    actions:
+      default:
+      - 'message: &8[&#5CC8FF&lᴇᴋᴏɴᴏᴍɪ&8] &8› &f/warp komutunun ücreti &#FFC94D20 ⛃&f. &8(&#5CC8FFℹ&8)'

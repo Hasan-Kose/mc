@@ -1,0 +1,231 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'king_kit':
+    material: PAPER
+    model_data: 8
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB'
+    lore:
+      - '&r&8· &7King rütbesine özel bu paket, sunucunun en'
+      - '&r&8· &7güçlü netherit teçhizatını tek seferde verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma IV büyülü tam netherit set.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik V, Ganimet III netherit kılıç.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fServet III, İpeksi netherit kazmalar.'
+      - '&r&8▸ &#FFAA00✶ Özel &8› &fÖlümsüzlük totemi ve &#FF77FF54 &faltın elma.'
+
+
+  'king_kit_cooldown':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 27
+     - 28
+     - 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#FFD84D&lʙᴇᴋʟᴇᴍᴇᴅᴇ'
+    lore:
+      - '&r&8▸ &7Durum &8› &fBekleme süresi sürüyor. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &#FF77FF%essentials_kit_time_until_available_king% &fsonra hazır olur.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_king%"
+          output: "no"
+    click_commands:
+      - "[sound] BLOCK_NOTE_BLOCK_BASS"
+      - "[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_king% &fbekleyin. &8(&#FFD84D⌛&8)"
+
+
+  'king_kit_available':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 27
+     - 28
+     - 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#5CFF8A&lᴋɪᴛɪ ᴀʟ'
+    lore:
+      - '&r&8▸ &7Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti teslim almak için &#FFD84Dtıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[player] essentials:kit king"
+      - '[message] &f King kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - "[close]"
+
+
+
+
+
+
+  '1':
+    material: NETHERITE_SWORD
+    amount: 1
+    slot: 12
+    enchantments:
+      - sharpness;5
+      - unbreaking;3
+      - fire_aspect;2
+      - looting;3
+      - knockback;2
+      - sweeping_edge;3
+    display_name: '&#fd7e00&lKing Kılıcı'
+
+  '2':
+    material: NETHERITE_HELMET
+    amount: 1
+    slot: 13
+    enchantments:
+      - protection;4
+      - unbreaking;3
+      - mending;1
+    display_name: '&#fd7e00&lKing Kaskı'
+
+  '3':
+    material: NETHERITE_CHESTPLATE
+    amount: 1
+    slot: 14
+    enchantments:
+      - protection;4
+      - unbreaking;3
+      - mending;1
+    display_name: '&#fd7e00&lKing Göğüslüğü'
+
+  '4':
+    material: NETHERITE_LEGGINGS
+    amount: 1
+    slot: 15
+    enchantments:
+      - protection;4
+      - unbreaking;3
+      - mending;1
+    display_name: '&#fd7e00&lKing Pantolonu'
+
+  '5':
+    material: NETHERITE_BOOTS
+    amount: 1
+    slot: 16
+    enchantments:
+      - protection;4
+      - unbreaking;3
+      - mending;1
+      - feather_falling;4
+    display_name: '&#fd7e00&lKing Botları'
+
+
+  '6':
+    material: NETHERITE_PICKAXE
+    amount: 1
+    slot: 21
+    enchantments:
+      - efficiency;5
+      - fortune;3
+      - unbreaking;3
+      - mending;1
+    display_name: '&#fd7e00&lKing Kazması'
+
+
+  '7':
+    material: NETHERITE_PICKAXE
+    amount: 1
+    slot: 22
+    enchantments:
+      - efficiency;5
+      - silk_touch;1
+      - unbreaking;3
+      - mending;1
+    display_name: '&#fd7e00&lKing İpeksi Kazması'
+
+
+  '8':
+    material: BOW
+    amount: 1
+    slot: 23
+    enchantments:
+      - power;5
+      - infinity;1
+      - unbreaking;3
+      - mending;1
+    display_name: '&#fd7e00&lKing Yayı'
+
+  '9':
+    material: ENCHANTED_GOLDEN_APPLE
+    amount: 16
+    slot: 24
+
+  '10':
+    material: ARROW
+    amount: 64
+    slot: 25
+
+  '11':
+    material: GOLDEN_APPLE
+    amount: 38
+    slot: 30
+
+  '12':
+    material: COOKED_BEEF
+    amount: 64
+    slot: 31
+
+  '13':
+    material: ENDER_PEARL
+    amount: 38
+    slot: 32
+
+  '14':
+    material: IRON_INGOT
+    amount: 64
+    slot: 33
+
+  '15':
+    material: TOTEM_OF_UNDYING
+    amount: 1
+    slot: 34
+
+
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Rütbe kit menüsüne geri dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] ranked_kits"
+

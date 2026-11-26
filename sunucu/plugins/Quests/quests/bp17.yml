@@ -1,0 +1,30 @@
+tasks:
+  kill:
+    type: "playerkilling"
+    amount: 5
+display:
+  name: "&#33EEBB&lGörev 17"
+  lore-normal:
+    - "&r&8· &7Görevleri sırayla bitirerek Battlepass"
+    - "&r&8· &7kademelerinin kilidini teker teker açın."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF5 &foyuncu öldürün."
+    - "&r&8▸ &7Ödül &8› &fBattlepass &#FF77FF17&f. kademesi."
+    - "&r&8▸ &7Sonraki &8› &fGörev &#FF77FF18 &fkilidi açılır."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:bp17_task:kill_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:bp17_task:kill_goal}_fullbar:&f% &#FF77FF{kill:progress}&7/&#FF77FF5 &földürüldü."
+  type: "BOOK"
+rewards:
+  - "lp user {player} permission set battlepass.quest.17 false"
+  - "lp user {player} permission set battlepass.tier.17 true"
+  - "lp user {player} permission set battlepass.quest.18 true"
+progress-placeholders:
+  '*': "&#FF77FF{kill:progress}&7/&#FF77FF5 &földürüldü"
+options:
+  category: "battlepass"
+  requires:
+    - "bp16"
+  repeatable: false

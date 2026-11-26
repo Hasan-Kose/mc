@@ -1,0 +1,61 @@
+# LPC Configuration
+# https://luckperms.net/wiki/Prefixes,-Suffixes-&-Meta
+#
+# Placeholders:
+# {message} - the chat message
+# {name} - the player's name
+# {displayname} - the player's display name / nickname
+# {world} - the world name of the player's current world
+# {prefix} - the player's highest priority prefix
+# {suffix} - the player's highest priority suffix
+# {prefixes} - the player's prefixes sorted by the highest priority
+# {suffixes} - the player's suffixes sorted by the highest priority
+# {username-color} - the player's or the group's username color
+# {message-color} - the player's or the group's message color
+#
+# Color codes: Use & for colors (&a, &b, etc.) and &#rrggbb for hex colors.
+# Permissions: lpc.reload, lpc.clearchat, lpc.debug, lpc.colorcodes, lpc.rgbcodes
+#
+# Commands:
+#   /lpc reload - Reload configuration
+#   /lpc clear - Clear chat for all players
+#   /lpc debug <player> - Show resolved prefix/suffix info for a player
+#
+# More information: https://www.spigotmc.org/resources/68965
+
+chat-format: "{prefix}{name}&r: {message}"
+
+# Examples:
+# chat-format: "[{world}] {prefix}{name}&r: {message}"
+# chat-format: "{prefix}{name}{suffix}&r: {message}"
+# chat-format: "{prefix}{username-color}{name}&r: {message-color}{message}"
+
+# Per-group chat format. Overrides chat-format for the specified group.
+# YAML note: group names must be indented with exactly 2 spaces.
+group-formats:
+  default: "&f &7{displayname}{suffix}&r%eternaltags_tag% ➠ &7{message}"
+  guardian: "&f &#2bc804{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  champion: "&f &#009ddb{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  warlord: "&f &#d80900{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  titan: "&f &#892bc4{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  king: "&f &#fd7e00{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  twitch: "&f &#7b46bf{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  tiktok: "&f &#fc234d{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  yt: "&f &#e5383b{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  helper: "&f &#2bc4b2{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  builder: "&f &#14d560{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  mod: "&f &#472bc4{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  srmod: "&f &#c42b94{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  dev: "&f &#2b88c4{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  admin: "&f &#ed2428{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  sradmin: "&f &#d8174b{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  manager: "&f &#db781e{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+  owner: "&f &#c42b2b{displayname}{suffix}&r%eternaltags_tag% ➠ &f{message}"
+
+# Message shown after /lpc clear
+clear-chat-message: ""
+
+#db7fd9d1-a39f-4673-88f8-72b461a6f139
+#226Sdy0TVqSqmsa6fvaEZLUA83k7wx8Kq
+# bbb-%%__BUILTBYBIT__%%
+# poly-%%__POLYMART__%%

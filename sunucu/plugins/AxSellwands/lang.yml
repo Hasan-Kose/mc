@@ -1,0 +1,85 @@
+# DOKÜMANTASYON: https://docs.artillex-studios.com/axsellwands.html
+
+help:
+- ' '
+- '<dark_gray>❖ <gradient:#33EEBB:#00AA88><b>ꜱᴀᴛış ᴀꜱᴀꜱı ʏᴀʀᴅıᴍ</b></gradient>'
+- '<dark_gray>▸ <white>/axsellwands reload <dark_gray>› <gray>ᴇᴋʟᴇɴᴛɪʏɪ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇʏɪɴ.'
+- '<dark_gray>▸ <white>/axsellwands give <oyuncu> <asa> [adet] <dark_gray>› <gray>ꜱᴀᴛış ᴀꜱᴀꜱı ᴠᴇʀɪɴ.'
+- ' '
+
+unlimited: '∞'
+
+reload:
+  success: '<gray>ᴇᴋʟᴇɴᴛɪ ʙᴀşᴀʀıʏʟᴀ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇɴᴅɪ.'
+  failed: '<gray>ᴇᴋʟᴇɴᴛɪ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇɴᴇᴍᴇᴅɪ. <#33EEBB>%file%</#33EEBB> ᴅᴏꜱʏᴀꜱıɴᴅᴀ ʜᴀᴛᴀ ᴠᴀʀ. ᴋᴏɴꜱᴏʟᴜ ᴋᴏɴᴛʀᴏʟ ᴇᴅɪɴ ᴠᴇʏᴀ ʜᴀᴛᴀʟᴀʀı ʙɪʀ YAML ᴅᴏğʀᴜʟᴀʏıᴄıʏʟᴀ ᴅüᴢᴇʟᴛɪɴ.'
+
+# Aşağıdaki üç mesaj bilerek kapalı ('') bırakılmıştır.
+# Açmak isterseniz hazır metinler:
+# sellwand-give: '<#33EEBB>%player%</#33EEBB> <gray>ᴀᴅʟı ᴏʏᴜɴᴄᴜʏᴀ <#33EEBB>%amount%x</#33EEBB> %sellwand% <gray>ᴠᴇʀᴅɪɴɪᴢ.'
+# sellwand-got: '<#33EEBB>%amount%x</#33EEBB> %sellwand% <gray>ᴀʟᴅıɴıᴢ.'
+# nothing-sold: '<gray>ᴅᴇᴘᴏᴅᴀ ꜱᴀᴛıʟᴀʙɪʟɪʀ ᴇşʏᴀ ʏᴏᴋ.'
+sellwand-give: ''
+sellwand-got: ''
+
+nothing-sold: ''
+
+cooldown: '<gray>ʙᴜ ᴀꜱᴀʏı ᴛᴇᴋʀᴀʀ ᴋᴜʟʟᴀɴᴍᴀᴋ ɪçɪɴ <#33EEBB>%time%</#33EEBB> ꜱᴀɴɪʏᴇ ᴅᴀʜᴀ ʙᴇᴋʟᴇᴍᴇʟɪꜱɪɴɪᴢ. <gold>(⌛)'
+
+no-permission: '<gray>ʙᴜ ᴋᴏɴᴜᴍᴅᴀ ꜱᴀᴛış ᴀꜱᴀꜱı ᴋᴜʟʟᴀɴᴀᴍᴀᴢꜱıɴıᴢ. <red>(⚿)'
+
+disallowed-container: '<gray>ʙᴜ ꜱᴀᴛış ᴀꜱᴀꜱı ʙᴜ ᴛüʀ ᴅᴇᴘᴏʟᴀʀᴅᴀ ᴋᴜʟʟᴀɴıʟᴀᴍᴀᴢ.'
+
+# Ses listesi: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html
+# Sesi kapatmak için '' yazın.
+sounds:
+  sell: ENTITY_VILLAGER_YES
+  inspect: ''
+
+# Parçacık listesi: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+# Kapatmak için '' yazın.
+particles:
+  sell: HAPPY_VILLAGER
+  inspect: DRIPPING_HONEY
+
+# Kapatmak için '' yazın.
+sell:
+  chat: '<#33EEBB>%amount%</#33EEBB> <gray>ᴀᴅᴇᴛ ᴇşʏᴀʏı <gold>%price% ⛃</gold> <gray>ᴋᴀʀşıʟığıɴᴅᴀ ꜱᴀᴛᴛıɴıᴢ.'
+  actionbar: ''
+  title:
+    # Örnek: '<#33EEBB><b>ꜱᴀᴛış ᴛᴀᴍᴀᴍʟᴀɴᴅı</b>'
+    title: ''
+    # Örnek: '<gold>+%price% ⛃'
+    subtitle: ''
+
+# Kapatmak için '' yazın.
+inspect:
+  chat: '<gray>ᴅᴇᴘᴏᴅᴀ <#33EEBB>%amount%</#33EEBB> ᴀᴅᴇᴛ ꜱᴀᴛıʟᴀʙɪʟɪʀ ᴇşʏᴀ ᴠᴀʀ. <gray>ᴛᴏᴘʟᴀᴍ ꜱᴀᴛış ʙᴇᴅᴇʟɪ <dark_gray>› <gold>%price% ⛃'
+  actionbar: ''
+  title:
+    title: '<#33EEBB><b>ᴅᴇᴘᴏ ɪɴᴄᴇʟᴇɴᴅɪ</b>'
+    subtitle: '<gray>%amount% ᴀᴅᴇᴛ ᴇşʏᴀ <dark_gray>› <gold>%price% ⛃'
+
+stack:
+  success: '<gray>ɪᴋɪ ꜱᴀᴛış ᴀꜱᴀꜱıɴı ʙᴀşᴀʀıʏʟᴀ ʙɪʀʟᴇşᴛɪʀᴅɪɴɪᴢ.'
+  cant-stack: '<gray>ʙᴜ ꜱᴀᴛış ᴀꜱᴀʟᴀʀı ʙɪʀʟᴇşᴛɪʀɪʟᴇᴍᴇᴢ.'
+  unstack-first: '<gray>ʙɪʀ ꜱᴇꜰᴇʀᴅᴇ ʏᴀʟɴıᴢᴄᴀ 2 ꜱᴀᴛış ᴀꜱᴀꜱıɴı ʙɪʀʟᴇşᴛɪʀᴇʙɪʟɪʀꜱɪɴɪᴢ. öɴᴄᴇ ᴀꜱᴀʟᴀʀı ᴀʏıʀıɴ.'
+  confirm: '<gray>ɪᴋɪ ꜱᴀᴛış ᴀꜱᴀꜱıɴı ʙɪʀʟᴇşᴛɪʀɪʀᴋᴇɴ ᴀᴢᴀᴍɪ ᴋᴜʟʟᴀɴıᴍ ʜᴀᴋʟᴀʀı ᴛᴏᴘʟᴀɴᴍᴀᴢ. ᴏɴᴀʏʟᴀᴍᴀᴋ ɪçɪɴ ᴛᴇᴋʀᴀʀ ᴛıᴋʟᴀʏıɴ. <gold>(⚠)'
+
+sell-hologram:
+- '<#33EEBB>%amount% <gray>ᴀᴅᴇᴛ ᴇşʏᴀ ꜱᴀᴛıʟᴅı'
+- '<gold>+%price% ⛃'
+
+commands:
+  invalid-value: '<gray>ɢᴇçᴇʀꜱɪᴢ ᴘᴀʀᴀᴍᴇᴛʀᴇ <dark_gray>› <white>%value%'
+  invalid-command: '<gray>ɢᴇçᴇʀꜱɪᴢ ᴋᴏᴍᴜᴛ ᴠᴇʏᴀ ᴀʟᴛ ᴋᴏᴍᴜᴛ.'
+  missing-argument: '<gray>ᴇᴋꜱɪᴋ ᴀʀɢüᴍᴀɴ. <#33EEBB>%value%</#33EEBB> ɪçɪɴ ʙɪʀ ᴅᴇğᴇʀ ʙᴇʟɪʀᴛᴍᴇʟɪꜱɪɴɪᴢ.'
+  no-permission: '<gray>ʙᴜ ᴋᴏᴍᴜᴛᴜ ᴋᴜʟʟᴀɴᴀᴍᴀᴢꜱıɴıᴢ. <red>(⚿)'
+  out-of-range: '<#33EEBB>%number%</#33EEBB> <gray>ᴅᴇğᴇʀɪ <#33EEBB>%min%</#33EEBB> ɪʟᴇ <#33EEBB>%max%</#33EEBB> ᴀʀᴀꜱıɴᴅᴀ ᴏʟᴍᴀʟıᴅıʀ.'
+  player-only: '<gray>ʙᴜ ᴋᴏᴍᴜᴛᴜ ʏᴀʟɴıᴢᴄᴀ ᴏʏᴜɴᴄᴜʟᴀʀ ᴋᴜʟʟᴀɴᴀʙɪʟɪʀ.'
+  invalid-player: '<#33EEBB>%player%</#33EEBB> <gray>ᴀᴅʟı ᴏʏᴜɴᴄᴜ ʙᴜʟᴜɴᴀᴍᴀᴅı.'
+  invalid-selector: '<gray>ʙᴜ ᴋᴏᴍᴜᴛᴛᴀ ʙᴜ ꜱᴇçɪᴄɪʏɪ ᴋᴜʟʟᴀɴᴀᴍᴀᴢꜱıɴıᴢ.'
+
+update-notifier: '<gray>ᴀxꜱᴇʟʟᴡᴀɴᴅꜱ ᴇᴋʟᴇɴᴛɪꜱɪɴɪɴ ʏᴇɴɪ ʙɪʀ ꜱüʀüᴍü ᴍᴇᴠᴄᴜᴛ. <dark_gray>(<white>ᴍᴇᴠᴄᴜᴛ <dark_gray>› <red>%current% <dark_gray>| <white>ɢüɴᴄᴇʟ <dark_gray>› <green>%latest%<dark_gray>) <yellow>(!)'
+
+# Bu değeri değiştirmeyiniz.
+version: 4

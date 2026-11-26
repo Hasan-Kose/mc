@@ -1,0 +1,419 @@
+# ChatGames 1.4.6 — GRAINLORD Türkçe tasarım v5 · Zorluk: Kolay
+name: "reaction"
+display-name: "<red>Hız Yarışı</red> <dark_gray>·</dark_gray> <white>Kolay</white>"
+timeout: 30
+reward-commands:
+  - "give {player} iron_ingot {rand:2-4}"
+  - "give {player} cooked_beef {rand:2-4}"
+messages:
+  start: |-
+    <dark_gray></dark_gray>                          <dark_gray>━━━</dark_gray> <red><bold>ʜɪᴢ ʏᴀʀɪşɪ</bold></red> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>              <dark_gray>(</dark_gray><yellow>⌛</yellow><dark_gray>)</dark_gray> <gray>Görevi ilk tamamlayan oyuncu kazanır.</gray>
+
+    <dark_gray>▪</dark_gray> <gray>Zorluk</gray> <dark_gray>»</dark_gray> <yellow>★</yellow><dark_gray>★★</dark_gray> <white>Kolay</white>
+    <dark_gray>▪</dark_gray> <gray>Süre</gray> <dark_gray>»</dark_gray> <yellow>⌛ {timeout} saniye</yellow>
+    <dark_gray>▪</dark_gray> <gray>Ödül</gray> <dark_gray>»</dark_gray> <white>2–4 Demir Külçesi</white>
+    <dark_gray>▪</dark_gray> <gray>Ek Ödül</gray> <dark_gray>»</dark_gray> <green>2–4 Pişmiş Biftek</green>
+
+    {question}
+  win: |-
+    <dark_gray></dark_gray>                          <dark_gray>━━━</dark_gray> <red><bold>ʜɪᴢ ʏᴀʀɪşɪ</bold></red> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>                   <dark_gray>(</dark_gray><green>✔</green><dark_gray>)</dark_gray> <green>Tebrikler, doğru yanıt verildi!</green>
+
+    <dark_gray>▪</dark_gray> <gray>Kazanan</gray> <dark_gray>»</dark_gray> <white>{player}</white>
+    <dark_gray>▪</dark_gray> <gray>Ödül</gray> <dark_gray>»</dark_gray> <white>2–4 Demir Külçesi</white>
+    <dark_gray>▪</dark_gray> <gray>Ek Ödül</gray> <dark_gray>»</dark_gray> <green>2–4 Pişmiş Biftek</green>
+  timeout: |-
+    <dark_gray></dark_gray>                          <dark_gray>━━━</dark_gray> <red><bold>ʜɪᴢ ʏᴀʀɪşɪ</bold></red> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>              <dark_gray>(</dark_gray><red>✖</red><dark_gray>)</dark_gray> <red>Süre doldu, bu turda kazanan çıkmadı.</red>
+variants:
+  - name: "Yaz: MINECRAFT"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>MINECRAFT</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "MINECRAFT"
+  - name: "Yaz: GRAINLORD"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>GRAINLORD</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "GRAINLORD"
+  - name: "Yaz: ELMAS"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>ELMAS</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ELMAS"
+  - name: "Yaz: ZÜMRÜT"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>ZÜMRÜT</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ZÜMRÜT"
+  - name: "Yaz: KAZMA"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>KAZMA</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KAZMA"
+  - name: "Yaz: OBSİDYEN"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>OBSİDYEN</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "OBSİDYEN"
+  - name: "Yaz: CREEPER"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>CREEPER</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "CREEPER"
+  - name: "Yaz: MEŞALE"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>MEŞALE</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "MEŞALE"
+  - name: "Yaz: ENDERMAN"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>ENDERMAN</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ENDERMAN"
+  - name: "Yaz: KÜREK"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>KÜREK</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KÜREK"
+  - name: "Yaz: BAMBU"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>BAMBU</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "BAMBU"
+  - name: "Yaz: NETHERİT"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>NETHERİT</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "NETHERİT"
+  - name: "Yaz: KIRMIZI"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>KIRMIZI</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KIRMIZI"
+  - name: "Yaz: PORTAL"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>PORTAL</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "PORTAL"
+  - name: "Yaz: EJDERHA"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>EJDERHA</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "EJDERHA"
+  - name: "Yaz: KÖYLÜ"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>KÖYLÜ</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KÖYLÜ"
+  - name: "Yaz: BALKABAĞI"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>BALKABAĞI</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "BALKABAĞI"
+  - name: "Yaz: İSKELET"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>İSKELET</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "İSKELET"
+  - name: "Yaz: ÖRÜMCEK"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>ÖRÜMCEK</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ÖRÜMCEK"
+  - name: "Yaz: KÜTÜPHANE"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>KÜTÜPHANE</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KÜTÜPHANE"
+  - name: "Yaz: SANDIK"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>SANDIK</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "SANDIK"
+  - name: "Yaz: PUSULA"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>PUSULA</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "PUSULA"
+  - name: "Yaz: YILDIRIM"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>YILDIRIM</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "YILDIRIM"
+  - name: "Yaz: OKYANUS"
+    challenge: |-
+      <dark_gray>▪</dark_gray> <gray>Yazılacak Metin</gray> <dark_gray>»</dark_gray> <#FF8EFF>OKYANUS</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "OKYANUS"
+  - name: "İlk Mesaj"
+    challenge: |-
+      <gray>Bu turda herhangi bir mesaj kabul edilir.</gray>
+
+      <dark_gray></dark_gray>               <dark_gray>»</dark_gray> <gray>Sohbete ilk mesajı gönderen kazanır.</gray>
+    answer: ""
+  - name: "Yaz: Kod 1"
+    challenge: |-
+      <#FF8EFF>ELMAS-21</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ELMAS-21"
+  - name: "Yaz: Kod 2"
+    challenge: |-
+      <#FF8EFF>ORMAN-22</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ORMAN-22"
+  - name: "Yaz: Kod 3"
+    challenge: |-
+      <#FF8EFF>KALE-23</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KALE-23"
+  - name: "Yaz: Kod 4"
+    challenge: |-
+      <#FF8EFF>MAVİ-24</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "MAVİ-24"
+  - name: "Yaz: Kod 5"
+    challenge: |-
+      <#FF8EFF>ALTIN-25</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ALTIN-25"
+  - name: "Yaz: Kod 6"
+    challenge: |-
+      <#FF8EFF>ELMAS-26</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ELMAS-26"
+  - name: "Yaz: Kod 7"
+    challenge: |-
+      <#FF8EFF>ORMAN-27</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ORMAN-27"
+  - name: "Yaz: Kod 8"
+    challenge: |-
+      <#FF8EFF>KALE-28</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KALE-28"
+  - name: "Yaz: Kod 9"
+    challenge: |-
+      <#FF8EFF>MAVİ-29</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "MAVİ-29"
+  - name: "Yaz: Kod 10"
+    challenge: |-
+      <#FF8EFF>ALTIN-30</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ALTIN-30"
+  - name: "Yaz: Kod 11"
+    challenge: |-
+      <#FF8EFF>ELMAS-31</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ELMAS-31"
+  - name: "Yaz: Kod 12"
+    challenge: |-
+      <#FF8EFF>ORMAN-32</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ORMAN-32"
+  - name: "Yaz: Kod 13"
+    challenge: |-
+      <#FF8EFF>KALE-33</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KALE-33"
+  - name: "Yaz: Kod 14"
+    challenge: |-
+      <#FF8EFF>MAVİ-34</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "MAVİ-34"
+  - name: "Yaz: Kod 15"
+    challenge: |-
+      <#FF8EFF>ALTIN-35</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ALTIN-35"
+  - name: "Yaz: Kod 16"
+    challenge: |-
+      <#FF8EFF>ELMAS-36</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ELMAS-36"
+  - name: "Yaz: Kod 17"
+    challenge: |-
+      <#FF8EFF>ORMAN-37</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ORMAN-37"
+  - name: "Yaz: Kod 18"
+    challenge: |-
+      <#FF8EFF>KALE-38</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KALE-38"
+  - name: "Yaz: Kod 19"
+    challenge: |-
+      <#FF8EFF>MAVİ-39</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "MAVİ-39"
+  - name: "Yaz: Kod 20"
+    challenge: |-
+      <#FF8EFF>ALTIN-40</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ALTIN-40"
+  - name: "Yaz: Kod 21"
+    challenge: |-
+      <#FF8EFF>ELMAS-41</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ELMAS-41"
+  - name: "Yaz: Kod 22"
+    challenge: |-
+      <#FF8EFF>ORMAN-42</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ORMAN-42"
+  - name: "Yaz: Kod 23"
+    challenge: |-
+      <#FF8EFF>KALE-43</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KALE-43"
+  - name: "Yaz: Kod 24"
+    challenge: |-
+      <#FF8EFF>MAVİ-44</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "MAVİ-44"
+  - name: "Yaz: Kod 25"
+    challenge: |-
+      <#FF8EFF>ALTIN-45</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ALTIN-45"
+  - name: "Yaz: Kod 26"
+    challenge: |-
+      <#FF8EFF>ELMAS-46</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ELMAS-46"
+  - name: "Yaz: Kod 27"
+    challenge: |-
+      <#FF8EFF>ORMAN-47</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ORMAN-47"
+  - name: "Yaz: Kod 28"
+    challenge: |-
+      <#FF8EFF>KALE-48</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KALE-48"
+  - name: "Yaz: Kod 29"
+    challenge: |-
+      <#FF8EFF>MAVİ-49</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "MAVİ-49"
+  - name: "Yaz: Kod 30"
+    challenge: |-
+      <#FF8EFF>ALTIN-50</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ALTIN-50"
+  - name: "Yaz: Kod 31"
+    challenge: |-
+      <#FF8EFF>ELMAS-51</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ELMAS-51"
+  - name: "Yaz: Kod 32"
+    challenge: |-
+      <#FF8EFF>ORMAN-52</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ORMAN-52"
+  - name: "Yaz: Kod 33"
+    challenge: |-
+      <#FF8EFF>KALE-53</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KALE-53"
+  - name: "Yaz: Kod 34"
+    challenge: |-
+      <#FF8EFF>MAVİ-54</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "MAVİ-54"
+  - name: "Yaz: Kod 35"
+    challenge: |-
+      <#FF8EFF>ALTIN-55</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ALTIN-55"
+  - name: "Yaz: Kod 36"
+    challenge: |-
+      <#FF8EFF>ELMAS-56</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ELMAS-56"
+  - name: "Yaz: Kod 37"
+    challenge: |-
+      <#FF8EFF>ORMAN-57</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ORMAN-57"
+  - name: "Yaz: Kod 38"
+    challenge: |-
+      <#FF8EFF>KALE-58</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "KALE-58"
+  - name: "Yaz: Kod 39"
+    challenge: |-
+      <#FF8EFF>MAVİ-59</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "MAVİ-59"
+  - name: "Yaz: Kod 40"
+    challenge: |-
+      <#FF8EFF>ALTIN-60</#FF8EFF>
+
+      <dark_gray></dark_gray>              <dark_gray>»</dark_gray> <gray>Gösterilen metni aynen sohbete yazınız.</gray>
+    answer: "ALTIN-60"

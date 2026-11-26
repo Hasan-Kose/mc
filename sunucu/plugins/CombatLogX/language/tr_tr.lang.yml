@@ -1,0 +1,463 @@
+## Extra Information:
+## Bu dosya, GRAINLORD / Hard Survival sunucu standartlarına göre yenilenmiş CombatLogX Türkçe dil dosyasıdır.
+## Context will be added as YAML comments above the string.
+
+## Messages use the MiniMessage format in non-strict mode.
+## More information about MiniMessage can be found here:
+## https://docs.adventure.kyori.net/minimessage/format.html
+
+---
+# The language code for this file.
+language-name: "tr_tr"
+
+# The format for decimal numbers.
+# The United States uses the number and two decimal places
+decimal-format: "0.00"
+
+# The prefix for CombatLogX that is shown in front of all messages.
+# Note to translators: Do not change this message.
+prefix: "▸ "
+
+broadcast:
+  # Shown when the plugin is finished loading.
+  on-load: "<white>CombatLogX başarıyla yüklendi. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+  # Shown when the plugin is finished enabling.
+  on-enable: "<white>CombatLogX başarıyla etkinleştirildi. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+  # Shown when the plugin is disabled for any reason.
+  on-disable: "<white>CombatLogX devre dışı bırakıldı. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+placeholder:
+  # This text is used for the {combatlogx_time_left}
+  # This allows server configurations to change the display value of the zero to something like "Not in combat"
+  time-left-zero: "0"
+
+  # This text is used when a player does not have an enemy.
+  # This can happen when players are tagged by a custom expansion or the tag command.
+  unknown-enemy: "Bilinmeyen"
+
+  status:
+    # Shown when the player is in combat.
+    fighting: "<#FF5C5C>Savaşıyor</#FF5C5C>"
+    in-combat: "<#5CFF8A>Evet</#5CFF8A>"
+
+    # Shown when the player is not in combat
+    idle: "<#5CFF8A>Boşta</#5CFF8A>"
+    not-in-combat: "<#FF5C5C>Hayır</#FF5C5C>"
+
+  # These placeholders are shown when a player changes a value such as whether or not their bossbar is enabled.
+  toggle:
+    enabled: "<#5CFF8A>Açık</#5CFF8A>"
+    disabled: "<#FF5C5C>Kapalı</#FF5C5C>"
+
+  pvp-status:
+    enabled: "<#5CFF8A>Açık</#5CFF8A>"
+    disabled: "<#FF5C5C>Kapalı</#FF5C5C>"
+
+# You can also change the location of these messages.
+# Example:
+# combat-timer:
+#   expire:
+#     type: ACTION_BAR
+#     content: "<message here>"
+combat-timer:
+  # Sent to a player when they escape from combat due to the timer running out.
+  expire: "<white> Savaş süresi sona erdi, artık güvendesiniz. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+  # Sent to a player when they escape from combat due to their enemy being killed.
+  enemy-death: "<white> Rakibiniz öldüğü için savaş sona erdi. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+  # Sent when a player is killed during combat.
+  self-death: "<white> Öldüğünüz için savaş durumunuz sona erdi. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+error:
+  # Shown when the console tries to execute a command made for players.
+  player-only: "<white>Bu komutu yalnızca oyuncular kullanabilir. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  # Shown when a player tries to execute a command made for the server console.
+  console-only: "<white>Bu komut yalnızca konsoldan çalıştırılabilir. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  # Shown when a command that requires a player has invalid input.
+  invalid-target: "<gray>{target} <white>adlı oyuncu şu anda çevrimiçi değil. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  # Shown when a command that requires a number has invalid input.
+  invalid-integer: "<#FF77FF>{value} <white>geçerli bir tam sayı değeri değil. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  # Shown when a player does not have access to something that requires a permission.
+  no-permission: "<white>Bunun için <gray>{permission} <white>yetkiniz bulunmuyor. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  # Shown when a player executes a command in a world that is disabled in the configuration.
+  disabled-world: "<white>Bu komut bulunduğunuz dünyada kullanılamaz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  # Shown when a command requires a player in combat but the target player is not in combat.
+  target-not-in-combat: "<gray>{target} <white>adlı oyuncu şu anda savaşta değil. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  # Shown when a player executes a command that requires them to be in combat.
+  self-not-in-combat: "<white>Şu anda herhangi bir savaşta değilsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  # Shown when a command that requires an expansion has invalid input.
+  unknown-expansion: "<gray>{target} <white>adlı genişletme sunucuda kurulu değil. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  forgive-not-enemy: "<gray>{target} <white>adlı oyuncu aktif rakibiniz değil. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+  enemy-not-forgiving: "<white>Rakibiniz savaş af isteklerini kabul etmiyor. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+command:
+  combatlogx:
+    # Shown as the command output for '/combatlogx help'.
+    help-message-list:
+      - ""
+      - "<dark_gray>❖</dark_gray> <#33EEBB><bold>ᴋᴏᴍᴜᴛʟᴀʀ</bold></#33EEBB>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx help</white> <dark_gray>›</dark_gray> <gray>Yardım menüsünü gösterir.</gray>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx reload</white> <dark_gray>›</dark_gray> <gray>Yapılandırmayı yeniler.</gray>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx about \\<eklenti></white> <dark_gray>›</dark_gray> <gray>Modül bilgisini verir.</gray>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx tag \\<oyuncu> [süre]</white> <dark_gray>›</dark_gray> <gray>Savaşa sokar.</gray>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx toggle \\<bildirim></white> <dark_gray>›</dark_gray> <gray>Bildirimi değiştirir.</gray>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx untag \\<oyuncu></white> <dark_gray>›</dark_gray> <gray>Savaştan çıkarır.</gray>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx version</white> <dark_gray>›</dark_gray> <gray>Eklenti sürümünü gösterir.</gray>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx forgive request \\<oyuncu></white> <dark_gray>›</dark_gray> <gray>Af ister.</gray>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx forgive accept \\<oyuncu></white> <dark_gray>›</dark_gray> <gray>Affeder.</gray>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx forgive reject \\<oyuncu></white> <dark_gray>›</dark_gray> <gray>Reddeder.</gray>"
+      - "<dark_gray>▸</dark_gray> <white>/combatlogx forgive toggle</white> <dark_gray>›</dark_gray> <gray>Af ayarını değiştirir.</gray>"
+      - ""
+
+    # Shown as the command output for '/combatlogx reload' when reloading is successful.
+    reload-success:
+      - "<white>CombatLogX yapılandırma dosyaları yenilendi. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+      - "<white>CombatLogX dil dosyalarının tümü yenilendi. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+      - "<white>Genişletme yapılandırma dosyaları yenilendi. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+    # Shown as the command output for '/combatlogx reload' when reloading fails
+    reload-failure:
+      - "<white>Yapılandırma dosyaları yenilenirken hata oluştu. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+      - "<white>Lütfen konsol kayıtlarını ve dosyaları inceleyin. <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+    # Shown as the command output for '/combatlogx tag <player>' when a player is tagged successfully.
+    tag-player: "<gray>{target} <white>adlı oyuncu zorla savaşa sokuldu. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+    # Shown as the command output for '/combatlogx tag <player>' when the plugin failed to tag a player.
+    tag-failure: "<gray>{target} <white>adlı oyuncu savaşa sokulamadı. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    # Shown as the command output for '/combatlogx untag <player>'.
+    untag-player: "<gray>{target} <white>adlı oyuncu savaştan çıkarıldı. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+    # Shown as the command output for '/combatlogx toggle bossbar'.
+    toggle-bossbar: "<dark_gray>▸</dark_gray> <gray>Üst Çubuk</gray> <dark_gray>›</dark_gray> <white>{status}.</white>"
+
+    # Shown as the command output for '/combatlogx toggle actionbar'.
+    toggle-actionbar: "<dark_gray>▸</dark_gray> <gray>Eylem Çubuğu</gray> <dark_gray>›</dark_gray> <white>{status}.</white>"
+
+    # Shown as the command output for '/combatlogx toggle scoreboard'.
+    toggle-scoreboard: "<dark_gray>▸</dark_gray> <gray>Skor Tablosu</gray> <dark_gray>›</dark_gray> <white>{status}.</white>"
+
+    # Shown as the command output for '/combatlogx about <expansion>'.
+    expansion-information:
+      - ""
+      - "<dark_gray>▸</dark_gray> <gray>Genişletme Adı</gray> <dark_gray>›</dark_gray> <white>{name}.</white>"
+      - "<dark_gray>▸</dark_gray> <gray>Görünen Ad</gray> <dark_gray>›</dark_gray> <white>{prefix}.</white>"
+      - "<dark_gray>▸</dark_gray> <gray>Sürüm</gray> <dark_gray>›</dark_gray> <#FF77FF>{version}<white>.</white>"
+      - "<dark_gray>▸</dark_gray> <gray>Mevcut Durum</gray> <dark_gray>›</dark_gray> <white>{state}.</white>"
+      - ""
+      - "<dark_gray>▸</dark_gray> <gray>Açıklama</gray> <dark_gray>›</dark_gray> <white>{description}.</white>"
+      - "<dark_gray>▸</dark_gray> <gray>İnternet Sitesi</gray> <dark_gray>›</dark_gray> <white>{website}.</white>"
+      - "<dark_gray>▸</dark_gray> <gray>Geliştiriciler</gray> <dark_gray>›</dark_gray> <white>{authors}.</white>"
+
+    forgive:
+      toggle-disable: "<white>Savaş af istekleri başarıyla kapatıldı. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+      toggle-enable: "<white>Savaş af istekleri başarıyla açıldı. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+      request-sent: "<gray>{target} <white>adlı oyuncuya af isteği gönderildi. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+      request-receive:
+        - "<gray>{player} <white>adlı oyuncu savaştan çıkmak istiyor. <dark_gray>(<#5CC8FF>ℹ</#5CC8FF>)</dark_gray>"
+        - "<dark_gray>▸</dark_gray> <gray>Onaylamak için:</gray> <click:run_command:/combatlogx forgive accept><#5CFF8A>/clx forgive accept</#5CFF8A></click><white>.</white>"
+        - "<dark_gray>▸</dark_gray> <gray>Reddetmek için:</gray> <click:run_command:/combatlogx forgive reject><#FF5C5C>/clx forgive reject</#FF5C5C></click><white>.</white>"
+
+
+  combat-timer:
+    # Shown as the command output for '/combat-timer'.
+    time-left-self: "<white>Savaştan çıkmanıza <#FF77FF>{time_left} <white>saniye kaldı. <dark_gray>(<#FFD84D>⌛</#FFD84D>)</dark_gray>"
+
+    # Shown as the command output for '/combat-timer <player>'.
+    time-left-other: "<gray>{target}</gray> <white>adlı oyuncunun <#FF77FF>{time_left} <white>saniyesi kaldı. <dark_gray>(<#FFD84D>⌛</#FFD84D>)</dark_gray>"
+
+# These messages are shown a player is tagged into combat.
+# You can also change the location of these messages.
+# Example:
+# tagged:
+#   attacked:
+#     player:
+#       type: ACTION_BAR
+#       content: "<message here>"
+tagged:
+  unknown:
+    player: "<gray>{enemy} <white>ile savaşa girdiniz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    mob: "<gray>{enemy} <white>ile savaşa girdiniz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    mythic_mob: "<gray>{mob_type} <white>ile savaşa girdiniz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    damage: "<white>Hasar aldığınız için savaşa girdiniz, çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    unknown: "<white>Savaş moduna alındınız, lütfen oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+  attacked:
+    player: "<white> <gray>{enemy} <white>size saldırıyor, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    mob: "<gray>{mob_type} <white>size saldırıyor, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    mythic_mob: "<gray>{enemy} <white>size saldırıyor, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    damage: "<white>Hasar aldığınız için savaşa girdiniz, çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    unknown: "<white>Bilinmeyen bir güç size saldırıyor, çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+  attacker:
+    player: "<white> <gray>{enemy} <white>ile savaştasınız, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    mob: "<gray>{mob_type} <white>ile savaştasınız, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    mythic_mob: "<gray>{enemy} <white>ile savaştasınız, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    damage: "<white>Hasar aldığınız için savaşa girdiniz, çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    unknown: "<white>Bilinmeyen bir varlıkla savaştasınız, çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+expansion:
+  angel-chest:
+    # Shown when opening an AngelChest is prevented during combat.
+    prevent-opening: "<white>Savaş sırasında melek sandığını açamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    # Shown when breaking an AngelChest is prevented during combat.
+    prevent-breaking: "<white>Savaş sırasında melek sandığını kıramazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    # Shown when fast looting an AngelChest is prevented during combat.
+    prevent-fast-looting: "<white>Savaşta melek sandığını hızlı yağmalayamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  action-bar:
+    # Shown above the hotbar while a player is in combat.
+    timer: "<#33EEBB><bold>sᴀᴠᴀş</bold></#33EEBB> <dark_gray>›</dark_gray> <white>{bars} <#FF77FF>{combatlogx_time_left} <white>saniye."
+
+    # Shown above the hotbar for a brief period when combat ends.
+    ended: "<#33EEBB><bold>sᴀᴠᴀş</bold></#33EEBB> <dark_gray>›</dark_gray> <white>Artık savaşta değilsiniz. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+  boss-bar:
+    # Shown on top of the screen while a player is in combat.
+    timer: "<#33EEBB><bold>sᴀᴠᴀş</bold></#33EEBB> <dark_gray>›</dark_gray> <#FF77FF>{combatlogx_time_left} <white>saniye kaldı. <dark_gray>(<#FFD84D>⌛</#FFD84D>)</dark_gray>"
+
+    # Shown on top of the screen for a brief period when combat ends.
+    ended: "<#33EEBB><bold>sᴀᴠᴀş</bold></#33EEBB> <dark_gray>›</dark_gray> <white>Artık savaşta değilsiniz. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+  scoreboard:
+    # The scoreboard title for the sidebar.
+    # Make sure to follow the scoreboard title limits for your Spigot version.
+    title: "<#33EEBB><bold>sᴀᴠᴀş ʙɪʟɢɪsɪ</bold></#33EEBB>"
+
+    # The scoreboard lines for the sidebar.
+    # Make sure to follow the scoreboard line and character limits for your Spigot version.
+    lines:
+      - " "
+      - "<dark_gray>❖</dark_gray> <#33EEBB><bold>ᴅᴜʀᴜᴍ</bold></#33EEBB>"
+      - "<dark_gray>▸</dark_gray> <gray>Kalan Süre</gray> <dark_gray>›</dark_gray> <#FF77FF>{combatlogx_time_left}<white>.</white>"
+      - "<dark_gray>▸</dark_gray> <gray>Rakip Sayısı</gray> <dark_gray>›</dark_gray> <#FF77FF>{combatlogx_enemy_count}<white>.</white>"
+      - "<dark_gray>▸</dark_gray> <gray>Durum</gray> <dark_gray>›</dark_gray> <white>{combatlogx_status}.</white>"
+      - " "
+      - "<dark_gray>❖</dark_gray> <#33EEBB><bold>ʀᴀᴋɪᴘʟᴇʀ</bold></#33EEBB>"
+      - "<dark_gray>▸</dark_gray> <white>{combatlogx_specific_enemy_1_name}</white>"
+      - "<dark_gray>▸</dark_gray> <white>{combatlogx_specific_enemy_2_name}</white>"
+      - "<dark_gray>▸</dark_gray> <white>{combatlogx_specific_enemy_3_name}</white>"
+      - " "
+
+  cheat-prevention:
+    # Shown when a command execution is prevented during combat.
+    command-blocked: "<white> Savaş sırasında <#FF5C5C>{command} <white>komutunu kullanamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    # Shown when the riptide effect is prevented during combat.
+    no-riptide: "<white>Savaş sırasında Girdap büyüsü devre dışıdır. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    # Shown when a totem of undying is prevented during combat.
+    no-totem: "<white>Savaş sırasında Ölümsüzlük Totemi kullanamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    # Shown when an entity interaction is prevented during combat.
+    no-entity-interaction: "<white>Savaş sırasında bu varlıkla etkileşime giremezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    # Shown when a chat message is prevented during combat.
+    no-chat: "<white>Savaş sırasında sohbete mesaj gönderemezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    game-mode:
+      # Shown when a player is forced into a specific game mmode during combat.
+      force-switch: "<white>Oyun modunuz <gray>{game_mode} <white>olarak değiştirildi. <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+      # Shown when a game mode switch is prevented during combat.
+      no-switch: "<white>Savaş sırasında oyun modunuzu değiştiremezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    flight:
+      # Shown when a player's ability to fly is disabled during combat.
+      force-disabled: "<white> Savaş nedeniyle uçuş özelliğiniz kapatıldı. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+      # Shown when a player's attempt to fly is prevented during combat.
+      no-flying: "<white> Savaş sırasında uçuş özelliğini kullanamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    elytra:
+      # Shown when a player's ability to glide is disabled during combat.
+      force-disabled: "<white> Savaş nedeniyle elitranız devre dışı bırakıldı. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+      # Shown when a player's attempt to glide is prevented during combat.
+      no-gliding: "<white> Savaş sırasında elitra ile süzülemezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    teleportation:
+      # Shown when a player tries to enter a portal and is prevented during combat.
+      block-portal: "<white>Savaş sırasında boyut geçitlerini kullanamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+      # Shown when an ender pearl is prevented during combat.
+      block-pearl: "<white>Savaş sırasında Ender İncisi kullanamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+      # Shown when a teleport is prevented during combat.
+      block-other: "<white> Savaş sırasında başka bir yere ışınlanamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    inventory:
+      # Shown when a player's inventory is closed by the plugin during combat.
+      force-closed: "<white>Savaşa girdiğiniz için envanteriniz kapatıldı. <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+      # Shown when a player tries to open an inventory and is prevented during combat.
+      no-opening: "<white>Savaş sırasında bu envanteri açamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    blocks:
+      # Shown when a player is prevented from breaking a block during combat.
+      prevent-breaking: "<white>Savaş sırasında herhangi bir blok kıramazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+      # Shown when a player is prevented from breaking a block during combat.
+      prevent-placing: "<white>Savaş sırasında herhangi bir blok koyamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+      # Shown when a player is prevented from breaking a block during combat.
+      prevent-interaction: "<white>Savaş sırasında bloklarla etkileşime giremezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+      # Shown when a player is prevented from breaking a block during combat.
+      prevent-portal-creation: "<white>Savaş sırasında yeni bir geçit oluşturamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    items:
+      # Shown when a player is prevented from picking up an item during combat.
+      no-pickup: "<white>Savaş sırasında yerden eşya toplayamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+      # Shown when a player is prevented from dropping an item during combat.
+      no-dropping: "<white>Savaş sırasında yere eşya bırakamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    buckets:
+      # Shown when a player is prevented from emptying a bucket during combat.
+      no-empty: "<white>Savaş sırasında kova boşaltamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+      # Shown when a player is prevented from filling a bucket during combat.
+      no-fill: "<white>Savaş sırasında kova dolduramazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  damage-tagger:
+    # Shown when a player is tagged for an unknown damage type.
+    unknown-damage: "<white>Hasar aldığınız için savaşa girdiniz, çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+    # These messages are shown when a player is tagged for a known damage type.
+    # You can find a list of damage types here:
+    # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html
+    damage-type:
+      block-explosion: "<white>Patlama hasarı aldınız, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      contact: "<white>Kaktüs hasarı aldınız, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      cramming: "<white>Sıkışma hasarı alıyorsunuz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      custom: "<white>Özel bir hasar aldınız, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      drowning: "<white>Suda boğuluyorsunuz, lütfen oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      dryout: "<white>Susuzluk hasarı alıyorsunuz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      entity-explosion: "<white>End Kristali patlamasıyla savaşa girdiniz! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      fall: "<white>Düşme hasarı aldınız, lütfen oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      falling-block: "<white>Üzerinize blok düştü, lütfen oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      fire: "<white>Ateş hasarı aldınız, lütfen oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      fire-tick: "<white>Yanarak hasar alıyorsunuz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      fly-into-wall: "<white>Duvara hızla çarptınız, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      freeze: "<white>Donma hasarı alıyorsunuz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      hot-floor: "<white>Magma bloğundan hasar aldınız, çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      lava: "<white>Lav hasarı alıyorsunuz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      lightning: "<white>Yıldırım hasarı aldınız, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      magic: "<white>Büyü veya iksir hasarı aldınız, çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      melting: "<white>Erime hasarı alıyorsunuz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      poison: "<white>Zehir hasarı alıyorsunuz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      starvation: "<white>Açlık hasarı alıyorsunuz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      suffocation: "<white>Blok içinde boğuluyorsunuz, oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      void: "<white>Boşluğa düşüyorsunuz, lütfen oyundan çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      wither: "<white>Çürüme etkisiyle hasar alıyorsunuz, çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+      world-border: "<white>Dünya sınırından hasar alıyorsunuz, çıkmayın! <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+  newbie-helper:
+    togglepvp:
+      # Shown as the command output for '/togglepvp'.
+      self: "<dark_gray>▸</dark_gray> <gray>PvP Durumu</gray> <dark_gray>›</dark_gray> <white>{status}.</white>"
+
+      # Shown as the command output for '/togglepvp admin on/off <player>'.
+      admin: "<gray>{target} <white>adlı oyuncunun PvP durumu: <white>{status}. <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+
+      # Shown when the '/togglepvp' command is on cooldown.
+      cooldown: "<white>Bu komut için <#FF77FF>{time_left} <white>saniye beklemelisiniz. <dark_gray>(<#FFD84D>⌛</#FFD84D>)</dark_gray>"
+
+    # These messages are shown when pvp is disabled for any reason.
+    no-pvp:
+      self: "<white>PvP durumunuz kapalıyken kimseye saldıramazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+      other: "<white>Bu oyuncunun PvP durumu şu anda kapalı. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+      protected: "<white>Bu oyuncu başlangıç koruması altında bulunuyor. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    protection-disabled:
+      # Shown when newbie protection is disabled due to the player attacking another player.
+      attacker: "<white>Bir oyuncuya saldırdığınız için korumanız kalktı. <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+      # Shown when newbie protection expires.
+      expired: "<white>Başlangıç korumanızın süresi sona erdi. <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+    # Shown for the '/togglepvp check <player>' command.
+    check-format:
+      - "<dark_gray>▸ <gray>Oyuncu <dark_gray>› <white>{target}."
+      - "<dark_gray>▸</dark_gray> <gray>Koruma Durumu</gray> <dark_gray>›</dark_gray> <white>{protected}.</white>"
+      - "<dark_gray>▸</dark_gray> <gray>PvP Durumu</gray> <dark_gray>›</dark_gray> <white>{pvp}.</white>"
+
+  loot-protection:
+    # Shown when an enemy dies and their loot is protected.
+    enemy-died: "<gray>{enemy}</gray> <white>öldü; ganimet <#FF77FF>{time} <white>saniye korunacak. <dark_gray>(<#FFD84D>⌛</#FFD84D>)</dark_gray>"
+
+    # Shown when a player tries to pick up an item that is loot protected by the plugin.
+    protected: "<white>Bu ganimet için <#FF77FF>{time} <white>saniye beklemelisiniz. <dark_gray>(<#FFD84D>⌛</#FFD84D>)</dark_gray>"
+
+  citizens-compatibility:
+    # Shown when a player is prevented from joining the server due to their NPC still existing.
+    prevent-join: "<white>Savaş kopyanız kalkana dek sunucuya giremezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  disguise-compatibility:
+    # Shown when a disguise is removed from a player during combat.
+    remove-disguise: "<white>Savaşa girdiğiniz için kılık değiştirmeniz kalktı. <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+
+  essentials-compatibility:
+    # Shown when a teleport request is cancelled during combat.
+    prevent-teleport-request-self: "<white> Savaş sırasında ışınlanma isteği gönderemezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    # Shown when a teleport request is cancelled during combat.
+    prevent-teleport-request-other: "<white> Savaştaki oyuncuya ışınlanma isteği gönderemezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  marriagemaster-compatibility:
+    # Shown when a married player is prevented from teleporting to their partner during combat.
+    prevent-teleport-self: "<white>Savaş sırasında eşinize ışınlanamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    # Shown when a married player is prevented from teleporting to their partner during combat.
+    prevent-teleport-partner: "<white>Eşiniz savaştayken yanına ışınlanamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  huskhomes-compatibility:
+    prevent-teleport: "<white>Savaş sırasında başka bir yere ışınlanamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+  region-protection:
+    # Shown when a player tries to enter a no-pvp area during combat.
+    default-no-entry: &noEntryMessage "<white>Savaş sırasında güvenli bölgeye giremezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+    factions-no-entry: *noEntryMessage
+    griefdefender-no-entry: *noEntryMessage
+    griefprevention-no-entry: *noEntryMessage
+    kingdomsx-no-entry: *noEntryMessage
+    konquest-no-entry: *noEntryMessage
+    redprotect-no-entry: *noEntryMessage
+    residence-no-entry: *noEntryMessage
+    towny-no-entry: *noEntryMessage
+    husktowns-no-entry: *noEntryMessage
+    ultimateclaims-no-entry: *noEntryMessage
+
+    protectionstones:
+      prevent-area-creation: "<white>Savaş sırasında korumalı alan oluşturamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+      no-entry: *noEntryMessage
+
+    preciousstones:
+      prevent-field-creation: "<white>Savaş sırasında koruma alanı oluşturamazsınız. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+      no-entry: *noEntryMessage
+
+    worldguard:
+      no-entry-mob-combat: "<white>Savaş sırasında yaratık korumalı alana giremezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+      no-entry-player-combat: "<white>Savaş sırasında PvP kapalı alana giremezsiniz. <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+      no-entry-unknown-combat: *noEntryMessage
+
+    lands:
+      no-entry: *noEntryMessage
+      war-disable-newbie-protection: "<white>Savaş ilan edildiği için PvP zorunlu olarak açıldı. <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"

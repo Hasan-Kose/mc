@@ -1,0 +1,184 @@
+# -----------------------------------------------------------
+#  Categories
+#  ----------
+#
+#  Categories are a way of grouping quests.
+#  When a player uses /quests, a menu of categories will be presented to them.
+#  When a player clicks on a category, a list of quests under that category will show.
+#  If categories are disabled, all quests will be shown under one big GUI.
+#  Players can access specific categories by command using /quests c [category].
+#  If a quest does not have a category, it will not be shown.
+# -----------------------------------------------------------
+categories:
+  hunter:
+    display:
+      name: "&#33EEBB&lAvcı Görevleri"
+      lore:
+        - "&r&8· &7Yaban yaratıkları avlayarak tüm avcı"
+        - "&r&8· &7görevlerini tamamlayın ve akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#FF5C5CZor · Yüksek Tehlike&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:hunter_completed%&7/&#FF77FF%quests_category:hunter_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:hunter_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 190
+  mining:
+    display:
+      name: "&#33EEBB&lMadencilik Görevleri"
+      lore:
+        - "&r&8· &7Değerli madenleri kazıp tüm madencilik"
+        - "&r&8· &7görevlerini bitirin ve akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#FFA94DOrta · Yer Altı Keşfi&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:mining_completed%&7/&#FF77FF%quests_category:mining_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:mining_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 191
+  blacksmith:
+    display:
+      name: "&#33EEBB&lDemirci Görevleri"
+      lore:
+        - "&r&8· &7Ekipman üretip geliştirerek tüm demirci"
+        - "&r&8· &7görevlerini tamamlayın ve akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#FFA94DOrta · Zanaat Üretimi&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:blacksmith_completed%&7/&#FF77FF%quests_category:blacksmith_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:blacksmith_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 192
+  building:
+    display:
+      name: "&#33EEBB&lİnşaat Görevleri"
+      lore:
+        - "&r&8· &7Sağlam yapılar inşa ederek tüm inşaat"
+        - "&r&8· &7görevlerini tamamlayın ve akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#5CFF8AKolay · Mimari Gelişim&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:building_completed%&7/&#FF77FF%quests_category:building_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:building_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 193
+  farming:
+    display:
+      name: "&#33EEBB&lÇiftçilik Görevleri"
+      lore:
+        - "&r&8· &7Tarım ürünleri yetiştirip tüm çiftçilik"
+        - "&r&8· &7görevlerini bitirin ve akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#5CFF8AKolay · Tarım Hasadı&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:farming_completed%&7/&#FF77FF%quests_category:farming_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:farming_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 194
+  fishing:
+    display:
+      name: "&#33EEBB&lBalıkçılık Görevleri"
+      lore:
+        - "&r&8· &7Nadir deniz balıkları tutarak balıkçılık"
+        - "&r&8· &7görevlerini bitirin ve akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#FFA94DOrta · Deniz Avcılığı&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:fishing_completed%&7/&#FF77FF%quests_category:fishing_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:fishing_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 195
+  lumberjack:
+    display:
+      name: "&#33EEBB&lOduncu Görevleri"
+      lore:
+        - "&r&8· &7Ormandaki ağaçları keserek tüm oduncu"
+        - "&r&8· &7görevlerini tamamlayın ve akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#5CFF8AKolay · Orman İşçiliği&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:lumberjack_completed%&7/&#FF77FF%quests_category:lumberjack_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:lumberjack_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 196
+  enchanting:
+    display:
+      name: "&#33EEBB&lBüyücülük Görevleri"
+      lore:
+        - "&r&8· &7Silahları büyüleyerek tüm büyücülük"
+        - "&r&8· &7görevlerini bitirin ve akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#FFA94DOrta · Büyü Ustalığı&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:enchanting_completed%&7/&#FF77FF%quests_category:enchanting_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:enchanting_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 197
+  brewer:
+    display:
+      name: "&#33EEBB&lSimyacı Görevleri"
+      lore:
+        - "&r&8· &7Özel iksirler hazırlayarak tüm simyacı"
+        - "&r&8· &7görevlerini tamamlayın ve akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#FFA94DOrta · İksir Sanatı&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:brewer_completed%&7/&#FF77FF%quests_category:brewer_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:brewer_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 198
+  smelter:
+    display:
+      name: "&#33EEBB&lEritici Görevleri"
+      lore:
+        - "&r&8· &7Sıcak ocakta maden eriterek tüm eritici"
+        - "&r&8· &7görevlerini tamamlayın ve akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#5CFF8AKolay · Ocak İşleme&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:smelter_completed%&7/&#FF77FF%quests_category:smelter_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:smelter_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 199
+  misc:
+    display:
+      name: "&#33EEBB&lÇeşitli Görevler"
+      lore:
+        - "&r&8· &7Farklı alanlardaki zorlu görevleri"
+        - "&r&8· &7tamamlayarak yüksek akçe kazanın."
+        - " "
+        - "&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪ ʙɪʟɢɪʟᴇʀɪ"
+        - "&r&8▸ &7Zorluk Derecesi &8› &#FF5C5CZor · Özel Mücadele&f."
+        - "&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%quests_category:misc_completed%&7/&#FF77FF%quests_category:misc_all% &fgörev."
+        - "&r&8▸ &7Devam Eden Görev &8› &#FF77FF%quests_category:misc_started% &faktif görev."
+        - " "
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"
+      custommodeldata: 200
+  battlepass:
+    hidden: true
+    display:
+      name: "&#33EEBB&lBattlepass"
+      lore:
+        - "&r&f &#5CFF8A➥ &fKategoriyi açmak için &#FFD84Dsol tıklayın&7."
+      type: "PAPER"

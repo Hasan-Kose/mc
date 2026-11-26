@@ -1,0 +1,49 @@
+# Configuration for the normal Sell GUI, shown when /emf shop is used, before clicking a sell button.
+
+title: <white>七七七七七七七七七七七七七
+layout:
+- iiiiiiiii
+- iiiiiiiii
+- iiiiiiiii
+- ' sss aaa '
+filler: air
+# The character to use for the slots where players can place fish.
+deposit-character: i
+
+sell-item:
+  item:
+    material: PAPER
+    displayname: <#5ec946><bold>sᴀᴛ
+    lore:
+    - <gray>ᴛᴜᴛᴛᴜɢᴜɴᴜᴢ ʙᴀʟıᴋʟᴀʀı ᴘᴀʀᴀʏʟᴀ
+    - <gray>sᴀᴛᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.
+    - ''
+    - <white> <yellow>sᴀᴛᴍᴀᴋ ɪçɪɴ sᴏʟ ᴛıᴋʟᴀʏıɴ.
+    - <white> <red>ɪᴘᴛᴀʟ ᴇᴛᴍᴇᴋ ɪçɪɴ sᴀɢ ᴛıᴋʟᴀʏıɴ.
+    custom-model-data: 100009
+  character: s
+  click-action:
+    left: sell-shop-confirm
+    right: full-exit
+
+sell-all-item:
+  item:
+    material: PAPER
+    displayname: <#028bdb><bold>ᴛüᴍüɴü sᴀᴛ
+    lore:
+    - <gray>ᴇɴᴠᴀɴᴛᴇʀɪɴɪᴢᴅᴇᴋɪ ᴛüᴍ ʙᴀʟıᴋʟᴀʀı
+    - <gray>ᴘᴀʀᴀʏʟᴀ sᴀᴛᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.
+    - ''
+    - '<dark_gray>▪ <gray>sᴀᴛış ғɪʏᴀᴛı: </gray>{sell-all-price}'
+    - ''
+    - <white> <yellow>ᴛüᴍüɴü sᴀᴛᴍᴀᴋ ɪçɪɴ sᴏʟ ᴛıᴋʟᴀʏıɴ.
+    - <white> <red>ɪᴘᴛᴀʟ ᴇᴛᴍᴇᴋ ɪçɪɴ sᴀɢ ᴛıᴋʟᴀʏıɴ.
+    custom-model-data: 100009
+  character: a
+  click-action:
+    left: sell-inventory-confirm
+    right: full-exit
+
+# ATTENTION ATTENTION ATTENTION
+# DO NOT EDIT THIS VALUE OR THINGS WILL BREAK!!!
+version: 1

@@ -1,0 +1,166 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'profile':
+    material: head-%player_name%
+    model_data: 8
+    amount: 1
+    slot: 20
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lᴘʀᴏғɪʟɪɴɪᴢ'
+    lore:
+      - '&r&8· &7Oyun istatistiklerinizi inceleyip profilinizin'
+      - '&r&8· &7görünümünü dilediğiniz gibi ayarlarsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇsᴀʙ öᴢᴇᴛɪ'
+      - '&r&8▸ &7Akçe Bakiyesi &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Altın Bakiyesi &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fProfil menüsünü açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] profile'
+
+  'profile1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 19
+      - 21
+      - 28
+      - 29
+      - 30
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lᴘʀᴏғɪʟɪɴɪᴢ'
+    lore:
+      - '&r&8· &7Oyun istatistiklerinizi inceleyip profilinizin'
+      - '&r&8· &7görünümünü dilediğiniz gibi ayarlarsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇsᴀʙ öᴢᴇᴛɪ'
+      - '&r&8▸ &7Akçe Bakiyesi &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Altın Bakiyesi &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fProfil menüsünü açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] profile'
+
+  'guide':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 14
+      - 15
+      - 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Sunucunun sistemlerini adım adım anlatır;'
+      - '&r&8· &7yeni başlayanlar önce buraya bakmalıdır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &7Ekonomi &8› &fAkçe, altın, ruh, mezat ve takas.'
+      - '&r&8▸ &7Gelişim &8› &fMeslekler, yetenekler ve görevler.'
+      - '&r&8▸ &7Kapsam &8› &fİki sayfada toplam &#FF77FF39&f konu başlığı.'
+      - ' '
+      - '&r&#5CFF8A➥ &fRehberin ilk sayfasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] guide_1'
+
+  'warps':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 23
+      - 24
+      - 25
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Spawn çevresindeki arena, dükkân ve'
+      - '&r&8· &7etkinlik noktalarına hızlıca ışınlanırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴏᴋᴛᴀʟᴀʀ'
+      - '&r&8▸ &7Savaş &8› &fArena ve zindan girişleri bir arada.'
+      - '&r&8▸ &7Ekonomi &8› &fÇiftçi, balıkçı ve mobilya noktaları.'
+      - '&r&8▸ &7Eğlence &8› &fOyun salonu, kasalar ve AFK alanı.'
+      - ' '
+      - '&r&#5CFF8A➥ &fWarp listesini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] warps'
+
+  'kits':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 32
+      - 33
+      - 34
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Savaş, inşaat ve keşif için hazırlanmış'
+      - '&r&8· &7paketleri ücretsiz olarak teslim alırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋɪᴛ ᴛüʀʟᴇʀɪ'
+      - '&r&8▸ &7Normal &8› &fBeş kit, 24 veya 48 saatte bir.'
+      - '&r&8▸ &7Rütbeli &8› &fBeş rütbe kiti, her 7 günde bir.'
+      - '&r&8▸ &7Önizleme &8› &fİçerik, sağ tıklayarak incelenir.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKit menüsünü açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] kits'
+
+  'settings':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 41
+      - 42
+      - 43
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Skor tablosundan sohbet bildirimlerine kadar'
+      - '&r&8· &7oyun deneyiminizi kendinize göre uyarlarsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀʏᴀʀ ɢʀᴜᴘʟᴀʀı'
+      - '&r&8▸ &7Arayüz &8› &fSkor tablosu ve meslek çubuğu.'
+      - '&r&8▸ &7Ekonomi &8› &fÖdemeler, ödeme onayı ve takas.'
+      - '&r&8▸ &7Sohbet &8› &fBahsetmeler, oyunlar ve duyurular.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAyarlar menüsünü açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] settings_1'

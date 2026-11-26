@@ -1,0 +1,31 @@
+tasks:
+  smelt:
+    type: "smelting"
+    amount: 32
+    item: COOKED_PORKCHOP
+display:
+  name: "&#33EEBB&lEritici ▪ Domuz Pirzolası I"
+  lore-normal:
+    - "&r&8· &7Ocakta eritip aldığınız her ürün, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF32 &fDomuz Pirzolası pişirin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF3&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF250 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:smelter31cookedporkchop_task:smelt_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:smelter31cookedporkchop_task:smelt_goal}_fullbar:&f% &#FF77FF{smelt:progress}&7/&#FF77FF32 &feritildi."
+  type: "PORKCHOP"
+rewards:
+  - "eco give {player} 250"
+progress-placeholders:
+  '*': "&#FF77FF{smelt:progress}&7/&#FF77FF32 &feritildi"
+options:
+  category: "smelter"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 31

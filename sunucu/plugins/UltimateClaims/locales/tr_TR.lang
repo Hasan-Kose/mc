@@ -1,0 +1,227 @@
+# ═══════════════════════════════════════════════════════════
+#  UltimateClaims — GRAINLORD Türkçe dil dosyası (resmî dil)
+#  Biçim: MiniMessage ve & renk kodları. Menülerde HEX renkler 16 renge düşer.
+#  %claim%, %name%, %time% gibi değişkenleri eklenti doldurur, silmeyin.
+#  Menü açıklamalarında satır ayırıcı | karakteridir. banslore, memberslore ve
+#  settingslore anahtarlarında satır ayırıcı yeni satırdır (\n).
+#  Bu dosyada noktalı virgül kullanmayın, eklenti onu siler.
+# ═══════════════════════════════════════════════════════════
+
+# Genel Mesajlar
+
+general:
+  nametag:
+    prefix: "<b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>"
+  word:
+    none: "Yok"
+  status:
+    true: "<white>Açık.</white> <dark_gray>(<green>✔</green>)</dark_gray>"
+    false: "<white>Kapalı.</white> <dark_gray>(<red>✘</red>)</dark_gray>"
+  claim:
+    defaultname: "%name% Arazisi"
+    powercell:
+      low: "<red><b>ɢüç ᴛüᴋᴇɴᴅɪ</b></red> <dark_gray>(<red>✘</red>)</dark_gray>"
+      message: "<green><b>ᴀʀᴀᴢɪ ɢüᴄü</b></green> <dark_gray>›</dark_gray> <white>%time%</white>"
+    dissolve: "<gray><#A8E063>%claim%</#A8E063> adlı arazi silindi.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  notanumber: "<gray><white>%value%</white> geçerli bir tam sayı değil.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  notenoughfunds: "<gray>Bu işlem için yeterli paranız yok.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  notenoughfundspowercell: "<gray>Çekirdekte yalnızca <#A8E063>%balance%</#A8E063> para bulunuyor.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  powercellrecipe: "<green><b>çᴇᴋɪʀᴅᴇᴋ ᴛᴀʀɪғɪ</b></green>"
+  interface:
+    exit: "<red><b>çɪᴋɪş</b></red>"
+    back: "<green><b>ɢᴇʀɪ ᴅöɴ</b></green>"
+    next: "<green><b>sᴏɴʀᴀᴋɪ sᴀʏғᴀ</b></green>"
+    previous: "<green><b>öɴᴄᴇᴋɪ sᴀʏғᴀ</b></green>"
+    current: "<dark_gray><st>                                            </st></dark_gray>|<dark_gray>▸</dark_gray> <gray>Mevcut</gray> <dark_gray>›</dark_gray> <white>%current%.</white>|<dark_gray><st>                                            </st></dark_gray>|<green>➠</green> <white>Değiştirmek için <yellow>tıklayın</yellow><gray>.</gray></white>"
+
+# Komut Mesajları
+
+command:
+  general:
+    notapartclaim: "<gray>Bu adda üyesi olduğunuz bir arazi yok.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    noclaim: "<gray>Bu işlem için bir arazinizin olması gerekir.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    noplayer: "<gray>Bu oyuncu bulunamadı veya çevrim içi değil.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    notinclaim: "<gray>Bu oyuncu arazinizin üyesi değil.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    claimed: "<gray>Bu bölge zaten sahiplenilmiş.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    notclaimed: "<gray>Bulunduğunuz bölge hiçbir araziye ait değil.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    notyourclaim: "<gray>Bu bölge başka bir oyuncuya ait.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  invite:
+    invited: "<dark_gray><st>                                                                    </st></dark_gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>                      <#43B047>❖</#43B047> <b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ ᴅᴀᴠᴇᴛɪ</gradient></b> <#43B047>❖</#43B047><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>             <gray><#A8E063>%claim%</#A8E063> adlı araziye davet edildiniz.</gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>                   <dark_gray>▸</dark_gray> <gray>Kabul</gray> <dark_gray>›</dark_gray> <white>/c accept yazın.</white><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray> <dark_gray><st>                                                                    </st></dark_gray>"
+    invite: "<gray><white>%name%</white> adlı oyuncuyu arazinize davet ettiniz.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    notself: "<gray>Kendinizi davet edemezsiniz.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    already: "<gray>Bu oyuncu zaten arazinizin üyesi.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    alreadyinvited: "<gray>Bu oyuncunun yanıt bekleyen bir daveti zaten var.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  addmember:
+    added: "<gray><#A8E063>%claim%</#A8E063> adlı araziye üye olarak eklendiniz.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    add: "<gray><white>%name%</white> adlı oyuncu arazinize üye olarak eklendi.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+  kick:
+    kicked: "<gray><#A8E063>%claim%</#A8E063> adlı araziden çıkarıldınız.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    kick: "<gray><white>%name%</white> adlı oyuncu arazinizden çıkarıldı.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    notself: "<gray>Bu işlemi kendinize uygulayamazsınız.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  ban:
+    notself: "<gray>Bu işlemi kendinize uygulayamazsınız.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    banned: "<gray><#A8E063>%claim%</#A8E063> adlı araziden yasaklandınız.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    ban: "<gray><white>%name%</white> adlı oyuncu arazinizden yasaklandı.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+  unban:
+    unbanned: "<gray><#A8E063>%claim%</#A8E063> adlı arazideki yasağınız kaldırıldı.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    unban: "<gray><white>%name%</white> adlı oyuncunun yasağı kaldırıldı.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    notself: "<gray>Bu işlemi kendinize uygulayamazsınız.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  accept:
+    none: "<gray>Kabul edebileceğiniz bir davet yok.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    success: "<gray>Artık <#A8E063>%claim%</#A8E063> adlı arazinin üyesisiniz.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    accepted: "<gray><white>%name%</white> adlı oyuncu davetinizi kabul etti.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    maxed: "<gray>Bu arazi üye sınırına ulaştı.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  claim:
+    success: "<gray>Bulunduğunuz bölge arazinize eklendi.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    newregion: "<gray>Arazinize yeni bir parça eklendi.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    maxregions: "<gray>Arazinize ayrı bir parça ekleyemezsiniz.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    nocell: "<gray>Genişlemek için önce güç çekirdeğini kurun.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    noregion: "<gray>Korumalı bir alanda arazi kuramazsınız.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    info: "<dark_gray><st>                                                                    </st></dark_gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>                     <#43B047>❖</#43B047> <b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ ᴋᴜʀᴜʟᴅᴜ</gradient></b> <#43B047>❖</#43B047><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>     <gray>Çekirdeği <#A8E063>%time%</#A8E063> içinde kurmazsanız arazi silinir.</gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>                   <dark_gray>▸</dark_gray> <gray>Tarif</gray> <dark_gray>›</dark_gray> <white>/c recipe yazın.</white><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>           <dark_gray>▸</dark_gray> <gray>Kurulum</gray> <dark_gray>›</dark_gray> <white>Tek sandığın ortasına dizin.</white><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>        <dark_gray>▸</dark_gray> <gray>Yakıt</gray> <dark_gray>›</dark_gray> <white>Demir, elmas veya netherit kullanın.</white><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray> <dark_gray><st>                                                                    </st></dark_gray>"
+    nottouching: "<gray>Yeni bölge arazinize bitişik olmalıdır.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    toomany: "<gray>Arazinize en fazla <#A8E063>%amount%</#A8E063> bölge ekleyebilirsiniz.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    disabledworld: "<gray>Bu dünyada arazi kurulamaz.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  unclaim:
+    success: "<gray>Bulunduğunuz bölge arazinizden çıkarıldı.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    powercell: "<gray>Çekirdeğin bulunduğu bölge bırakılamaz.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  removeclaim:
+    success: "<gray><#A8E063>%claim%</#A8E063> adlı arazi kaldırıldı.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+  transferownership:
+    success: "<gray><#A8E063>%claim%</#A8E063> adlı arazinin sahipliği devredildi.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    failed: "<gray><#A8E063>%claim%</#A8E063> adlı arazinin sahipliği devredilemedi.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  leave:
+    youleft: "<gray><#A8E063>%claim%</#A8E063> adlı araziden ayrıldınız.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    left: "<gray><white>%player%</white> adlı oyuncu arazinizden ayrıldı.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    owner: "<gray>Sahibi olduğunuz araziden ayrılamazsınız.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  lock:
+    locked: "<gray>Araziniz kilitlendi, yalnızca üyeler girebilir.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    unlocked: "<gray>Arazinizin kilidi açıldı.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    lockedother: "<gray>Arazi kilitlendi.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    unlockedother: "<gray>Arazinin kilidi açıldı.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+  sethome:
+    set: "<gray>Arazi eviniz bulunduğunuz konuma ayarlandı.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+  name:
+    set: "<gray>Arazi adı <#A8E063>%name%</#A8E063> olarak değiştirildi.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    toolong: "<gray>Arazi adı en fazla <#A8E063>%max%</#A8E063> karakter olabilir.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  home:
+    none: "<gray>Bu arazinin evi ayarlanmamış.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    success: "<gray>Arazi evine ışınlandınız.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+  show:
+    start: "<gray>Arazi sınırları gösteriliyor.</gray> <dark_gray>(<green>✔</green>)</dark_gray>"
+    stop: "<gray>Arazi sınırları gizlendi.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+
+# Komut Açıklamaları (/c yardım listesi)
+
+commands:
+  accept: "Son arazi davetini kabul eder."
+  addmember: "Oyuncuyu doğrudan üye yapar."
+  ban: "Oyuncuyu arazinizden yasaklar."
+  claim: "Bulunduğunuz bölgeyi sahiplenir."
+  dissolve: "Arazinizi tamamen siler."
+  home: "Arazi evine ışınlar."
+  invite: "Oyuncuyu arazinize davet eder."
+  kick: "Üyeyi arazinizden çıkarır."
+  leave: "Üyesi olduğunuz araziden ayrılmanızı sağlar."
+  lock: "Arazinizi kilitler veya kilidini açar."
+  name: "Arazinize ad verir."
+  recipe: "Güç çekirdeği tarifini gösterir."
+  reload: "Ayarları ve dil dosyasını yeniden yükler."
+  sethome: "Arazi evini bulunduğunuz yere ayarlar."
+  setspawn: "Arazilerden atılan oyuncuların gideceği noktayı ayarlar."
+  settings: "Eklenti ayarlarını açar."
+  show: "Arazi sınırlarını gösterir veya gizler."
+  unban: "Oyuncunun yasağını kaldırır."
+  unclaim: "Bulunduğunuz bölgeyi arazinizden çıkarır."
+  admin:
+    lock: "Bulunduğunuz araziyi kilitler veya kilidini açar."
+    name: "Bulunduğunuz arazinin adını değiştirir."
+    removeclaim: "Bulunduğunuz araziyi kaldırır."
+    transferownership: "Bulunduğunuz araziyi başka bir oyuncuya devreder."
+
+# Menü Metinleri
+
+interface:
+  powercell:
+    economytitle: "<green><b>ᴘᴀʀᴀ ɢüᴄü</b></green> <dark_gray>›</dark_gray> <white>%time%</white>"
+    economylore: "<dark_gray><st>                                            </st></dark_gray>|<dark_gray>▸</dark_gray> <gray>Bakiye</gray> <dark_gray>›</dark_gray> <white>%balance%.</white>|<dark_gray><st>                                            </st></dark_gray>|<green>➠</green> <white>Yatırmak için <yellow>sol tıklayın</yellow><gray>.</gray></white>|<green>➠</green> <white>Çekmek için <red>sağ tıklayın</red><gray>.</gray></white>"
+    valuablestitle: "<green><b>ʏᴀᴋɪᴛ ɢüᴄü</b></green> <dark_gray>›</dark_gray> <white>%time%</white>"
+    totaltitle: "<green><b>ᴛᴏᴘʟᴀᴍ ɢüç</b></green> <dark_gray>›</dark_gray> <white>%time%</white>"
+    addfunds: "<gray>Yatırmak istediğiniz tutarı sohbete yazın.</gray> <dark_gray>(<yellow>⌛</yellow>)</dark_gray>"
+    takefunds: "<gray>Çekmek istediğiniz tutarı sohbete yazın.</gray> <dark_gray>(<yellow>⌛</yellow>)</dark_gray>"
+    infotitle: "<green><b>ᴀʀᴀᴢɪ ʙɪʟɢɪʟᴇʀɪ</b></green>"
+    infolore: "<dark_gray><st>                                            </st></dark_gray>|<dark_gray>▸</dark_gray> <gray>Bölge Sayısı</gray> <dark_gray>›</dark_gray> <white>%chunks%.</white>|<dark_gray>▸</dark_gray> <gray>Üye Sayısı</gray> <dark_gray>›</dark_gray> <white>%members%.</white>|<dark_gray><st>                                            </st></dark_gray>|<green>➠</green> <white>Erişim kaydı için <yellow>tıklayın</yellow><gray>.</gray></white>"
+    banstitle: "<green><b>ʏᴀsᴀᴋʟɪʟᴀʀ</b></green>"
+    banslore: "<dark_gray><st>                                            </st></dark_gray>\n<gray>Yasaklı oyuncuları görüntüleyin.</gray>\n<dark_gray><st>                                            </st></dark_gray>\n<green>➠</green> <white>Açmak için <yellow>tıklayın</yellow><gray>.</gray></white>"
+    memberstitle: "<green><b>üʏᴇʟᴇʀ</b></green>"
+    memberslore: "<dark_gray><st>                                            </st></dark_gray>\n<gray>Üye ve ziyaretçileri görüntüleyin.</gray>\n<dark_gray><st>                                            </st></dark_gray>\n<green>➠</green> <white>Açmak için <yellow>tıklayın</yellow><gray>.</gray></white>"
+    settingstitle: "<green><b>ᴀʏᴀʀʟᴀʀ</b></green>"
+    settingslore: "<dark_gray><st>                                            </st></dark_gray>\n<gray>Arazi kurallarını düzenleyin.</gray>\n<dark_gray><st>                                            </st></dark_gray>\n<green>➠</green> <white>Açmak için <yellow>tıklayın</yellow><gray>.</gray></white>"
+  members:
+    title: "<black><b>ᴀʀᴀᴢɪ</b></black> <dark_gray>┃ Üyeler</dark_gray>"
+    statslore: "<dark_gray><st>                                            </st></dark_gray>|<dark_gray>▸</dark_gray> <gray>Toplam Kişi</gray> <dark_gray>›</dark_gray> <white>%totalmembers%.</white>|<dark_gray>▸</dark_gray> <gray>Üye</gray> <dark_gray>›</dark_gray> <white>%members%.</white>|<dark_gray>▸</dark_gray> <gray>Üye Sınırı</gray> <dark_gray>›</dark_gray> <white>%maxmembers%.</white>|<dark_gray><st>                                            </st></dark_gray>"
+    skulllore: "<dark_gray><st>                                            </st></dark_gray>|<dark_gray>▸</dark_gray> <gray>Rol</gray> <dark_gray>›</dark_gray> <white>%role%.</white>|<dark_gray>▸</dark_gray> <gray>Oynama Süresi</gray> <dark_gray>›</dark_gray> <white>%playtime%.</white>|<dark_gray>▸</dark_gray> <gray>Üyelik Tarihi</gray> <dark_gray>›</dark_gray> <white>%membersince%.</white>|<dark_gray><st>                                            </st></dark_gray>"
+    changetypetitle: "<green><b>ʀᴏʟ ғɪʟᴛʀᴇsɪ</b></green>"
+    changetypelore: "<dark_gray><st>                                            </st></dark_gray>|<dark_gray>▸</dark_gray> <gray>Mevcut</gray> <dark_gray>›</dark_gray> <white>%current%.</white>|<dark_gray><st>                                            </st></dark_gray>|<green>➠</green> <white>Değiştirmek için <yellow>tıklayın</yellow><gray>.</gray></white>"
+    statstitle: "<green><b>ɪsᴛᴀᴛɪsᴛɪᴋʟᴇʀ</b></green>"
+    changesorttitle: "<green><b>sɪʀᴀʟᴀᴍᴀ</b></green>"
+    changesortlore: "<dark_gray><st>                                            </st></dark_gray>|<dark_gray>▸</dark_gray> <gray>Mevcut</gray> <dark_gray>›</dark_gray> <white>%current%.</white>|<dark_gray><st>                                            </st></dark_gray>|<green>➠</green> <white>Değiştirmek için <yellow>tıklayın</yellow><gray>.</gray></white>"
+    visitorsettingstitle: "<green><b>ᴢɪʏᴀʀᴇᴛçɪ ɪᴢɪɴʟᴇʀɪ</b></green>"
+    visitorsettingslore: "<dark_gray><st>                                            </st></dark_gray>|<gray>Ziyaretçi yetkilerini düzenleyin.</gray>|<dark_gray><st>                                            </st></dark_gray>|<green>➠</green> <white>Açmak için <yellow>tıklayın</yellow><gray>.</gray></white>"
+    membersettingstitle: "<green><b>üʏᴇ ɪᴢɪɴʟᴇʀɪ</b></green>"
+    membersettingslore: "<dark_gray><st>                                            </st></dark_gray>|<gray>Üye yetkilerini düzenleyin.</gray>|<dark_gray><st>                                            </st></dark_gray>|<green>➠</green> <white>Açmak için <yellow>tıklayın</yellow><gray>.</gray></white>"
+  permsettings:
+    title: "<black><b>ᴀʀᴀᴢɪ</b></black> <dark_gray>┃ Rol İzinleri</dark_gray>"
+    breaktitle: "<green><b>ʙʟᴏᴋ ᴋɪʀᴍᴀ</b></green>"
+    placetitle: "<green><b>ʙʟᴏᴋ ᴋᴏʏᴍᴀ</b></green>"
+    interacttitle: "<green><b>ᴇᴛᴋɪʟᴇşɪᴍ</b></green>"
+    mobkilltitle: "<green><b>ʏᴀʀᴀᴛɪᴋ öʟᴅüʀᴍᴇ</b></green>"
+    redstonetitle: "<green><b>ᴋɪᴢɪʟᴛᴀş</b></green>"
+    doorstitle: "<green><b>ᴋᴀᴘɪʟᴀʀ</b></green>"
+    tradingtitle: "<green><b>ᴛɪᴄᴀʀᴇᴛ</b></green>"
+  bans:
+    title: "<black><b>ᴀʀᴀᴢɪ</b></black> <dark_gray>┃ Yasaklılar</dark_gray>"
+    infotitle: "<green><b>ʙɪʟɢɪ</b></green>"
+    skulllore: "<dark_gray><st>                                            </st></dark_gray>|<dark_gray>▸</dark_gray> <gray>Durum</gray> <dark_gray>›</dark_gray> <white>Yasaklı.</white> <dark_gray>(<red>✘</red>)</dark_gray>|<dark_gray><st>                                            </st></dark_gray>|<green>➠</green> <white>Yasağı kaldırmak için <yellow>tıklayın</yellow><gray>.</gray></white>"
+    infolore: "<dark_gray><st>                                            </st></dark_gray>|<dark_gray>▸</dark_gray> <gray>Yasaklı Oyuncu</gray> <dark_gray>›</dark_gray> <white>%bancount%.</white>|<dark_gray><st>                                            </st></dark_gray>"
+  settings:
+    title: "<black><b>ᴀʀᴀᴢɪ</b></black> <dark_gray>┃ Ayarlar</dark_gray>"
+    hostilemobspawningtitle: "<green><b>ᴄᴀɴᴀᴠᴀʀ ᴅᴏɢᴍᴀsɪ</b></green>"
+    firespreadtitle: "<green><b>ᴀᴛᴇş ʏᴀʏɪʟᴍᴀsɪ</b></green>"
+    pvptitle: "<green><b>ᴘᴠᴘ</b></green>"
+    mobgriefingtitle: "<green><b>ʏᴀʀᴀᴛɪᴋ ᴛᴀʜʀɪʙᴀᴛɪ</b></green>"
+    leafdecaytitle: "<green><b>ʏᴀᴘʀᴀᴋ çüʀüᴍᴇsɪ</b></green>"
+    tnttitle: "<green><b>ᴛɴᴛ ʜᴀsᴀʀɪ</b></green>"
+    flytitle: "<green><b>ᴜçᴜş</b></green>"
+  recipe:
+    title: "<black><b>ᴀʀᴀᴢɪ</b></black> <dark_gray>┃ Çekirdek Tarifi</dark_gray>"
+  role:
+    all: "Tümü"
+    owner: "Sahip"
+    member: "Üye"
+    visitor: "Ziyaretçi"
+  sortingmode:
+    default: "Varsayılan"
+    playtime: "Oynama Süresi"
+    membersince: "Üyelik Tarihi"
+  audits:
+    title: "<black><b>ᴀʀᴀᴢɪ</b></black> <dark_gray>┃ Erişim Kaydı</dark_gray>"
+    entryname: "<green><b>%who%</b></green>"
+    entrylore: "<dark_gray><st>                                            </st></dark_gray>|<dark_gray>▸</dark_gray> <gray>Zaman</gray> <dark_gray>›</dark_gray> <white>%when% önce.</white>|<dark_gray><st>                                            </st></dark_gray>"
+
+# Olay Mesajları
+
+event:
+  general:
+    nopermission: "<gray>Bu arazide bunu yapmaya yetkiniz yok.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  invite:
+    expired: "<gray>Arazi daveti zaman aşımına uğradı.</gray> <dark_gray>(<yellow>⌛</yellow>)</dark_gray>"
+  claim:
+    enter: "<gray>Giriş</gray> <dark_gray>›</dark_gray> <#A8E063>%claim%</#A8E063>"
+    exit: "<gray>Çıkış</gray> <dark_gray>›</dark_gray> <gray>%claim%</gray>"
+    locked: "<gray>Bu araziye giremezsiniz.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+  powercell:
+    success: "<dark_gray><st>                                                                    </st></dark_gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>               <#43B047>❖</#43B047> <b><gradient:#43B047:#A8E063>ɢüç çᴇᴋɪʀᴅᴇɢɪ ᴋᴜʀᴜʟᴅᴜ</gradient></b> <#43B047>❖</#43B047><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>     <gray>Arazinizi korumak için çekirdeği düzenli besleyin.</gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>        <dark_gray>▸</dark_gray> <gray>Yakıt</gray> <dark_gray>›</dark_gray> <white>Demir, elmas veya netherit kullanın.</white><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>                <dark_gray>▸</dark_gray> <gray>Menü</gray> <dark_gray>›</dark_gray> <white>Çekirdeğe sağ tıklayın.</white><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray> <dark_gray><st>                                                                    </st></dark_gray>"
+    failopen: "<gray>Bu güç çekirdeğini yalnızca arazi üyeleri açabilir.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"
+    lowpower: "<dark_gray><st>                                                                    </st></dark_gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>                       <#43B047>❖</#43B047> <b><gradient:#43B047:#A8E063>ɢüç ᴛüᴋᴇɴᴅɪ</gradient></b> <#43B047>❖</#43B047><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>              <gray><#A8E063>%claim%</#A8E063> adlı arazinin gücü tükendi.</gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>   <gray>Yakıt eklemezseniz arazi kısa süre içinde silinir.</gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray> <dark_gray><st>                                                                    </st></dark_gray>"
+    superpower: "<dark_gray><st>                                                                    </st></dark_gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>                         <#43B047>❖</#43B047> <b><gradient:#43B047:#A8E063>sᴏɴ ᴜʏᴀʀɪ</gradient></b> <#43B047>❖</#43B047><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>              <gray>Araziniz 10 dakika içinde silinecek.</gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray>                 <gray>Çekirdeğe hemen yakıt ekleyin.</gray><newline><b><gradient:#43B047:#A8E063>ᴀʀᴀᴢɪ</gradient></b> <dark_gray>┃</dark_gray> <dark_gray><st>                                                                    </st></dark_gray>"
+    destroyed: "<gray>Çekirdek kaldırıldı, <#A8E063>%balance%</#A8E063> para iade edildi.</gray> <dark_gray>(<red>✘</red>)</dark_gray>"

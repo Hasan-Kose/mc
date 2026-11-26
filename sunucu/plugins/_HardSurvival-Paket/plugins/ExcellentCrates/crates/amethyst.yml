@@ -1,0 +1,637 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ KASA · AMETHYST
+#  Canlıdan türetildi. Beklenen değer (Çakıl) 2447 → 1785 ⛃ (hedef 1800); ölçek 0.875.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+Name: '#b00eebAmethyst Kasası'
+Description: []
+ItemProvider:
+  Provider: vanilla
+  Data:
+    Value: '{components:{"minecraft:custom_name":''{"bold":false,"extra":["Amethyst Crate"],"italic":false,"obfuscated":false,"strikethrough":false,"text":"","underlined":false}'',"minecraft:profile":{id:[I;-850160402,1534147744,-2009838519,1945945916],name:"1ff041976a09dd05",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWZmMDQxOTc2YTA5ZGQwNTNlM2QxZDRlNjExYWFjMDk1OTRkNzRmYzcxYTBlYzRkYTAxMTA0MTZkMzE3ZGJhOCJ9fX0="}]}},count:1,id:"minecraft:player_head"}'
+    DataVersion: 4189
+ItemStackable: false
+Permission_Required: false
+Preview:
+  Enabled: true
+  Id: amethyst
+Animation:
+  Enabled: true
+  Id: simple_roll
+Block:
+  Positions:
+  - -13,119,-7,lobby
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: amethyst
+    Y_Offset: 0.0
+  Effect:
+    Model: none
+    Particle:
+      Name: CLOUD
+Milestones:
+  Repeatable: false
+_dataver: 600
+Rewards:
+  List:
+    iron_block:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#BB30E7","italic":false,"obfuscated":false,"strikethrough":false,"text":"28x ","underlined":false},{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Iron
+            Block","underlined":false}],"text":""}''},count:28,id:"minecraft:iron_block"}'
+          DataVersion: 4189
+      Weight: 30.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:28,id:"minecraft:iron_block"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    diamond:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#BB30E7","italic":false,"obfuscated":false,"strikethrough":false,"text":"56x ","underlined":false},{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Diamond","underlined":false}],"text":""}''},count:56,id:"minecraft:diamond"}'
+          DataVersion: 4189
+      Weight: 28.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions:
+      - hs.cag.4
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:56,id:"minecraft:diamond"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    silence_armor_trim_smithing_template:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#BB30E7","italic":false,"obfuscated":false,"strikethrough":false,"text":"3x ","underlined":false},{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Silence
+            Armor Trim","underlined":false}],"text":""}''},count:3,id:"minecraft:silence_armor_trim_smithing_template"}'
+          DataVersion: 4189
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:3,id:"minecraft:silence_armor_trim_smithing_template"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    netherite_sword:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#BB30E7","italic":false,"obfuscated":false,"strikethrough":false,"text":"1x ","underlined":false},{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Netherite Sword","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}}},count:1,id:"minecraft:netherite_sword"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions:
+      - hs.cag.5
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{components:{"minecraft:enchantments":{levels:{"minecraft:mending":1,"minecraft:sharpness":5,"minecraft:unbreaking":3}}},count:1,id:"minecraft:netherite_sword"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    netherite_pickaxe:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#BB30E7","italic":false,"obfuscated":false,"strikethrough":false,"text":"1x ","underlined":false},{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Netherite Pickaxe","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:efficiency":4,"minecraft:mending":1,"minecraft:unbreaking":3}}},count:1,id:"minecraft:netherite_pickaxe"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions:
+      - hs.cag.5
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{components:{"minecraft:enchantments":{levels:{"minecraft:efficiency":4,"minecraft:mending":1,"minecraft:unbreaking":3}}},count:1,id:"minecraft:netherite_pickaxe"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    netherite_axe:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#BB30E7","italic":false,"obfuscated":false,"strikethrough":false,"text":"1x ","underlined":false},{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Netherite Axe","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:efficiency":4,"minecraft:mending":1,"minecraft:unbreaking":3}}},count:1,id:"minecraft:netherite_axe"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions:
+      - hs.cag.5
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{components:{"minecraft:enchantments":{levels:{"minecraft:efficiency":4,"minecraft:mending":1,"minecraft:unbreaking":3}}},count:1,id:"minecraft:netherite_axe"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    netherite_shovel:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#BB30E7","italic":false,"obfuscated":false,"strikethrough":false,"text":"1x ","underlined":false},{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Netherite Shovel","underlined":false}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:efficiency":4,"minecraft:mending":1,"minecraft:unbreaking":3}}},count:1,id:"minecraft:netherite_shovel"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions:
+      - hs.cag.5
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{components:{"minecraft:enchantments":{levels:{"minecraft:efficiency":4,"minecraft:mending":1,"minecraft:unbreaking":3}}},count:1,id:"minecraft:netherite_shovel"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    2000_claim_blocks:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{count:1,id:"minecraft:gold_block"}'
+          DataVersion: 4189
+      Weight: 30.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><gold><bold>14 Chunk</bold></gold> <white>Bölge Sınırı
+      Description:
+      - <!italic><dark_gray>· <gray>Bölge sınırınız <#FF77FF>14<gray> chunk olur.
+      - <!italic><dark_gray>· <gray>Sınırlar birikmez, en yüksek geçerlidir.
+      Commands:
+      - lp user %player_name% permission set ultimateclaims.maxclaims.14 true
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    2500_claim_blocks:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{count:1,id:"minecraft:gold_block"}'
+          DataVersion: 4189
+      Weight: 25.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><gold><bold>16 Chunk</bold></gold> <white>Bölge Sınırı
+      Description:
+      - <!italic><dark_gray>· <gray>Bölge sınırınız <#FF77FF>16<gray> chunk olur.
+      - <!italic><dark_gray>· <gray>Sınırlar birikmez, en yüksek geçerlidir.
+      Commands:
+      - lp user %player_name% permission set ultimateclaims.maxclaims.16 true
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[142.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 25.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <dark_green><bold>$15,000</bold> <white>Para
+      Description:
+      - '<!italic><dark_gray>· <gray>Hesabınıza <#FFC94D>13.100<gray> akçe eklenir.'
+      - '<!italic><dark_gray>· <gray>Dükkânda harcanır, /pay ile gönderilir.'
+      Commands:
+      - 'eco give %player_name% 13100'
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_1:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[142.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <dark_green><bold>$20,000</bold> <white>Para
+      Description:
+      - '<!italic><dark_gray>· <gray>Hesabınıza <#FFC94D>17.500<gray> akçe eklenir.'
+      - '<!italic><dark_gray>· <gray>Dükkânda harcanır, /pay ile gönderilir.'
+      Commands:
+      - 'eco give %player_name% 17500'
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    netherite_ingot:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#BB30E7","italic":false,"obfuscated":false,"strikethrough":false,"text":"7x ","underlined":false},{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Netherite
+            Ingot","underlined":false}],"text":""}''},count:7,id:"minecraft:netherite_ingot"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions:
+      - hs.cag.5
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:7,id:"minecraft:netherite_ingot"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_3:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[143.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: '<gold><bold>+394</bold> <white>Altın'
+      Description:
+      - '<!italic><dark_gray>· <gray>Hesabınıza <#FFC94D>394<gray> Altın eklenir.'
+      - '<!italic><dark_gray>· <gray>Akçeden ayrı, ikinci para birimidir.'
+      Commands:
+      - 'coins give %player_name% 394'
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    nether_star:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#BB30E7","italic":false,"obfuscated":false,"strikethrough":false,"text":"1x ","underlined":false},{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Nether Star","underlined":false}],"text":""}''},count:1,id:"minecraft:nether_star"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions:
+      - hs.cag.5
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:1,id:"minecraft:nether_star"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    1x_elytra:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#BB30E7","italic":false,"obfuscated":false,"strikethrough":false,"text":"1x ","underlined":false},{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Elytra","underlined":false}],"text":""}''},count:1,id:"minecraft:elytra"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions:
+      - hs.cag.5
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:1,id:"minecraft:elytra"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_2:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[159.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 25.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#8dadaf><bold>1x</bold> <white>Tümünü Tamir Komutu
+      Description:
+      - <!italic><dark_gray>· <gray><white>Tümünü Tamir Komutu<gray> kuponu verilir.
+      - <!italic><dark_gray>· <gray>Envanterdeki tüm aletleri onarır.
+      Commands:
+      - crazyvouchers give RepairAllCommand 1 %player_name%
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_4:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[41.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#ea2bba><bold>1x</bold> <white>Gökkuşağı Parlama Rengi
+      Description:
+      - <!italic><dark_gray>· <gray><white>Gökkuşağı Parlama Rengi<gray> verilir.
+      - <!italic><dark_gray>· <gray>Kozmetik NPC'sinden kuşanılır.
+      Commands:
+      - crazyvouchers give RainbowGlow 1 %player_name%
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    soulfire_skin_bundle:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"crazyvouchers:crazyvouchers_voucher_item":"test"}},"minecraft:custom_model_data":{floats:[149.0f]},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Soulfire Skin Bundle","underlined":false}],"text":""}'',"minecraft:lore":[''""'',''{"extra":[{"bold":false,"color":"gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪɴᴄʟᴜᴅᴇꜱ:","underlined":false}],"text":""}'',''{"extra":["
+            ",{"bold":false,"color":"dark_gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"▪ ","underlined":false},{"bold":false,"color":"#25C6CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱᴏᴜʟꜰɪʀᴇ ꜱᴡᴏʀᴅ ꜱᴋɪɴ","underlined":false}],"text":""}'',''{"extra":[" ",{"bold":false,"color":"dark_gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"▪ ","underlined":false},{"bold":false,"color":"#25C6CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱᴏᴜʟꜰɪʀᴇ
+            ᴘɪᴄᴋᴀxᴇ ꜱᴋɪɴ","underlined":false}],"text":""}'',''{"extra":[" ",{"bold":false,"color":"dark_gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"▪ ","underlined":false},{"bold":false,"color":"#25C6CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱᴏᴜʟꜰɪʀᴇ ᴀxᴇ ꜱᴋɪɴ","underlined":false}],"text":""}'',''{"extra":[" ",{"bold":false,"color":"dark_gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"▪ ","underlined":false},{"bold":false,"color":"#25C6CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱᴏᴜʟꜰɪʀᴇ
+            ꜱʜᴏᴠᴇʟ ꜱᴋɪɴ","underlined":false}],"text":""}'',''{"extra":[" ",{"bold":false,"color":"dark_gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"▪ ","underlined":false},{"bold":false,"color":"#25C6CD","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱᴏᴜʟꜰɪʀᴇ ʜᴏᴇ ꜱᴋɪɴ","underlined":false}],"text":""}'']},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#25c6cd><bold>1x</bold> <white>Ruh Ateşi Görünüm Paketi
+      Description:
+      - <!italic><dark_gray>· <gray><white>Ruh Ateşi<gray> alet görünümü seti verilir.
+      - <!italic><dark_gray>· <gray>Kılıç, kazma, balta, kürek ve çapa için.
+      Commands:
+      - crazyvouchers give SoulfireSwordToolSkin 1 %player_name%
+      - crazyvouchers give SoulfirePickaxeToolSkin 1 %player_name%
+      - crazyvouchers give SoulfireAxeToolSkin 1 %player_name%
+      - crazyvouchers give SoulfireShovelToolSkin 1 %player_name%
+      - crazyvouchers give SoulfireHoeToolSkin 1 %player_name%
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    mace_skin_bundle:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"crazyvouchers:crazyvouchers_voucher_item":"test"}},"minecraft:custom_model_data":{floats:[163.0f]},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"white","italic":false,"obfuscated":false,"strikethrough":false,"text":"Mace Skin Bundle","underlined":false}],"text":""}'',"minecraft:lore":[''""'',''{"extra":[{"bold":false,"color":"gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"ɪɴᴄʟᴜᴅᴇꜱ:","underlined":false}],"text":""}'',''{"extra":["
+            ",{"bold":false,"color":"dark_gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"▪ ","underlined":false},{"bold":false,"color":"#8094C2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍᴀᴄᴇ ꜱᴡᴏʀᴅ ꜱᴋɪɴ","underlined":false}],"text":""}'',''{"extra":[" ",{"bold":false,"color":"dark_gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"▪ ","underlined":false},{"bold":false,"color":"#8094C2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍᴀᴄᴇ
+            ᴘɪᴄᴋᴀxᴇ ꜱᴋɪɴ","underlined":false}],"text":""}'',''{"extra":[" ",{"bold":false,"color":"dark_gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"▪ ","underlined":false},{"bold":false,"color":"#8094C2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍᴀᴄᴇ ᴀxᴇ ꜱᴋɪɴ","underlined":false}],"text":""}'',''{"extra":[" ",{"bold":false,"color":"dark_gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"▪ ","underlined":false},{"bold":false,"color":"#8094C2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍᴀᴄᴇ
+            ꜱʜᴏᴠᴇʟ ꜱᴋɪɴ","underlined":false}],"text":""}'',''{"extra":[" ",{"bold":false,"color":"dark_gray","italic":false,"obfuscated":false,"strikethrough":false,"text":"▪ ","underlined":false},{"bold":false,"color":"#8094C2","italic":false,"obfuscated":false,"strikethrough":false,"text":"ᴍᴀᴄᴇ ʜᴏᴇ ꜱᴋɪɴ","underlined":false}],"text":""}'']},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#8094c2><bold>1x</bold> <white>Topuz Görünüm Paketi
+      Description:
+      - <!italic><dark_gray>· <gray>Size <white>Topuz<gray> alet görünümü seti verilir.
+      - <!italic><dark_gray>· <gray>Kılıç, kazma, balta, kürek ve çapa için.
+      Commands:
+      - crazyvouchers give MaceSwordToolSkin 1 %player_name%
+      - crazyvouchers give MacePickaxeToolSkin 1 %player_name%
+      - crazyvouchers give MaceAxeToolSkin 1 %player_name%
+      - crazyvouchers give MaceShovelToolSkin 1 %player_name%
+      - crazyvouchers give MaceHoeToolSkin 1 %player_name%
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_5:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[141.0f]}},count:2,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 5.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#b61ded><bold>2x</bold> <white>Amethyst Anahtarı
+      Description:
+      - <!italic><dark_gray>· <gray>Size <#FF77FF>2<gray> adet <white>Amethyst Anahtarı<gray> verilir.
+      - <!italic><dark_gray>· <gray><white>Amethyst Kasasını<gray> açmanızı sağlar.
+      Commands:
+      - excellentcrates key give %player_name% amethyst 2
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_6:
+      Type: COMMAND
+      Weight: 1.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#b042f6><bold>1x</bold> <white>Titan Rütbesi <gray>(30 Gün)
+      Description:
+      - <!italic><dark_gray>· <gray>Size <#B266FF>Titan Rütbesi<gray> kuponu verilir.
+      - <!italic><dark_gray>· <gray>Kullanınca <#FF77FF>30<gray> gün geçerli olur.
+      Commands:
+      - crazyvouchers give TitanRank 1 %player_name%
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[166.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+OpeningCooldown:
+  Enabled: false
+  Value: 0
+CostOptions:
+  key_amethyst:
+    Enabled: true
+    Name: Amethyst Anahtarı
+    Icon:
+      Provider: vanilla
+      Data:
+        Value: '{count:1,id:"minecraft:trial_key"}'
+        DataVersion: 4671
+    Entries:
+      '0':
+        Type: key
+        Key: amethyst
+        Amount: 1

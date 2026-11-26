@@ -1,0 +1,1619 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'cosmetics_1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fŞapkaları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'cosmetics_2':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fOk efektlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_projectile_1"
+
+  'cosmetics_3':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fBalonları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_balloons"
+
+  'cosmetics_4':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fEmojileri görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_emotes"
+
+  'cosmetics_5':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fParçacık efektlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_particle_1"
+
+  'cosmetics_6':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fParlamaları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_glows"
+
+  'cosmetics_7':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fSohbet renklerini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+
+
+
+
+
+
+
+
+#Cosmetics
+
+
+
+
+  'cosmetics_toggle_1':
+    material: FLINT
+    model_data: 38
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏᴇşɪʟ ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.egggreen
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats egggreen"
+      - "[close]"
+
+  'cosmetics_purchase_1':
+    material: FLINT
+    model_data: 38
+    amount: 1
+    slot: 19
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏᴇşɪʟ ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 15300'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.egggreen true"
+      - "[console] eco take %player_name% 15300"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_2':
+    material: FLINT
+    model_data: 39
+    amount: 1
+    slot: 20
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴀçıᴋ ᴍᴀᴠɪ ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.egglightblue
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats egglightblue"
+      - "[close]"
+
+  'cosmetics_purchase_2':
+    material: FLINT
+    model_data: 39
+    amount: 1
+    slot: 20
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴀçıᴋ ᴍᴀᴠɪ ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 15300'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.egglightblue true"
+      - "[console] eco take %player_name% 15300"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_3':
+    material: FLINT
+    model_data: 40
+    amount: 1
+    slot: 21
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴜʀᴜɴᴄᴜ ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.eggorange
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats eggorange"
+      - "[close]"
+
+  'cosmetics_purchase_3':
+    material: FLINT
+    model_data: 40
+    amount: 1
+    slot: 21
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴜʀᴜɴᴄᴜ ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 15300'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.eggorange true"
+      - "[console] eco take %player_name% 15300"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_4':
+    material: FLINT
+    model_data: 41
+    amount: 1
+    slot: 22
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴇᴍʙᴇ ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.eggpink
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats eggpink"
+      - "[close]"
+
+  'cosmetics_purchase_4':
+    material: FLINT
+    model_data: 41
+    amount: 1
+    slot: 22
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴇᴍʙᴇ ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 15300'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.eggpink true"
+      - "[console] eco take %player_name% 15300"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_5':
+    material: FLINT
+    model_data: 42
+    amount: 1
+    slot: 23
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋıʀᴍıᴢı ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.eggred
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats eggred"
+      - "[close]"
+
+  'cosmetics_purchase_5':
+    material: FLINT
+    model_data: 42
+    amount: 1
+    slot: 23
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋıʀᴍıᴢı ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 15300'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.eggred true"
+      - "[console] eco take %player_name% 15300"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_6':
+    material: FLINT
+    model_data: 43
+    amount: 1
+    slot: 24
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴏʀ ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.eggviolet
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats eggviolet"
+      - "[close]"
+
+  'cosmetics_purchase_6':
+    material: FLINT
+    model_data: 43
+    amount: 1
+    slot: 24
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴏʀ ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 15300'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.eggviolet true"
+      - "[console] eco take %player_name% 15300"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_7':
+    material: FLINT
+    model_data: 44
+    amount: 1
+    slot: 25
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴀʀı ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.eggyellow
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats eggyellow"
+      - "[close]"
+
+  'cosmetics_purchase_7':
+    material: FLINT
+    model_data: 44
+    amount: 1
+    slot: 25
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴀʀı ʏᴜᴍᴜʀᴛᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 15300'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.eggyellow true"
+      - "[console] eco take %player_name% 15300"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_8':
+    material: FLINT
+    model_data: 72
+    amount: 1
+    slot: 28
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɢᴇçɪᴛ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF12.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.portal
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats portal"
+      - "[close]"
+
+  'cosmetics_purchase_8':
+    material: FLINT
+    model_data: 72
+    amount: 1
+    slot: 28
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɢᴇçɪᴛ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF12.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 12600'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.portal true"
+      - "[console] eco take %player_name% 12600"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_9':
+    material: FLINT
+    model_data: 49
+    amount: 1
+    slot: 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴀᴅᴇɴᴄɪ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF7.200 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.miner
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats miner"
+      - "[close]"
+
+  'cosmetics_purchase_9':
+    material: FLINT
+    model_data: 49
+    amount: 1
+    slot: 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴀᴅᴇɴᴄɪ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF7.200 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 7200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.miner true"
+      - "[console] eco take %player_name% 7200"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_10':
+    material: FLINT
+    model_data: 51
+    amount: 1
+    slot: 30
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɴᴇşᴇʟɪ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF7.650 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.jolly
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats jolly"
+      - "[close]"
+
+  'cosmetics_purchase_10':
+    material: FLINT
+    model_data: 51
+    amount: 1
+    slot: 30
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɴᴇşᴇʟɪ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF7.650 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 7650'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.jolly true"
+      - "[console] eco take %player_name% 7650"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_11':
+    material: FLINT
+    model_data: 52
+    amount: 1
+    slot: 31
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏıʟʙᴀşı ᴀɢᴀᴄı'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF16.740 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.jollytree
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats jollytree"
+      - "[close]"
+
+  'cosmetics_purchase_11':
+    material: FLINT
+    model_data: 52
+    amount: 1
+    slot: 31
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏıʟʙᴀşı ᴀɢᴀᴄı'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF16.740 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 16740'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.jollytree true"
+      - "[console] eco take %player_name% 16740"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_12':
+    material: FLINT
+    model_data: 53
+    amount: 1
+    slot: 32
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʟᴇᴘʀᴇᴄʜᴀᴜɴ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF9.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.leprechaun
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats leprechaun"
+      - "[close]"
+
+  'cosmetics_purchase_12':
+    material: FLINT
+    model_data: 53
+    amount: 1
+    slot: 32
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʟᴇᴘʀᴇᴄʜᴀᴜɴ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF9.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 9900'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.leprechaun true"
+      - "[console] eco take %player_name% 9900"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_13':
+    material: FLINT
+    model_data: 54
+    amount: 1
+    slot: 33
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴀsᴏɴs'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF5.850 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.masons
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats masons"
+      - "[close]"
+
+  'cosmetics_purchase_13':
+    material: FLINT
+    model_data: 54
+    amount: 1
+    slot: 33
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴀsᴏɴs'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF5.850 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 5850'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.masons true"
+      - "[console] eco take %player_name% 5850"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_14':
+    material: FLINT
+    model_data: 55
+    amount: 1
+    slot: 34
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴀʏ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF8.550 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.moon
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats moon"
+      - "[close]"
+
+  'cosmetics_purchase_14':
+    material: FLINT
+    model_data: 55
+    amount: 1
+    slot: 34
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴀʏ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF8.550 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 8550'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.moon true"
+      - "[console] eco take %player_name% 8550"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_15':
+    material: FLINT
+    model_data: 56
+    amount: 1
+    slot: 37
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴀʀᴛɪ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF4.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.party
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats party"
+      - "[close]"
+
+  'cosmetics_purchase_15':
+    material: FLINT
+    model_data: 56
+    amount: 1
+    slot: 37
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴀʀᴛɪ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF4.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 4500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.party true"
+      - "[console] eco take %player_name% 4500"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_16':
+    material: FLINT
+    model_data: 76
+    amount: 1
+    slot: 38
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɴᴏᴇʟ ʙᴀʙᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF4.950 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.santahat
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats santahat"
+      - "[close]"
+
+  'cosmetics_purchase_16':
+    material: FLINT
+    model_data: 76
+    amount: 1
+    slot: 38
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɴᴏᴇʟ ʙᴀʙᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF4.950 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 4950'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.santahat true"
+      - "[console] eco take %player_name% 4950"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_17':
+    material: FLINT
+    model_data: 57
+    amount: 1
+    slot: 39
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴏᴍᴘᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF4.950 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.plunger
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats plunger"
+      - "[close]"
+
+  'cosmetics_purchase_17':
+    material: FLINT
+    model_data: 57
+    amount: 1
+    slot: 39
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴏᴍᴘᴀ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF4.950 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 4950'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.plunger true"
+      - "[console] eco take %player_name% 4950"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_18':
+    material: FLINT
+    model_data: 58
+    amount: 1
+    slot: 40
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴇʟᴜş ᴄᴏʟᴏ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF6.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.plushcolo
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats plushcolo"
+      - "[close]"
+
+  'cosmetics_purchase_18':
+    material: FLINT
+    model_data: 58
+    amount: 1
+    slot: 40
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴇʟᴜş ᴄᴏʟᴏ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF6.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 6750'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.plushcolo true"
+      - "[console] eco take %player_name% 6750"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_19':
+    material: FLINT
+    model_data: 59
+    amount: 1
+    slot: 41
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lPeluş Exo'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF6.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.plushexo
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats plushexo"
+      - "[close]"
+
+  'cosmetics_purchase_19':
+    material: FLINT
+    model_data: 59
+    amount: 1
+    slot: 41
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lPeluş Exo'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF6.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 6750'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.plushexo true"
+      - "[console] eco take %player_name% 6750"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_20':
+    material: FLINT
+    model_data: 60
+    amount: 1
+    slot: 42
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴇʟᴜş ғʀᴀɴ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF6.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.plushfran
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats plushfran"
+      - "[close]"
+
+  'cosmetics_purchase_20':
+    material: FLINT
+    model_data: 60
+    amount: 1
+    slot: 42
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴇʟᴜş ғʀᴀɴ'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF6.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 6750'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.plushfran true"
+      - "[console] eco take %player_name% 6750"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_21':
+    material: FLINT
+    model_data: 61
+    amount: 1
+    slot: 43
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lPeluş Gwen'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF6.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.hats.plushgwen
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle hats plushgwen"
+      - "[close]"
+
+  'cosmetics_purchase_21':
+    material: FLINT
+    model_data: 61
+    amount: 1
+    slot: 43
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lPeluş Gwen'
+    lore:
+      - '&r&8· &7Bu şapkayı başınıza takarak sunucuda'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fŞapka&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF6.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 6750'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.hats.plushgwen true"
+      - "[console] eco take %player_name% 6750"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+
+
+
+
+
+
+
+
+  'previous_arrow':
+    material: PAPER
+    model_data: 13
+    amount: 1
+    slot: 27
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&l← öɴᴄᴇᴋɪ sᴀʏғᴀ'
+    lore:
+      - '&r&#5CFF8A➥ &fÖnceki sayfaya gitmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] cosmetics_hats_1"
+
+  'next_arrow':
+    material: PAPER
+    model_data: 12
+    amount: 1
+    slot: 35
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&lsᴏɴʀᴀᴋɪ sᴀʏғᴀ →'
+    lore:
+      - '&r&#5CFF8A➥ &fSonraki sayfaya gitmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] cosmetics_hats_3"
+  'remove_button':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 52
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lşᴀᴘᴋᴀʏı çıᴋᴀʀ'
+    lore:
+      - '&r&#5CFF8A➥ &fŞapkanızı çıkarmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] uc clear %player_name% hats"
+      - "[close]"

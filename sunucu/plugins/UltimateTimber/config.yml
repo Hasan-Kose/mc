@@ -1,0 +1,470 @@
+# ═══════════════════════════════════════════════════════════
+#  UltimateTimber 5.1.1 — GRAINLORD / Hard Survival ayarları
+#  Yüzdeler 0-100 arasıdır (örnek: 0.5 = %0,5).
+#  Not: Eklenti açılışta bu dosyayı yeniden kaydeder ve açıklama
+#  satırlarını kendi İngilizce metinleriyle değiştirebilir. Ayarlar korunur.
+# ═══════════════════════════════════════════════════════════
+
+# ✦ ɢᴇɴᴇʟ ᴀʏᴀʀʟᴀʀ
+# Eklentinin çalışmayacağı dünyalar.
+Disabled Worlds:
+  - "disabled_world_name"
+
+# Tek seferde kırılabilecek en fazla kütük sayısı.
+Max Logs Per Chop: 150
+# Bir yapının ağaç sayılması için gereken en az yaprak sayısı (kütük evleri korur).
+Leaves Required For Tree: 5
+# Ağaç devrilirken yapraklar da kırılsın mı?
+Destroy Leaves: true
+# Balta, kırılan kütük sayısı kadar hasar alsın mı? (Zorlu survival için açık.)
+Realistic Tool Damage: true
+# Eşyalar her bloğun düştüğü yere bırakılsın mı? Kapalıysa hepsi kesilen kütükte düşer.
+Realistic Drops: true
+# Kırılan blokları CoreProtect'e kaydet (CoreProtect kurulu değil).
+CoreProtect Logging: false
+# Baltanın kırılmasını engelle.
+Protect Tool: false
+# Baltada İpeksi Dokunuş varsa uygulansın mı?
+Apply Silk Touch: true
+# İpeksi Dokunuş ile kırılan her yaprak için baltaya ek hasar verilsin mi?
+Apply Silk Touch Tool Damage: true
+# Ağacın devrilmesi için gövde tabanının tamamen kırılması gereksin mi? (2x2 ağaçlar)
+Break Entire Tree Base: false
+# İlk kırılan kütük eşya bırakmasın mı?
+Destroy Initiated Block: false
+# Yalnızca kırılan bloğun üstündeki kütükler algılansın.
+Only Detect Logs Upwards: true
+# Ağaç ne zaman devrilsin? ALWAYS (her zaman), SNEAKING (eğilirken), NOT_SNEAKING (eğilmezken)
+Only Topple While: "ALWAYS"
+# Yaratıcı modda ağaç devrilsin mi? (Kapalı: yaratıcı mod istismarını önler.)
+Allow Creative Mode: false
+# Ağaç devirmek için 'ultimatetimber.chop' yetkisi gereksin mi?
+Require Chop Permission: false
+# Oyuncular için ağaç devirme bekleme süresi açık olsun mu?
+Player Tree Topple Cooldown: true
+# Bekleme süresi (saniye). 'ultimatetimber.bypasscooldown' yetkisi süreyi atlar.
+Player Tree Topple Cooldown Length: 3
+# Elde balta olmadan da ağaç devrilsin mi?
+Ignore Required Tools: false
+
+# ✦ ꜰɪᴅᴀɴ ᴅɪᴋɪᴍɪ
+# Ağaç devrilince fidan otomatik dikilsin mi?
+Replant Saplings: true
+# Devirme koşulu sağlanmasa bile tabana fidan dikilsin mi?
+Always Replant Sapling: false
+# Yeni dikilen fidanın kırılmaya karşı korunma süresi (saniye). 0 kapatır.
+Replant Saplings Cooldown: 3
+# Düşen yapraklar yere çarpınca fidan dikebilsin mi?
+Falling Blocks Replant Saplings: true
+# Düşen yaprağın fidan dikme olasılığı (yüzde).
+Falling Blocks Replant Saplings Chance: 1.0
+
+# ✦ ᴅᴜşᴇɴ ʙʟᴏᴋʟᴀʀ ᴠᴇ ɢöʀüɴüᴍ
+# Düşen ağaç blokları oyunculara hasar versin mi?
+Falling Blocks Deal Damage: true
+# Düşen bloğun verdiği hasar (1 = yarım kalp).
+Falling Block Damage: 1
+# Eşyalar doğrudan envantere eklensin mi? Taşan eşyalar oyuncunun altına düşer.
+Add Items To Inventory: false
+# Devrilme sırasında özel sesler kullanılsın mı?
+Use Custom Sounds: true
+# Devrilme sırasında özel parçacıklar kullanılsın mı?
+Use Custom Particles: true
+# 'ultimatetimber.bonusloot' yetkisine sahip oyuncuların ganimet çarpanı.
+Bonus Loot Multiplier: 2.0
+# Oyuncunun yerleştirdiği bloklar devrilmesin (kütük evleri ve sahte ağaçları korur).
+Ignore Placed Blocks: true
+# Bellekte tutulacak yerleştirilmiş blok konumu sayısı.
+Ignore Placed Blocks Memory Size: 5000
+# Devrilme animasyonu: FANCY, DISINTEGRATE, CRUMBLE, NONE
+Tree Animation Type: "DISINTEGRATE"
+# FANCY veya CRUMBLE animasyonunda düşen bloklar yere saplansın mı?
+Scatter Tree Blocks On Ground: false
+
+# Düşen ağaç bloğu çarptığında kırılıp eşya bırakan kırılgan bloklar.
+Fragile Blocks:
+  - "GLASS"
+  - "ICE"
+  - "PACKED_ICE"
+  - "BLUE_ICE"
+
+# Büyük ağaçlarda gecikmeyi azaltmak için blokları sırayla değiştirme.
+# Mode: NEVER (kapalı), ALWAYS (her zaman), THRESHOLD (blok sayısı eşiği aşınca)
+Queued Block Replacement:
+  Mode: "NEVER"
+  Threshold: 20
+  Max Per Tick: 1000
+
+# ✦ ᴇᴋʟᴇɴᴛɪ ʙᴀɢʟᴀɴᴛɪʟᴀʀɪ
+# Apply Experience: Jobs/mcMMO gibi eklentilere her kütük için deneyim ve kazanç işlensin.
+# Apply Extra Drops: mcMMO çift ganimet gibi ek düşürmeler uygulansın.
+Hooks:
+  Apply Experience: true
+  Apply Extra Drops: true
+  Require Ability Active: false
+  AuraSkills:
+    Enabled: false
+    Skill: ""
+    Experience Per Tree: 1.0
+  EcoSkills:
+    Enabled: false
+    Skill: ""
+    Experience Per Tree: 1.0
+  EcoJobs:
+    Enabled: false
+    Job: ""
+    Experience Per Tree: 1.0
+  MMOCore:
+    Class Experience Enabled: false
+    Class Experience Per Tree: 1.0
+    Profession Experience Enabled: false
+    Profession: ""
+    Profession Experience Per Tree: 1.0
+  BetonQuest:
+    Enabled: false
+    Package: ""
+    Action: ""
+
+# ✦ ɪꜱᴛᴀᴛɪꜱᴛɪᴋʟᴇʀ
+# Oyuncu istatistikleri ve PlaceholderAPI sıralamaları. Top Player Refresh: yenileme aralığı (saniye).
+Statistics:
+  # Enable tracking player tree-felling statistics and PlaceholderAPI statistics placeholders.
+  Enabled: true
+  # How often the cached top 10 leaderboards refresh, in seconds.
+  Top Player Refresh: 60
+
+# ✦ ɢᴇɴᴇʟ ɢᴀɴɪᴍᴇᴛ
+# Ganimet komutlarında kullanılabilir: <player>, <type>, <x-pos>, <y-pos>, <z-pos>
+# Altın elma olasılığı yaprak başına %0,01'dir (zorlu ekonomi için düşürüldü; eski değer 0.1).
+Global Loot:
+  Plantable Soil:
+    - "GRASS_BLOCK"
+    - "DIRT"
+    - "COARSE_DIRT"
+    - "PODZOL"
+    - "ROOTED_DIRT"
+    - "MYCELIUM"
+    - "MOSS_BLOCK"
+    - "PALE_MOSS_BLOCK"
+    - "MUD"
+    - "MUDDY_MANGROVE_ROOTS"
+  Leaf Loot:
+    0:
+      Material: "GOLDEN_APPLE"
+      Chance: 0.01
+  Required Tools:
+    - "WOODEN_AXE"
+    - "STONE_AXE"
+    - "IRON_AXE"
+    - "GOLDEN_AXE"
+    - "DIAMOND_AXE"
+    - "NETHERITE_AXE"
+  Required Axe: false
+
+# ✦ ᴛᴏᴍʀᴜᴋ ʙᴀʟᴛᴀꜱɪ
+# /ut give <oyuncu> komutuyla verilen özel balta. Yukarıdaki Required Axe: true olursa
+# ağaçlar yalnızca bu baltayla devrilebilir.
+Required Axe:
+  Material: "NETHERITE_AXE"
+  Name: "<bold><gradient:#FFD84D:#FFD27A>ᴏʀᴍᴀɴ ʙᴀʟᴛᴀsɪ"
+  Lore:
+    - ""
+    - "<gray>· ᴋᴀʟɪɴ ɢöᴠᴅᴇʟᴇʀɪ ᴛᴇᴋ ʜᴀᴍʟᴇᴅᴇ ᴅᴇᴠɪʀᴇʀᴇᴋ"
+    - "<gray>· ᴏʀᴍᴀɴ ɪşʟᴇʀɪɴɪ ʜɪᴢʟᴀ ᴛᴀᴍᴀᴍʟᴀᴍᴀɴɪᴢɪ sᴀɢʟᴀʀ."
+    - ""
+    - "<yellow>\"ᴋöᴋᴛᴇɴ ᴛᴇᴘᴇʏᴇ ᴛᴇᴋ ʙɪʀ ᴅᴀʀʙᴇ ʏᴇᴛᴇʀ.\""
+  Enchants:
+    - "EFFICIENCY:5"
+    - "FORTUNE:2"
+    - "UNBREAKING:3"
+  PDC:
+    - "ultimatetimber:axe:BYTE:1"
+
+# ✦ ᴀɢᴀç ᴛᴀɴɪᴍʟᴀʀɪ
+# Max Log Distance From Trunk: gövdeden en uzak kütük mesafesi
+# Max Leaf Distance From Log: kütükten en uzak yaprak mesafesi
+# Leaf Loot Chance: yaprak başına düşme olasılığı (yüzde)
+Trees:
+  oak:
+    Logs:
+      - "OAK_LOG"
+      - "STRIPPED_OAK_LOG"
+      - "OAK_WOOD"
+      - "STRIPPED_OAK_WOOD"
+    Leaves:
+      - "OAK_LEAVES"
+      - "VINE"
+    Sapling: "OAK_SAPLING"
+    Plantable Soil: []
+    Max Log Distance From Trunk: 6.0
+    Max Leaf Distance From Log: 6
+    Search For Leaves Diagonally: false
+    Drop Original Log: true
+    Drop Original Leaf: false
+    Leaf Loot:
+      0:
+        Material: "OAK_SAPLING"
+        Chance: 5.0
+      1:
+        Material: "APPLE"
+        Chance: 0.5
+    Required Tools: []
+    Required Axe: false
+  spruce:
+    Logs:
+      - "SPRUCE_LOG"
+      - "STRIPPED_SPRUCE_LOG"
+      - "SPRUCE_WOOD"
+      - "STRIPPED_SPRUCE_WOOD"
+    Leaves:
+      - "SPRUCE_LEAVES"
+      - "VINE"
+    Sapling: "SPRUCE_SAPLING"
+    Plantable Soil: []
+    Max Log Distance From Trunk: 2.0
+    Max Leaf Distance From Log: 6
+    Search For Leaves Diagonally: false
+    Drop Original Log: true
+    Drop Original Leaf: false
+    Leaf Loot:
+      0:
+        Material: "SPRUCE_SAPLING"
+        Chance: 5.0
+    Required Tools: []
+    Required Axe: false
+  birch:
+    Logs:
+      - "BIRCH_LOG"
+      - "STRIPPED_BIRCH_LOG"
+      - "BIRCH_WOOD"
+      - "STRIPPED_BIRCH_WOOD"
+    Leaves:
+      - "BIRCH_LEAVES"
+      - "VINE"
+    Sapling: "BIRCH_SAPLING"
+    Plantable Soil: []
+    Max Log Distance From Trunk: 1.0
+    Max Leaf Distance From Log: 4
+    Search For Leaves Diagonally: false
+    Drop Original Log: true
+    Drop Original Leaf: false
+    Leaf Loot:
+      0:
+        Material: "BIRCH_SAPLING"
+        Chance: 5.0
+    Required Tools: []
+    Required Axe: false
+  jungle:
+    Logs:
+      - "JUNGLE_LOG"
+      - "STRIPPED_JUNGLE_LOG"
+      - "JUNGLE_WOOD"
+      - "STRIPPED_JUNGLE_WOOD"
+    Leaves:
+      - "JUNGLE_LEAVES"
+      - "VINE"
+    Sapling: "JUNGLE_SAPLING"
+    Plantable Soil: []
+    Max Log Distance From Trunk: 6.0
+    Max Leaf Distance From Log: 6
+    Search For Leaves Diagonally: false
+    Drop Original Log: true
+    Drop Original Leaf: false
+    Leaf Loot:
+      0:
+        Material: "JUNGLE_SAPLING"
+        Chance: 2.5
+    Required Tools: []
+    Required Axe: false
+  acacia:
+    Logs:
+      - "ACACIA_LOG"
+      - "STRIPPED_ACACIA_LOG"
+      - "ACACIA_WOOD"
+      - "STRIPPED_ACACIA_WOOD"
+    Leaves:
+      - "ACACIA_LEAVES"
+    Sapling: "ACACIA_SAPLING"
+    Plantable Soil: []
+    Max Log Distance From Trunk: 4.0
+    Max Leaf Distance From Log: 5
+    Search For Leaves Diagonally: false
+    Drop Original Log: true
+    Drop Original Leaf: false
+    Leaf Loot:
+      0:
+        Material: "ACACIA_SAPLING"
+        Chance: 5.0
+    Required Tools: []
+    Required Axe: false
+  dark_oak:
+    Logs:
+      - "DARK_OAK_LOG"
+      - "STRIPPED_DARK_OAK_LOG"
+      - "DARK_OAK_WOOD"
+      - "STRIPPED_DARK_OAK_WOOD"
+    Leaves:
+      - "DARK_OAK_LEAVES"
+      - "VINE"
+    Sapling: "DARK_OAK_SAPLING"
+    Plantable Soil: []
+    Max Log Distance From Trunk: 4.0
+    Max Leaf Distance From Log: 5
+    Search For Leaves Diagonally: false
+    Drop Original Log: true
+    Drop Original Leaf: false
+    Leaf Loot:
+      0:
+        Material: "DARK_OAK_SAPLING"
+        Chance: 5.0
+      1:
+        Material: "APPLE"
+        Chance: 0.5
+    Required Tools: []
+    Required Axe: false
+  azalea:
+    Logs:
+      - "OAK_LOG"
+      - "STRIPPED_OAK_LOG"
+      - "OAK_WOOD"
+      - "STRIPPED_OAK_WOOD"
+    Leaves:
+      - "AZALEA_LEAVES"
+      - "FLOWERING_AZALEA_LEAVES"
+      - "VINE"
+    Sapling: "AZALEA"
+    Plantable Soil: []
+    Max Log Distance From Trunk: 3.0
+    Max Leaf Distance From Log: 4
+    Search For Leaves Diagonally: true
+    Drop Original Log: true
+    Drop Original Leaf: false
+    Leaf Loot:
+      0:
+        Material: "AZALEA"
+        Chance: 5.0
+    Required Tools: []
+    Required Axe: false
+  cherry:
+    Logs:
+      - "CHERRY_LOG"
+      - "STRIPPED_CHERRY_LOG"
+      - "CHERRY_WOOD"
+      - "STRIPPED_CHERRY_WOOD"
+    Leaves:
+      - "CHERRY_LEAVES"
+    Sapling: "CHERRY_SAPLING"
+    Plantable Soil: []
+    Max Log Distance From Trunk: 10.0
+    Max Leaf Distance From Log: 6
+    Search For Leaves Diagonally: false
+    Drop Original Log: true
+    Drop Original Leaf: false
+    Leaf Loot:
+      0:
+        Material: "CHERRY_SAPLING"
+        Chance: 5.0
+      1:
+        Material: "STICK"
+        Chance: 2.5
+    Required Tools: []
+    Required Axe: false
+  mangrove:
+    Logs:
+      - "MANGROVE_LOG"
+      - "STRIPPED_MANGROVE_LOG"
+      - "MANGROVE_WOOD"
+      - "STRIPPED_MANGROVE_WOOD"
+    Leaves:
+      - "MANGROVE_LEAVES"
+      - "MANGROVE_ROOTS"
+      - "MOSS_CARPET"
+      - "MANGROVE_PROPAGULE"
+      - "VINE"
+    Sapling: "MANGROVE_PROPAGULE"
+    Plantable Soil: []
+    Max Log Distance From Trunk: 30.0
+    Max Leaf Distance From Log: 10
+    Search For Leaves Diagonally: true
+    Drop Original Log: true
+    Drop Original Leaf: false
+    Leaf Loot:
+      0:
+        Material: "MANGROVE_PROPAGULE"
+        Chance: 5.0
+      1:
+        Material: "APPLE"
+        Chance: 0.5
+    Required Tools: []
+    Required Axe: false
+  pale_oak:
+    Logs:
+      - "PALE_OAK_LOG"
+      - "STRIPPED_PALE_OAK_LOG"
+      - "PALE_OAK_WOOD"
+      - "STRIPPED_PALE_OAK_WOOD"
+    Leaves:
+      - "PALE_OAK_LEAVES"
+      - "PALE_HANGING_MOSS"
+    Sapling: "PALE_OAK_SAPLING"
+    Plantable Soil: []
+    Max Log Distance From Trunk: 4.0
+    Max Leaf Distance From Log: 5
+    Search For Leaves Diagonally: false
+    Drop Original Log: true
+    Drop Original Leaf: false
+    Leaf Loot:
+      0:
+        Material: "PALE_OAK_SAPLING"
+        Chance: 5.0
+      1:
+        Material: "APPLE"
+        Chance: 0.5
+    Required Tools: []
+    Required Axe: false
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

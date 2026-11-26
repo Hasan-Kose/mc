@@ -1,0 +1,94 @@
+# PlayerAuctions by Olzie-12
+# https://www.spigotmc.org/resources/83073
+# We also have a discord server for help: https://olziedev.com/discord or check docs https://docs.olziedev.com/projects/playerauctions
+# Also if you find any bugs be happy to report them i will fix them :)
+# Made with love
+
+bidding:
+  # Should we enable the gui?
+  enabled: true
+  # What is the name of the gui?
+  name: "bidding"
+  # The title of the gui (Can use color codes)
+  title: "&f七七七七七七七七"
+  # What is the size of this GUI? (multiples of 9 can only go up to 54)
+  size: 27
+  # What are the actions when this menu is opened up?
+  open-actions: []
+  # What are the actions when this menu is closed?
+  close-actions: []
+  # Where should the item the player is buying be?
+  slot-buying: 13
+  # What is the lore of the icon shown in the menu?
+  lore-buying: []
+  # Should the previous menu that was opened be opened when this menu is closed?
+  open-previous: true
+
+  # Enter amounts through the GUI
+  enter:
+    # Should the feature be enabled?
+    # You will need ProtocolLib for this to work.
+    enabled: true
+    # What are the premade lines in the sign?
+    # %search% is the variable they have to enter the auction in, so please make sure that line doesn't contain anything else.
+    # If it doesn't contain the variable, then the plugin will just assume line 1 is user input. Colour codes will not work either.
+    lines:
+      - "%search%"
+      - "----------------"
+      - "Lütfen miktar"
+      - "giriniz."
+    # This is the sign material that will be used for the search. This is only allowed to be a sign.
+    material: OAK_SIGN
+
+    dialog:
+      title: "Giriş"
+      message: "Lütfen bu ilan için teklif tutarını giriniz."
+      input-title: "Miktar giriniz"
+      confirm-button: "Onayla"
+      cancel-button: "İptal"
+
+    item:
+      material: PAPER
+      custom-model-data: 100009
+      data: 0
+      name: "{#33EEBB}&lᴛᴜᴛᴀʀ ɢɪʀɪşɪ"
+      lore:
+        - "&r{#5CFF8A}➥ &fTeklif tutarını yazmak için {#FFD84D}sol tıklayın&7."
+      slot: 22
+      glowing: false
+
+  clickable-items:
+    accept:
+      # If you wish to disable any of these please set them the material to "AIR"
+      name: "{#5CFF8A}&lᴛᴇᴋʟɪғɪ ᴏɴᴀʏʟᴀ"
+      # this is the material of the next page item. valid material names: https://javadocs.olziedev.com/spigot/latest/org/bukkit/Material.html
+      material: PAPER
+      custom-model-data: 100009
+      lore:
+        - "&r&8▸ &7Önceki Teklif &8› {#FFC94D}[original] ⛃ &fakçe."
+        - "&r&8▸ &7Eklenen Tutar &8› {#FFC94D}[added] ⛃ &fakçe."
+        - "&r&8▸ &7Toplam Teklif &8› {#FFC94D}[price] ⛃ &fakçe."
+        - " "
+        - "&r{#5CFF8A}➥ &fTeklifi onaylamak için {#FFD84D}sol tıklayın&7."
+      slot:
+      - 10
+      - 11
+      - 12
+      glowing: false
+      # These only work if the skull is a PLAYER_HEAD and the data is 3!
+      #texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWE0ZjY4YzhmYjI3OWU1MGFiNzg2ZjlmYTU0Yzg4Y2E0ZWNmZTFlYjVmZDVmMGMzOGM1NGM5YjFjNzIwM2Q3YSJ9fX0= - Skull texture
+      #owner: Next - Skull owner
+    deny:
+      name: "{#FF5C5C}&lᴛᴇᴋʟɪғɪ ʙıʀᴀᴋ"
+      material: PAPER
+      custom-model-data: 100009
+      data: 0
+      lore:
+        - "&r{#33EEBB}➥ &fTeklif vermekten vazgeçmek için {#FFD84D}sol tıklayın&7."
+      slot:
+      - 14
+      - 15
+      - 16
+      glowing: false
+
+  items: []

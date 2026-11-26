@@ -1,0 +1,17 @@
+General:
+  # List of disabled currencies
+  Disabled_Currencies:
+  - currency1
+  - currency2
+  # List of disabled custom item plugin handlers.
+  Disabled_ItemHandlers:
+  - CustomSuperItems
+  - UltimateItemsPlugin
+  # Sets whether to apply PlaceholderAPI placeholders for the currency's 'Format' setting.
+  # Allows you to use custom images from Oraxen or ItemsAdder, as well as any other player unrelated placeholders.
+  PlaceholderAPI_In_Format: true
+
+#db7fd9d1-a39f-4673-88f8-72b461a6f139
+#0UweL1LGeiNRtb4p4QaSlZtmCbMIk0dVv
+# bbb-%%__BUILTBYBIT__%%
+# poly-%%__POLYMART__%%

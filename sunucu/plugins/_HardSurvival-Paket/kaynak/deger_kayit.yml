@@ -1,0 +1,250 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ EŞYA DEĞER KAYIT DEFTERİ
+#  T   = medyan oyuncunun 1 adedi elde etmek için harcadığı emek (sn)
+#        (yolculuk, işleme, eritme ve alet aşınması dâhil)
+#  kat = yarı ömür kategorisi (denge.yml → yari_omur)
+#  dukkan = hangi dükkân dosyasına düşeceği
+#  sat = satılabilir mi (false → yalnızca alınabilir)
+#  al  = alım için gereken çağ (yoksa alınamaz)
+#
+#  KURAL 1: Sıkıştırılmış bloklar (IRON_BLOCK vb.) ve ham cevherler
+#           SATILAMAZ. Aksi hâlde ayrı satış sayaçları çürümeyi
+#           ikiye katlar (sayaç bölme istismarı).
+#  KURAL 2: Kalas, çubuk gibi türev eşyalar satılamaz.
+#  KURAL 3: Köylü takasıyla ucuz girdiden üretilebilen eşya (zümrüt) satılamaz
+#           (denge.yml → koylu_takasi; üretici arbitrajı denetler).
+# ══════════════════════════════════════════════════════════════
+
+madenler:
+  COAL:              {T: 6,    kat: maden, al: 1}
+  CHARCOAL:          {T: 5,    kat: maden}
+  COPPER_INGOT:      {T: 4,    kat: maden, al: 2}
+  IRON_INGOT:        {T: 11,   kat: maden, al: 3}
+  GOLD_INGOT:        {T: 25,   kat: maden, al: 3}
+  REDSTONE:          {T: 2.5,  kat: maden, al: 2}
+  LAPIS_LAZULI:      {T: 4,    kat: maden, al: 2}
+  QUARTZ:            {T: 4,    kat: maden, al: 3}
+  AMETHYST_SHARD:    {T: 4,    kat: maden}
+  DIAMOND:           {T: 110,  kat: nadir}
+  # S32: zümrüt satılamaz. Köylü takasıyla 4–32 ucuz çiftlik malından üretilir (denge.yml → koylu_takasi);
+  # S0 38,89 ⛃ en pahalı takas girdisinin bile 1,1 katı, kâğıt/çubuk yolunun 15–19 katı (veri/koylu_arbitraji.csv).
+  # Alış (Elmas Çağı, B0 124 ⛃) kalır: dükkândan zümrüt almak yutaktır.
+  EMERALD:           {T: 140,  kat: nadir, sat: false, al: 4}
+  NETHERITE_SCRAP:   {T: 950,  kat: efsane}
+  NETHERITE_INGOT:   {T: 4200, kat: efsane}
+  RAW_IRON:          {T: 9,    kat: maden, sat: false, al: 2}
+  RAW_COPPER:        {T: 3,    kat: maden, sat: false, al: 1}
+
+ciftlik:
+  WHEAT:             {T: 2,    kat: ciftlik, al: 1}
+  CARROT:            {T: 1.2,  kat: ciftlik, al: 1}
+  POTATO:            {T: 1.2,  kat: ciftlik, al: 1}
+  BEETROOT:          {T: 1.6,  kat: ciftlik, al: 1}
+  MELON_SLICE:       {T: 0.5,  kat: ciftlik}
+  PUMPKIN:           {T: 3,    kat: ciftlik, al: 1}
+  SUGAR_CANE:        {T: 0.9,  kat: ciftlik, al: 1}
+  CACTUS:            {T: 1.2,  kat: ciftlik, al: 1}
+  BAMBOO:            {T: 0.3,  kat: ciftlik, al: 1}
+  COCOA_BEANS:       {T: 1.6,  kat: ciftlik, al: 2}
+  NETHER_WART:       {T: 1.8,  kat: ciftlik, al: 3}
+  SWEET_BERRIES:     {T: 1.0,  kat: ciftlik, al: 1}
+  KELP:              {T: 0.5,  kat: ciftlik}
+  HONEY_BOTTLE:      {T: 30,   kat: ganimet}
+  EGG:               {T: 6,    kat: ciftlik, al: 1}
+  LEATHER:           {T: 14,   kat: ciftlik, al: 2}
+  BEEF:              {T: 10,   kat: ciftlik}
+  PORKCHOP:          {T: 10,   kat: ciftlik}
+  CHICKEN:           {T: 9,    kat: ciftlik}
+  MUTTON:            {T: 9,    kat: ciftlik}
+  WHITE_WOOL:        {T: 6,    kat: ciftlik, al: 1}
+  WHEAT_SEEDS:       {T: 0.4,  kat: ciftlik, sat: false, al: 1}
+
+odun:
+  OAK_LOG:           {T: 2.4,  kat: odun, al: 1}
+  SPRUCE_LOG:        {T: 2.4,  kat: odun, al: 1}
+  BIRCH_LOG:         {T: 2.4,  kat: odun, al: 1}
+  JUNGLE_LOG:        {T: 2.6,  kat: odun, al: 1}
+  ACACIA_LOG:        {T: 2.6,  kat: odun, al: 1}
+  DARK_OAK_LOG:      {T: 2.4,  kat: odun, al: 1}
+  MANGROVE_LOG:      {T: 2.8,  kat: odun, al: 2}
+  CHERRY_LOG:        {T: 2.8,  kat: odun, al: 2}
+  PALE_OAK_LOG:      {T: 3.0,  kat: odun, al: 2}
+  CRIMSON_STEM:      {T: 3.2,  kat: odun, al: 3}
+  WARPED_STEM:       {T: 3.2,  kat: odun, al: 3}
+  OAK_SAPLING:       {T: 3,    kat: odun, sat: false, al: 1}
+
+ganimet:
+  ROTTEN_FLESH:      {T: 1.5,  kat: ganimet}
+  BONE:              {T: 3,    kat: ganimet, al: 1}
+  ARROW:             {T: 2,    kat: ganimet, al: 1}
+  STRING:            {T: 3,    kat: ganimet, al: 1}
+  SPIDER_EYE:        {T: 5,    kat: ganimet}
+  GUNPOWDER:         {T: 6,    kat: ganimet, al: 2}
+  SLIME_BALL:        {T: 12,   kat: ganimet, al: 3}
+  ENDER_PEARL:       {T: 20,   kat: ganimet, al: 3}
+  BLAZE_ROD:         {T: 18,   kat: ganimet, al: 4}
+  BREEZE_ROD:        {T: 30,   kat: ganimet}
+  GHAST_TEAR:        {T: 70,   kat: nadir}
+  MAGMA_CREAM:       {T: 12,   kat: ganimet}
+  PHANTOM_MEMBRANE:  {T: 25,   kat: ganimet, al: 3}
+  PRISMARINE_SHARD:  {T: 8,    kat: ganimet}
+  PRISMARINE_CRYSTALS: {T: 10, kat: ganimet}
+  INK_SAC:           {T: 4,    kat: ganimet, al: 1}
+  GLOW_INK_SAC:      {T: 10,   kat: ganimet, al: 2}
+  FEATHER:           {T: 4,    kat: ganimet, al: 1}
+  RABBIT_HIDE:       {T: 10,   kat: ganimet}
+  SHULKER_SHELL:     {T: 240,  kat: nadir}
+  TURTLE_SCUTE:      {T: 150,  kat: nadir}
+  ECHO_SHARD:        {T: 300,  kat: nadir}
+  DRAGON_BREATH:     {T: 120,  kat: nadir}
+  WITHER_SKELETON_SKULL: {T: 600, kat: efsane}
+  TOTEM_OF_UNDYING:  {T: 900,  kat: efsane}
+  NETHER_STAR:       {T: 6000, kat: efsane}
+
+bloklar:
+  COBBLESTONE:       {T: 0.8,  kat: toplu_blok, al: 1}
+  COBBLED_DEEPSLATE: {T: 1.0,  kat: toplu_blok, al: 1}
+  STONE:             {T: 1.2,  kat: toplu_blok, al: 1}
+  DIRT:              {T: 0.6,  kat: toplu_blok, al: 1}
+  GRAVEL:            {T: 0.8,  kat: toplu_blok, al: 1}
+  SAND:              {T: 0.8,  kat: toplu_blok, al: 1}
+  RED_SAND:          {T: 1.2,  kat: toplu_blok, al: 2}
+  ANDESITE:          {T: 0.9,  kat: toplu_blok, al: 1}
+  DIORITE:           {T: 0.9,  kat: toplu_blok, al: 1}
+  GRANITE:           {T: 0.9,  kat: toplu_blok, al: 1}
+  TUFF:              {T: 1.0,  kat: toplu_blok, al: 1}
+  CALCITE:           {T: 3,    kat: toplu_blok, al: 2}
+  CLAY_BALL:         {T: 1.5,  kat: toplu_blok, al: 1}
+  MUD:               {T: 1.5,  kat: toplu_blok, al: 2}
+  MOSS_BLOCK:        {T: 3,    kat: toplu_blok, al: 2}
+  ICE:               {T: 2,    kat: toplu_blok, al: 2}
+  PACKED_ICE:        {T: 18,   kat: maden, al: 3}
+  BLUE_ICE:          {T: 160,  kat: nadir, al: 4}
+  OBSIDIAN:          {T: 12,   kat: maden, al: 3}
+  CRYING_OBSIDIAN:   {T: 25,   kat: maden, al: 4}
+  NETHERRACK:        {T: 0.4,  kat: toplu_blok, al: 3}
+  BLACKSTONE:        {T: 1.4,  kat: toplu_blok, al: 3}
+  BASALT:            {T: 1.2,  kat: toplu_blok, al: 3}
+  SOUL_SAND:         {T: 1.2,  kat: toplu_blok, al: 3}
+  GLOWSTONE_DUST:    {T: 3,    kat: maden, al: 3}
+  END_STONE:         {T: 1.5,  kat: toplu_blok, al: 5}
+  GLASS:             {T: 1.6,  kat: toplu_blok, sat: false, al: 1}
+  BRICKS:            {T: 7,    kat: toplu_blok, sat: false, al: 2}
+  TERRACOTTA:        {T: 2.5,  kat: toplu_blok, sat: false, al: 2}
+
+# ── Meslek ödülleri için kesim emekleri (sn) ─────────────────
+yaratik_emek:
+  ZOMBIE: 12
+  HUSK: 12
+  DROWNED: 12
+  SKELETON: 12
+  STRAY: 13
+  BOGGED: 13
+  SPIDER: 10
+  CAVE_SPIDER: 8
+  CREEPER: 14
+  ENDERMAN: 25
+  WITCH: 30
+  SLIME: 6
+  PHANTOM: 15
+  SILVERFISH: 4
+  PILLAGER: 18
+  VINDICATOR: 30
+  EVOKER: 120
+  RAVAGER: 150
+  GUARDIAN: 18
+  ELDER_GUARDIAN: 600
+  BLAZE: 20
+  MAGMA_CUBE: 8
+  GHAST: 45
+  WITHER_SKELETON: 35
+  HOGLIN: 25
+  ZOGLIN: 30
+  PIGLIN_BRUTE: 60
+  SHULKER: 45
+  BREEZE: 40
+  # J7 (26.x yaratıkları). Jobs 5.2.6.6 adı CMILib 1.6.0.1 `CMIEntityType`ten çözer (beşi de listede; Jobs
+  # Words_tr.yml de ekliyor), ViaVersion 5.12.2 26.2 varlık listesinde de var. T = ölçü yaratığın emeği:
+  CREAKING: 30          # witch / vindicator / zoglin düzeyi: yalnızca bakılmadığında hareket eder, yaklaşmak zor
+  PARCHED: 13           # çöl iskeleti türevi: stray / bogged ile aynı (uzaktan atıcı)
+  CAMEL_HUSK: 20        # zombi 12 × ~1,6 (deve türevi, yaklaşık 32 can; can değeri jar'dan doğrulanamaz); husk binicisinin bineği
+  ZOMBIE_NAUTILUS: 16   # drowned 12 + su altı çarpışma payı
+  SULFUR_CUBE: 8        # magma_cube ile aynı (küp gövdeli, düşük can)
+  WARDEN: 1200
+  WITHER: 2400
+  ENDER_DRAGON: 6000
+  COW: 8
+  PIG: 8
+  SHEEP: 8
+  CHICKEN: 6
+  RABBIT: 6
+
+# ── Blok kırma emekleri (madenci/kazıcı/çiftçi/oduncu) ───────
+kirma_emek:
+  madenci:
+    STONE: 0.9
+    DEEPSLATE: 1.1
+    ANDESITE: 0.9
+    DIORITE: 0.9
+    GRANITE: 0.9
+    TUFF: 1.0
+    NETHERRACK: 0.3
+    COAL_ORE: 6
+    DEEPSLATE_COAL_ORE: 7
+    COPPER_ORE: 6
+    DEEPSLATE_COPPER_ORE: 7
+    IRON_ORE: 9
+    DEEPSLATE_IRON_ORE: 10
+    GOLD_ORE: 22
+    DEEPSLATE_GOLD_ORE: 24
+    NETHER_GOLD_ORE: 6
+    REDSTONE_ORE: 8
+    DEEPSLATE_REDSTONE_ORE: 9
+    LAPIS_ORE: 14
+    DEEPSLATE_LAPIS_ORE: 15
+    NETHER_QUARTZ_ORE: 5
+    DIAMOND_ORE: 110
+    DEEPSLATE_DIAMOND_ORE: 120
+    EMERALD_ORE: 140
+    DEEPSLATE_EMERALD_ORE: 150
+    ANCIENT_DEBRIS: 900
+    OBSIDIAN: 10
+    AMETHYST_CLUSTER: 6
+  kazici:
+    DIRT: 0.6
+    GRASS_BLOCK: 0.7
+    SAND: 0.8
+    RED_SAND: 1.0
+    GRAVEL: 0.8
+    CLAY: 3
+    MUD: 1.2
+    SOUL_SAND: 1.0
+    SOUL_SOIL: 1.0
+    SNOW_BLOCK: 1.0
+    MYCELIUM: 1.5
+    PODZOL: 1.2
+  ciftci:
+    WHEAT: 2
+    CARROTS: 1.2
+    POTATOES: 1.2
+    BEETROOTS: 1.6
+    MELON: 2.5
+    PUMPKIN: 3
+    SUGAR_CANE: 0.9
+    CACTUS: 1.2
+    COCOA: 1.6
+    NETHER_WART: 1.8
+    SWEET_BERRY_BUSH: 1.0
+    BAMBOO: 0.3
+  oduncu:
+    OAK_LOG: 2.4
+    SPRUCE_LOG: 2.4
+    BIRCH_LOG: 2.4
+    JUNGLE_LOG: 2.6
+    ACACIA_LOG: 2.6
+    DARK_OAK_LOG: 2.4
+    MANGROVE_LOG: 2.8
+    CHERRY_LOG: 2.8
+    PALE_OAK_LOG: 3.0
+    CRIMSON_STEM: 3.2
+    WARPED_STEM: 3.2

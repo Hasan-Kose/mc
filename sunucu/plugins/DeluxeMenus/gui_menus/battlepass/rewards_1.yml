@@ -1,0 +1,1232 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'tier_1_unlocked':
+    material: PAPER
+    model_data: 126
+    amount: 1
+    priority: 1
+    slot: 18
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#88d34cKademe 1'
+    lore:
+      - '&r&8· &7Bu kademe, Battlepass'
+      - '&r&8· &7görevleri tamamlandıkça açılır.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAçık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.1
+  'tier_1_locked':
+    material: PAPER
+    model_data: 127
+    amount: 1
+    priority: 2
+    slot: 18
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#e5534dKademe 1'
+    lore:
+      - '&r&8· &7Bu kademeyi açmak için'
+      - '&r&8· &7Battlepass görevlerini tamamlayın.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+
+  'tier_2_unlocked':
+    material: PAPER
+    model_data: 126
+    amount: 1
+    priority: 1
+    slot: 19
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#88d34cKademe 2'
+    lore:
+      - '&r&8· &7Bu kademe, Battlepass'
+      - '&r&8· &7görevleri tamamlandıkça açılır.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAçık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.2
+  'tier_2_locked':
+    material: PAPER
+    model_data: 127
+    amount: 1
+    priority: 2
+    slot: 19
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#e5534dKademe 2'
+    lore:
+      - '&r&8· &7Bu kademeyi açmak için'
+      - '&r&8· &7Battlepass görevlerini tamamlayın.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+
+  'tier_3_unlocked':
+    material: PAPER
+    model_data: 126
+    amount: 1
+    priority: 1
+    slot: 20
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#88d34cKademe 3'
+    lore:
+      - '&r&8· &7Bu kademe, Battlepass'
+      - '&r&8· &7görevleri tamamlandıkça açılır.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAçık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.3
+  'tier_3_locked':
+    material: PAPER
+    model_data: 127
+    amount: 1
+    priority: 2
+    slot: 20
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#e5534dKademe 3'
+    lore:
+      - '&r&8· &7Bu kademeyi açmak için'
+      - '&r&8· &7Battlepass görevlerini tamamlayın.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+
+  'tier_4_unlocked':
+    material: PAPER
+    model_data: 126
+    amount: 1
+    priority: 1
+    slot: 21
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#88d34cKademe 4'
+    lore:
+      - '&r&8· &7Bu kademe, Battlepass'
+      - '&r&8· &7görevleri tamamlandıkça açılır.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAçık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.4
+  'tier_4_locked':
+    material: PAPER
+    model_data: 127
+    amount: 1
+    priority: 2
+    slot: 21
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#e5534dKademe 4'
+    lore:
+      - '&r&8· &7Bu kademeyi açmak için'
+      - '&r&8· &7Battlepass görevlerini tamamlayın.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+
+  'tier_5_unlocked':
+    material: PAPER
+    model_data: 126
+    amount: 1
+    priority: 1
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#88d34cKademe 5'
+    lore:
+      - '&r&8· &7Bu kademe, Battlepass'
+      - '&r&8· &7görevleri tamamlandıkça açılır.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAçık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.5
+  'tier_5_locked':
+    material: PAPER
+    model_data: 127
+    amount: 1
+    priority: 2
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#e5534dKademe 5'
+    lore:
+      - '&r&8· &7Bu kademeyi açmak için'
+      - '&r&8· &7Battlepass görevlerini tamamlayın.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+
+  'tier_6_unlocked':
+    material: PAPER
+    model_data: 126
+    amount: 1
+    priority: 1
+    slot: 23
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#88d34cKademe 6'
+    lore:
+      - '&r&8· &7Bu kademe, Battlepass'
+      - '&r&8· &7görevleri tamamlandıkça açılır.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAçık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.6
+  'tier_6_locked':
+    material: PAPER
+    model_data: 127
+    amount: 1
+    priority: 2
+    slot: 23
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#e5534dKademe 6'
+    lore:
+      - '&r&8· &7Bu kademeyi açmak için'
+      - '&r&8· &7Battlepass görevlerini tamamlayın.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+
+  'tier_7_unlocked':
+    material: PAPER
+    model_data: 126
+    amount: 1
+    priority: 1
+    slot: 24
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#88d34cKademe 7'
+    lore:
+      - '&r&8· &7Bu kademe, Battlepass'
+      - '&r&8· &7görevleri tamamlandıkça açılır.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAçık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.7
+  'tier_7_locked':
+    material: PAPER
+    model_data: 127
+    amount: 1
+    priority: 2
+    slot: 24
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#e5534dKademe 7'
+    lore:
+      - '&r&8· &7Bu kademeyi açmak için'
+      - '&r&8· &7Battlepass görevlerini tamamlayın.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+
+  'tier_8_unlocked':
+    material: PAPER
+    model_data: 126
+    amount: 1
+    priority: 1
+    slot: 25
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#88d34cKademe 8'
+    lore:
+      - '&r&8· &7Bu kademe, Battlepass'
+      - '&r&8· &7görevleri tamamlandıkça açılır.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAçık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.8
+  'tier_8_locked':
+    material: PAPER
+    model_data: 127
+    amount: 1
+    priority: 2
+    slot: 25
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#e5534dKademe 8'
+    lore:
+      - '&r&8· &7Bu kademeyi açmak için'
+      - '&r&8· &7Battlepass görevlerini tamamlayın.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+
+  'tier_9_unlocked':
+    material: PAPER
+    model_data: 126
+    amount: 1
+    priority: 1
+    slot: 26
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#88d34cKademe 9'
+    lore:
+      - '&r&8· &7Bu kademe, Battlepass'
+      - '&r&8· &7görevleri tamamlandıkça açılır.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAçık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.9
+  'tier_9_locked':
+    material: PAPER
+    model_data: 127
+    amount: 1
+    priority: 2
+    slot: 26
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#e5534dKademe 9'
+    lore:
+      - '&r&8· &7Bu kademeyi açmak için'
+      - '&r&8· &7Battlepass görevlerini tamamlayın.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+
+#FreeRewards
+  'free_reward_1_claimed':
+    material: PAPER
+    model_data: 120
+    amount: 1
+    priority: 1
+    slot: 0
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#888dafÖdül 1'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF500 &#FFC94D⛃ &fakçe&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAlındı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.1
+        permission1:
+          type: "has permission"
+          permission: battlepass.tier.1.freeclaimed
+  'free_reward_1_unlocked':
+    material: PAPER
+    model_data: 122
+    amount: 1
+    priority: 2
+    slot: 0
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#888dafÖdül 1'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF500 &#FFC94D⛃ &fakçe&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAlmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.1
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[message] &f Battlepass ödülü envanterinize eklendi. &8(&#5CFF8A✔&8)"
+      - "[console] lp user %player_name% permission set battlepass.tier.1.freeclaimed true"
+      - "[console] eco give %player_name% 500"
+      - "[refresh]"
+  'free_reward_1_locked':
+    material: PAPER
+    model_data: 121
+    amount: 1
+    priority: 3
+    slot: 0
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#888dafÖdül 1'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF500 &#FFC94D⛃ &fakçe&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+  'free_reward_3_claimed':
+    material: PAPER
+    model_data: 120
+    amount: 1
+    priority: 1
+    slot: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#888dafÖdül 3'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF64x&f ekmek.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAlındı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.3
+        permission1:
+          type: "has permission"
+          permission: battlepass.tier.3.freeclaimed
+  'free_reward_3_unlocked':
+    material: PAPER
+    model_data: 122
+    amount: 1
+    priority: 2
+    slot: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#888dafÖdül 3'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF64x&f ekmek.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAlmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.3
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[message] &f Battlepass ödülü envanterinize eklendi. &8(&#5CFF8A✔&8)"
+      - "[console] lp user %player_name% permission set battlepass.tier.3.freeclaimed true"
+      - "[console] give %player_name% bread 64"
+      - "[refresh]"
+  'free_reward_3_locked':
+    material: PAPER
+    model_data: 121
+    amount: 1
+    priority: 3
+    slot: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#888dafÖdül 3'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF64x&f ekmek.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+  'free_reward_5_claimed':
+    material: PAPER
+    model_data: 120
+    amount: 1
+    priority: 1
+    slot: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#888dafÖdül 5'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF8x&f zümrüt.'
+      - '&r&8▸ &fDemir çapa (Kırılmazlık III).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAlındı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.5
+        permission1:
+          type: "has permission"
+          permission: battlepass.tier.5.freeclaimed
+  'free_reward_5_unlocked':
+    material: PAPER
+    model_data: 122
+    amount: 1
+    priority: 2
+    slot: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#888dafÖdül 5'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF8x&f zümrüt.'
+      - '&r&8▸ &fDemir çapa (Kırılmazlık III).'
+      - ' '
+      - '&r&#5CFF8A➥ &fAlmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.5
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[message] &f Battlepass ödülü envanterinize eklendi. &8(&#5CFF8A✔&8)"
+      - "[console] lp user %player_name% permission set battlepass.tier.5.freeclaimed true"
+      - "[console] minecraft:give %player_name% iron_hoe[minecraft:enchantments={levels:{unbreaking:3}}] 1"
+      - "[console] minecraft:give %player_name% emerald 8"
+      - "[refresh]"
+  'free_reward_5_locked':
+    material: PAPER
+    model_data: 121
+    amount: 1
+    priority: 3
+    slot: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#888dafÖdül 5'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF8x&f zümrüt.'
+      - '&r&8▸ &fDemir çapa (Kırılmazlık III).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+  'free_reward_6_claimed':
+    material: PAPER
+    model_data: 120
+    amount: 1
+    slot: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 1
+    display_name: '&#888dafÖdül 6'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF800 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fBoğuk evcil hayvan kuponu.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAlındı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.6
+        permission1:
+          type: "has permission"
+          permission: battlepass.tier.6.freeclaimed
+  'free_reward_6_unlocked':
+    material: PAPER
+    model_data: 122
+    amount: 1
+    slot: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 2
+    display_name: '&#888dafÖdül 6'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF800 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fBoğuk evcil hayvan kuponu.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAlmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.6
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[message] &f Battlepass ödülü envanterinize eklendi. &8(&#5CFF8A✔&8)"
+      - "[console] lp user %player_name% permission set battlepass.tier.6.freeclaimed true"
+      - "[console] eco give %player_name% 800"
+      - "[console] crazyvouchers give DrownedPet 1 %player_name%"
+      - "[refresh]"
+  'free_reward_6_locked':
+    material: PAPER
+    model_data: 121
+    amount: 1
+    slot: 5
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 3
+    display_name: '&#888dafÖdül 6'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF800 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fBoğuk evcil hayvan kuponu.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+  'free_reward_8_claimed':
+    material: PAPER
+    model_data: 120
+    amount: 1
+    slot: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 1
+    display_name: '&#888dafÖdül 8'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF5x&f isim etiketi.'
+      - '&r&8▸ &fKedi şapkası kuponu.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAlındı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.8
+        permission1:
+          type: "has permission"
+          permission: battlepass.tier.8.freeclaimed
+  'free_reward_8_unlocked':
+    material: PAPER
+    model_data: 122
+    amount: 1
+    slot: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 2
+    display_name: '&#888dafÖdül 8'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF5x&f isim etiketi.'
+      - '&r&8▸ &fKedi şapkası kuponu.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAlmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.8
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[message] &f Battlepass ödülü envanterinize eklendi. &8(&#5CFF8A✔&8)"
+      - "[console] lp user %player_name% permission set battlepass.tier.8.freeclaimed true"
+      - "[console] minecraft:give %player_name% name_tag 5"
+      - "[console] crazyvouchers give CatHat 1 %player_name%"
+      - "[refresh]"
+  'free_reward_8_locked':
+    material: PAPER
+    model_data: 121
+    amount: 1
+    slot: 7
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 3
+    display_name: '&#888dafÖdül 8'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF5x&f isim etiketi.'
+      - '&r&8▸ &fKedi şapkası kuponu.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+#PremiumRewards
+  'premium_reward_2_claimed':
+    material: PAPER
+    model_data: 123
+    amount: 1
+    slot: 37
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 1
+    display_name: '&#f7b450Ödül 2'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF20x&f demir külçesi.'
+      - '&r&8▸ &fDemir balta (Verimlilik II).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAlındı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.2
+        permission0:
+          type: "has permission"
+          permission: battlepass.premium
+        permission1:
+          type: "has permission"
+          permission: battlepass.tier.2.premiumclaimed
+  'premium_reward_2_unlocked':
+    material: PAPER
+    model_data: 125
+    amount: 1
+    slot: 37
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 2
+    display_name: '&#f7b450Ödül 2'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF20x&f demir külçesi.'
+      - '&r&8▸ &fDemir balta (Verimlilik II).'
+      - ' '
+      - '&r&#5CFF8A➥ &fAlmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.2
+        permission0:
+          type: "has permission"
+          permission: battlepass.premium
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[message] &f Battlepass ödülü envanterinize eklendi. &8(&#5CFF8A✔&8)"
+      - "[console] lp user %player_name% permission set battlepass.tier.2.premiumclaimed true"
+      - "[console] minecraft:give %player_name% iron_ingot 20"
+      - "[console] minecraft:give %player_name% iron_axe[minecraft:enchantments={levels:{efficiency:2}}] 1"
+      - "[refresh]"
+  'premium_reward_2_locked_premium':
+    material: PAPER
+    model_data: 124
+    amount: 1
+    slot: 37
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 3
+    display_name: '&#f7b450Ödül 2'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF20x&f demir külçesi.'
+      - '&r&8▸ &fDemir balta (Verimlilik II).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.premium
+  'premium_reward_2_locked':
+    material: PAPER
+    model_data: 124
+    amount: 1
+    slot: 37
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 4
+    display_name: '&#f7b450Ödül 2'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF20x&f demir külçesi.'
+      - '&r&8▸ &fDemir balta (Verimlilik II).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fPremium Pass gerektirir. &8(&7⛓&8)'
+
+  'premium_reward_4_claimed':
+    material: PAPER
+    model_data: 123
+    amount: 1
+    slot: 39
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 1
+    display_name: '&#f7b450Ödül 4'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fDemir kazma (Verimlilik III).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAlındı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.4
+        permission0:
+          type: "has permission"
+          permission: battlepass.premium
+        permission1:
+          type: "has permission"
+          permission: battlepass.tier.4.premiumclaimed
+  'premium_reward_4_unlocked':
+    material: PAPER
+    model_data: 125
+    amount: 1
+    slot: 39
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 2
+    display_name: '&#f7b450Ödül 4'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fDemir kazma (Verimlilik III).'
+      - ' '
+      - '&r&#5CFF8A➥ &fAlmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.4
+        permission0:
+          type: "has permission"
+          permission: battlepass.premium
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[message] &f Battlepass ödülü envanterinize eklendi. &8(&#5CFF8A✔&8)"
+      - "[console] lp user %player_name% permission set battlepass.tier.4.premiumclaimed true"
+      - "[console] minecraft:give %player_name% iron_pickaxe[minecraft:enchantments={levels:{efficiency:3}}] 1"
+      - "[console] eco give %player_name% 750"
+      - "[refresh]"
+  'premium_reward_4_locked_premium':
+    material: PAPER
+    model_data: 124
+    amount: 1
+    slot: 39
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 3
+    display_name: '&#f7b450Ödül 4'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fDemir kazma (Verimlilik III).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.premium
+  'premium_reward_4_locked':
+    material: PAPER
+    model_data: 124
+    amount: 1
+    slot: 39
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 4
+    display_name: '&#f7b450Ödül 4'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fDemir kazma (Verimlilik III).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fPremium Pass gerektirir. &8(&7⛓&8)'
+
+  'premium_reward_6_claimed':
+    material: PAPER
+    model_data: 123
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 1
+    display_name: '&#f7b450Ödül 6'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF1.500 &#FFC94D⛃ &fakçe&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAlındı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.6
+        permission0:
+          type: "has permission"
+          permission: battlepass.premium
+        permission1:
+          type: "has permission"
+          permission: battlepass.tier.6.premiumclaimed
+  'premium_reward_6_unlocked':
+    material: PAPER
+    model_data: 125
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 2
+    display_name: '&#f7b450Ödül 6'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF1.500 &#FFC94D⛃ &fakçe&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAlmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.6
+        permission0:
+          type: "has permission"
+          permission: battlepass.premium
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[message] &f Battlepass ödülü envanterinize eklendi. &8(&#5CFF8A✔&8)"
+      - "[console] lp user %player_name% permission set battlepass.tier.6.premiumclaimed true"
+      - "[console] eco give %player_name% 1500"
+      - "[refresh]"
+  'premium_reward_6_locked_premium':
+    material: PAPER
+    model_data: 124
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 3
+    display_name: '&#f7b450Ödül 6'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF1.500 &#FFC94D⛃ &fakçe&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.premium
+  'premium_reward_6_locked':
+    material: PAPER
+    model_data: 124
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 4
+    display_name: '&#f7b450Ödül 6'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF1.500 &#FFC94D⛃ &fakçe&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fPremium Pass gerektirir. &8(&7⛓&8)'
+
+  'premium_reward_7_claimed':
+    material: PAPER
+    model_data: 123
+    amount: 1
+    slot: 42
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 1
+    display_name: '&#f7b450Ödül 7'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF1.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fEşek evcil hayvan kuponu.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAlındı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.7
+        permission0:
+          type: "has permission"
+          permission: battlepass.premium
+        permission1:
+          type: "has permission"
+          permission: battlepass.tier.7.premiumclaimed
+  'premium_reward_7_unlocked':
+    material: PAPER
+    model_data: 125
+    amount: 1
+    slot: 42
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 2
+    display_name: '&#f7b450Ödül 7'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF1.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fEşek evcil hayvan kuponu.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAlmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.7
+        permission0:
+          type: "has permission"
+          permission: battlepass.premium
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[message] &f Battlepass ödülü envanterinize eklendi. &8(&#5CFF8A✔&8)"
+      - "[console] lp user %player_name% permission set battlepass.tier.7.premiumclaimed true"
+      - "[console] eco give %player_name% 1750"
+      - "[console] crazyvouchers give DonkeyPet 1 %player_name%"
+      - "[refresh]"
+  'premium_reward_7_locked_premium':
+    material: PAPER
+    model_data: 124
+    amount: 1
+    slot: 42
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 3
+    display_name: '&#f7b450Ödül 7'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF1.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fEşek evcil hayvan kuponu.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.premium
+  'premium_reward_7_locked':
+    material: PAPER
+    model_data: 124
+    amount: 1
+    slot: 42
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 4
+    display_name: '&#f7b450Ödül 7'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF1.750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &fEşek evcil hayvan kuponu.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fPremium Pass gerektirir. &8(&7⛓&8)'
+
+  'premium_reward_9_claimed':
+    material: PAPER
+    model_data: 123
+    amount: 1
+    slot: 44
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 1
+    display_name: '&#f7b450Ödül 9'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF16x&f altın elma.'
+      - '&r&8▸ &fBüyülü kitap (Keskinlik V).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fAlındı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.9
+        permission0:
+          type: "has permission"
+          permission: battlepass.premium
+        permission1:
+          type: "has permission"
+          permission: battlepass.tier.9.premiumclaimed
+  'premium_reward_9_unlocked':
+    material: PAPER
+    model_data: 125
+    amount: 1
+    slot: 44
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 2
+    display_name: '&#f7b450Ödül 9'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF16x&f altın elma.'
+      - '&r&8▸ &fBüyülü kitap (Keskinlik V).'
+      - ' '
+      - '&r&#5CFF8A➥ &fAlmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.tier.9
+        permission0:
+          type: "has permission"
+          permission: battlepass.premium
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[message] &f Battlepass ödülü envanterinize eklendi. &8(&#5CFF8A✔&8)"
+      - "[console] lp user %player_name% permission set battlepass.tier.9.premiumclaimed true"
+      - "[console] minecraft:give %player_name% golden_apple 16"
+      - "[console] minecraft:give %player_name% enchanted_book[minecraft:stored_enchantments={levels:{sharpness:5}}] 1"
+      - "[refresh]"
+  'premium_reward_9_locked_premium':
+    material: PAPER
+    model_data: 124
+    amount: 1
+    slot: 44
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 3
+    display_name: '&#f7b450Ödül 9'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF16x&f altın elma.'
+      - '&r&8▸ &fBüyülü kitap (Keskinlik V).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.premium
+  'premium_reward_9_locked':
+    material: PAPER
+    model_data: 124
+    amount: 1
+    slot: 44
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    priority: 4
+    display_name: '&#f7b450Ödül 9'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &#FF77FF16x&f altın elma.'
+      - '&r&8▸ &fBüyülü kitap (Keskinlik V).'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fPremium Pass gerektirir. &8(&7⛓&8)'
+
+
+
+
+  'back':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 49
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] battlepass"
+  'next_page':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 50
+      - 51
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#8f96abSonraki Sayfa ▸'
+    lore:
+      - '&r&8· &7Sonraki sayfaya geçersiniz.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] battlepass_rewards_2"

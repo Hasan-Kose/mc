@@ -1,0 +1,207 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ YENİ OYUNCU REHBERİ
+#  Çağlar, para birimleri, ticaret kilidi, ölüm, çürüyen satış, meslekler. Komut: /rehber
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+menu_title: '&8ʀᴇʜʙᴇʀ'
+open_command:
+- rehber
+size: 45
+open_commands:
+- '[sound] BLOCK_ENDER_CHEST_OPEN'
+items:
+  cerceve:
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 17
+    - 18
+    - 26
+    - 27
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 41
+    - 42
+    - 43
+    - 44
+    priority: 100
+    display_name: ' '
+  zemin:
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    priority: 100
+    display_name: ' '
+  bilgi:
+    material: BOOK
+    slot: 4
+    priority: 1
+    display_name: '&#33EEBB&lYeni Oyuncu Rehberi'
+    lore:
+    - '&r&8· &7Sunucunun ekonomisini ve ilerleme kurallarını bu'
+    - '&r&8· &7menüden kısa özetler hâlinde öğrenebilirsiniz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lɴᴀsıʟ ᴏᴋᴜɴᴜʀ'
+    - '&r&8▸ &fHer öğe bir kuralı güncel değerleriyle anlatır.'
+    - '&r&8▸ &fÇağlar ve Çürüyen Satış öğelerine tıklanabilir.'
+    - '&r&8▸ &fRehberi istediğiniz an &f/rehber &fyazarak açın.'
+  akce:
+    material: GOLD_NUGGET
+    slot: 11
+    priority: 1
+    display_name: '&#FFC94D&l⛃ Akçe'
+    lore:
+    - '&r&8· &7Sunucunun ana parası akçedir; meslek ve satış'
+    - '&r&8· &7emeğiyle kazanılır, bedeller ve ücretlerle yakılır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Çakıl &8› &fHedef kazanç saatte yaklaşık &#FFC94D1.500 ⛃&f.'
+    - '&r&8▸ &7Kadim &8› &fHedef kazanç saatte yaklaşık &#FFC94D13.420 ⛃&f.'
+    - '&r&8▸ &7Gider &8› &fÇağ bedeli, komut ücreti ve ölüm cezası.'
+  ruh:
+    material: SOUL_LANTERN
+    slot: 13
+    priority: 1
+    display_name: '&#7FDBFF&l✧ Ruh'
+    lore:
+    - '&r&8· &7Elit yaratıklar ile zindan bosslarından düşer;'
+    - '&r&8· &7takas edilemez ve hiç kimseye devredilemez.'
+    - ' '
+    - '&r&8❖ &#7FDBFF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Elitler &8› &fEn az &#7FDBFF2 ✧&f, bölge seviyesiyle artar.'
+    - '&r&8▸ &7Boss &8› &fSon vuruşa &#7FDBFF300 ✧&f / &#7FDBFF500 ✧&f düşer.'
+    - '&r&8▸ &7Harcama &8› &fDemir Çağı''ndan itibaren istenir.'
+  kadim:
+    material: ECHO_SHARD
+    slot: 15
+    priority: 1
+    display_name: '&#E8C46A&l⚜ Kadim Parça'
+    lore:
+    - '&r&8· &7Elitlerden şansla düşen nadir bir parçadır;'
+    - '&r&8· &7Elmas Çağı''ndan itibaren bedellerde istenir.'
+    - ' '
+    - '&r&8❖ &#E8C46A&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Şans &8› &fElit başına &#FF77FF%2,5&f – &#FF77FF%8&f düşme olasılığı.'
+    - '&r&8▸ &7Çürük Lord &8› &fKesin &#E8C46A2 ⚜&f, ayrıca &#FF77FF%50&f şans.'
+    - '&r&8▸ &7Aktarım &8› &fTakas edilemez, satılamaz, verilemez.'
+  caglar:
+    material: AMETHYST_SHARD
+    slot: 20
+    priority: 1
+    left_click_commands:
+    - '[sound] UI_BUTTON_CLICK'
+    - '[openguimenu] caglar'
+    display_name: '&#33EEBB&lÇağlar'
+    lore:
+    - '&r&8· &7İlerleme altı çağdan oluşur; her yükselişin'
+    - '&r&8· &7bedeli kalıcı olarak yakılır, yeni haklar açılır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟʟᴇʀ'
+    - '&r&8▸ &7İlk adım &8› &f&#E8834A◈ Bakır Çağı &fiçin &#FFC94D7.500 ⛃&f yakılır.'
+    - '&r&8▸ &7Son adım &8› &f&#E8C46A⚜ Kadim Çağ &fiçin &#FFC94D570.000 ⛃&f yakılır.'
+    - '&r&8▸ &7Koşullar &8› &fBedel, oyun süresi, güç ve meslek.'
+    - ' '
+    - '&r&#5CFF8A➥ &fİlerleme menüsünü açmak için &#FFD84Dsol tıklayın&7.'
+  ticaret:
+    material: IRON_CHAIN
+    slot: 22
+    priority: 1
+    display_name: '&#33EEBB&lTicaret Kilidi'
+    lore:
+    - '&r&8· &7Alt hesapla para taşınmasın diye oyuncular'
+    - '&r&8· &7arasındaki bütün ticaret Bakır Çağı''nda açılır.'
+    - ' '
+    - '&r&8❖ &#FFA94D&lᴋᴜʀᴀʟʟᴀʀ'
+    - '&r&8▸ &7Açılan &8› &fTakas, mezat alımı, teklif ve kelle ödülü.'
+    - '&r&8▸ &7Vergi &8› &fTakasta, mezatta ve ödülde &#FF77FF%5&f yakılır.'
+    - '&r&8▸ &7Mezat &8› &fİlan hakkı &#FF77FF3&f ile &#FF77FF12&f arası, çağla artar.'
+    - '&r&8▸ &7Aktarım &8› &fPara takasla aktarılır, /pay kapalı.'
+  meslekler:
+    material: IRON_PICKAXE
+    slot: 24
+    priority: 1
+    display_name: '&#33EEBB&lMeslekler'
+    lore:
+    - '&r&8· &7Meslekler kazancın yaklaşık %40''ını sağlar; geri'
+    - '&r&8· &7kalanı ürettiğiniz eşyaları satarak elde edilir.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lᴋᴜʀᴀʟʟᴀʀ'
+    - '&r&8▸ &7Yuva &8› &fBaşta &#FF77FF2&f meslek; Demir Çağı''nda &#FF77FF3&f olur.'
+    - '&r&8▸ &7Seviye &8› &fTavan &#FF77FF100&f; kazanç seviyeyle artar.'
+    - '&r&8▸ &7Saatlik sınır &8› &f&#FFC94D800 ⛃&f artı &#FF77FF21&f × toplam seviye.'
+    - '&r&8▸ &7Vergi &8› &fMeslek gelirinin &#FF77FF%8&f''i kalıcı olarak yakılır.'
+  olum:
+    material: SKELETON_SKULL
+    slot: 30
+    priority: 1
+    display_name: '&#FF6B6B&lÖlüm Cezası'
+    lore:
+    - '&r&8· &7Yaratıklara yenildiğinizde bakiyenizin bir kısmı'
+    - '&r&8· &7yanar; oyuncu öldürmesinde ceza uygulanmaz.'
+    - ' '
+    - '&r&8❖ &#FF6B6B&lᴋᴜʀᴀʟʟᴀʀ'
+    - '&r&8▸ &7Oran &8› &fBakiyenizin &#FF77FF%3&f''ü kalıcı olarak yakılır.'
+    - '&r&8▸ &7Tavan &8› &fBir ölümde en çok &#FFC94D30.000 ⛃&f yakılır.'
+    - '&r&8▸ &7Muafiyet &8› &f&#FFC94D1.000 ⛃&f altı bakiyeye ceza yok.'
+    - '&r&8▸ &7Dünya &8› &fAna dünyada, Nether''da ve End''de.'
+  satis:
+    material: HOPPER
+    slot: 32
+    priority: 1
+    left_click_commands:
+    - '[sound] UI_BUTTON_CLICK'
+    - '[player] shop menu hs-carsi'
+    display_name: '&#33EEBB&lÇürüyen Satış'
+    lore:
+    - '&r&8· &7Aynı eşyayı gün içinde sattıkça fiyatı düşer;'
+    - '&r&8· &7her gece fiyatlar yeniden tam değere döner.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lᴋᴜʀᴀʟʟᴀʀ'
+    - '&r&8▸ &7Yarılanma &8› &fBlokta &#FF77FF2.304&f, nadirde &#FF77FF64&f satışta.'
+    - '&r&8▸ &7Taban &8› &fFiyat tam değerin &#FF77FF%30&f''unda durur.'
+    - '&r&8▸ &7Sıfırlama &8› &fHer gece &#FFD84D00:00&f''da yeniden başlar.'
+    - '&r&8▸ &7Alış &8› &fSunucudan alış satış fiyatının &#FF77FF3,2&f katı.'
+    - ' '
+    - '&r&#5CFF8A➥ &fSunucu çarşısını açmak için &#FFD84Dsol tıklayın&7.'
+  kapat:
+    material: BARRIER
+    slot: 40
+    priority: 1
+    display_name: '&#FF5C5C&lKapat'
+    lore:
+    - '&r&8· &7Menüyü kapatırsınız.'
+    left_click_commands:
+    - '[sound] UI_BUTTON_CLICK'
+    - '[close]'

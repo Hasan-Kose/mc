@@ -1,0 +1,541 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'toolskins_1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fKılıç görünümlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] toolskins_swords_1"
+
+  'toolskins_2':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 19
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fKazma görünümlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] toolskins_pickaxes_1"
+
+  'toolskins_3':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 28
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fBalta görünümlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'toolskins_4':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 37
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fKürek görünümlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] toolskins_shovels_1"
+
+  'toolskins_5':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fÇapa görünümlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] toolskins_hoes_1"
+
+  'toolskins_6':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 25
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fYay görünümlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[message] &fBu içerik çok yakında eklenecek. &8(&#FFD84D⌛&8)"
+
+  'toolskins_7':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 34
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fArbalet görünümlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[message] &fBu içerik çok yakında eklenecek. &8(&#FFD84D⌛&8)"
+
+  'toolskins_8':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 43
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fOlta görünümlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[message] &fBu içerik çok yakında eklenecek. &8(&#FFD84D⌛&8)"
+
+
+
+
+
+
+
+
+
+#ToolSkins
+
+
+  'toolskins_toggle_1':
+    material: NETHERITE_AXE
+    model_data: 5
+    amount: 1
+    slot: 11
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʙʟᴀᴢᴇ ɢöʀüɴüᴍü'
+    lore:
+      - '&r&8· &7Görünümü uygulamak için elinize'
+      - '&r&8· &7bir netherit balta almanız gerekir.'
+      - ' '
+      - '&r&8▸ &7Uygulandığı alet &8› &fNetherit balta&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF73.200 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fUygulamak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%player_item_in_hand%"
+          output: "NETHERITE_AXE"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Elinizde bir netherit balta yok. &8(&#FF5C5C✘&8)"
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: rskin.change.axe.blaze
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] rskin apply axe_blaze"
+      - "[close]"
+  'toolskins_purchase_1':
+    material: NETHERITE_AXE
+    model_data: 5
+    amount: 1
+    slot: 11
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʙʟᴀᴢᴇ ɢöʀüɴüᴍü'
+    lore:
+      - '&r&8· &7Görünümü uygulamak için elinize'
+      - '&r&8· &7bir netherit balta almanız gerekir.'
+      - ' '
+      - '&r&8▸ &7Uygulandığı alet &8› &fNetherit balta&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF73.200 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        coins:
+          type: javascript
+          expression: '%vault_eco_balance% >= 73200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set rskin.change.axe.blaze true"
+      - "[console] eco take %player_name% 73200"
+      - "[message] &f Alet görünümü satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'toolskins_toggle_2':
+    material: NETHERITE_AXE
+    model_data: 17
+    amount: 1
+    slot: 12
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴏᴘᴜᴢ ɢöʀüɴüᴍü'
+    lore:
+      - '&r&8· &7Görünümü uygulamak için elinize'
+      - '&r&8· &7bir netherit balta almanız gerekir.'
+      - ' '
+      - '&r&8▸ &7Uygulandığı alet &8› &fNetherit balta&7.'
+      - '&r&8▸ &7Fiyat &8› &fSatılık değil, özel görünüm&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fUygulamak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%player_item_in_hand%"
+          output: "NETHERITE_AXE"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Elinizde bir netherit balta yok. &8(&#FF5C5C✘&8)"
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: rskin.change.axe.mace
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] rskin apply axe_mace"
+      - "[close]"
+  'toolskins_purchase_2':
+    material: NETHERITE_AXE
+    model_data: 17
+    amount: 1
+    slot: 12
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴏᴘᴜᴢ ɢöʀüɴüᴍü'
+    lore:
+      - '&r&8· &7Görünümü uygulamak için elinize'
+      - '&r&8· &7bir netherit balta almanız gerekir.'
+      - ' '
+      - '&r&8▸ &7Uygulandığı alet &8› &fNetherit balta&7.'
+      - '&r&8▸ &7Fiyat &8› &fSatılık değil, özel görünüm&7.'
+    click_commands:
+      - "[sound] ENTITY_VILLAGER_NO"
+      - "[message] &f Bu görünüm kasalara özeldir, satın alınamaz. &8(&#FF5C5C✘&8)"
+      - "[close]"
+
+
+  'toolskins_toggle_3':
+    material: NETHERITE_AXE
+    model_data: 8
+    amount: 1
+    slot: 13
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋʀɪsᴛᴀʟ ɢöʀüɴüᴍü'
+    lore:
+      - '&r&8· &7Görünümü uygulamak için elinize'
+      - '&r&8· &7bir netherit balta almanız gerekir.'
+      - ' '
+      - '&r&8▸ &7Uygulandığı alet &8› &fNetherit balta&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF60.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fUygulamak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%player_item_in_hand%"
+          output: "NETHERITE_AXE"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Elinizde bir netherit balta yok. &8(&#FF5C5C✘&8)"
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: rskin.change.axe.crystal
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] rskin apply axe_crystal"
+      - "[close]"
+  'toolskins_purchase_3':
+    material: NETHERITE_AXE
+    model_data: 8
+    amount: 1
+    slot: 13
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋʀɪsᴛᴀʟ ɢöʀüɴüᴍü'
+    lore:
+      - '&r&8· &7Görünümü uygulamak için elinize'
+      - '&r&8· &7bir netherit balta almanız gerekir.'
+      - ' '
+      - '&r&8▸ &7Uygulandığı alet &8› &fNetherit balta&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF60.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        coins:
+          type: javascript
+          expression: '%vault_eco_balance% >= 60000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set rskin.change.axe.crystal true"
+      - "[console] eco take %player_name% 60000"
+      - "[message] &f Alet görünümü satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'toolskins_toggle_4':
+    material: NETHERITE_AXE
+    model_data: 20
+    amount: 1
+    slot: 14
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏᴀʀᴀᴍᴀᴢ ɢöʀüɴüᴍü'
+    lore:
+      - '&r&8· &7Görünümü uygulamak için elinize'
+      - '&r&8· &7bir netherit balta almanız gerekir.'
+      - ' '
+      - '&r&8▸ &7Uygulandığı alet &8› &fNetherit balta&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF65.800 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fUygulamak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%player_item_in_hand%"
+          output: "NETHERITE_AXE"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Elinizde bir netherit balta yok. &8(&#FF5C5C✘&8)"
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: rskin.change.axe.rascal
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] rskin apply axe_rascal"
+      - "[close]"
+  'toolskins_purchase_4':
+    material: NETHERITE_AXE
+    model_data: 20
+    amount: 1
+    slot: 14
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏᴀʀᴀᴍᴀᴢ ɢöʀüɴüᴍü'
+    lore:
+      - '&r&8· &7Görünümü uygulamak için elinize'
+      - '&r&8· &7bir netherit balta almanız gerekir.'
+      - ' '
+      - '&r&8▸ &7Uygulandığı alet &8› &fNetherit balta&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF65.800 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        coins:
+          type: javascript
+          expression: '%vault_eco_balance% >= 65800'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set rskin.change.axe.rascal true"
+      - "[console] eco take %player_name% 65800"
+      - "[message] &f Alet görünümü satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'toolskins_toggle_5':
+    material: NETHERITE_AXE
+    model_data: 4
+    amount: 1
+    slot: 15
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴀçᴇʟʏᴀ ɢöʀüɴüᴍü'
+    lore:
+      - '&r&8· &7Görünümü uygulamak için elinize'
+      - '&r&8· &7bir netherit balta almanız gerekir.'
+      - ' '
+      - '&r&8▸ &7Uygulandığı alet &8› &fNetherit balta&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF58.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fUygulamak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%player_item_in_hand%"
+          output: "NETHERITE_AXE"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Elinizde bir netherit balta yok. &8(&#FF5C5C✘&8)"
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: rskin.change.axe.azalea
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] rskin apply axe_azalea"
+      - "[close]"
+  'toolskins_purchase_5':
+    material: NETHERITE_AXE
+    model_data: 4
+    amount: 1
+    slot: 15
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴀçᴇʟʏᴀ ɢöʀüɴüᴍü'
+    lore:
+      - '&r&8· &7Görünümü uygulamak için elinize'
+      - '&r&8· &7bir netherit balta almanız gerekir.'
+      - ' '
+      - '&r&8▸ &7Uygulandığı alet &8› &fNetherit balta&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF58.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        coins:
+          type: javascript
+          expression: '%vault_eco_balance% >= 58500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set rskin.change.axe.azalea true"
+      - "[console] eco take %player_name% 58500"
+      - "[message] &f Alet görünümü satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+
+  'previous_arrow':
+    material: PAPER
+    model_data: 66
+    amount: 1
+    slot: 47
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&l← öɴᴄᴇᴋɪ sᴀʏғᴀ'
+    lore:
+      - '&r&#5CFF8A➥ &fÖnceki sayfaya gitmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] toolskins_axes_1"
+  'next_arrow':
+    material: PAPER
+    model_data: 67
+    amount: 1
+    slot: 51
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&lsᴏɴʀᴀᴋɪ sᴀʏғᴀ →'
+    lore:
+      - '&r&#5CFF8A➥ &fSonraki sayfaya gitmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"

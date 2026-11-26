@@ -1,0 +1,31 @@
+tasks:
+  tame:
+    type: "taming"
+    amount: 5
+    mob: DONKEY
+display:
+  name: "&#33EEBB&lGörev 7"
+  lore-normal:
+    - "&r&8· &7Görevleri sırayla bitirerek Battlepass"
+    - "&r&8· &7kademelerinin kilidini teker teker açın."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF5 &fEşek evcilleştirin."
+    - "&r&8▸ &7Ödül &8› &fBattlepass &#FF77FF7&f. kademesi."
+    - "&r&8▸ &7Sonraki &8› &fGörev &#FF77FF8 &fkilidi açılır."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:bp7_task:tame_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:bp7_task:tame_goal}_fullbar:&f% &#FF77FF{tame:progress}&7/&#FF77FF5 &fevcilleştirildi."
+  type: "BOOK"
+rewards:
+  - "lp user {player} permission set battlepass.quest.7 false"
+  - "lp user {player} permission set battlepass.tier.7 true"
+  - "lp user {player} permission set battlepass.quest.8 true"
+progress-placeholders:
+  '*': "&#FF77FF{tame:progress}&7/&#FF77FF5 &fevcilleştirildi"
+options:
+  category: "battlepass"
+  requires:
+    - "bp6"
+  repeatable: false

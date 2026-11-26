@@ -1,0 +1,143 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'builder_kit':
+    material: BRICKS
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB'
+    lore:
+      - '&r&8· &7Yeni yapınızın temelini atmak için gereken'
+      - '&r&8· &7tüm blokları ve aletleri hazır olarak verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#FFAA00✶ Blok &8› &f&#FF77FF64 &ftaş tuğla ve &#FF77FF64 &fmeşe tahta.'
+      - '&r&8▸ &#FFAA00✶ Süs &8› &f&#FF77FF32 &fcam ve &#FF77FF32 &ftaş basamak bloğu.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fVerimlilik I kazma ve demir balta.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF16 &fadet ekmek, uzun mesai için.'
+
+
+  'builder_kit_cooldown':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 27
+     - 28
+     - 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#FFD84D&lʙᴇᴋʟᴇᴍᴇᴅᴇ'
+    lore:
+      - '&r&8▸ &7Durum &8› &fBekleme süresi sürüyor. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &#FF77FF%essentials_kit_time_until_available_builder% &fsonra hazır olur.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_builder%"
+          output: "no"
+    click_commands:
+      - "[sound] BLOCK_NOTE_BLOCK_BASS"
+      - "[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_builder% &fbekleyin. &8(&#FFD84D⌛&8)"
+
+
+  'builder_kit_available':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 27
+     - 28
+     - 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#5CFF8A&lᴋɪᴛɪ ᴀʟ'
+    lore:
+      - '&r&8▸ &7Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınır.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti teslim almak için &#FFD84Dtıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[player] essentials:kit builder"
+      - '[message] &f İnşaatçı kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - "[close]"
+
+
+
+
+
+
+  '1':
+    material: STONE_BRICKS
+    amount: 64
+    slot: 12
+
+  '2':
+    material: OAK_PLANKS
+    amount: 64
+    slot: 13
+
+  '3':
+    material: GLASS
+    amount: 32
+    slot: 14
+
+  '4':
+    material: STONE_SLAB
+    amount: 32
+    slot: 15
+
+  '5':
+    material: IRON_PICKAXE
+    amount: 1
+    slot: 16
+    enchantments:
+      - efficiency;1
+    display_name: '&#33EEBBİnşaatçı Kazması'
+
+  '6':
+    material: IRON_AXE
+    amount: 1
+    slot: 21
+    display_name: '&#33EEBBİnşaatçı Baltası'
+
+  '7':
+    material: BREAD
+    amount: 16
+    slot: 22
+
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Normal kit menüsüne geri dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] normal_kits"
+

@@ -1,0 +1,35 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca ödeme/XP değerleri (income, points, experience,
+# *-progression-equation, max-level) yazıldı. Gelir = emek değeri × %40 payı, doygun seviye çarpanı (J6).
+Fisherman:
+  fullname: Fisherman
+  shortname: Fi
+  FullDescription:
+  - "Balık tutarak para kazanır."
+  ChatColour: AQUA
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: '60*joblevel+6*joblevel*joblevel+0.05*joblevel*joblevel*joblevel'
+  income-progression-equation: 'baseincome*(1+0.6*joblevel/(joblevel+40))*(1-0.1*(numjobs-1))'
+  points-progression-equation: 'basepoints*(1+0.6*joblevel/(joblevel+40))*(1-0.1*(numjobs-1))'
+  experience-progression-equation: 'baseexperience*(1-0.05*(numjobs-1))'
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Gui:
+    ItemStack: fishing_rod
+  EvenMoreFish:
+    common:
+      income: 3.7
+      points: 0.93
+      experience: 60.63
+    rare:
+      income: 4.94
+      points: 1.23
+      experience: 80.84
+    epic:
+      income: 5.43
+      points: 1.36
+      experience: 88.92
+    legendary:
+      income: 6.17
+      points: 1.54
+      experience: 101.05

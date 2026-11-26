@@ -1,0 +1,61 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca %math% ödeme ifadeleri yeni meslek
+# denklemine ve taban değerlerine çevrildi (J6). Tasarımla eklenen girdiler menüde gösterilmez.
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'info1':
+    material: LEATHER_BOOTS
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋᴇşɪғ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Keşif kademesi 1 &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Keşif kademesi 2 &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Keşif kademesi 3 &8› &#FF77FF%math_2_0.3*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.07*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_4.85*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Keşif kademesi 4 &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Keşif kademesi 5 &8› &#FF77FF%math_2_0.04*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.01*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_0.61*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info2':
+    material: BRUSH
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋᴇşɪғ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Şüpheli kum &8› &#FF77FF%math_2_1.85*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.46*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_30.31*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Şüpheli çakıl &8› &#FF77FF%math_2_2.22*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_explorer}/({jobsr_user_jlevel_explorer}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_36.38*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+
+  'back':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 40
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] explorer_job"

@@ -1,0 +1,192 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca warp ücretleri değişti (denge.yml → yutaklar.warp).
+#    ______ _                       _    _
+#    | ___ \ |                     | |  | |
+#    | |_/ / | __ _ _   _  ___ _ __| |  | | __ _ _ __ _ __  ___
+#    |  __/| |/ _` | | | |/ _ \ '__| |/\| |/ _` | '__| '_ \/ __|
+#    | |   | | (_| | |_| |  __/ |  \  /\  / (_| | |  | |_) \__ \
+#    \_|   |_|\__,_|\__, |\___|_|   \/  \/ \__,_|_|  | .__/|___/
+#                   __/ |                            | |
+#                 |___/                             |_|
+#
+#                                                by Athelion Development
+#
+# Get the new textured custom UI from here: https://builtbybit.com/resources/playerwarps-custom-ui.51704/
+#
+# If you have some questions, join https://discord.gg/TfUC8uJ for help
+#
+# From 1.16 version you can also use HEX colors.
+# Instead of &f format use <#ffffff>
+#
+config:
+  debug: false
+  language: English
+  # How players type values in (warp name, description, password, ...)
+  # CHAT  - the player writes the value into chat
+  # SIGN  - the player writes the value into a sign GUI
+  # MODAL - the player writes the value into a dialog window
+  #         (needs Minecraft 1.21.6+ and Paper/a Paper fork, otherwise CHAT is used)
+  input-mode: CHAT
+  update-checker: true
+  autosave-enabled: true
+  autosave-announce: true
+  date-format: dd/MM/yyyy
+  warp-name-format: '&f%warpName%'
+  
+  #demand-verification: false
+  
+  # 30 minutes is recommended
+  autosave-interval: 30
+  teleport-delay: 3
+  currency-symbol: $
+  allow-colors-in-warp-display-names: true
+  sort-by:
+  - ALPHABETICAL
+  - VISITS
+  - LATEST
+  - RATING
+  
+  # hooks
+  placeholder-api-hook-enabled: true
+  dynmap-hook-enabled: true
+  bluemap-hook-enabled: true
+  angeschossen-lands-hook-enabled: true
+  territory-hook-enabled: true
+  grief-prevention-hook-enabled: true
+  head-database-hook-enabled: true
+  essentials-hook-enabled: true
+  items-adder-hook-enabled: true
+  oraxen-hook-enabled: true
+  residence-hook-enabled: true
+  superior-sky-block-hook-enabled: trie
+  vault-hook-enabled: true
+  world-guard-hook-enabled: true
+  bentobox-hook-enabled: true
+  towny-advanced-hook-enabled: true
+  
+  
+  selected-sort: <#7e83a4>►
+  other-sort: '&7   '
+  
+  # All icons can be found here: https://github.com/webbukkit/dynmap/wiki/Using-Markers
+  dynmap-enabled: true
+  dynmap-marker-icon: blueflag
+  dynmap-marker-label: 'Warp: %warp% by %owner%'
+  
+  warp-description-color: '&7'
+  
+  #
+  warp-creation-for-trusted-players: true
+  
+  # Pricing section
+  # Choose between FREE, FIXED, or CUSTOM pricing models.
+  free-warps: 0
+  warp-pricing: FIXED
+  warp-fixed-price: 1800
+  warp-custom-price: 100000 + ({amount} * 20000)
+  
+  max-featured-warps: 5
+  feature-warp-duration: 3600
+  
+  # To disable the fee features, set them to 0
+  # This option works only with installed Vault plugin
+  feature-warp-fee: 7200
+  relocate-warp-fee: 180
+  rename-warp-fee: 180
+  transfer-ownership-fee: 0
+  set-status-fee: 0
+  set-type-fee: 0
+  set-preview-item-fee: 0
+  set-description-fee: 0
+  set-description-characters-limit: 32
+  set-display-name-fee: 0
+  set-admission-fee: 0
+  # To disable refund set to 0
+  delete-warp-refund: 0
+  max-warp-admission: 70
+  # Make sure you are using valid IDs
+  default-warp-item: OAK_HANGING_SIGN
+  # Can be: OPENED, CLOSED
+  default-warp-status: OPENED
+  banned-items:
+  - DEBUG_STICK
+  - BARRIER
+  - STRUCTURE_VOID
+  default-limit-size: 1
+  warp-name-max-length: 24
+  disabled-worlds:
+  - lobby
+  - dungeon1
+  - dungeon2
+  enabled-regions:
+  - enabledregion1
+  - enabledregion2
+  - enabledregion3
+  
+  enable-hints: true
+  enable-categories: true
+  enable-warp-search: true
+  enable-warp-rating: true
+  
+  warp-visit-notification: true
+  warp-creation-notification: true
+  
+  # This option note player that warp teleportation is charged
+  allow-teleport-accept-menu: true
+  # Checking if the warp destination is safe (fire, lava, fall from a height or of the world)
+  check-for-safe-teleport: true
+  
+  next-page-item: CustomModel[PAPER]{100009}
+  previous-page-item: CustomModel[PAPER]{100009}
+  
+  no-warp-found-item: BARRIER
+  free-feature-position-item: OAK_BUTTON
+  
+  confirm-item: CustomModel[PAPER]{100009}
+  deny-item: CustomModel[PAPER]{100009}
+  insufficient-permissions-item: BARRIER
+  warp-list-item: CustomModel[PAPER]{100009}
+  sort-warps-item: CustomModel[PAPER]{100009}
+  search-warp-item: CustomModel[PAPER]{100009}
+  help-item: REDSTONE_TORCH
+  my-warps-item: CustomModel[PAPER]{100009}
+  favorite-warps-item: CustomModel[PAPER]{100009}
+  page-item: ARROW
+  star-review-item: SUNFLOWER
+  back-item: CustomModel[PAPER]{100009}
+  # Settings menu items
+  set-price-item: SUNFLOWER
+  set-category-item: WHITE_BANNER
+  change-display-name-item: WRITABLE_BOOK
+  change-preview-item: ITEM_FRAME
+  change-description-item: NAME_TAG
+  change-accessibility-item: IRON_DOOR
+  rename-warp-item: OAK_SIGN
+  remove-warp-item: BARRIER
+  relocate-warp-item: WHITE_BANNER
+  change-owner-item: PLAYER_HEAD
+  blocked-players-item: SHIELD
+  
+  # To remove item from menu, set
+  # its position to -1
+  warp-overview-position: 18
+  set-price-position: 11
+  set-category-position: 12
+  change-display-name-position: 13
+  change-preview-item-position: 14
+  change-description-position: 15
+  change-accessibility-position: 20
+  remove-warp-position: 31
+  rename-warp-position: 21
+  relocate-warp-position: 23
+  change-owner-position: 24
+  blocked-players-position: 22
+  
+  confirm-item-positions:
+  - 10
+  - 11
+  - 12
+  
+  deny-item-positions:
+  - 14
+  - 15
+  - 16

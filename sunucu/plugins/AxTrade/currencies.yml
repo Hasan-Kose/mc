@@ -1,0 +1,93 @@
+# AxTrade — para birimleri
+# Belgeler: https://docs.artillex-studios.com/axtrade.html
+# Sunucuda yalnızca Vault (para) ve tecrübe kullanılır; diğerleri kapalıdır.
+
+# PlaceholderAPI ile özel para birimi tanımlanabilir.
+placeholder-currencies:
+  Example-Currency:
+    register: false
+    name: 'Para'
+    uses-double: true
+    works-offline: false
+    settings:
+      raw-placeholder: '%vault_eco_balance_fixed%'
+      give-command: eco give %player% %amount%
+      take-command: eco take %player% %amount%
+
+currencies:
+  Experience:
+    register: true
+    name: 'Tecrübe Puanı'
+    tax: 0
+    required: 0
+  Vault:
+    register: true
+    name: '⛃'
+    # Para takaslarından alınan vergi (%). Ekonomideki para fazlasını eritir.
+    tax: 10
+    required: 0
+  PlayerPoints:
+    register: false
+    name: 'Oyuncu Puanı'
+  RoyaleEconomy:
+    register: false
+    name: 'Para'
+  CoinsEngine:
+    register: false
+    enabled:
+    - currency-name: coins
+      name: 'Jeton'
+    - currency-name: money
+      name: 'Para'
+  ExcellentEconomy:
+    register: false
+    enabled:
+    - currency-name: coins
+      name: 'Jeton'
+    - currency-name: money
+      name: 'Para'
+  UltraEconomy:
+    register: false
+    enabled:
+    - currency-name: coins
+      name: 'Jeton'
+  KingdomsX:
+    register: false
+    name: 'Nexus Puanı'
+  RivalHarvesterHoes:
+    register: false
+    name: 'Öz'
+  SuperMobCoins:
+    register: false
+    name: 'Yaratık Jetonu'
+  TheOnly-MobCoins:
+    register: false
+    name: 'Yaratık Jetonu'
+  TokenManager:
+    register: false
+    name: 'Jeton'
+  AxQuestBoard:
+    register: false
+    name: 'Görev Puanı'
+  AxHoes:
+    register: false
+    name: 'Öz'
+  RedisEconomy:
+    register: false
+    enabled:
+    - currency-name: coins
+      name: 'Jeton'
+  BeastTokens:
+    register: false
+    name: 'Jeton'
+  EcoBits:
+    register: false
+    enabled:
+    - currency-name: crystals
+      name: 'Kristal'
+  RivalCredits:
+    register: false
+    name: 'Kredi'
+
+# Değiştirmeyiniz
+version: '11'

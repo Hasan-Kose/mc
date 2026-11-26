@@ -1,0 +1,37 @@
+# --{ =-=-=-=-=-=-=-=-=-= ItemJoin's Custom Item Configurations, by RockinChaos =-=-=-=-=-=-=-=-=-= }--
+# See the tutorial page for a more in-depth explanation; https://github.com/RockinChaos/ItemJoin/wiki
+# Join the discord for easy plugin support; https://discord.gg/D5FnJ7C
+
+# Modifying the Version will cause this file to break and regenerate.
+items-Version: 8
+
+# General options that apply to the custom items' functionality.
+items-Delay: 2
+items-Overwrite: true
+items-Spamming: false
+items-RestrictCount: false
+
+# This is the section where the custom items created will be stored.
+# All created items should be saved under the 'items' section for each 'custom-item' subsection.
+items:
+  survival-item:
+    id: PAPER
+    model-data: 128
+    slot: 8
+    name: '&f'
+    lore:
+      - '&r&8· &7Sunucu sistemlerine ve tüm menülere'
+      - '&r&8· &7bu pusula üzerinden erişebilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴇɴü ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &7Sistemler &8› &fÇağ, görev ve yetenekler.'
+      - '&r&8▸ &7Ekonomi &8› &fDükkân, mezat ve takas.'
+      - '&r&8▸ &7Ulaşım &8› &fMerkez ve ışınlanma noktaları.'
+      - ' '
+      - '&r&#5CFF8A➥ &fMenüyü açmak için &#FFD84Dsol tıklayın&7.'
+    itemflags: inventory-modify, self-drops, hide-attributes, no-hat, placement, death-keep
+    triggers: join, respawn
+    interact:
+      - 'player: dm open survivalmenu'
+    inventory:
+      - 'player: dm open survivalmenu'

@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────────────────────
+#  ChatGames 1.4.6 — GRAINLORD ayarları
+#  Bu dosya kurulu eklentinin (RareHyperion) okuduğu gerçek ayarlardır.
+# ─────────────────────────────────────────────────────────────
+
+# Dil dosyası: languages/en-us.yml (Türkçe metinler bu dosyadadır)
+language: en-us
+
+# Otomatik oyunlar arasındaki süre (saniye). 600 = 10 dakika
+game-interval: 600
+
+# Otomatik oyun başlaması için gereken en az çevrim içi oyuncu sayısı
+minimum-players: 1
+
+# Oyunlar belirli aralıklarla kendiliğinden başlasın mı?
+automatic-games: true
+
+# Çoktan seçmelide yanlış yanıttan sonraki bekleme (tick; 20 tick = 1 saniye)
+answer-cooldown-ticks: 60
+
+# Hata ayıklama kayıtları
+debug: false
+
+# Eklentinin sürüm denetimi için kullanılır; değiştirmeyiniz.
+VERSION: Y29uZmlnLnltbD0xLG1hdGgueW1sPTIsbXVsdGlwbGUtY2hvaWNlLnltbD0yLHJlYWN0aW9uLnltbD0yLHRyaXZpYS55bWw9Mix1bnNjcmFtYmxlLnltbD0y

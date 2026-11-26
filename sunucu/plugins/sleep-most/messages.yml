@@ -1,0 +1,68 @@
+# ----------------------------------------------------------------
+# Sleep-Most — GRAINLORD Türkçe Mesajlar (Sunucu Standartları)
+# Palet: sunucu-renk-paleti | Semboller: sunucu-sembol-sozlugu
+# Bir mesajı kapatmak için değerini '' yapınız.
+# ----------------------------------------------------------------
+
+prefix: '&x&f&f&d&8&4&d&lɢ&x&f&f&d&7&5&3&lʀ&x&f&f&d&6&5&8&lᴀ&x&f&f&d&6&5&e&lɪ&x&f&f&d&5&6&4&lɴ&x&f&f&d&4&6&9&lʟ&x&f&f&d&4&6&f&lᴏ&x&f&f&d&3&7&4&lʀ&x&f&f&d&2&7&a&lᴅ
+  &8› &f'
+user:
+  night-skipped-chat: '&7Gece bitti, yeni gün başladı &8▸ &7Uyuyan &8› &f%player%.
+    &8(&x&5&c&f&f&8&a✔&8)'
+  storm-skipped-chat: '&fFırtına dindi, gökyüzü yeniden açıldı. &8(&x&5&c&f&f&8&a✔&8)'
+  players-left-night: '&7Geceyi atlamak için uyuyun &8▸ &x&f&f&7&7&f&f%sleeping%&8/&x&f&f&7&7&f&f%required%&7.
+    &8(&x&5&c&c&8&f&fℹ&8)'
+  players-left-storm: '&7Fırtınayı dindirmek için uyuyun &8▸ &x&f&f&7&7&f&f%sleeping%&8/&x&f&f&7&7&f&f%required%&7.
+    &8(&x&5&c&c&8&f&fℹ&8)'
+  sleep-prevented: '&fBu dünyada uyumaya izin verilmiyor. &8(&x&f&f&5&c&5&c✘&8)'
+  no-sleep-storm: '&fFırtına sırasında uyuyamazsınız, dinince deneyin. &8(&x&f&f&5&c&5&c✘&8)'
+  cannot-sleep-now: '&fŞu anda uyuyamazsınız. &8(&x&f&f&5&c&5&c✘&8)'
+  sleep-success: '&fUykuya daldınız, iyi uykular dileriz. &8(&x&5&c&f&f&8&a✔&8)'
+  no-longer-sleeping: '&fUykudan uyandınız. &8(&x&5&c&c&8&f&fℹ&8)'
+  no-bed-location-set: '&fKayıtlı yatağınız yok, önce bir yatakta uyuyun. &8(&x&f&f&5&c&5&c✘&8)'
+  teleported-to-bed: '&fYatağınıza başarıyla ışınlandınız. &8(&x&5&c&f&f&8&a✔&8)'
+  sleep-command-disabled: '&fUyku komutu kapalıdır, lütfen bir yatakta uyuyun. &8(&x&f&f&5&c&5&c✘&8)'
+  insomnia-not-sleepy: '&fHenüz uykunuz gelmedi, biraz sonra deneyin. &8(&x&f&f&d&8&4&d⌛&8)'
+  insomnia-feeling-sleepy: '&fUykunuz gelmeye başladı, artık uyuyabilirsiniz. &8(&x&5&c&c&8&f&fℹ&8)'
+  kicked-player-from-bed: '&f%player% &7adlı oyuncu yataktan kaldırıldı. &8(&x&5&c&f&f&8&a✔&8)'
+  kicked-from-bed: '&fYataktan kaldırıldınız. &8(&x&f&f&a&9&4&d⚠&8)'
+  kicking-not-allowed: '&fBu dünyada oyuncuları yataktan kaldıramazsınız. &8(&x&f&f&5&c&5&c✘&8)'
+  night-skipped-title: '&x&3&3&e&e&b&b&lɢüɴᴀʏᴅɪɴ'
+  night-skipped-subtitle: '&7Yeni bir gün başladı.'
+  storm-skipped-title: '&x&3&3&e&e&b&b&lғɪʀᴛɪɴᴀ ᴅɪɴᴅɪ'
+  storm-skipped-subtitle: '&7Gökyüzü yeniden açıldı.'
+  longer-night:
+    sleep-prevented: '&fGeceler daha uzundur, uyku vaktini bekleyin. &8(&x&f&f&d&8&4&d⌛&8)'
+boss-bar:
+  title: '&x&3&3&e&e&b&b&lᴜʏᴋᴜ &8▸ &7Uyuyan Oyuncu &8› &x&f&f&7&7&f&f%sleeping-count%&8/&x&f&f&7&7&f&f%sleeping-required-count%&7.'
+admin:
+  no-console-command: '&fBu komut yalnızca oyun içinden kullanılabilir. &8(&x&f&f&5&c&5&c✘&8)'
+  no-permission-command: '&fBu komutu kullanmak için yetkiniz yok. &8(&x&f&f&5&c&5&c✘&8)'
+  unknown-command: '&fBilinmeyen bir komut girdiniz. &8(&x&f&f&5&c&5&c✘&8)'
+  config-reloaded: '&fYapılandırma yeniden yüklendi. &8(&x&5&c&f&f&8&a✔&8)'
+  already-enabled-for-world: '&f%world% &7dünyasında uyku sistemi zaten etkindir.
+    &8(&x&f&f&a&9&4&d⚠&8)'
+  already-disabled-for-world: '&f%world% &7dünyasında uyku sistemi zaten kapalıdır.
+    &8(&x&f&f&a&9&4&d⚠&8)'
+  enabled-for-world: '&f%world% &7dünyasında uyku sistemi etkinleştirildi. &8(&x&5&c&f&f&8&a✔&8)'
+  disabled-for-world: '&f%world% &7dünyasında uyku sistemi kapatıldı. &8(&x&5&c&f&f&8&a✔&8)'
+  not-enabled-for-world: '&f%world% &7dünyasında sistem kapalı; &f/sm enable &7yazın.
+    &8(&x&f&f&5&c&5&c✘&8)'
+  currently-disabled: '&7Uyku sistemi kapalıdır; açmak için &f/sm enable &7yazın.
+    &8(&x&f&f&5&c&5&c✘&8)'
+  one-player-sleep-set: '&fTek oyunculu uyku düzeni başarıyla etkinleştirildi. &8(&x&5&c&f&f&8&a✔&8)'
+  specify-player: '&fLütfen geçerli bir oyuncu adı belirtin. &8(&x&f&f&5&c&5&c✘&8)'
+  target-not-sleeping: '&fBelirtilen oyuncu şu anda uyumuyor. &8(&x&f&f&5&c&5&c✘&8)'
+  target-not-online: '&fBelirtilen oyuncu şu anda çevrim içi değil. &8(&x&f&f&5&c&5&c✘&8)'
+  insomnia-already-enabled: '&fUykusuzluk modu bu dünyada zaten etkindir. &8(&x&f&f&a&9&4&d⚠&8)'
+  insomnia-enabled: '&fUykusuzluk modu bu dünyada etkinleştirildi. &8(&x&5&c&f&f&8&a✔&8)'
+  only-during-night-command: '&fBu komut yalnızca gece vakti kullanılabilir. &8(&x&f&f&5&c&5&c✘&8)'
+  kick-out-bed: '&8(&x&f&f&5&c&5&cYataktan Kaldır&8)'
+flag:
+  all-reset-success: '&fTüm uyku ayarları varsayılan değerlere sıfırlandı. &8(&x&5&c&f&f&8&a✔&8)'
+  set-in-world: '&8▸ &7%flag% &8› &f%value% &7olarak güncellendi. &8(&x&5&c&f&f&8&a✔&8)'
+  reset-in-world: '&8▸ &7%flag% &8› &f%default-value% &7olarak sıfırlandı. &8(&x&5&c&f&f&8&a✔&8)'
+  not-exist: '&fBelirtilen adla eşleşen bir ayar bulunamadı. &8(&x&f&f&5&c&5&c✘&8)'
+clock:
+  title: '&x&3&3&e&e&b&b&l%time%'
+  subtitle: '&7Gece hızla ilerliyor.'

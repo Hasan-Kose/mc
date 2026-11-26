@@ -1,0 +1,559 @@
+﻿Eklenti;Dosya;Öğe;Eski;Yeni;Not
+MythicMobs;MythicMobs/mobs/bosses.yml;boss_1.Drops (souls);4000;300;S27: son vuruşa
+MythicMobs;MythicMobs/mobs/bosses.yml;boss_2.Drops (souls);5000;500;S27: son vuruşa
+Quests;Quests/quests/blacksmith10stonehoe.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith11ironhelmet.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith12ironchestplate.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith13ironleggings.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith14ironboots.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith15ironsword.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith16ironswordx5.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith17ironswordx10.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith18ironpickaxe.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith19ironpickaxex5.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith1woodensword.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith20ironpickaxex10.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith21ironaxe.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith22ironshovel.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith23ironhoe.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith24diamondhelmet.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith25diamondchestplate.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith26diamondchestplatex3.yml;rewards (eco give);1500;110;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith27diamondleggings.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith28diamondboots.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith29diamondsword.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith2woodenpickaxe.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith30diamondswordx3.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith31diamondswordx5.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith32diamondpickaxe.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith33diamondpickaxex3.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith34diamondpickaxex5.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith35diamondaxe.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith36netheritesword.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith37netheritepickaxe.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith38netheriteaxe.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith39netheriteshovel.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith3woodenaxe.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith40netheritehelmet.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith41netheritechestplate.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith42netheriteleggings.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith43netheriteboots.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith44arrowx64.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith45arrowx128.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith46arrowx256.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith47bowx3.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith48netherstar.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith4woodenshovel.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith5woodenhoe.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith6stonesword.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith7stonepickaxe.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith8stoneaxe.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/blacksmith9stoneshovel.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/brewer10glisteringmelon.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/brewer11glisteringmelon.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/brewer12glisteringmelon.yml;rewards (eco give);2000;350;tek seferlik, çağ 3
+Quests;Quests/quests/brewer13magmacream.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/brewer14magmacream.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/brewer15magmacream.yml;rewards (eco give);2000;350;tek seferlik, çağ 3
+Quests;Quests/quests/brewer16spidereye.yml;rewards (eco give);250;45;tek seferlik, çağ 3
+Quests;Quests/quests/brewer17spidereye.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/brewer18spidereye.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/brewer19ghasttear.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/brewer1brew.yml;rewards (eco give);250;45;tek seferlik, çağ 3
+Quests;Quests/quests/brewer20ghasttear.yml;rewards (eco give);2000;350;tek seferlik, çağ 3
+Quests;Quests/quests/brewer21ghasttear.yml;rewards (eco give);3000;520;tek seferlik, çağ 3
+Quests;Quests/quests/brewer22splashthrow.yml;rewards (eco give);250;45;tek seferlik, çağ 3
+Quests;Quests/quests/brewer23splashthrow.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/brewer24splashthrow.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/brewer25drink.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/brewer26drink.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/brewer27drink.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/brewer28honey.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/brewer29honey.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/brewer2brew.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/brewer30honey.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/brewer3brew.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/brewer4sugar.yml;rewards (eco give);250;45;tek seferlik, çağ 3
+Quests;Quests/quests/brewer5sugar.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/brewer6sugar.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/brewer7blazepowder.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/brewer8blazepowder.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/brewer9blazepowder.yml;rewards (eco give);2000;350;tek seferlik, çağ 3
+Quests;Quests/quests/building10stonebricks.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building11stonebricks.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building12stonebricks.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building13sandstone.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building14sandstone.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building15sandstone.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building16bricks.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building17bricks.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building18bricks.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building19wool.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building1oakplanks.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building20wool.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building21wool.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building22concrete.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building23concrete.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building24concrete.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building25terracotta.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building26terracotta.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building27terracotta.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building28stainedglass.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building29stainedglass.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building2oakplanks.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building30stainedglass.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building31oakslabs.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building32oakslabs.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building33oakslabs.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building34oakstairs.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building35oakstairs.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building36oakstairs.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building37oakfence.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building38oakfence.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building39oakfence.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building3oakplanks.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building40oaktrapdoor.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building41oaktrapdoor.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building42oaktrapdoor.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building43glasspane.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building44glasspane.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building45glasspane.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building46copperblock.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building47copperblock.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building48copperblock.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building49mudbricks.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building4spruceplanks.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building50mudbricks.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building51cryingobsidian.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building52cryingobsidian.yml;rewards (eco give);1500;110;tek seferlik, çağ 1
+Quests;Quests/quests/building53smoothstone.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building54smoothstone.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building5spruceplanks.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building6spruceplanks.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/building7cobblestone.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/building8cobblestone.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/building9cobblestone.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting10pickaxe.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting11pickaxe.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting12pickaxe.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting13axe.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting14axe.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting15axe.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting16helmet.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting17helmet.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting18helmet.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting19chestplate.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting1xp.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting20chestplate.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting21chestplate.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting22boots.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting23boots.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting24boots.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting2xp.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting3xp.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting4any.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting5any.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting6any.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting7sword.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting8sword.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/enchanting9sword.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/farming10beetroot.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/farming11beetroot.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming12beetroot.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/farming13sugarcane.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/farming14sugarcane.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming15sugarcane.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/farming16melon.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/farming17melon.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming18melon.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/farming19pumpkin.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/farming1wheat.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/farming20pumpkin.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming21pumpkin.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/farming22cactus.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/farming23cactus.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming24cactus.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/farming25bamboo.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/farming26bamboo.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming27bamboo.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/farming28netherwart.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/farming29netherwart.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/farming2wheat.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming30netherwart.yml;rewards (eco give);2000;350;tek seferlik, çağ 3
+Quests;Quests/quests/farming31sweetberries.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming32sweetberries.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/farming33sweetberries.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/farming34glowberries.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming35glowberries.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/farming36glowberries.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/farming3wheat.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/farming4carrots.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/farming5carrots.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming6carrots.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/farming7potatoes.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/farming8potatoes.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/farming9potatoes.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/fishing10junk.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/fishing11junk.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/fishing12oldfishershat.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/fishing13rare.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/fishing14rare.yml;rewards (eco give);2500;180;tek seferlik, çağ 1
+Quests;Quests/quests/fishing15squidink.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/fishing16goldfish.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/fishing17jellyfish.yml;rewards (eco give);1500;110;tek seferlik, çağ 1
+Quests;Quests/quests/fishing18epic.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/fishing19epic.yml;rewards (eco give);4000;290;tek seferlik, çağ 1
+Quests;Quests/quests/fishing1common.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/fishing20rainbowtrout.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/fishing21coinfish.yml;rewards (eco give);3000;220;tek seferlik, çağ 1
+Quests;Quests/quests/fishing22legendary.yml;rewards (eco give);3000;220;tek seferlik, çağ 1
+Quests;Quests/quests/fishing23legendary.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/fishing24blahaj.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/fishing2common.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/fishing3common.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/fishing4cod.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/fishing5cod.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/fishing6salmon.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/fishing7salmon.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/fishing8tuna.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/fishing9tuna.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/hunter10spider.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/hunter11spider.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/hunter12spider.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/hunter13cavespider.yml;rewards (eco give);750;55;tek seferlik, çağ 1
+Quests;Quests/quests/hunter14cavespider.yml;rewards (eco give);1500;110;tek seferlik, çağ 1
+Quests;Quests/quests/hunter15cavespider.yml;rewards (eco give);3000;220;tek seferlik, çağ 1
+Quests;Quests/quests/hunter16witch.yml;rewards (eco give);750;55;tek seferlik, çağ 1
+Quests;Quests/quests/hunter17witch.yml;rewards (eco give);1500;110;tek seferlik, çağ 1
+Quests;Quests/quests/hunter18witch.yml;rewards (eco give);3500;250;tek seferlik, çağ 1
+Quests;Quests/quests/hunter19slime.yml;rewards (eco give);750;55;tek seferlik, çağ 1
+Quests;Quests/quests/hunter1zombie.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/hunter20slime.yml;rewards (eco give);1500;110;tek seferlik, çağ 1
+Quests;Quests/quests/hunter21slime.yml;rewards (eco give);3500;250;tek seferlik, çağ 1
+Quests;Quests/quests/hunter22drowned.yml;rewards (eco give);750;55;tek seferlik, çağ 1
+Quests;Quests/quests/hunter23drowned.yml;rewards (eco give);1500;110;tek seferlik, çağ 1
+Quests;Quests/quests/hunter24drowned.yml;rewards (eco give);3500;250;tek seferlik, çağ 1
+Quests;Quests/quests/hunter25phantom.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/hunter26phantom.yml;rewards (eco give);2500;180;tek seferlik, çağ 1
+Quests;Quests/quests/hunter27phantom.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/hunter28blaze.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/hunter29blaze.yml;rewards (eco give);2500;430;tek seferlik, çağ 3
+Quests;Quests/quests/hunter2zombie.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/hunter30blaze.yml;rewards (eco give);5000;860;tek seferlik, çağ 3
+Quests;Quests/quests/hunter31witherskeleton.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/hunter32witherskeleton.yml;rewards (eco give);3000;520;tek seferlik, çağ 3
+Quests;Quests/quests/hunter33witherskeleton.yml;rewards (eco give);6000;1050;tek seferlik, çağ 3
+Quests;Quests/quests/hunter34zombifiedpiglin.yml;rewards (eco give);750;130;tek seferlik, çağ 3
+Quests;Quests/quests/hunter35zombifiedpiglin.yml;rewards (eco give);2000;350;tek seferlik, çağ 3
+Quests;Quests/quests/hunter36zombifiedpiglin.yml;rewards (eco give);5000;860;tek seferlik, çağ 3
+Quests;Quests/quests/hunter37magmacube.yml;rewards (eco give);750;130;tek seferlik, çağ 3
+Quests;Quests/quests/hunter38magmacube.yml;rewards (eco give);2000;350;tek seferlik, çağ 3
+Quests;Quests/quests/hunter39magmacube.yml;rewards (eco give);5000;860;tek seferlik, çağ 3
+Quests;Quests/quests/hunter3zombie.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/hunter40ghast.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/hunter41ghast.yml;rewards (eco give);3000;520;tek seferlik, çağ 3
+Quests;Quests/quests/hunter42ghast.yml;rewards (eco give);7000;1200;tek seferlik, çağ 3
+Quests;Quests/quests/hunter43pillager.yml;rewards (eco give);750;55;tek seferlik, çağ 1
+Quests;Quests/quests/hunter44pillager.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/hunter45pillager.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/hunter46vindicator.yml;rewards (eco give);1500;110;tek seferlik, çağ 1
+Quests;Quests/quests/hunter47vindicator.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/hunter48guardian.yml;rewards (eco give);1500;110;tek seferlik, çağ 1
+Quests;Quests/quests/hunter49guardian.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/hunter4skeleton.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/hunter50ravager.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/hunter51evoker.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/hunter5skeleton.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/hunter6skeleton.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/hunter7creeper.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/hunter8creeper.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/hunter9creeper.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack10junglelog.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack11junglelog.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack12junglelog.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack13acacialog.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack14acacialog.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack15acacialog.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack16darkoaklog.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack17darkoaklog.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack18darkoaklog.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack19mangrovelog.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack1oaklog.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack20mangrovelog.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack21mangrovelog.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack22strippedoaklog.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack23strippedoaklog.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack24strippedoaklog.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack25strippedsprucelog.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack26strippedsprucelog.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack27strippedsprucelog.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack28strippedbirchlog.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack29strippedbirchlog.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack2oaklog.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack30strippedbirchlog.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack31oakleaves.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack32oakleaves.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack33oakleaves.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack34spruceleaves.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack35spruceleaves.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack36spruceleaves.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack37jungleleaves.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack38jungleleaves.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack39jungleleaves.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack3oaklog.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack4sprucelog.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack5sprucelog.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack6sprucelog.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack7birchlog.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack8birchlog.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/lumberjack9birchlog.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/mining10coalore.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/mining11coalore.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/mining12coalore.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/mining13ironore.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/mining14ironore.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/mining15ironore.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/mining16copperore.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/mining17copperore.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/mining18copperore.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/mining19goldore.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/mining1cobblestone.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/mining20goldore.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/mining21goldore.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/mining22diamondore.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/mining23diamondore.yml;rewards (eco give);2500;180;tek seferlik, çağ 1
+Quests;Quests/quests/mining24diamondore.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/mining25emeraldore.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/mining26emeraldore.yml;rewards (eco give);2500;180;tek seferlik, çağ 1
+Quests;Quests/quests/mining27emeraldore.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/mining28obsidian.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/mining29obsidian.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/mining2cobblestone.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/mining30obsidian.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/mining31netherrack.yml;rewards (eco give);250;45;tek seferlik, çağ 3
+Quests;Quests/quests/mining32netherrack.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/mining33netherrack.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/mining34netherquartzore.yml;rewards (eco give);250;45;tek seferlik, çağ 3
+Quests;Quests/quests/mining35netherquartzore.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/mining36netherquartzore.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/mining37nethergoldore.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/mining38nethergoldore.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/mining39nethergoldore.yml;rewards (eco give);2000;350;tek seferlik, çağ 3
+Quests;Quests/quests/mining3cobblestone.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/mining40ancientdebris.yml;rewards (eco give);3000;520;tek seferlik, çağ 3
+Quests;Quests/quests/mining41ancientdebris.yml;rewards (eco give);6000;1050;tek seferlik, çağ 3
+Quests;Quests/quests/mining42endstone.yml;rewards (eco give);500;210;tek seferlik, çağ 5
+Quests;Quests/quests/mining4stone.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/mining5stone.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/mining6stone.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/mining7gravel.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/mining8gravel.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/mining9gravel.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/misc10cake.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc11cake.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/misc12cake.yml;rewards (eco give);2000;140;tek seferlik, çağ 1
+Quests;Quests/quests/misc13goldenapple.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/misc14goldenapple.yml;rewards (eco give);2500;180;tek seferlik, çağ 1
+Quests;Quests/quests/misc15milkcows.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/misc16milkcows.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc17shearsheep.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/misc18shearsheep.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc19shearsheep.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/misc1walk.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/misc20tame.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc21tame.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/misc22breed.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/misc23breed.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc24barter.yml;rewards (eco give);500;85;tek seferlik, çağ 3
+Quests;Quests/quests/misc25barter.yml;rewards (eco give);1000;170;tek seferlik, çağ 3
+Quests;Quests/quests/misc26barter.yml;rewards (eco give);2000;350;tek seferlik, çağ 3
+Quests;Quests/quests/misc27arrows.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/misc28arrows.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc29arrows.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/misc2walk.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc30enderpearls.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/misc31enderpearls.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc32composting.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/misc33composting.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc34cure.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/misc35cure.yml;rewards (eco give);2500;180;tek seferlik, çağ 1
+Quests;Quests/quests/misc36cure.yml;rewards (eco give);5000;360;tek seferlik, çağ 1
+Quests;Quests/quests/misc3walk.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/misc4online.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/misc5online.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc6online.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/misc7bread.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/misc8bread.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/misc9bread.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter10smoothstone.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter11smoothstone.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter12smoothstone.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter13smoothsandstone.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter14smoothsandstone.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter15smoothsandstone.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter16glass.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter17glass.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter18glass.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter19terracotta.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter1ironingot.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter20terracotta.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter21terracotta.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter22bakedpotato.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter23bakedpotato.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter24bakedpotato.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter25cookedbeef.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter26cookedbeef.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter27cookedbeef.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter28cookedchicken.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter29cookedchicken.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter2ironingot.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter30cookedchicken.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter31cookedporkchop.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter32cookedporkchop.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter33cookedporkchop.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter3ironingot.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter4goldingot.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter5goldingot.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter6goldingot.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+Quests;Quests/quests/smelter7copperingot.yml;rewards (eco give);250;20;tek seferlik, çağ 1
+Quests;Quests/quests/smelter8copperingot.yml;rewards (eco give);500;35;tek seferlik, çağ 1
+Quests;Quests/quests/smelter9copperingot.yml;rewards (eco give);1000;70;tek seferlik, çağ 1
+ODailyQuests;ODailyQuests/quests/easy.yml;quests.1.reward.amount;150;25;günlük, kategori easy
+ODailyQuests;ODailyQuests/quests/easy.yml;quests.2.reward.amount;80;10;günlük, kategori easy
+ODailyQuests;ODailyQuests/quests/easy.yml;quests.3.reward.amount;150;25;günlük, kategori easy
+ODailyQuests;ODailyQuests/quests/easy.yml;quests.4.reward.amount;300;45;günlük, kategori easy
+ODailyQuests;ODailyQuests/quests/easy.yml;quests.5.reward.amount;50;10;günlük, kategori easy
+ODailyQuests;ODailyQuests/quests/easy.yml;quests.6.reward.amount;100;15;günlük, kategori easy
+ODailyQuests;ODailyQuests/quests/easy.yml;quests.7.reward.amount;180;25;günlük, kategori easy
+ODailyQuests;ODailyQuests/quests/easy.yml;quests.8.reward.amount;300;45;günlük, kategori easy
+ODailyQuests;ODailyQuests/quests/easy.yml;quests.9.reward.amount;600;90;günlük, kategori easy
+ODailyQuests;ODailyQuests/quests/easy.yml;quests.10.reward.amount;70;10;günlük, kategori easy
+ODailyQuests;ODailyQuests/quests/medium.yml;quests.1.reward.amount;600;50;günlük, kategori medium
+ODailyQuests;ODailyQuests/quests/medium.yml;quests.2.reward.amount;500;40;günlük, kategori medium
+ODailyQuests;ODailyQuests/quests/medium.yml;quests.3.reward.amount;400;30;günlük, kategori medium
+ODailyQuests;ODailyQuests/quests/medium.yml;quests.4.reward.amount;700;55;günlük, kategori medium
+ODailyQuests;ODailyQuests/quests/medium.yml;quests.5.reward.amount;400;30;günlük, kategori medium
+ODailyQuests;ODailyQuests/quests/medium.yml;quests.6.reward.amount;300;25;günlük, kategori medium
+ODailyQuests;ODailyQuests/quests/medium.yml;quests.7.reward.amount;600;50;günlük, kategori medium
+ODailyQuests;ODailyQuests/quests/medium.yml;quests.8.reward.amount;800;65;günlük, kategori medium
+ODailyQuests;ODailyQuests/quests/medium.yml;quests.9.reward.amount;900;70;günlük, kategori medium
+ODailyQuests;ODailyQuests/quests/medium.yml;quests.10.reward.amount;400;30;günlük, kategori medium
+ODailyQuests;ODailyQuests/quests/hard.yml;quests.1.reward.amount;1200;30;günlük, kategori hard
+ODailyQuests;ODailyQuests/quests/hard.yml;quests.2.reward.amount;1500;40;günlük, kategori hard
+ODailyQuests;ODailyQuests/quests/hard.yml;quests.3.reward.amount;3200;80;günlük, kategori hard
+ODailyQuests;ODailyQuests/quests/hard.yml;quests.4.reward.amount;5500;140;günlük, kategori hard
+ODailyQuests;ODailyQuests/quests/hard.yml;quests.5.reward.amount;1700;45;günlük, kategori hard
+ODailyQuests;ODailyQuests/quests/hard.yml;quests.6.reward.amount;1400;35;günlük, kategori hard
+ODailyQuests;ODailyQuests/quests/hard.yml;quests.7.reward.amount;1200;30;günlük, kategori hard
+ODailyQuests;ODailyQuests/quests/hard.yml;quests.8.reward.amount;2800;70;günlük, kategori hard
+ODailyQuests;ODailyQuests/quests/hard.yml;quests.9.reward.amount;1800;45;günlük, kategori hard
+ODailyQuests;ODailyQuests/quests/hard.yml;quests.10.reward.amount;3100;80;günlük, kategori hard
+ExcellentCrates;ExcellentCrates/crates/vote.yml;coal_block (coal_block adet);4;1;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;iron_block (iron_block adet);2;1;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;bookshelf (bookshelf adet);8;1;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;firework_rocket (firework_rocket adet);16;3;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;paper.Commands;eco give %player_name% 300;eco give %player_name% 50;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;diamond_pickaxe.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/vote.yml;diamond.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/vote.yml;diamond (diamond adet);6;1;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;diamond_chestplate.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/vote.yml;paper_2.Commands;eco give %player_name% 2000;eco give %player_name% 350;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;experience_bottle.Commands;experience add %player_name% 150;experience add %player_name% 25;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;experience_bottle_1.Commands;experience add %player_name% 300;experience add %player_name% 50;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;paper_3.Commands;coins give %player_name% 10;coins give %player_name% 2;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;paper_4.Commands;coins give %player_name% 20;coins give %player_name% 3;
+ExcellentCrates;ExcellentCrates/crates/vote.yml;netherite_ingot.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/sunshine.yml;diamond_axe.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/sunshine.yml;diamond_pickaxe.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/sunshine.yml;netherite_ingot.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/sunshine.yml;enchanted_golden_apple.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/blaze.yml;diamond.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/blaze.yml;diamond_axe.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/blaze.yml;diamond_shovel.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/blaze.yml;netherite_ingot.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;iron_block (iron_block adet);24;23;
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;gold_block (gold_block adet);16;15;
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;diamond.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;diamond (diamond adet);20;19;
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;netherite_sword.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;netherite_pickaxe.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;netherite_axe.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;netherite_ingot.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;paper.Commands;eco give %player_name% 10000;eco give %player_name% 9700;
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;paper_1.Commands;coins give %player_name% 200;coins give %player_name% 194;
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;paper_2.Commands;coins give Shanvir 250;coins give %player_name% 242;
+ExcellentCrates;ExcellentCrates/crates/oceanic.yml;trident.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;iron_block (iron_block adet);32;28;
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;diamond.Required_Permissions;[];hs.cag.4;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;diamond (diamond adet);64;56;
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;silence_armor_trim_smithing_template (silence_armor_trim_smithing_template adet);4;3;
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;netherite_sword.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;netherite_pickaxe.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;netherite_axe.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;netherite_shovel.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;paper.Commands;eco give %player_name% 15000;eco give %player_name% 13100;
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;paper_1.Commands;eco give %player_name% 20000;eco give %player_name% 17500;
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;netherite_ingot.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;netherite_ingot (netherite_ingot adet);8;7;
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;paper_3.Commands;coins give %player_name% 450;coins give %player_name% 394;
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;nether_star.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+ExcellentCrates;ExcellentCrates/crates/amethyst.yml;1x_elytra.Required_Permissions;[];hs.cag.5;çağ atlatan eşya → çağ izni
+DeluxeMenus;DeluxeMenus/gui_menus/rewards/rewards.yml;eco give;100;10;
+DeluxeMenus;DeluxeMenus/gui_menus/rewards/rewards.yml;eco give;1500;60;
+DeluxeMenus;DeluxeMenus/gui_menus/rewards/rewards.yml;eco give;5000;440;
+DeluxeMenus;DeluxeMenus/gui_menus/rewards/ranked_rewards.yml;eco give;500;5;
+DeluxeMenus;DeluxeMenus/gui_menus/rewards/ranked_rewards.yml;eco give;3500;5;
+DeluxeMenus;DeluxeMenus/gui_menus/rewards/ranked_rewards.yml;eco give;5000;520;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_1.yml;eco give;500;35;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_1.yml;eco give;750;55;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_1.yml;eco give;800;60;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_1.yml;eco give;1500;110;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_1.yml;eco give;1750;130;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_2.yml;lore ⛃ (komutu yok);2500;180;canlıda lore/komut uyuşmazlığı: bu miktarı veren komut yok
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_2.yml;eco give;1600;120;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_2.yml;eco give;1700;120;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_2.yml;eco give;2000;140;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_2.yml;eco give;2500;180;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_2.yml;eco give;3000;220;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_3.yml;eco give;1300;95;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_3.yml;eco give;2000;140;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_3.yml;eco give;2500;180;
+DeluxeMenus;DeluxeMenus/gui_menus/battlepass/rewards_3.yml;eco give;5000;360;
+EvenMoreFish;EvenMoreFish/config.yml;exploits.afk-fishing.enabled;false;true;AFK/otomatik balık çiftliği koruması (S31)
+EvenMoreFish;EvenMoreFish/config.yml;economy.vault.multiplier;1.0;0.322;av başına 17.2 → 5.55 ⛃
+AT-PinataParty;AT-PinataParty/config.yml;rewards.hit.9;give %player% diamond 1;eco give %player% 30;çağ atlatan eşya → değer eşdeğeri Akçe
+AT-PinataParty;AT-PinataParty/config.yml;rewards.hit.10;give %player% ancient_debris 1;eco give %player% 260;çağ atlatan eşya → değer eşdeğeri Akçe
+AT-PinataParty;AT-PinataParty/config.yml;rewards.hit.17;give %player% enchanted_golden_apple 1;eco give %player% 500;çağ atlatan eşya → değer eşdeğeri Akçe
+AT-PinataParty;AT-PinataParty/config.yml;rewards.death.6;give %player% diamond 1;eco give %player% 30;çağ atlatan eşya → değer eşdeğeri Akçe
+AT-PinataParty;AT-PinataParty/config.yml;rewards.death.9;give %player% netherite_scrap 1;eco give %player% 260;çağ atlatan eşya → değer eşdeğeri Akçe
+AT-PinataParty;AT-PinataParty/config.yml;rewards.death.10;give %player% totem_of_undying 1;eco give %player% 250;çağ atlatan eşya → değer eşdeğeri Akçe
+AT-PinataParty;AT-PinataParty/config.yml;rewards.death.11;give %player% enchanted_golden_apple 1;eco give %player% 500;çağ atlatan eşya → değer eşdeğeri Akçe
+AT-PinataParty;AT-PinataParty/config.yml;rewards.last-hit.3;give %player% diamond_block 1;eco give %player% 280;çağ atlatan eşya → değer eşdeğeri Akçe
+AT-PinataParty;AT-PinataParty/config.yml;pinata.hit-chance;35.0;10.0;
+ChatGames;ChatGames/rewards.yml;unscramble.rewards.reward_1;[consolecmd] excellentcrates:crate key give %player% common 1;[consolecmd] eco give %player% 15;olmayan 'common' kasası → Akçe
+ChatGames;ChatGames/rewards.yml;unreverse.rewards.reward_1;[consolecmd] excellentcrates:crate key give %player% common 1;[consolecmd] eco give %player% 15;olmayan 'common' kasası → Akçe
+ChatGames;ChatGames/rewards.yml;reaction.rewards.reward_1;[consolecmd] excellentcrates:crate key give %player% common 1;[consolecmd] eco give %player% 15;olmayan 'common' kasası → Akçe
+ChatGames;ChatGames/rewards.yml;clickable.rewards.reward_1;[consolecmd] excellentcrates:crate key give %player% common 1;[consolecmd] eco give %player% 15;olmayan 'common' kasası → Akçe
+ChatGames;ChatGames/rewards.yml;fillout.rewards.reward_1;[consolecmd] excellentcrates:crate key give %player% common 1;[consolecmd] eco give %player% 15;olmayan 'common' kasası → Akçe
+ChatGames;ChatGames/rewards.yml;hoverable.rewards.reward_1;[consolecmd] excellentcrates:crate key give %player% common 1;[consolecmd] eco give %player% 15;olmayan 'common' kasası → Akçe
+ChatGames;ChatGames/rewards.yml;random.rewards.reward_1;[consolecmd] excellentcrates:crate key give %player% common 1;[consolecmd] eco give %player% 15;olmayan 'common' kasası → Akçe
+ChatGames;ChatGames/rewards.yml;variable.rewards.reward_1;[consolecmd] excellentcrates:crate key give %player% common 1;[consolecmd] eco give %player% 15;olmayan 'common' kasası → Akçe
+ChatGames;ChatGames/rewards.yml;math.rewards.reward_1;[consolecmd] excellentcrates:crate key give %player% common 1;[consolecmd] eco give %player% 15;olmayan 'common' kasası → Akçe
+ChatGames;ChatGames/rewards.yml;trivia.rewards.reward_1;[consolecmd] excellentcrates:crate key give %player% common 1;[consolecmd] eco give %player% 15;olmayan 'common' kasası → Akçe
+AxAFKZone;AxAFKZone/zones/afk.yml;rewards (<aqua>1 ᴀᴅᴇᴛ ᴇʟᴍᴀs).permission;'';hs.cag.4;çağ atlatan eşya → çağ izni
+AxAFKZone;AxAFKZone/zones/afk.yml;rewards (<gold>1 ᴀᴅᴇᴛ ɢüɴışığı sᴀɴᴅıᴋ ᴀɴᴀʜᴛᴀʀı);excellentcrates key give %player% sunshine 1;kaldırıldı;AFK'dan kasa anahtarı çıkmaz
+AxAFKZone;AxAFKZone/zones/afk.yml;rewards (bread adet);4;1;
+AxAFKZone;AxAFKZone/zones/afk.yml;rewards (coal adet);16;1;
+AxAFKZone;AxAFKZone/zones/afk.yml;rewards (iron_ingot adet);3;1;
+AxAFKZone;AxAFKZone/zones/afk.yml;rewards (experience_bottle adet);8;1;
+AxAFKZone;AxAFKZone/zones/afk.yml;rewards (gold_ingot adet);2;1;
+AxAFKZone;AxAFKZone/zones/afk.yml;rewards (lapis_lazuli adet);4;1;
+AxAFKZone;AxAFKZone/zones/afk.yml;reward-time-seconds;600;2700;
+CrazyVouchers;CrazyVouchers/codes/Starter-Money.yml;commands;10000;450;sabit başlangıç kodu ödülü
+CrazyVouchers;CrazyVouchers/codes/Starter-Money.yml;random-commands.1;eco give {player} 100;eco give {player} 5;
+CrazyVouchers;CrazyVouchers/codes/Starter-Money.yml;random-commands.2;eco give {player} 1000;eco give {player} 5;
+CrazyVouchers;CrazyVouchers/codes/Starter-Money.yml;random-commands.3;eco give {player} 10000;eco give {player} 50;
+CrazyVouchers;CrazyVouchers/codes/Starter-Money.yml;random-commands.4;eco give {player} 100000;eco give {player} 490;
+CrazyVouchers;CrazyVouchers/codes/Starter-Money.yml;random-commands.5;eco give {player} 1000000;eco give {player} 4850;
+CrazyVouchers;CrazyVouchers/codes/Starter-Money.yml;random-commands.6;give {player} diamond 5;eco give {player} 150;
+CrazyVouchers;CrazyVouchers/codes/Starter-Money.yml;options.enabled;True;False;S26: kod kapatıldı (online-mode=false, alt hesapla tekrar)

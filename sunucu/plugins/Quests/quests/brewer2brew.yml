@@ -1,0 +1,32 @@
+tasks:
+  brew:
+    type: "brewing"
+    amount: 20
+display:
+  name: "&#33EEBB&lSimyacı ▪ İksir Demle II"
+  lore-normal:
+    - "&r&8· &7Simya standında demlediğiniz her"
+    - "&r&8· &7iksir ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF20 &fiksir demleyin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF3&f, orta zorluk seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:brewer2brew_task:brew_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:brewer2brew_task:brew_goal}_fullbar:&f% &#FF77FF{brew:progress}&7/&#FF77FF20 &fdemlendi."
+  type: "POTION"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{brew:progress}&7/&#FF77FF20 &fdemlendi"
+options:
+  category: "brewer"
+  requires:
+    - "brewer1brew"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 2

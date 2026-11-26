@@ -1,0 +1,6 @@
+Command:
+  FromItem:
+    Desc: Eşyadan para birimi oluşturur.
+    Error:
+      NoItem: <lred>Elinde bir eşya tutmalısın!</lred>
+    Created: <lgray><lyellow>%currency_name%</lyellow> para birimi <lyellow>%currency_id%</lyellow> kimliğiyle oluşturuldu.</lgray>

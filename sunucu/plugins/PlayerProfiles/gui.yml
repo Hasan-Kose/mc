@@ -1,0 +1,300 @@
+title: "&f七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七七%rp_profile_picture%"
+size: 45
+
+fillItems:
+  enabled: false
+  material: BLACK_STAINED_GLASS_PANE
+  name: "&f"
+  lore: []
+
+items:
+  player_head:
+    material: HEAD;{target}
+    name: "&#33EEBB&l{target} Profili &8(&#5CC8FFℹ&8)"
+    slots: [ 11 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 3
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Seçilen oyuncunun genel profil özetidir.'
+      - '&r&8· &7Rütbe ve meslek durumunu incelersiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋɪᴍʟɪᴋ ᴠᴇ ᴅᴜʀᴜᴍ'
+      - '&r&8▸ &7Mevcut Rütbe &8› &f%vault_prefix% olarak görünür.'
+      - '&r&8▸ &7Akçe Bakiyesi &8› &#FFC94D%vault_eco_balance_formatted% ⛃ &fakçe bulunuyor.'
+      - '&r&8▸ &7Alan Gücü &8› &#FF77FF%ultimateclaims_remainingpower% &fkalan koruma gücü.'
+      - '&r&8▸ &7Aktif Meslek &8› &#FF77FF%jobsr_user_joinedjobcount% &f/ &#FF77FF3 &fmeslek sınırı. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&7&o"Gerçek güç, emekle kurulan düzende saklıdır."'
+
+  stats_1:
+    material: PAPER
+    name: "&f"
+    slots: [ 14 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 69
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Oyuncunun biriktirdiği servet tablosudur.'
+      - '&r&8· &7Ticaret ve meslek kazançlarını yansıtır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lsᴇʀᴠᴇᴛ ɪsᴛᴀᴛɪsᴛɪᴋʟᴇʀɪ'
+      - '&r&8▸ &7Akçe Bakiyesi &8› &#FFC94D%vault_eco_balance_formatted% ⛃ &fakçe bulunuyor.'
+      - '&r&8▸ &7Hazine Değeri &8› &#FFC94D%excellenteconomy_balance_raw_coins% ⛃ &fbirikmiş akçedir.'
+      - '&r&8▸ &7Kullanım Yeri &8› &fPazar ve takasta geçer. &8(&#5CC8FFℹ&8)'
+
+  stats_2:
+    material: PAPER
+    name: "&f"
+    slots: [ 15 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 70
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Oyuncunun savaş ve düello özetidir.'
+      - '&r&8· &7Saldırı ve savunma gücünü gösterir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lsᴀᴠᴀş ɪsᴛᴀᴛɪsᴛɪᴋʟᴇʀɪ'
+      - '&r&8▸ &7Öldürme Sayısı &8› &#FF5555⚔ &#FF77FF%statistic_player_kills% &foyuncu alt edildi.'
+      - '&r&8▸ &7Ölüm Kaydı &8› &#FF77FF%statistic_deaths% &fkez savaşta yenildi. &8(&#FFA94D⚠&8)'
+      - '&r&8▸ &7Verilen Hasar &8› &fToplam &#FF77FF%statistic_damage_dealt% &fhasar vuruldu.'
+      - '&r&8▸ &7Alınan Hasar &8› &fToplam &#FF77FF%statistic_damage_taken% &fhasar tutuldu.'
+
+  stats_3:
+    material: PAPER
+    name: "&f"
+    slots: [ 16 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 71
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Oyuncunun dünyadaki üretim ve emek özetidir.'
+      - '&r&8· &7Madencilik, avcılık ve zanaat verilerini içerir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴏʏᴜɴ ɪsᴛᴀᴛɪsᴛɪᴋʟᴇʀɪ'
+      - '&r&8▸ &7Kazılan Blok &8› &#FF5555⛏ &#FF77FF%statistic_mine_block% &fadet blok kırılmıştır.'
+      - '&r&8▸ &7Yaratık Avı &8› &#FF5555⚔ &#FF77FF%statistic_mob_kills% &fadet yaratık avlandı.'
+      - '&r&8▸ &7Eşya Kullanımı &8› &fToplam &#FF77FF%statistic_use_item% &fkez kullanıldı.'
+      - '&r&8▸ &7Eşya Üretimi &8› &fTezgâhta &#FF77FF%statistic_craft_item% &feşya üretildi.'
+      - '&r&8▸ &7Hayvancılık &8› &fÇiftlikte &#FF77FF%statistic_animals_bred% &fhayvan üretildi.'
+      - '&r&8▸ &7Balıkçılık &8› &fSuda toplam &#FF77FF%statistic_fish_caught% &fbalık tutuldu.'
+
+  stats_4:
+    material: PAPER
+    name: "&f"
+    slots: [ 23 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 72
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Oyuncunun sunucuda geçirdiği aktif süredir.'
+      - '&r&8· &7Deneyim ve bağlılık seviyesini ortaya koyar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴏʏɴᴀᴍᴀ süʀᴇsɪ'
+      - '&r&8▸ &7Toplam Gün &8› &#FFD84D%statistic_days_played% &fgün boyunca oynandı.'
+      - '&r&8▸ &7Toplam Saat &8› &#FFD84D%statistic_hours_played% &fsaat boyunca oynandı.'
+      - '&r&8▸ &7Toplam Dakika &8› &#FFD84D%statistic_minutes_played% &fdakika süre geçti. &8(&#FFD84D⌛&8)'
+
+  stats_5:
+    material: PAPER
+    name: "&f"
+    slots: [ 24 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 73
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Oyuncunun meslek loncalarındaki ilerlemesidir.'
+      - '&r&8· &7Çalışarak kazandığı uzmanlık puanını gösterir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴇsʟᴇᴋ ɪsᴛᴀᴛɪsᴛɪᴋʟᴇʀɪ'
+      - '&r&8▸ &7Meslek Puanı &8› &#FF77FF%jobsr_user_points% &ftoplam uzmanlık puanı.'
+      - '&r&8▸ &7Aktif Meslekler &8› &#FF77FF%jobsr_user_joinedjobcount% &fadet meslek seçili.'
+      - '&r&8▸ &7Meslek Sınırı &8› &fEn çok &#FF77FF%jobsr_maxjobs% &fmeslek alınır. &8(&#5CC8FFℹ&8)'
+
+  stats_6:
+    material: PAPER
+    name: "&f"
+    slots: [ 25 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 74
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Oyuncunun görev, pazar ve mülk kayıtlarıdır.'
+      - '&r&8· &7Günlük etkinlik ve yerleşim durumunu özetler.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴅɪɢᴇʀ ɪsᴛᴀᴛɪsᴛɪᴋʟᴇʀ'
+      - '&r&8▸ &7Bitirilen Görev &8› &#FF77FF%odailyquests_total% &fgörev tamamlandı.'
+      - '&r&8▸ &7Pazar İlanları &8› &#FF77FF%pa_player_auctions% &fadet ilan satışta.'
+      - '&r&8▸ &7Kayıtlı Evler &8› &#FF77FF%essentials_homes_set% &fadet ev noktası var.'
+      - '&r&8▸ &7Korunan Alan &8› &#FF77FF%ultimateclaims_claims% &fkorumalı bölge. &8(&#5CFF8A✔&8)'
+
+  coins:
+    material: PAPER
+    name: "&#FFC94D&lServet Sıralaması &8(&#5CC8FFℹ&8)"
+    slots: [ 28,37 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 100009
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Sunucudaki en zengin oyuncular içindeki yeri.'
+      - '&r&8· &7Güncel servet sıralaması derecesini gösterir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lsıʀᴀʟᴀᴍᴀ ᴅᴇʀᴇᴄᴇsɪ'
+      - '&r&8▸ &7Servet Sırası &8› &#FFC94D#%topper_excellenteconomybalancerawcoins;top_rank% &fsırada bulunuyor. &8(&#5CC8FFℹ&8)'
+
+  kills:
+    material: PAPER
+    name: "&#FF5555&lSavaş Sıralaması &8(&#5CC8FFℹ&8)"
+    slots: [ 29,38 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 100009
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7En çok oyuncu yenen savaşçılar içindeki yeri.'
+      - '&r&8· &7Güncel savaş sıralaması derecesini gösterir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lsıʀᴀʟᴀᴍᴀ ᴅᴇʀᴇᴄᴇsɪ'
+      - '&r&8▸ &7Savaş Sırası &8› &#FF5555#%topper_playerkills;top_rank% &fsırada bulunuyor. &8(&#5CC8FFℹ&8)'
+
+  playtime:
+    material: PAPER
+    name: "&#33EEBB&lAktiflik Sıralaması &8(&#5CC8FFℹ&8)"
+    slots: [ 30,39 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 100009
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7En uzun süre oynayan oyuncular içindeki yeri.'
+      - '&r&8· &7Güncel aktiflik sıralaması derecesini gösterir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lsıʀᴀʟᴀᴍᴀ ᴅᴇʀᴇᴄᴇsɪ'
+      - '&r&8▸ &7Süre Sırası &8› &#FFD84D#%topper_statistictimeplayed;top_rank% &fsırada bulunuyor. &8(&#FFD84D⌛&8)'
+
+  home:
+    material: PAPER
+    name: "&#FF5C5C&lMenüyü Kapat"
+    slots: [ 32 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 100009
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Profil penceresini kapatarak oyuna dönersiniz.'
+    leftClickCommands:
+      - "[CLOSE]"
+
+  traderequest:
+    material: PAPER
+    name: "&#33EEBB&lTakas İsteği Gönder &8(&#5CFF8A✔&8)"
+    slots: [ 33 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 100009
+    onlyOwner: false
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Hedef oyuncuyla güvenli ticaret başlatır.'
+      - '&r&8· &7Eşya ve akçe alışverişi yapmanızı sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴀᴋᴀs ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Hedef Oyuncu &8› &f{target} adına davet iletilir.'
+      - '&r&8▸ &7Komut İşlemi &8› &f/trade {target} hemen çalışır.'
+      - '&r&8▸ &7Güvenlik &8› &fÇift onaylı takas penceresi. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fTakas daveti göndermek için &#FFD84Dsol tıklayın&7.'
+    leftClickCommands:
+      - "[PLAYER] trade {target}"
+      - "[CLOSE]"
+
+  customize:
+    material: PAPER
+    name: "&#33EEBB&lProfili Özelleştir &8(&#5CC8FFℹ&8)"
+    slots: [ 34 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 100009
+    onlyOwner: true
+    onlyVisitor: false
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Kendi profil görünümünüzü düzenlersiniz.'
+      - '&r&8· &7Vitrin ayarlarını zevkinize göre seçersiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&löᴢᴇʟʟᴇşᴛɪʀᴍᴇ'
+      - '&r&8▸ &7Erişim Hakkı &8› &fYalnızca profil sahibinedir.'
+      - '&r&8▸ &7Arayüz &8› &fÖzelleştirme menüsünü açar. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fProfilinizi hemen düzenlemek için &#FFD84Dsol tıklayın&7.'
+    leftClickCommands:
+      - "[PLAYER] dm open customize_profile_1"
+
+  friend:
+    material: PAPER
+    name: "&#33EEBB&lTakıma Davet Et &8(&#5CFF8A✔&8)"
+    slots: [ 34 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 75
+    onlyOwner: false
+    onlyVisitor: true
+    usePermission: false
+    permission: "custom.permission"
+    lore:
+      - '&r&8· &7Hedef oyuncuyu kendi takımınıza çağırır.'
+      - '&r&8· &7Birlikte savaşmanızı ve gelişmenizi sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴅᴀᴠᴇᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Hedef Oyuncu &8› &f{target} takımınıza çağrılır.'
+      - '&r&8▸ &7Komut İşlemi &8› &f/team invite {target} çalışır.'
+      - '&r&8▸ &7Kontenjan &8› &fTakımda boş yer olmalıdır. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fTakıma davet göndermek için &#FFD84Dsol tıklayın&7.'
+    leftClickCommands:
+      - "[PLAYER] team invite {target}"
+      - "[CLOSE]"

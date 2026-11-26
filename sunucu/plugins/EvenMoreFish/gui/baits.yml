@@ -1,0 +1,86 @@
+# Configuration for the Baits GUI, shown after clicking the baits button in /emf gui.
+
+title: <dark_blue>Yemler
+layout:
+- '  23232  '
+- 23 4 4 32
+- 4 bbbbb 4
+- 23 4 4 32
+- p 23x32 n
+filler: black_stained_glass_pane
+# The character to use for the bait items.
+bait-character: b
+
+# How to sort the baits. Valid options are: alphabetical, index. (Default: alphabetical)
+sort-type: alphabetical
+
+# The lore to use when a bait can be purchased.
+# Supported variables: {quantity}, {price}, {bait}
+purchase-lore:
+- "{price} karşılığında {quantity}x {bait} satın almak için tıklayın."
+
+exit:
+  item:
+    material: pufferfish
+    displayname: <red>Geri Dön
+    lore:
+    - <yellow>Ana menüye dönmek için tıklayın.
+  glowing: true
+  character: x
+  click-action: open-main-menu
+  lore:
+  - <yellow>Ana menüye dönmek için tıklayın.
+
+next-page:
+  item:
+    material: paper
+    displayname: <yellow>Sonraki Sayfa
+    lore:
+    - <yellow>Sonraki sayfaya geçin.
+  character: n
+  click-action: next-page
+  lore:
+  - <yellow>Sonraki sayfaya geçin.
+
+last-page:
+  item:
+    material: arrow
+    displayname: <aqua>Son Sayfa
+    lore:
+    - <yellow>Son sayfaya gidin.
+  fallback-item:
+    material: barrier
+    displayname: <aqua>Son Sayfa
+    lore:
+    - <yellow>Son sayfadasınız.
+  character: l
+  page-action: last
+
+previous-page:
+  item:
+    material: paper
+    displayname: <yellow>Önceki Sayfa
+    lore:
+    - <yellow>Önceki sayfaya dönün.
+  character: p
+  click-action: previous-page
+  lore:
+  - <yellow>Önceki sayfaya dönün.
+
+first-page:
+  item:
+    material: arrow
+    displayname: <aqua>İlk Sayfa
+    lore:
+    - <yellow>İlk sayfaya gidin.
+  fallback-item:
+    material: barrier
+    displayname: <aqua>İlk Sayfa
+    lore:
+    - <yellow>İlk sayfadasınız.
+  character: f
+  page-action: first
+
+# ATTENTION ATTENTION ATTENTION
+# DO NOT EDIT THIS VALUE OR THINGS WILL BREAK!!!
+version: 1

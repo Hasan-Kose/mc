@@ -1,0 +1,582 @@
+Name: '&aOy Kasası'
+Description: []
+ItemProvider:
+  Provider: vanilla
+  Data:
+    Value: '{components:{"minecraft:custom_name":''{"bold":false,"extra":["Vote Crate"],"italic":false,"obfuscated":false,"strikethrough":false,"text":"","underlined":false}'',"minecraft:profile":{id:[I;-850160402,1534147744,-2009838519,1945945916],name:"1ff041976a09dd05",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWZmMDQxOTc2YTA5ZGQwNTNlM2QxZDRlNjExYWFjMDk1OTRkNzRmYzcxYTBlYzRkYTAxMTA0MTZkMzE3ZGJhOCJ9fX0="}]}},count:1,id:"minecraft:player_head"}'
+    DataVersion: 4189
+ItemStackable: false
+Permission_Required: false
+Preview:
+  Enabled: true
+  Id: vote
+Animation:
+  Enabled: true
+  Id: simple_roll
+Block:
+  Positions:
+  - -13,119,9,lobby
+  Pushback:
+    Enabled: true
+  Hologram:
+    Enabled: true
+    Template: vote
+    Y_Offset: 0.0
+  Effect:
+    Model: none
+    Particle:
+      Name: CLOUD
+Milestones:
+  Repeatable: false
+_dataver: 600
+Rewards:
+  List:
+    coal_block:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"green","italic":false,"obfuscated":false,"strikethrough":false,"text":"4x ","underlined":false},{"bold":false,"color":"white","italic":false,"text":"Coal Block"}],"text":""}''},count:4,id:"minecraft:coal_block"}'
+          DataVersion: 4189
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:4,id:"minecraft:coal_block"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    iron_block:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"green","italic":false,"obfuscated":false,"strikethrough":false,"text":"2x ","underlined":false},{"bold":false,"color":"white","italic":false,"text":"Iron Block"}],"text":""}''},count:2,id:"minecraft:iron_block"}'
+          DataVersion: 4189
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:2,id:"minecraft:iron_block"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    bookshelf:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"green","italic":false,"obfuscated":false,"strikethrough":false,"text":"8x ","underlined":false},{"bold":false,"color":"white","italic":false,"text":"Bookshelf"}],"text":""}''},count:8,id:"minecraft:bookshelf"}'
+          DataVersion: 4189
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:8,id:"minecraft:bookshelf"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    firework_rocket:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"green","italic":false,"obfuscated":false,"strikethrough":false,"text":"16x ","underlined":false},{"bold":false,"color":"white","italic":false,"text":"Firework"}],"text":""}''},count:16,id:"minecraft:firework_rocket"}'
+          DataVersion: 4189
+      Weight: 25.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:16,id:"minecraft:firework_rocket"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[142.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <dark_green><bold>$300</bold> <white>Para
+      Description: []
+      Commands:
+      - eco give %player_name% 300
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_1:
+      Type: COMMAND
+      Weight: 20.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#e1a471><bold>1x</bold> <white>Kaktüs
+      Description: []
+      Commands:
+      - furniture give CactusPlant %player_name%
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[50.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    diamond_pickaxe:
+      Type: ITEM
+      Weight: 20.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: true
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"green","italic":false,"obfuscated":false,"strikethrough":false,"text":"1x ","underlined":false},{"bold":false,"color":"white","italic":false,"text":"Diamond Pickaxe"}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:efficiency":2}},"minecraft:hide_additional_tooltip":{}},count:1,id:"minecraft:diamond_pickaxe"}'
+          DataVersion: 4189
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{components:{"minecraft:enchantments":{levels:{"minecraft:efficiency":2}}},count:1,id:"minecraft:diamond_pickaxe"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    gold_block:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{count:1,id:"minecraft:gold_block"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><gold><bold>5 Chunk</bold></gold> <white>Bölge Sınırı
+      Description:
+      - <!italic><gray>Bölgenin chunk sınırı 5 olur.
+      - <!italic><dark_gray>Sınırlar birikmez; en yüksek sınır geçerlidir.
+      Commands:
+      - lp user %player_name% permission set ultimateclaims.maxclaims.5 true
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    gold_block_1:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{count:1,id:"minecraft:gold_block"}'
+          DataVersion: 4189
+      Weight: 15.0
+      Rarity: common
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <!italic><gold><bold>6 Chunk</bold></gold> <white>Bölge Sınırı
+      Description:
+      - <!italic><gray>Bölgenin chunk sınırı 6 olur.
+      - <!italic><dark_gray>Sınırlar birikmez; en yüksek sınır geçerlidir.
+      Commands:
+      - lp user %player_name% permission set ultimateclaims.maxclaims.6 true
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    diamond:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"green","italic":false,"obfuscated":false,"strikethrough":false,"text":"6x ","underlined":false},{"bold":false,"color":"white","italic":false,"text":"Diamond"}],"text":""}''},count:6,id:"minecraft:diamond"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:6,id:"minecraft:diamond"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    diamond_chestplate:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"green","italic":false,"obfuscated":false,"strikethrough":false,"text":"1x ","underlined":false},{"bold":false,"color":"white","italic":false,"text":"Diamond Chestplate"}],"text":""}'',"minecraft:enchantments":{levels:{"minecraft:protection":2}}},count:1,id:"minecraft:diamond_chestplate"}'
+          DataVersion: 4189
+      Weight: 20.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{components:{"minecraft:enchantments":{levels:{"minecraft:protection":2}}},count:1,id:"minecraft:diamond_chestplate"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_2:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[142.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <dark_green><bold>$2000</bold> <white>Para
+      Description: []
+      Commands:
+      - eco give %player_name% 2000
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    experience_bottle:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{count:1,id:"minecraft:experience_bottle"}'
+          DataVersion: 4189
+      Weight: 15.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <lgreen><bold>+150</bold> <white>Tecrübe
+      Description: []
+      Commands:
+      - experience add %player_name% 150
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    experience_bottle_1:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{count:1,id:"minecraft:experience_bottle"}'
+          DataVersion: 4189
+      Weight: 15.0
+      Rarity: rare
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <lgreen><bold>+300</bold> <white>Tecrübe
+      Description: []
+      Commands:
+      - experience add %player_name% 300
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_3:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[143.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <gold><bold>+10</bold> <white>Altın
+      Description: []
+      Commands:
+      - coins give %player_name% 10
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_4:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[144.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 8.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <gold><bold>+20</bold> <white>Altın
+      Description: []
+      Commands:
+      - coins give %player_name% 20
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    _:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"backpackplus:backpacktier":1,"backpackplus:backpackused":0}},"minecraft:custom_model_data":{floats:[7.0f]},"minecraft:custom_name":''{"extra":[{"bold":true,"color":"#7C776B","italic":false,"obfuscated":false,"strikethrough":false,"text":"ꜱᴍᴀʟʟ ʙᴀᴄᴋᴘᴀᴄᴋ","underlined":false}],"text":""}''},count:1,id:"minecraft:flint"}'
+          DataVersion: 4189
+      Weight: 15.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#75a0fc><bold>1x</bold> <white>Küçük Sırt Çantası
+      Description: []
+      Commands:
+      - backpack give 1 %player_name%
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    netherite_ingot:
+      Type: ITEM
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_name":''{"extra":[{"bold":true,"color":"green","italic":false,"obfuscated":false,"strikethrough":false,"text":"1x ","underlined":false},{"bold":false,"color":"white","italic":false,"text":"Netherite Ingot"}],"text":""}''},count:1,id:"minecraft:netherite_ingot"}'
+          DataVersion: 4189
+      Weight: 15.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Custom_Preview: true
+      ItemsData:
+        '0':
+          Provider: vanilla
+          Data:
+            Value: '{count:1,id:"minecraft:netherite_ingot"}'
+            DataVersion: 4189
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    paper_5:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_model_data":{floats:[145.0f]}},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 10.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#8094c2><bold>1x</bold> <white>Topuz Çapa Görünümü
+      Description: []
+      Commands:
+      - crazyvouchers give MaceHoeToolSkin 1 %player_name%
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    sunshine_key:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"excellentcrates:crate_key.id":"sunshine"}},"minecraft:custom_model_data":{floats:[138.0f]},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"yellow","italic":false,"obfuscated":false,"strikethrough":false,"text":"Sunshine Key","underlined":false}],"text":""}''},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 5.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#ffbe00><bold>1x</bold> <white>Sunshine Anahtarı
+      Description: []
+      Commands:
+      - excellentcrates key give %player_name% sunshine 1
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+    blaze_key:
+      Type: COMMAND
+      PreviewData:
+        Provider: vanilla
+        Data:
+          Value: '{components:{"minecraft:custom_data":{PublicBukkitValues:{"excellentcrates:crate_key.id":"blaze"}},"minecraft:custom_model_data":{floats:[139.0f]},"minecraft:custom_name":''{"extra":[{"bold":false,"color":"#FF6F21","italic":false,"obfuscated":false,"strikethrough":false,"text":"Blaze Key","underlined":false}],"text":""}''},count:1,id:"minecraft:paper"}'
+          DataVersion: 4189
+      Weight: 3.0
+      Rarity: epic
+      Broadcast: false
+      Placeholder_Apply: false
+      Ignored_For_Permissions: []
+      Required_Permissions: []
+      Name: <#ff6f21><bold>1x</bold> <white>Blaze Anahtarı
+      Description: []
+      Commands:
+      - excellentcrates key give %player_name% blaze 1
+      Limits:
+        Enabled: false
+        CooldownType: CUSTOM
+        GlobalAmount: -1
+        PlayerAmount: -1
+        GlobalCooldown: 0
+        PlayerCooldown: 0
+OpeningCooldown:
+  Enabled: false
+  Value: 0
+CostOptions:
+  key_vote:
+    Enabled: true
+    Name: Oy Anahtarı
+    Icon:
+      Provider: vanilla
+      Data:
+        Value: '{count:1,id:"minecraft:trial_key"}'
+        DataVersion: 4671
+    Entries:
+      '0':
+        Type: key
+        Key: vote
+        Amount: 1

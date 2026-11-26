@@ -1,0 +1,30 @@
+tasks:
+  compost:
+    type: "composting"
+    amount: 32
+display:
+  name: "&#33EEBB&lÇeşitli ▪ Kompost I"
+  lore-normal:
+    - "&r&8· &7Kompostere attığınız her eşya, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF32 &feşya kompostlayın."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF2&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF250 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:misc32composting_task:compost_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:misc32composting_task:compost_goal}_fullbar:&f% &#FF77FF{compost:progress}&7/&#FF77FF32 &fkompostlandı."
+  type: "COMPOSTER"
+rewards:
+  - "eco give {player} 250"
+progress-placeholders:
+  '*': "&#FF77FF{compost:progress}&7/&#FF77FF32 &fkompostlandı"
+options:
+  category: "misc"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 32

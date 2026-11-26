@@ -1,0 +1,1676 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'quest_1_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 10
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 1'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF50&f meşe kütüğü kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 1.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp1_completed%"
+          output: "true"
+  'quest_1_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 10
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 1'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF50&f meşe kütüğü kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp1_task:mining_progress%&f/%quests_quest:bp1_task:mining_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.1
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.1
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_1_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 10
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 1'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF50&f meşe kütüğü kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 1.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.1
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.1 true"
+      - "[player] quests:quests start bp1"
+      - "[close]"
+  'quest_1_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 10
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 1'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF50&f meşe kütüğü kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 1.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_2_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 2'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF100&f meşe tahtası yerleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 2.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp2_completed%"
+          output: "true"
+  'quest_2_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 19
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 2'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF100&f meşe tahtası yerleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp2_task:place_progress%&f/%quests_quest:bp2_task:place_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.2
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.2
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_2_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 19
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 2'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF100&f meşe tahtası yerleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 2.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.2
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.2 true"
+      - "[player] quests:quests start bp2"
+      - "[close]"
+  'quest_2_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 19
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 2'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF100&f meşe tahtası yerleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 2.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_3_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 28
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 3'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF24&f meşale üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 3.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp3_completed%"
+          output: "true"
+  'quest_3_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 28
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 3'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF24&f meşale üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp3_task:craft_progress%&f/%quests_quest:bp3_task:craft_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.3
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.3
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_3_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 28
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 3'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF24&f meşale üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 3.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.3
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.3 true"
+      - "[player] quests:quests start bp3"
+      - "[close]"
+  'quest_3_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 28
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 3'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF24&f meşale üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 3.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_4_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 4'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF20&f demir cevheri kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 4.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp4_completed%"
+          output: "true"
+  'quest_4_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 4'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF20&f demir cevheri kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp4_task:break_progress%&f/%quests_quest:bp4_task:break_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.4
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.4
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_4_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 29
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 4'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF20&f demir cevheri kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 4.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.4
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.4 true"
+      - "[player] quests:quests start bp4"
+      - "[close]"
+  'quest_4_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 29
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 4'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF20&f demir cevheri kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 4.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_5_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 30
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 5'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF64&f buğday hasat edin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 5.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp5_completed%"
+          output: "true"
+  'quest_5_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 30
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 5'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF64&f buğday hasat edin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp5_task:farm_progress%&f/%quests_quest:bp5_task:farm_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.5
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.5
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_5_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 30
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 5'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF64&f buğday hasat edin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 5.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.5
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.5 true"
+      - "[player] quests:quests start bp5"
+      - "[close]"
+  'quest_5_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 30
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 5'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF64&f buğday hasat edin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 5.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_6_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 21
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 6'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF10&f boğuk öldürün.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 6.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp6_completed%"
+          output: "true"
+  'quest_6_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 21
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 6'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF10&f boğuk öldürün.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp6_task:kill_progress%&f/%quests_quest:bp6_task:kill_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.6
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.6
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_6_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 21
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 6'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF10&f boğuk öldürün.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 6.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.6
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.6 true"
+      - "[player] quests:quests start bp6"
+      - "[close]"
+  'quest_6_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 21
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 6'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF10&f boğuk öldürün.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 6.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_7_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 12
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 7'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f eşek evcilleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp7_completed%"
+          output: "true"
+  'quest_7_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 12
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 7'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f eşek evcilleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp7_task:tame_progress%&f/%quests_quest:bp7_task:tame_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.7
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.7
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_7_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 12
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 7'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f eşek evcilleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.7
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.7 true"
+      - "[player] quests:quests start bp7"
+      - "[close]"
+  'quest_7_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 12
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 7'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f eşek evcilleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_8_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 14
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 8'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f kedi evcilleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 8.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp8_completed%"
+          output: "true"
+  'quest_8_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 14
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 8'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f kedi evcilleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp8_task:tame_progress%&f/%quests_quest:bp8_task:tame_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.8
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.8
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_8_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 14
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 8'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f kedi evcilleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 8.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.8
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.8 true"
+      - "[player] quests:quests start bp8"
+      - "[close]"
+  'quest_8_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 14
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 8'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f kedi evcilleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 8.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_9_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 23
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 9'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF8&f parıltılı karpuz dilimi üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 9.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp9_completed%"
+          output: "true"
+  'quest_9_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 23
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 9'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF8&f parıltılı karpuz dilimi üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp9_task:craft_progress%&f/%quests_quest:bp9_task:craft_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.9
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.9
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_9_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 23
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 9'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF8&f parıltılı karpuz dilimi üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 9.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.9
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.9 true"
+      - "[player] quests:quests start bp9"
+      - "[close]"
+  'quest_9_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 23
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 9'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF8&f parıltılı karpuz dilimi üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 9.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_10_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 32
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 10'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f dürbün üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 10.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp10_completed%"
+          output: "true"
+  'quest_10_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 32
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 10'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f dürbün üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp10_task:craft_progress%&f/%quests_quest:bp10_task:craft_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.10
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.10
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_10_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 32
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 10'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f dürbün üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 10.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.10
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.10 true"
+      - "[player] quests:quests start bp10"
+      - "[close]"
+  'quest_10_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 32
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 10'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF5&f dürbün üretin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 10.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_11_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 33
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 11'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF15&f beyaz koyun kırkın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 11.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp11_completed%"
+          output: "true"
+  'quest_11_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 33
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 11'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF15&f beyaz koyun kırkın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp11_task:shear_progress%&f/%quests_quest:bp11_task:shear_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.11
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.11
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_11_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 33
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 11'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF15&f beyaz koyun kırkın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 11.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.11
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.11 true"
+      - "[player] quests:quests start bp11"
+      - "[close]"
+  'quest_11_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 33
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 11'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF15&f beyaz koyun kırkın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 11.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_12_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 34
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 12'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF200&f Nether yumrusu kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 12.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp12_completed%"
+          output: "true"
+  'quest_12_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 34
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 12'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF200&f Nether yumrusu kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp12_task:break_progress%&f/%quests_quest:bp12_task:break_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.12
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.12
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_12_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 34
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 12'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF200&f Nether yumrusu kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 12.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.12
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.12 true"
+      - "[player] quests:quests start bp12"
+      - "[close]"
+  'quest_12_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 34
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 12'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF200&f Nether yumrusu kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 12.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_13_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 25
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 13'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF40&f kuvars bloğu yerleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 13.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp13_completed%"
+          output: "true"
+  'quest_13_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 25
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 13'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF40&f kuvars bloğu yerleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp13_task:place_progress%&f/%quests_quest:bp13_task:place_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.13
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.13
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_13_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 25
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 13'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF40&f kuvars bloğu yerleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 13.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.13
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.13 true"
+      - "[player] quests:quests start bp13"
+      - "[close]"
+  'quest_13_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 25
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 13'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF40&f kuvars bloğu yerleştirin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 13.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+  'quest_14_completed':
+    material: PAPER
+    model_data: 106
+    amount: 1
+    slot: 16
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#88d34c&lGörev 14'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF20&f zümrüt cevheri kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 14.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fTamamlandı. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        completed:
+          type: string equals
+          input: "%quests_quest:bp14_completed%"
+          output: "true"
+  'quest_14_inprogress':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 16
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f8d547&lGörev 14'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF20&f zümrüt cevheri kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ'
+      - '&r&8▸ &f%quests_quest:bp14_task:break_progress%&f/%quests_quest:bp14_task:break_goal%&7.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fDevam ediyor. &8(&#FFD84D⌛&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.questprogress.14
+        permission1:
+          type: "has permission"
+          permission: battlepass.quest.14
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+  'quest_14_start':
+    material: PAPER
+    model_data: 107
+    amount: 1
+    slot: 16
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177&lGörev 14'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF20&f zümrüt cevheri kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 14.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBaşlamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.quest.14
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[console] lp user %player_name% permission set battlepass.questprogress.14 true"
+      - "[player] quests:quests start bp14"
+      - "[close]"
+  'quest_14_locked':
+    material: PAPER
+    model_data: 108
+    amount: 1
+    slot: 16
+    priority: 4
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e5534d&lGörev 14'
+    lore:
+      - '&r&8· &7Ücretsiz ve Premium ödüllerin kilidini'
+      - '&r&8· &7açmak için bu görevi tamamlayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇᴅᴇғ'
+      - '&r&8▸ &#FF77FF20&f zümrüt cevheri kırın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀçıʟᴀɴ ᴋᴀᴅᴇᴍᴇ'
+      - '&r&8▸ &fKademe 14.'
+      - ' '
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+
+
+
+
+  'back':
+    material: PAPER
+    model_data: 102
+    amount: 1
+    slot: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] battlepass"
+  'next_page':
+    material: PAPER
+    model_data: 110
+    amount: 1
+    slot: 43
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#d4a177Sonraki Sayfa'
+    lore:
+      - '&r&8· &7Sonraki sayfaya geçersiniz.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] battlepass_quests_2"

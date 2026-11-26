@@ -1,0 +1,1248 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'cosmetics_1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fŞapkaları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_hats_1"
+
+  'cosmetics_2':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fOk efektlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_projectile_1"
+
+  'cosmetics_3':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fBalonları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_balloons"
+
+  'cosmetics_4':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fEmojileri görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_emotes"
+
+  'cosmetics_5':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fParçacık efektlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_particle_1"
+
+  'cosmetics_6':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fParlamaları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'cosmetics_7':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fSohbet renklerini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+
+
+
+
+
+
+
+
+#Cosmetics
+
+
+  'cosmetics_toggle_1':
+    material: PAPER
+    amount: 1
+    model_data: 42
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF18.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.red
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color red"
+      - "[close]"
+
+  'cosmetics_purchase_1':
+    material: PAPER
+    amount: 1
+    model_data: 42
+    slot: 19
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF18.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 18900'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.red true"
+      - "[console] eco take %player_name% 18900"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_2':
+    material: PAPER
+    amount: 1
+    model_data: 34
+    slot: 20
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&4&lᴋᴏʏᴜ ᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF22.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.dark_red
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color dark_red"
+      - "[close]"
+
+  'cosmetics_purchase_2':
+    material: PAPER
+    amount: 1
+    model_data: 34
+    slot: 20
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&4&lᴋᴏʏᴜ ᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF22.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 22500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.dark_red true"
+      - "[console] eco take %player_name% 22500"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_3':
+    material: PAPER
+    amount: 1
+    model_data: 47
+    slot: 21
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lsᴀʀı'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF27.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.yellow
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color yellow"
+      - "[close]"
+
+  'cosmetics_purchase_3':
+    material: PAPER
+    amount: 1
+    model_data: 47
+    slot: 21
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lsᴀʀı'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF27.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 27000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.yellow true"
+      - "[console] eco take %player_name% 27000"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_4':
+    material: PAPER
+    amount: 1
+    model_data: 35
+    slot: 22
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&6&lᴀʟᴛıɴ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF31.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.gold
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color gold"
+      - "[close]"
+
+  'cosmetics_purchase_4':
+    material: PAPER
+    amount: 1
+    model_data: 35
+    slot: 22
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&6&lᴀʟᴛıɴ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF31.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 31500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.gold true"
+      - "[console] eco take %player_name% 31500"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_5':
+    material: PAPER
+    amount: 1
+    model_data: 37
+    slot: 23
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF34.200 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.green
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color green"
+      - "[close]"
+
+  'cosmetics_purchase_5':
+    material: PAPER
+    amount: 1
+    model_data: 37
+    slot: 23
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF34.200 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 34200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.green true"
+      - "[console] eco take %player_name% 34200"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_6':
+    material: PAPER
+    amount: 1
+    model_data: 33
+    slot: 24
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&2&lᴋᴏʏᴜ ʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF36.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.dark_green
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color dark_green"
+      - "[close]"
+
+  'cosmetics_purchase_6':
+    material: PAPER
+    amount: 1
+    model_data: 33
+    slot: 24
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&2&lᴋᴏʏᴜ ʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF36.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 36000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.dark_green true"
+      - "[console] eco take %player_name% 36000"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_7':
+    material: PAPER
+    amount: 1
+    model_data: 27
+    slot: 25
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF39.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.aqua
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color aqua"
+      - "[close]"
+
+  'cosmetics_purchase_7':
+    material: PAPER
+    amount: 1
+    model_data: 27
+    slot: 25
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF39.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 39600'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.aqua true"
+      - "[console] eco take %player_name% 39600"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_8':
+    material: PAPER
+    amount: 1
+    model_data: 31
+    slot: 28
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&3&lᴋᴏʏᴜ ᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF44.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.dark_aqua
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color dark_aqua"
+      - "[close]"
+
+  'cosmetics_purchase_8':
+    material: PAPER
+    amount: 1
+    model_data: 31
+    slot: 28
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&3&lᴋᴏʏᴜ ᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF44.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 44100'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.dark_aqua true"
+      - "[console] eco take %player_name% 44100"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_9':
+    material: PAPER
+    amount: 1
+    model_data: 29
+    slot: 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&9&lᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF45.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.blue
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color blue"
+      - "[close]"
+
+  'cosmetics_purchase_9':
+    material: PAPER
+    amount: 1
+    model_data: 29
+    slot: 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&9&lᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF45.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 45900'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.blue true"
+      - "[console] eco take %player_name% 45900"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_10':
+    material: PAPER
+    amount: 1
+    model_data: 32
+    slot: 30
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&1&lᴋᴏʏᴜ ᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF48.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.dark_blue
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color dark_blue"
+      - "[close]"
+
+  'cosmetics_purchase_10':
+    material: PAPER
+    amount: 1
+    model_data: 32
+    slot: 30
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&1&lᴋᴏʏᴜ ᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF48.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 48600'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.dark_blue true"
+      - "[console] eco take %player_name% 48600"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_11':
+    material: PAPER
+    amount: 1
+    model_data: 39
+    slot: 31
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&d&lᴘᴇᴍʙᴇ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF53.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.light_purple
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color light_purple"
+      - "[close]"
+
+  'cosmetics_purchase_11':
+    material: PAPER
+    amount: 1
+    model_data: 39
+    slot: 31
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&d&lᴘᴇᴍʙᴇ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF53.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 53100'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.light_purple true"
+      - "[console] eco take %player_name% 53100"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_12':
+    material: PAPER
+    amount: 1
+    model_data: 40
+    slot: 32
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&5&lᴍᴏʀ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF54.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.dark_purple
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color dark_purple"
+      - "[close]"
+
+  'cosmetics_purchase_12':
+    material: PAPER
+    amount: 1
+    model_data: 40
+    slot: 32
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&5&lᴍᴏʀ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF54.900 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 54900'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.dark_purple true"
+      - "[console] eco take %player_name% 54900"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_13':
+    material: PAPER
+    amount: 1
+    model_data: 46
+    slot: 33
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f&lʙᴇʏᴀᴢ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF16.200 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.white
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color white"
+      - "[close]"
+
+
+
+  'cosmetics_purchase_13':
+    material: PAPER
+    amount: 1
+    model_data: 46
+    slot: 33
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f&lʙᴇʏᴀᴢ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF16.200 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 16200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.white true"
+      - "[console] eco take %player_name% 16200"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+  'cosmetics_toggle_14':
+    material: PAPER
+    amount: 1
+    model_data: 36
+    slot: 34
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&7&lɢʀɪ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF12.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.gray
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color gray"
+      - "[close]"
+
+  'cosmetics_purchase_14':
+    material: PAPER
+    amount: 1
+    model_data: 36
+    slot: 34
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&7&lɢʀɪ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF12.600 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 12600'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.gray true"
+      - "[console] eco take %player_name% 12600"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+  'cosmetics_toggle_15':
+    material: PAPER
+    amount: 1
+    model_data: 28
+    slot: 37
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#161515&lsɪʏᴀʜ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF71.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.black
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color black"
+      - "[close]"
+
+  'cosmetics_purchase_15':
+    material: PAPER
+    amount: 1
+    model_data: 28
+    slot: 37
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#161515&lsɪʏᴀʜ'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF71.100 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 71100'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.black true"
+      - "[console] eco take %player_name% 71100"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+  'cosmetics_toggle_16':
+    material: PAPER
+    amount: 1
+    model_data: 41
+    slot: 38
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lG&d&lö&c&lk&b&lk&a&lu&9&lş&6&la&e&lğ&d&lı'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF250 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: fancyglow.rainbow
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] glow color rainbow"
+      - "[close]"
+
+  'cosmetics_purchase_16':
+    material: PAPER
+    amount: 1
+    model_data: 41
+    slot: 38
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lG&d&lö&c&lk&b&lk&a&lu&9&lş&6&la&e&lğ&d&lı'
+    lore:
+      - '&r&8· &7Karakterinizi bu renkte parlatarak'
+      - '&r&8· &7diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Tür &8› &fParlama&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF250 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 250'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set fancyglow.rainbow true"
+      - "[console] coins take %player_name% 250"
+      - "[message] &f Kozmetik satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+  'remove_button':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 52
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lᴘᴀʀʟᴀᴍᴀʏı ᴋᴀʟᴅıʀ'
+    lore:
+      - '&r&#5CFF8A➥ &fParlama renginizi kaldırmak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        placeholder:
+          type: string equals
+          input: "%fancyglow_status%"
+          output: "yes"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] glow disable %player_name%"
+      - "[close]"

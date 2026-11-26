@@ -1,0 +1,230 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'info1':
+    material: BONE
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴇᴠᴄɪʟʟᴇşᴛɪʀᴍᴇ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Kurt &8› &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7At &8› &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Papağan &8› &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Oselo &8› &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Lama &8› &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7İnek &8› &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))-((5+(5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+
+  'info2':
+    material: BREAD
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lçɪғᴛʟᴇşᴛɪʀᴍᴇ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7At &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Koyun &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7İnek &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Mooshroom &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Domuz &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Tavuk &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kurt &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Oselo &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Tavşan &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Lama &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kaplumbağa &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+
+  'info3':
+    material: SHEARS
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋıʀᴋᴍᴀ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Kırmızı &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Turuncu &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Sarı &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Yeşil &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Mavi &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Açık mavi &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Eflatun &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Pembe &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Beyaz &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+
+  'info4':
+    material: SHEARS
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋıʀᴋᴍᴀ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Açık gri &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Siyah &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kahverengi &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Mor &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Camgöbeği &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Gri &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Açık yeşil &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Mooshroom &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_5-(5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+
+  'info5':
+    material: WOODEN_HOE
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋıʀᴍᴀ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Nakarat bitkisi &8› &#FF77FF%math_2_(1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_3-(3*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Nakarat çiçeği &8› &#FF77FF%math_2_(1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_3-(3*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Pancar-3 &8› &#FF77FF%math_2_(1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_3-(3*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Buğday-7 &8› &#FF77FF%math_2_(1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_3-(3*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Havuç-7 &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Patates-7 &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Bal kabağı &8› &#FF77FF%math_2_(0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Karpuz &8› &#FF77FF%math_2_(0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Şeker kamışı &8› &#FF77FF%math_2_(0.2+(0.2*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.2+(0.2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(0.2+(0.2*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.2+(0.2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_0.2-(0.2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kakao-2 &8› &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))-((4+(4*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_4-(4*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Meşe fidanı &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+
+  'info6':
+    material: WOODEN_HOE
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋıʀᴍᴀ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Ladin ağacı fidanı &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Huş fidanı &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Orman ağacı fidanı &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Akasya fidanı &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Koyu meşe fidanı &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Nilüfer yaprağı &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Karahindiba &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Gelincik &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Mavi orkide &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Alyum &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Beyaz peygamber çiçeği &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+
+  'info7':
+    material: WOODEN_HOE
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋıʀᴍᴀ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Kırmızı lale &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Turuncu lale &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Beyaz lale &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Pembe lale &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Papatya &8› &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))-((2+(2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2-(2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kahverengi mantar &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kırmızı mantar &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Sarmaşık &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kaktüs &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Nether yumrusu &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+
+  'info8':
+    material: WHEAT_SEEDS
+    amount: 1
+    slot: 19
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lʏᴇʀʟᴇşᴛɪʀᴍᴇ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Buğday &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Patates &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Havuç &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Pancar &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kakao &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Şeker kamışı &8› &#FF77FF%math_2_(-1+(-1*({jobsr_user_jlevel_farmer}-1)*0.01))-((-1+(-1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(-1+(-1*({jobsr_user_jlevel_farmer}-1)*0.01))-((-1+(-1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_-1-(-1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Bal kabağı sapı &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Karpuz sapı &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))-((1+(1*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+
+  'info9':
+    material: WATER_BOTTLE
+    amount: 1
+    slot: 20
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴛᴏᴘʟᴀᴍᴀ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Tatlı orman meyvesi-2 &8› &#FF77FF%math_2_(0.2+(0.2*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.2+(0.2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(0.2+(0.2*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.2+(0.2*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_0.2-(0.2*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Tatlı orman meyvesi-3 &8› &#FF77FF%math_2_(0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_0.5-(0.5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Parlayan meyveler &8› &#FF77FF%math_2_(0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((0.5+(0.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_0.5-(0.5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kemik tozu &8› &#FF77FF%math_2_(1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((1.5+(1.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1.5-(1.5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Bal şişesi &8› &#FF77FF%math_2_(2.5+(2.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((2.5+(2.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2.5+(2.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((2.5+(2.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2.5-(2.5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Bal peteği &8› &#FF77FF%math_2_(2.5+(2.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((2.5+(2.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(2.5+(2.5*({jobsr_user_jlevel_farmer}-1)*0.01))-((2.5+(2.5*({jobsr_user_jlevel_farmer}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_2.5-(2.5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+
+
+  'back':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 40
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] farmer_job"

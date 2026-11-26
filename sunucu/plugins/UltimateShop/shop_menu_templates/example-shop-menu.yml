@@ -1,0 +1,31 @@
+title: '{shop-name}'
+size: 54
+
+dialog:
+  enabled: false
+  content: ''
+  button-width: 150
+  columns: 2
+
+open-actions:
+  1:
+    type: sound
+    sound: item.book.page_turn
+
+layout:
+  - 'l0000000m'
+  - 'ABCDEFGHI'
+  - 'JKLMNOPQR'
+  - 'STUVWXYZa'
+  - '000000000'
+  - 'cdefghijk'
+
+buttons:
+  3:
+    display-item:
+      material: ARROW
+      name: '&#33EEBB&lGeri Dön'
+    actions:
+      1:
+        type: open_menu
+        menu: main

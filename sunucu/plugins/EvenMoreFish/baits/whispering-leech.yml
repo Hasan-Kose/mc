@@ -1,0 +1,19 @@
+id: whisperingleech
+disabled: false
+
+item:
+  material: ECHO_SHARD
+  displayname: "<#1289A7><bold>ғısıʟᴅᴀʏᴀɴ süʟüᴋ"
+  lore:
+    - "<i><gray>ʙᴜ süʟüᴋ ᴇʟᴅᴇ ᴛᴜᴛᴜʟᴜɴᴄᴀ ғısıʟᴅᴀʀ.</gray></i>"
+    - "<i><gray>ᴋɪᴍɪɴᴇ ɢöʀᴇ ᴅüşüɴᴄᴇɴɪɴ öᴢüʏʟᴇ ʙᴇsʟᴇɴɪʀ</gray></i>"
+    - "<i><gray>ᴠᴇ ʏᴀʟɴıᴢᴄᴀ ᴇɴ ʙɪʟɪɴçʟɪ ᴄᴀɴʟıʟᴀʀı ᴄᴇᴢʙᴇᴅᴇʀ.</gray></i>"
+    - "<gray>"
+    - "<#1289A7>♦ <#1289A7>ᴅᴇsᴛᴀɴsı ᴠᴇ ᴇғsᴀɴᴇᴠɪ ʙᴀʟıᴋʟᴀʀı <white>çᴇᴋᴇʀ."
+can-be-caught: false
+catch-weight: 2
+application-weight: 25
+max-baits: 32
+rarity-modifiers:
+  Epic: '*2'
+  Legendary: '*2'

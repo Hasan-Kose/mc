@@ -1,0 +1,668 @@
+# Do not change this value
+ConfigVersion: 2026.1.1.0
+
+Options:
+  Updater: true
+  ShowCancelledNotice: true
+  ExtraProxiedPacketProcessingDelay: 0
+  PluginMessagePacketVerbose: false
+  # Changing this option requires a restart, must be larger than 4 (Default is 8)
+  AsyncChatThreadPoolExecutorCoreSize: 12
+  # Changing this option requires a restart, must be larger than AsyncChatThreadPoolExecutorCoreSize (Default is 16)
+  AsyncChatThreadPoolExecutorMaxSize: 24
+
+Messages:
+  NoPermission: '&r&fBu komutu kullanmak için yetkiniz yok. &8(&#FF5C5C✘&8)'
+  # After 5 minutes the shared item/inventory generated inventory view will expire
+  InvExpired: '&r&fBu envanter önizleme bağlantısının süresi doldu. &8(&#FFD84D⌛&8)'
+  ReloadPlugin: '&r&fInteractiveChat yapılandırması başarıyla yeniden yüklendi. &8(&#5CFF8A✔&8)'
+  # The message to send when a message is cancelled due to the placeholder limit
+  LimitReached: '&r&fTek mesajda bu kadar çok yer tutucu kullanamazsınız. &8(&#FFA94D⚠&8)'
+  # Sent if a keyword placeholder is on cooldown
+  PlaceholderCooldown: '&r&f{Keyword} için &#FFD84D{Time} &fbeklemelisiniz. &8(&#FFD84D⌛&8)'
+  # Sent if the player is on universal cooldown
+  UniversalCooldown: '&r&fYer tutucular için &#FFD84D{Time} &fbeklemelisiniz. &8(&#FFD84D⌛&8)'
+  # The messages sent when a client has colors disabled in their own settings
+  ColorsDisabled: '&r&fİstemcinizde renkler kapalı; mesajlar beyaz görünür. &8(&#5CC8FFℹ&8)'
+  ColorsReEnabled: '&r&fİstemcinizde sohbet renkleri yeniden açıldı. &8(&#5CFF8A✔&8)'
+  # The message sent when a player toggle mentions
+  EnableMentions: '&r&fSohbet içi oyuncu bahsetme bildirimleri açıldı. &8(&#5CFF8A✔&8)'
+  DisableMentions: '&r&fSohbet içi oyuncu bahsetme bildirimleri kapatıldı. &8(&#FF5C5C✘&8)'
+  # The messages sent when listing placeholders
+  ListPlaceholdersHeader: '&r&#33EEBB❖ &lᴋᴜʟʟᴀɴɪʟᴀʙɪʟɪʀ sᴏʜʙᴇᴛ ʏᴇʀ ᴛᴜᴛᴜᴄᴜʟᴀʀɪ &#33EEBB❖'
+  ListPlaceholdersBody: '&r&8▸ &#FF77FF{Order}. &f"{Keyword}" &8› &7{Description}'
+  # The messages sent when a player set their inventory display layout
+  SetInventoryDisplayLayout: '&r&fEnvanter düzeni &#33EEBB{Layout} &folarak ayarlandı. &8(&#5CFF8A✔&8)'
+  
+  PlayerOnlyCommand: '&r&fBu komut yalnızca oyun içinden kullanılabilir. &8(&#FF5C5C✘&8)'
+  InvalidPlayer: '&r&fBelirtilen oyuncu adı geçerli değil veya çevrimiçi değil. &8(&#FF5C5C✘&8)'
+  NoEnoughArgs: '&r&fKomutu çalıştırmak için yeterli parametre girmediniz. &8(&#FFA94D⚠&8)'
+  InvalidArgs: '&r&fGirdiğiniz komut parametreleri geçersiz görünüyor. &8(&#FF5C5C✘&8)'
+  # The prompts sent when a Floodgate (Geyser/Bedrock) player uses the /ic events menu
+  BedrockEventsMenu:
+    Title: Son Sohbet Mesajları
+    Content: İşlem yapmak istediğiniz mesajı seçin.
+    RunSuggested: Önerilen Komutu Çalıştır
+
+Settings:
+  # Bungeecord Mode
+  Bungeecord: false
+  UseAccurateSenderParser: true
+  TagEveryIdentifiableMessage: false
+  # These option is only effective on Minecraft 1.19.1+
+  ForceUnsignedChatPackets: true
+  ForceUnsignedChatCommandPackets: true
+  # This option is only effective on Minecraft 1.19.1+
+  # If this is true then ForceUnsignedChatPackets & ForceUnsignedChatCommandPackets should also be true
+  HideServerUnsignedStatus: true
+  # Enable this if your players are getting kicked for spamming when they are not spamming
+  SkipDetectSpamRateWhenDispatchingUnsignedPackets: false
+  # In which packets should InteractiveChat listen to and modify
+  PacketsToListen:
+    Chat: true
+    Title: false
+  # Should click and hover events be removed in chat previews on 1.19-1.19.2
+  ChatPreviewRemoveClickAndHover: false
+  # Whether to parse PlaceholderAPI placeholders on the main thread
+  ParsePAPIOnMainThread: false
+  ItemTagMaxLength: 30767
+  PacketStringPreMaxLength: 32767
+  PacketStringMaxLength: 32767
+  SendOriginalMessageIfExceedLengthLimit: true
+  # You might want to adjust this option if you have other plugins listening to the chat
+  # And it is interfering with InteractiveChat's placeholders
+  # Valid options are
+  # LOWEST, LOW, NORMAL, HIGH, HIGHEST, MONITOR
+  EventPriorities:
+    # Defaults to HIGH
+    Commands: HIGH
+    # Defaults to HIGH
+    Chat: HIGH
+    # Defaults to HIGH
+    Preview: HIGH
+  # Do NOT set this to true unless you know what you are doing
+  # Does not do anything on or below 1.16.5
+  # Using PaperMC does NOT mean you need to set this to true
+  UsePaperModernChatEvent: false
+  # Only used if UsePaperModernChatEvent is true
+  PaperChatEventEditOriginalMessageField: true
+  FormattingTags:
+    # Allow the use of "[color=#123456]" RGB tags (1.16+)
+    AllowRGBTags: true
+    # Allow the use of "[font=uniform]" Font tags (1.16+)
+    AllowFontTags: true
+    # Define custom RGB formats using regex
+    # Matching group 1-6 should be EACH of the characters in the RGB hex code
+    # For example, the regex for "#123456" should be
+    # "#([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])"
+    AdditionalRGBFormats:
+      - '#([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])'
+  BungeecordUnknownItem:
+    ReplaceItem: BARRIER
+    DisplayName: '&r&#FF5C5C❖ &lʙɪʟɪɴᴍᴇʏᴇɴ ᴇşʏᴀ &8(&#FF77FF{Type}&8) &#FF5C5C❖'
+    Lore:
+      - '&r&8▸ &7Durum &8› &fBu eşya verisi ayrıştırılamadı. &8(&#FF5C5C✘&8)'
+      - '&r&8▸ &7Bilgi &8› &fBu eşya kullandığınız Minecraft sürümünde'
+      - '&r&8· &fhenüz tanımlı veya mevcut olmayabilir. &8(&#5CC8FFℹ&8)'
+  # Visit this page for all the languages that Minecraft offers
+  # https://loohpjames.com/minecraft/languages/
+  Language: tr_tr
+  # Use individual permissions for custom placeholders
+  # For example the first custom placeholder will have the permission
+  # interactivechat.module.custom.1
+  UseCustomPlaceholderPermissions: false
+  # The title of viewing a container inside an inventory view
+  ContainerViewTitle: Sandık İçeriği
+  # A list of private message commands on your server
+  # The plugin will attempt to parse placeholder inside these commands.
+  # This list is in REGEX, so you can do some more advanced matches.
+  CommandsToParse:
+    - (?i)/emsg .*
+    - (?i)/msg .*
+    - (?i)/pm .*
+    - (?i)/tell .*
+    - (?i)/w .*
+    - (?i)/reply .*
+    - (?i)/r .*
+  # A list of chat messages to ignore
+  # This list is in REGEX, so you can do some more advanced matches.
+  MessagesToIgnore:
+    - .*\[.*IGNORE.*\].*
+  # Set the cooldown that is shared between all placeholders in the plugin (in seconds)
+  # Placeholders will not be parsed when a player is in cooldown
+  UniversalCooldown: 2
+  # Maximum Placeholders that can be used in one message will be cancelled if the limit is reached
+  # Put in -1 to disable the limit
+  MaxPlaceholders: 5
+  # Settings for situations where the plugin is unable to parse a placeholder
+  PlayerNotFound:
+    # Hover message settings
+    Hover:
+      # Add a hover message
+      Enable: true
+      # Text for the hover message
+      # Supports multiple lines
+      Text:
+        - '&r&8▸ &7Hata &8› &fYer tutucu şu anda ayrıştırılamıyor. &8(&#FF5C5C✘&8)'
+    # Click action settings
+    Click:
+      # Add a click action
+      Enable: false
+      # The action to do when clicked
+      # List of actions:
+      # OPEN_URL
+      # OPEN_FILE
+      # RUN_COMMAND
+      # SUGGEST_COMMAND
+      # CHANGE_PAGE
+      # COPY_TO_CLIPBOARD
+      Action: SUGGEST_COMMAND
+      # The value for the action above
+      # for example '/say yellow is her fav color' for the action RUN_COMMAND
+      Value: ''
+    # Replace keyword settings
+    Replace:
+      # Whether the keyword should be replaced with another text
+      Enable: true
+      # The text to replace the keyword
+      # Use {Placeholder} for the name of the placeholder that was unable to be parsed
+      ReplaceText: '&#FF5C5C{Placeholder}&r'
+  Hooks:
+    EcoSetLoreOnMainThread: false
+    ExcellentEnchantsStripEnchantments: false
+    
+    CraftEngineFontCompatibility:
+      # Restores missing Adventure font keys on raw CraftEngine bitmap glyphs.
+      # This is useful when another chat plugin has already converted an emoji/image
+      # into its glyph character, but the visible chat component lost its custom font.
+      Enabled: false
+      # Only glyphs from these CraftEngine bitmap fonts will be repaired.
+      # Example:
+      #   - minecraft:emojis
+      Fonts: []
+
+Commands:
+  # Whether to make commands displayed in chat clickable
+  Enabled: true
+  # The formatting to trigger the command display function
+  Format: '[{Command}]'
+  # The text to replace the matched section of the message
+  # Use "{Command}" for the command
+  Text: '&8[&#33EEBB{Command}&8]'
+  # What happens when the player clicks the command
+  # List of actions:
+  # RUN_COMMAND
+  # SUGGEST_COMMAND
+  Action: SUGGEST_COMMAND
+  HoverMessage:
+    - '&r&#33EEBB➠ &fKomutu sohbet satırına yazmak için &#FFD84Dsol tıklayın&7.'
+
+Chat:
+  # Convert alternate color code character
+  # Only one character is allowed, leave blank to disable this feature
+  TranslateAltColorCode: '&'
+  # Enable the mention title and sound
+  AllowMention: true
+  # Time until a player can be mentioned by the same player again
+  # In seconds
+  MentionCooldown: 3
+  
+  DisableHere: false
+  DisableEveryone: false
+  # The prefix to trigger a mention
+  MentionPrefix: '@'
+  # The sound to play when a player is mentioned
+  # List of all sounds
+  # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html
+  # .
+  # Alternatively you can use full resourceLocations on 1.13+
+  # Example: "minecraft:entity.player.levelup"
+  MentionedSound: ENTITY_EXPERIENCE_ORB_PICKUP
+  # The title to show when mentioned
+  # Blank to disable
+  MentionedTitle: '&#33EEBB&lʙᴀʜsᴇᴅɪʟᴅɪɴɪᴢ'
+  # How long should the title be shown when mentioned
+  # Duration in seconds
+  MentionedTitleDuration: 1.5
+  # These are currently unused
+  UnknownPlayerMentionSubtitle: '&fSohbette bir oyuncu sizden bahsetti.'
+  UnknownPlayerMentionActionbar: ''
+  # The subtitle and actionbar  to show when mentioned
+  # Note that actionbar might not work if your version of Minecraft does not support it
+  # Blank to disable
+  KnownPlayerMentionSubtitle: '&#33EEBB%player_name% &fsohbette sizden bahsetti.'
+  KnownPlayerMentionActionbar: ''
+  # Use Advancement Grant Toast to show a message
+  # Only works on versions 1.12 or above
+  # Blank to disable
+  MentionToast: '&#33EEBB%player_name% &fsizden bahsetti!'
+  # Use the bossbar to show a message (1.9+)
+  MentionBossBar:
+    # Blank to disable
+    Text: '&#33EEBB%player_name% &fsohbette sizden bahsetti!'
+    # Color of the bossbar if supported
+    # Accepted values:
+    # PURPLE
+    # PINK
+    # BLUE
+    # RED
+    # GREEN
+    # YELLOW
+    # WHITE
+    Color: YELLOW
+    # The style of the bossbar if supported
+    # PROGRESS
+    # NOTCHED_6
+    # NOTCHED_10
+    # NOTCHED_12
+    # NOTCHED_20
+    Overlay: PROGRESS
+    # How long should the bossbar be shown when mentioned
+    # Duration in seconds
+    Duration: 6.0
+    # The delay after the duration above before the bossbar is removed
+    # Delay in seconds
+    RemoveDelay: 0.5
+  # Highlight the mentioned playername for the player mentioned
+  # Use {MentionedPlayer} for the highlighted player name
+  MentionHighlight: '&#FFD84D{MentionedPlayer}'
+  # Highlight the mentioned playername for other players
+  # Use {MentionedPlayer} for the highlighted player name
+  MentionHighlightOthers: '&#33EEBB{MentionedPlayer}'
+  # The text to show when the player mentioned hover over the highlighted text
+  # Use {Sender} and {Receiver}
+  MentionHoverText:
+    - '&r&8▸ &7Bildirim &8› &#33EEBB{Sender} &fsohbette sizden bahsetti. &8(&#5CC8FFℹ&8)'
+  
+  UseBukkitDisplayName: true
+  UseEssentialsNicknames: true
+
+ItemDisplay:
+  Settings:
+    # How long should an item display be stored in memory after its creation
+    # This is in minutes
+    Timeout: 3
+    # Hide lodestone compass position when sharing them
+    HideLodestoneCompassPos: true
+  
+  Item:
+    # Enable players to show their items in main hand
+    Enabled: true
+    # The keyword to trigger the item display function (in regex)
+    Keyword: (?i)\[item\]|\[i\]
+    # The text to replace the keyword
+    # Special Placeholders:
+    # Use {Item} for item display name
+    # Use {Amount} for the item amount
+    Text: '&8[&f{Item} &#FF77FF×{Amount}&8]'
+    # The text to replace the keyword when the player is only holding one item
+    SingularText: '&8[&f{Item}&8]'
+    # The title of the inventory view
+    InventoryTitle: '%player_name% Eşyası'
+    # Cooldown of this placeholder in seconds
+    Cooldown: 3
+    # Enable the click GUI
+    GUIEnabled: true
+    # Enable the chat hover tooltip
+    HoverEnabled: true
+    # Alternative hover message to show if HoverEnabled is false
+    # Leave blank to disable
+    AlternativeHoverMessage:
+      - ''
+    # The item used for the frame of the Item GUI
+    Frame:
+      Primary: BLACK_STAINED_GLASS_PANE
+      Secondary: GRAY_STAINED_GLASS_PANE
+    # Preview shared maps instead of showing the item itself
+    PreviewMaps: true
+    EmptyItemSettings:
+      # Whether players are allowed to show an empty hand
+      AllowAir: false
+      # Message to send when AllowAir is false and a player tried to show nothing
+      DisallowMessage: '&r&fGösterilecek bir eşya bulunamadı; elinizde bir eşya tutun. &8(&#FFA94D⚠&8)'
+    # This name is used to identify your placeholder
+    # It must be a non-regex form of your keyword and should satisfy the regex of your keyword
+    Name: '[item]'
+    # This description is used when listing placeholders
+    Description: '&fElinizde tuttuğunuz eşyayı sohbette gösterir.'
+    
+    HoverableItemsTranslation:
+      # Whether to make all chat message item tooltips clickable (e.g. death messages, give command results)
+      # Only have an effect if GUIEnabled is enabled above
+      Enabled: true
+      # The title of the inventory view
+      InventoryTitle: Eşya Önizleme
+  
+  Inventory:
+    # Enable players to show their inventory
+    Enabled: true
+    # The keyword to trigger the inventory display function (in regex)
+    Keyword: (?i)\[inv\]|\[inventory\]
+    # The text to replace the keyword
+    Text: '&8[&#33EEBB%player_name% Envanteri&8]'
+    # The title of the inventory view
+    InventoryTitle: '%player_name% Envanteri'
+    # Cooldown of this placeholder in seconds
+    Cooldown: 5
+    # Which inventory sharing layout do you want as default
+    # Currently there is layout 0 and layout 1
+    Layout: 1
+    # The item display text of the skull
+    SkullDisplayName: '&#33EEBB&l%player_name%'
+    # The item used for the frame of the Inventory GUI
+    Frame:
+      Primary: BLACK_STAINED_GLASS_PANE
+      Secondary: GRAY_STAINED_GLASS_PANE
+    # Hover Message
+    HoverMessage:
+      - '&r&#33EEBB➠ &fOyuncunun envanterini incelemek için &#FFD84Dsol tıklayın&7.'
+    # This name is used to identify your placeholder
+    # It must be a non-regex form of your keyword and should satisfy the regex of your keyword
+    Name: '[inv]'
+    # This description is used when listing placeholders
+    Description: '&fMevcut envanterinizi sohbette paylaşır.'
+  
+  EnderChest:
+    # Enable players to show their ender chest
+    Enabled: true
+    # The keyword to trigger the ender chest display function (in regex)
+    Keyword: (?i)\[ender\]|\[e\]
+    # The text to replace the keyword
+    Text: '&8[&#CC66FF%player_name% Ender Sandığı&8]'
+    # The title of the ender chest inventory view
+    InventoryTitle: '%player_name% Ender Sandığı'
+    # Cooldown of this placeholder in seconds
+    Cooldown: 5
+    # Hover Message
+    HoverMessage:
+      - '&r&#33EEBB➠ &fEnder sandığı içeriğini görmek için &#FFD84Dsol tıklayın&7.'
+    # This name is used to identify your placeholder
+    # It must be a non-regex form of your keyword and should satisfy the regex of your keyword
+    Name: '[ender]'
+    # This description is used when listing placeholders
+    Description: '&fEnder sandığınızı sohbette paylaşır.'
+
+Player:
+  # Let InteractiveChat handle all player names that appears in chat (literally ALL)
+  UsePlayerNameInteraction: true
+  # Let InteractiveChat override original hover/click events with its own hover/click events
+  # If it is set to false, the original hover/click event will take priority
+  # Meaning InteractiveChat player name interaction won't be applied
+  OverrideOriginal:
+    HoverEvent: true
+    ClickEvent: true
+  # Whether names have to be capitalized correctly to be replaced
+  CaseSensitive: true
+  Hover:
+    # Add a hover message to all player names in chat
+    Enable: true
+    # The text to show in the hover message
+    # Supports multiple lines
+    Text:
+
+      - '&r&8&m                                                          '
+      - '       &r&8· &#5CC8FF❖ %vault_prefix%&f%player_name% &8› &7Hard Survival &8·'
+      - ' '
+
+      - '&r&8&m          &r &8· &#FF5555❖ &lʜᴀʏᴀᴛᴛᴀ ᴋᴀʟᴍᴀ &r&#FF5555❖ &8· &8&m          '
+
+
+
+
+
+
+
+
+
+      - '&r&8▸ &#FF5555⚔ &7Can &8› &fMevcut yaşam puanı: &#FF77FF%player_health_rounded%&8/&#FF77FF%player_max_health_rounded%&f.'
+
+      - '&r&8▸ &#FFD27A⚗ &7Tokluk &8› &fGünlük enerji seviyesi: &#FF77FF%player_food_level%&8/&#FF77FF20&f.'
+      - '&r&8▸ &#FFAA00✶ &7Seviye &8› &fToplam deneyim gücü: &#FF77FF%player_level% &fSv.'
+      - ' '
+
+      - '&r&8&m       &r &8· &#FFC94D❖ &lᴇᴋᴏɴᴏᴍɪ ᴠᴇ ʙöʟɢᴇ &r&#FFC94D❖ &8· &8&m       '
+      - '&r&8▸ &#FFC94D⛃ &7Bakiye &8› &fKasadaki toplam: &#FFC94D%vault_eco_balance_commas% ⛃ &fakçe.'
+      - '&r&8▸ &#33EEBB❖ &7Bölge &8› &fSahiplenilen alan: &#FF77FF%ultimateclaims_totalchunks% &fchunk.'
+      - '&r&8▸ &#55FFFF⛨ &7Güç &8› &fKullanılabilir güç: &#5CFF8A%ultimateclaims_remainingpower% &fpuan.'
+
+      - ' '
+      - '&r&7&o"Sınırda kalanlar, izlerini toprağa kazır."'
+      - '&r&#5CFF8A➠ &fÖzel mesaj yazmak için &#FFD84Dsol tıklayın&7.'
+
+      - '&r&8&m                                                          '
+  Click:
+    # Add a click action to all player names in chat
+    Enable: true
+    # The action to do when a player name is clicked
+    # List of actions:
+    # OPEN_URL
+    # OPEN_FILE
+    # RUN_COMMAND
+    # SUGGEST_COMMAND
+    # CHANGE_PAGE
+    # COPY_TO_CLIPBOARD
+    Action: SUGGEST_COMMAND
+    # The value for the action above
+    # for example '/say yellow is her fav color' for the action RUN_COMMAND
+    Value: '/msg %player_name% '
+
+TabCompletion:
+  # This option is only used on 1.19.1+
+  ChatTabCompletions:
+    Enabled: true
+  # This only works on command tab completions
+  # Doesn't work on chat tab completions or on versions on or below 1.12.2
+  PlayerNameToolTip:
+    Enabled: true
+    ToolTip: '%vault_prefix%%player_name%'
+# Note that all settings have to be present even if they are set to false
+CustomPlaceholders:
+  '1':
+    # Should the placeholders be parsed as the message sender or the message receiver
+    # Either 'sender' or 'viewer'
+    ParsePlayer: sender
+    # The keyword to look for in the chat (in regex)
+    Keyword: (?i)\[money\]|\[m\]
+    # Whether to parse placeholders in the keyword text
+    ParseKeyword: false
+    # Cooldown of this placeholder in seconds
+    Cooldown: 0
+    # Hover message settings
+    Hover:
+      # Add a hover message
+      Enable: true
+      # Text for the hover message
+      # Supports multiple lines
+      Text:
+        - '&r&8▸ &7Oyuncu &8› &f%player_name% &8› &#FFC94D%vault_eco_balance_commas% ⛃ &fakçe.'
+    # Click action settings
+    Click:
+      # Add a click action
+      Enable: true
+      # The action to do when clicked
+      # List of actions:
+      # OPEN_URL
+      # OPEN_FILE
+      # RUN_COMMAND
+      # SUGGEST_COMMAND
+      # CHANGE_PAGE
+      # COPY_TO_CLIPBOARD
+      Action: SUGGEST_COMMAND
+      # The value for the action above
+      # for example '/say yellow is her fav color' for the action RUN_COMMAND
+      Value: '/pay %player_name% '
+    # Replace keyword settings
+    Replace:
+      # Whether the keyword should be replaced with another text
+      Enable: true
+      # The text to replace the keyword
+      ReplaceText: '&8[&#FFC94D%player_name% Bakiyesi ⛃&8]'
+    # This name is used to identify your placeholder
+    # It must be a non-regex form of your keyword and should satisfy the regex of your keyword
+    Name: '[money]'
+    # This description is used when listing placeholders
+    Description: '&fMevcut akçe bakiyenizi sohbette gösterir.'
+  '3':
+    ParsePlayer: sender
+    Keyword: (?i)\[gametime\]
+    ParseKeyword: false
+    Cooldown: 0
+    Hover:
+      Enable: false
+      Text: []
+    Click:
+      Enable: false
+      Action: ''
+      Value: ''
+    Replace:
+      Enable: true
+      ReplaceText: '%player_world_time_24%'
+    Name: '[gametime]'
+    Description: '&fBulunduğunuz dünyanın oyun içi saatini gösterir.'
+  '4':
+    ParsePlayer: viewer
+    Keyword: '(?i)\[match: *([^\[\]]*)\]'
+    ParseKeyword: false
+    Cooldown: 0
+    Hover:
+      Enable: true
+      Text:
+        - '&r&8▸ &7Eşleşme &8› &f$1.'
+    Click:
+      Enable: true
+      Action: RUN_COMMAND
+      Value: /me $1
+    Replace:
+      Enable: true
+      ReplaceText: '&8[&#33EEBB$1&8]'
+    Name: '[match:<Text>]'
+    Description: '&fDüzenli ifade eşleşme gruplarını örnekler.'
+  '5':
+    ParsePlayer: sender
+    Keyword: (?i)\[time\]
+    ParseKeyword: false
+    Cooldown: 0
+    Hover:
+      Enable: false
+      Text: []
+    Click:
+      Enable: false
+      Action: ''
+      Value: ''
+    Replace:
+      Enable: true
+      ReplaceText: '%server_time_dd/MM/yyyy HH:mm:ss zzz%'
+    Name: '[time]'
+    Description: '&fSunucunun gerçek dünya saatini gösterir.'
+  '6':
+    ParsePlayer: sender
+    Keyword: (?i)\[pos\]
+    ParseKeyword: false
+    Cooldown: 0
+    Hover:
+      Enable: false
+      Text: []
+    Click:
+      Enable: false
+      Action: ''
+      Value: ''
+    Replace:
+      Enable: true
+      ReplaceText: '&8[&#33EEBB%player_world% &8› &7X:&#FF77FF%player_x% &7Y:&#FF77FF%player_y% &7Z:&#FF77FF%player_z%&8]'
+    Name: '[pos]'
+    Description: '&fMevcut dünya ve koordinat konumunuzu gösterir.'
+  '7':
+    ParsePlayer: sender
+    Keyword: (?i)\[ping\]
+    ParseKeyword: false
+    Cooldown: 0
+    Hover:
+      Enable: false
+      Text: []
+    Click:
+      Enable: false
+      Action: ''
+      Value: ''
+    Replace:
+      Enable: true
+      ReplaceText: '%player_colored_ping% &#33EEBBms'
+    Name: '[ping]'
+    Description: '&fAnlık sunucu gecikmenizi (ping) gösterir.'
+  '8':
+    ParsePlayer: sender
+    Keyword: (?i)\[claim\]|\[bolge\]
+    ParseKeyword: false
+    Cooldown: 3
+    Hover:
+      Enable: true
+      Text:
+        - '&r&8▸ &#33EEBB❖ &7Bölge &8› &fSahiplenilen alan: &#FF77FF%ultimateclaims_totalchunks% &fchunk.'
+        - '&r&8▸ &#55FFFF⛨ &7Güç &8› &fKullanılabilir güç: &#5CFF8A%ultimateclaims_remainingpower% &fpuan.'
+    Click:
+      Enable: true
+      Action: SUGGEST_COMMAND
+      Value: '/claim '
+    Replace:
+      Enable: true
+      ReplaceText: '&8[&#33EEBB%player_name% Bölgesi &8› &#FF77FF%ultimateclaims_totalchunks% Chunk&8]'
+    Name: '[claim]'
+    Description: '&fSahip olduğunuz claim alanını ve kalan gücünüzü gösterir.'
+  '9':
+    ParsePlayer: sender
+    Keyword: (?i)\[durum\]|\[stat\]
+    ParseKeyword: false
+    Cooldown: 3
+    Hover:
+      Enable: true
+      Text:
+        - '&r&8▸ &#FF5555⚔ &7Can &8› &fMevcut yaşam puanı: &#FF77FF%player_health_rounded%&8/&#FF77FF%player_max_health_rounded%&f.'
+        - '&r&8▸ &#FFD27A⚗ &7Tokluk &8› &fGünlük enerji seviyesi: &#FF77FF%player_food_level%&8/&#FF77FF20&f.'
+        - '&r&8▸ &#FFC94D⛃ &7Bakiye &8› &fKasadaki toplam: &#FFC94D%vault_eco_balance_formatted% ⛃ &fakçe.'
+        - '&r&8▸ &#FFAA00✶ &7Seviye &8› &fToplam deneyim gücü: &#FF77FF%player_level% &fSv.'
+    Click:
+      Enable: false
+      Action: ''
+      Value: ''
+    Replace:
+      Enable: true
+      ReplaceText: '&8[&#FF5555⚔ %player_health_rounded% &8· &#FFD27A⚗ %player_food_level% &8· &#FFC94D⛃ %vault_eco_balance_formatted% &8· &#FFAA00✶ %player_level% Sv.&8]'
+    Name: '[durum]'
+    Description: '&fCan, tokluk, bakiye ve seviye durumunuzu özetler.'
+  '10':
+    ParsePlayer: sender
+    Keyword: (?i)\[takas\]|\[trade\]
+    ParseKeyword: false
+    Cooldown: 5
+    Hover:
+      Enable: true
+      Text:
+        - '&r&8▸ &#FFC94D⛃ &7Bakiye &8› &fMevcut: &#FFC94D%vault_eco_balance_formatted% ⛃ &fakçe.'
+        - '&r&#5CFF8A➠ &fTakas isteği göndermek için &#FFD84Dsol tıklayın&7.'
+    Click:
+      Enable: true
+      Action: SUGGEST_COMMAND
+      Value: '/trade %player_name% '
+    Replace:
+      Enable: true
+      ReplaceText: '&8[&#5CFF8A⇄ %player_name% Takas&8]'
+    Name: '[takas]'
+    Description: '&fSohbette tıklanabilir hızlı takas bağlantısı paylaşır.'
+  '11':
+    ParsePlayer: sender
+    Keyword: (?i)\[tpa\]
+    ParseKeyword: false
+    Cooldown: 5
+    Hover:
+      Enable: true
+      Text:
+        - '&r&8▸ &7Oyuncu &8› &f%player_name% &8› &7Işınlanma isteği.'
+        - '&r&#5CFF8A➠ &fIşınlanma isteği göndermek için &#FFD84Dsol tıklayın&7.'
+    Click:
+      Enable: true
+      Action: SUGGEST_COMMAND
+      Value: /tpa %player_name%
+    Replace:
+      Enable: true
+      ReplaceText: '&8[&#33EEBB✦ %player_name% TPA&8]'
+    Name: '[tpa]'
+    Description: '&fSize ışınlanmak isteyenler için tıklanabilir TPA rozeti paylaşır.'

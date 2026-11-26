@@ -1,0 +1,43 @@
+# DOKÜMANTASYON: https://docs.artillex-studios.com/axsellwands.html
+# EŞYA OLUŞTURUCU: https://docs.artillex-studios.com/item-builder.html
+
+# Mesajlarda %sellwand% yerine görünen ad
+name: '<#FF1A40>ꜱᴀᴛış ᴀꜱᴀꜱı <white>ɪᴠ'
+
+item:
+  material: PAPER
+  custom-model-data: 218
+  name: '<!i><#FF1A40><b>ꜱᴀᴛış ᴀꜱᴀꜱı</b> <dark_gray>› <white><b>ꜱᴇᴠɪʏᴇ ɪᴠ</b>'
+  lore:
+  - '<!i><dark_gray>◆ <gray>ᴅᴇᴘᴏᴅᴀᴋɪ ᴇşʏᴀʟᴀʀı ᴛᴇᴋ ᴛıᴋʟᴀ ꜱᴀᴛıɴ.'
+  - ' '
+  - '<!i><dark_gray>❖ <#FF1A40><b>ʙɪʟɢɪ</b>'
+  - '<!i><dark_gray>▸ <gray>çᴀʀᴘᴀɴ <dark_gray>› <#FB5B71>%multiplier%x'
+  - '<!i><dark_gray>▸ <gray>ᴋᴜʟʟᴀɴıᴍ <dark_gray>› <#FB5B71>%uses%/%max-uses%'
+  - ' '
+  - '<!i><dark_gray>❖ <#FF1A40><b>ɪꜱᴛᴀᴛɪꜱᴛɪᴋ</b>'
+  - '<!i><dark_gray>▸ <gray>ꜱᴀᴛıʟᴀɴ ᴇşʏᴀ <dark_gray>› <#FB5B71>%sold-amount%'
+  - '<!i><dark_gray>▸ <gray>ᴋᴀᴢᴀɴıʟᴀɴ ᴘᴀʀᴀ <dark_gray>› <gold>%sold-price% ⛃'
+  - ' '
+  - '<!i><dark_gray>❋ <yellow>ꜱᴏʟ ᴛıᴋ <dark_gray>› <white>ᴅᴇᴘᴏʏᴜ ɪɴᴄᴇʟᴇʏɪɴ.'
+  - '<!i><dark_gray>❋ <gold>ꜱᴀğ ᴛıᴋ <dark_gray>› <white>ɪçᴇʀɪğɪ ꜱᴀᴛıɴ.'
+
+# 1.0 = %100, 1.5 = %150 şeklinde devam eder.
+multiplier: 1.0
+
+# Sınırsız yapmak için -1 yazın.
+uses: 500
+
+# Oyuncu ne sıklıkla satış yapabilsin? (milisaniye)
+# Kapatmak için 0 yazın.
+cooldown-milliseconds: 0
+
+# Satış asasının kullanılabileceği depolar; boşsa tüm depolarda satışa izin verilir.
+# Değerler: CHEST, TRAPPED_CHEST, ENDER_CHEST, tüm SHULKER_BOX türleri, FURNACE, BLAST_FURNACE, BARREL, HOPPER, SMOKER, DISPENSER, DROPPER
+# allowed-containers ve disallowed-containers ayarlarını aynı anda kullanmayın.
+allowed-containers: []
+
+# Satış asasının kullanılamayacağı depolar; boşsa tüm depolarda satışa izin verilir.
+# Değerler: CHEST, TRAPPED_CHEST, ENDER_CHEST, tüm SHULKER_BOX türleri, FURNACE, BLAST_FURNACE, BARREL, HOPPER, SMOKER, DISPENSER, DROPPER
+# allowed-containers ve disallowed-containers ayarlarını aynı anda kullanmayın.
+disallowed-containers: []

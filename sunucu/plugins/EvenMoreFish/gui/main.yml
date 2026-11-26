@@ -1,0 +1,120 @@
+# Configuration for the Main Menu GUI, shown when /emf gui is used.
+
+title: <dark_blue>EvenMoreFish
+layout:
+- '126515621'
+- 23     32
+- 4 t s h 4
+- 4  j b  4
+- 23     32
+- 1265x5621
+# This should be the most used filler item.
+filler: black_stained_glass_pane
+
+fish-toggle:
+  item:
+    material: tropical_fish
+    displayname: <gold>»     Özel Balıkları Aç/Kapat
+    lore:
+    - ''
+    - <gray>Özel balıkları açıp
+    - <gray>kapatmak için tıklayın.
+    - ''
+  character: t
+  click-action: fish-toggle
+  lore:
+  - '<strikethrough><white>                                 '
+  - <gray>Özel balıkları açıp
+  - <gray>kapatmak için tıklayın.
+  - '<strikethrough><white>                                 '
+
+open-shop:
+  item:
+    material: gold_ingot
+    displayname: <gold>»     Balık Dükkânını Aç
+    lore:
+    - ''
+    - <gray>Tuttuğunuz balıkları satarak
+    - <gray>biraz ek para kazanın.
+    - ''
+  character: s
+  click-action: open-shop
+  lore:
+  - '<strikethrough><white>                                 '
+  - <gray>Tuttuğunuz balıkları satarak
+  - <gray>biraz ek para kazanın.
+  - '<strikethrough><white>                                 '
+
+help-button:
+  item:
+    material: COMPASS
+    displayname: <gold>»           Komut Yardımı
+    lore:
+    - ''
+    - <gray>Bu eklentide kullanabileceğiniz
+    - <gray>komutların listesini gösterir.
+    - ''
+  character: h
+  click-action: show-command-help
+  lore:
+  - '<strikethrough><white>                                 '
+  - <gray>Bu eklentide kullanabileceğiniz
+  - <gray>komutların listesini
+  - <gray>gösterir.
+  - '<strikethrough><white>                                 '
+
+open-baits:
+  item:
+    material: nautilus_shell
+    displayname: <gold>»           Yemleri Gör
+    lore:
+    - ''
+    - <gray>Yüklü tüm yemleri gösterir.
+    - ''
+  character: b
+  click-action: open-baits-menu
+  lore:
+  - '<strikethrough><white>                                 '
+  - <gray>Yüklü tüm yemleri gösterir.
+  - '<strikethrough><white>                                 '
+
+open-journal:
+  item:
+    material: writable_book
+    displayname: <gold>»    Balık Günlüğü
+    lore:
+    - ''
+    - <gray>Tuttuğunuz tüm balıkların
+    - <gray>kaydına göz atın.
+    - ''
+  character: j
+  click-action: open-journal-menu
+  lore:
+  - '<strikethrough><white>                                 '
+  - <gray>Tuttuğunuz tüm balıkların
+  - <gray>kaydına göz atın.
+  - '<strikethrough><white>                                 '
+
+exit:
+  item:
+    material: pufferfish
+    displayname: <red>Çıkış
+    lore:
+    - <yellow>Menüyü kapatmak için tıklayın.
+  glowing: true
+  character: x
+  click-action: full-exit
+  lore:
+  - <yellow>Menüyü kapatmak için tıklayın.
+
+# ATTENTION ATTENTION ATTENTION
+# DO NOT EDIT THIS VALUE OR THINGS WILL BREAK!!!
+version: 1
+
+coming-soon-journal:
+  item:
+    material: barrier
+    displayname: <red>Çok Yakında!
+  lore:
+  - <gray>Bu menü hâlâ hazırlanıyor!
+  character: j

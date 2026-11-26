@@ -1,0 +1,14 @@
+GorvethSword:
+  Id: NETHERITE_SWORD
+  Display: '<#6ab58b><b>Gorveth Kılıcı</b>'
+  Lore:
+  - '<#517862>Doğanın geri aldığı, bir zamanlar'
+  - '<#517862>bizzat Gorveth’in kuşandığı kılıç.'
+  CustomModelData: 26
+VoidpiercerScythe:
+  Id: NETHERITE_SWORD
+  Display: '<#a858d0><b>Voidpiercer Tırpanı</b>'
+  Lore:
+  - '<#865f9a>Boşluk enerjisiyle yüklü bir tırpan;'
+  - '<#865f9a>darbeleri gerçekliği yırtar.'
+  CustomModelData: 27

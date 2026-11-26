@@ -1,0 +1,212 @@
+Command:
+  Migrate:
+    Desc: Diğer eklentilerden veri aktarır.
+    Usage: <plugin> <currency>
+    Error:
+      Plugin: <lgray>Eklenti desteklenmiyor veya kurulu değil!</lgray>
+    Start: <lgray><lyellow>%name%</lyellow> eklentisinden veri aktarımı başladı! Bu biraz sürebilir.</lgray>
+    Done: <lgray><lyellow>%name%</lyellow> eklentisinden veri aktarıldı!</lgray>
+  Reset:
+    Desc: Oyuncunun bakiyelerini sıfırlar.
+    Usage: <player>
+    Done: <lgray><lyellow>%player_name%</lyellow> adlı oyuncunun tüm bakiyeleri sıfırlandı!</lgray>
+  Wipe:
+    Desc: Para birimini tüm kullanıcılar için sıfırlar.
+    Usage: <currency>
+    Start: <lgray><lyellow>%currency_name%</lyellow> verilerinin silinmesi başladı. Bu biraz sürebilir...</lgray>
+    Finish: <lgray><lyellow>%currency_name%</lyellow> verilerinin silinmesi tamamlandı.</lgray>
+  Currency:
+    Balance:
+      Usage: '[player]'
+      Desc: Kendi bakiyeni veya [oyuncu] bakiyesini gösterir.
+    Give:
+      Usage: <player> <amount> [-s]
+      Desc: Oyuncuya para ekler.
+      Done: '<lgray><lyellow>%player_name%</lyellow> adlı oyuncunun bakiyesine <lyellow>%amount%</lyellow> eklendi. Yeni bakiye: <lyellow>%balance%</lyellow>.</lgray>'
+      Notify: '[prefix="false"]<gray>+%amount% %currency_prefix%'
+    Take:
+      Usage: <player> <amount> [-s]
+      Desc: Oyuncudan para alır.
+      Done: '<lgray><lyellow>%player_name%</lyellow> adlı oyuncunun bakiyesinden <lyellow>%amount%</lyellow> alındı. Yeni bakiye: <lyellow>%balance%</lyellow>.</lgray>'
+      Notify: '[prefix="false"]<gray>-%amount% %currency_prefix%'
+    Set:
+      Usage: <player> <amount> [-s]
+      Desc: Oyuncunun bakiyesini ayarlar.
+      Done: <lgray><lyellow>%player_name%</lyellow> adlı oyuncunun <lyellow>%currency_name%</lyellow> bakiyesi <lyellow>%balance%</lyellow> olarak ayarlandı.</lgray>
+      Notify: <lgray><lyellow>%currency_name%</lyellow> bakiyen <lyellow>%amount%</lyellow> olarak ayarlandı.</lgray>
+    Send:
+      Usage: <player> <amount>
+      Desc: Oyuncuya para gönderir.
+      Error:
+        NotEnough: <lgray>Yeterli <lred>%currency_name%</lred> bakiyen yok!</lgray>
+        TooLow: <lgray><lred>%amount%</lred> değerinden azını gönderemezsin!</lgray>
+        NoPayments: <lgray><lred>%player_name%</lred>, <lred>%currency_name%</lred> ödemesi kabul etmiyor!</lgray>
+      Done:
+        Sender: <lgray><lyellow>%player_name%</lyellow> adlı oyuncuya <lyellow>%amount%</lyellow> gönderdin!</lgray>
+        Notify: <lgray><lyellow>%player_name%</lyellow> sana <lyellow>%amount%</lyellow> gönderdi!</lgray>
+    Payments:
+      Usage: '[player] [-s]'
+      Desc: Diğer oyunculardan ödeme kabulünü açar veya kapatır.
+      Toggle: '<lgray><lyellow>%currency_name%</lyellow> ödeme kabulü: <lyellow>%state%</lyellow>.</lgray>'
+      Target: '<lgray><lyellow>%player_name%</lyellow> için <lyellow>%currency_name%</lyellow> ödeme kabulü: <lyellow>%state%</lyellow>.</lgray>'
+    Exchange:
+      Usage: <currency> <amount>
+      Desc: Para birimi bozdurur.
+    Top:
+      Usage: '[page]'
+      Desc: En yüksek bakiyeli oyuncuları listeler.
+      List:
+      - '[prefix="false"]'
+      - <cyan><b>%currency_name% Sıralaması:</b></cyan>
+      - ' '
+      - '%entry%'
+      - ' '
+      - ''
+      - <lgray>Sayfa <cyan>%current%</cyan>/<cyan>%max%</cyan>.</lgray>
+      Entry: '<cyan>%pos%. <gray>%player_name%: </gray>%balance%</cyan>'
+    Root:
+      Desc: '%currency_name% komutları.'
+    GiveAll:
+      Desc: Çevrimiçi tüm oyunculara para ekler.
+      Done: <lgray><lyellow>Çevrimiçi tüm</lyellow> oyunculara <lyellow>%amount%</lyellow> eklendi.</lgray>
+  Argument:
+    Name:
+      Currency: currency
+      Page: page
+      Plugin: plugin
+      Symbol: symbol
+      Decimals: allowDecimals
+  Create:
+    Desc: Yeni bir para birimi oluşturur.
+  ResetAll:
+    Desc: Tüm kullanıcıların bakiyelerini sıfırlar.
+  Wallet:
+    Desc: Tüm bakiyeyi gösterir.
+  Syntax:
+    InvalidCurrency: <gray><soft_red>%input%</soft_red> geçerli bir para birimi değil!</gray>
+Currency:
+  Balance:
+    Display:
+      Own:
+      - '[prefix="false"]<lyellow>ᴀʟᴛıɴ: <gold>%balance%&f'
+      - <lyellow>ᴀʟᴛıɴ sᴀᴛıɴ ᴀʟᴍᴀᴋ ɪçɪɴ https://store.survival.net/
+      Others: '<lgray><lyellow>%player_name%</lyellow> bakiyesi: <lyellow>%balance%</lyellow>.</lgray>'
+  Exchange:
+    Error:
+      Disabled: <lgray><lred>%currency_name%</lred> bozdurulamaz!</lgray>
+      NoRate: <lgray><lred>%currency_name%</lred>, <lred>%name%</lred> karşılığında bozdurulamaz!</lgray>
+      LowAmount: <lgray><lred>%currency_name%</lred> miktarı bozdurmak için çok düşük!</lgray>
+      LimitExceed: <lgray><lred>%amount%</lred> alabilirdin ama toplamda <lred>%max%</lred> değerinden fazlasını tutamazsın!</lgray>
+      LowBalance: <lgray>Bozdurmak için <lred>%amount%</lred> bakiyen yok!</lgray>
+    Success: <lgray><lyellow>%balance%</lyellow> karşılığında <lyellow>%amount%</lyellow> aldın!</lgray>
+  Error:
+    Invalid: <lred>Geçersiz para birimi!</lred>
+  Operation:
+    Disabled: <soft_red>Para işlemleri geçici olarak devre dışı.</soft_red>
+    Reset:
+      Feedback: <gray><soft_yellow>%player_name%</soft_yellow> adlı oyuncunun bakiyesi <soft_yellow>%balance%</soft_yellow> olarak sıfırlandı.</gray>
+      Notify: <gray>Bakiyen <soft_yellow>%balance%</soft_yellow> olarak sıfırlandı.</gray>
+  Create:
+    BadName: <soft_red>Geçersiz ad! Yalnızca Latin harfleri ve rakamlar desteklenir.</soft_red>
+    Duplicated: <soft_red>Bu adla bir para birimi zaten var.</soft_red>
+    Success: '<gray>Yeni para birimi oluşturuldu: <green>%currency_name%</green> (ID: <white>%currency_id%</white>)</gray>'
+  Wallet:
+    Own:
+    - '[prefix="false"]'
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+    - <gray>[<green>$</green>] Cüzdanın:</gray>
+    - ' '
+    - '%entry%'
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+    Others:
+    - '[prefix="false"]'
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+    - <gray>[<green>$</green>] <white>%player_name%</white> Cüzdanı:</gray>
+    - ' '
+    - '%entry%'
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+    Entry: <yellow>•</yellow> <white>%currency_name%:</white> <green>%balance%</green>
+VaultEconomy:
+  Error:
+    InvalidPlayer: Oyuncu bulunamadı.
+    InsufficientFunds: Yetersiz bakiye!
+Migration:
+  Start:
+    Blocked: <soft_red>Arka planda çalışan görevler olduğu için aktarım başlatılamadı!</soft_red>
+    BadPlugin: <soft_red>Eklenti desteklenmiyor veya kurulu değil!</soft_red>
+    BadCurrency: <soft_red>%name% verileri %currency_name% para birimine aktarılamadı.</soft_red>
+  Started:
+  - '[prefix="false"]'
+  - <dark_gray><st>--------------------------------</st></dark_gray>
+  - <gray>[<red>→</red>] Veri Aktarımı:</gray>
+  - ' '
+  - <gray><white>%name%</white> eklentisinden veri aktarımı başladı. Lütfen bekle...</gray>
+  - ' '
+  - <red><u>Aktarım tamamlanana kadar tüm para işlemleri devre dışı.</u></red>
+  - <dark_gray><st>--------------------------------</st></dark_gray>
+  Completed:
+  - '[prefix="false"]'
+  - <dark_gray><st>--------------------------------</st></dark_gray>
+  - <gray>[<green>→</green>] Veri Aktarımı:</gray>
+  - ' '
+  - <gray><white>%name%</white> eklentisinden veri aktarımı tamamlandı!</gray>
+  - ' '
+  - <green><u>Tüm para işlemleri yeniden etkin.</u></green>
+  - <dark_gray><st>--------------------------------</st></dark_gray>
+ResetAll:
+  Start:
+    Blocked: <soft_red>Arka planda çalışan görevler olduğu için bakiye sıfırlama başlatılamadı!</soft_red>
+  Started:
+    Currency:
+    - '[prefix="false"]'
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+    - <gray>[<red>$</red>] Bakiye Sıfırlama:</gray>
+    - ' '
+    - <gray>Tüm oyuncular için <white>%currency_name%</white> bakiye sıfırlaması başladı. Lütfen bekle...</gray>
+    - ' '
+    - <red><u>Sıfırlama tamamlanana kadar tüm para işlemleri devre dışı.</u></red>
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+    Global:
+    - '[prefix="false"]'
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+    - <gray>[<red>$</red>] Bakiye Sıfırlama:</gray>
+    - ' '
+    - <gray>Tüm oyuncular için tüm para birimlerinde bakiye sıfırlaması başladı. Lütfen bekle...</gray>
+    - ' '
+    - <red><u>Sıfırlama tamamlanana kadar tüm para işlemleri devre dışı.</u></red>
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+  Completed:
+    Currency:
+    - '[prefix="false"]'
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+    - <gray>[<green>$</green>] Bakiye Sıfırlama:</gray>
+    - ' '
+    - <gray>Tüm oyuncular için <white>%currency_name%</white> bakiye sıfırlaması tamamlandı!</gray>
+    - ' '
+    - <green><u>Tüm para işlemleri yeniden etkin.</u></green>
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+    Global:
+    - '[prefix="false"]'
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+    - <gray>[<green>$</green>] Bakiye Sıfırlama:</gray>
+    - ' '
+    - <gray>Tüm oyuncular için tüm para birimlerinde bakiye sıfırlaması tamamlandı!</gray>
+    - ' '
+    - <green><u>Tüm para işlemleri yeniden etkin.</u></green>
+    - <dark_gray><st>--------------------------------</st></dark_gray>
+TopList:
+  NextPage:
+    Active: <hover:show_text:"<gray>Sonraki sayfaya gitmek için tıkla.</gray>"><click:run_command:"/%currency_label% top %value%"><green>[→]</green></click></hover>
+    Inactive: <hover:show_text:"<gray>Başka sayfa yok.</gray>"><gray>[→]</gray></hover>
+  PreviousPage:
+    Active: <hover:show_text:"<gray>Önceki sayfaya gitmek için tıkla.</gray>"><click:run_command:"/%currency_label% top %value%"><green>[←]</green></click></hover>
+    Inactive: <hover:show_text:"<gray>Başka sayfa yok.</gray>"><gray>[←]</gray></hover>
+Other:
+  NoTopEntry: <none>
+Leaderboards:
+  UI:
+    Leaderboard:
+      Entry:
+        Name: <yellow>#%pos%</yellow> <white>%player_name%</white>
+        Lore:
+        - <green>%balance%</green>

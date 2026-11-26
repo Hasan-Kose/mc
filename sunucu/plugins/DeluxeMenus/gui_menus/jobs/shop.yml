@@ -1,0 +1,380 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'item_1':
+    material: DIAMOND_SWORD
+    amount: 1
+    slot: 10
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    enchantments:
+      - MENDING;1
+    display_name: '&bElmas Kılıç'
+    lore:
+      - '&r&8· &7Bu eşya yalnızca meslek'
+      - '&r&8· &7puanlarıyla satın alınabilir.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.000 &fpuan&7.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙüʏüʟᴇʀ'
+      - '&r&8▸ &fKeskinlik III.'
+      - '&r&8▸ &fKırılmazlık III.'
+      - '&r&8▸ &fAlevden Çehre II.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        points:
+          type: javascript
+          expression: '%jobsr_user_points_fixed% >= 2000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli meslek puanınız yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] give %player_name% diamond_sword 1 sharpness:3 unbreaking:3 fire_aspect:2"
+      - "[console] jobs:jobs editpoints take %player_name% 2000"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+  'item_2':
+    material: NETHERITE_SWORD
+    amount: 1
+    slot: 11
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    enchantments:
+      - MENDING;1
+    display_name: '&bNetherit Kılıç'
+    lore:
+      - '&r&8· &7Bu eşya yalnızca meslek'
+      - '&r&8· &7puanlarıyla satın alınabilir.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF12.000 &fpuan&7.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙüʏüʟᴇʀ'
+      - '&r&8▸ &fKeskinlik III.'
+      - '&r&8▸ &fKırılmazlık III.'
+      - '&r&8▸ &fAlevden Çehre II.'
+      - '&r&8▸ &fOnarım.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        points:
+          type: javascript
+          expression: '%jobsr_user_points_fixed% >= 12000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli meslek puanınız yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] give %player_name% netherite_sword 1 sharpness:3 unbreaking:3 fire_aspect:2 mending:1"
+      - "[console] jobs:jobs editpoints take %player_name% 12000"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+  'item_3':
+    material: DIAMOND_AXE
+    amount: 1
+    slot: 12
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    enchantments:
+      - MENDING;1
+    display_name: '&bElmas Balta'
+    lore:
+      - '&r&8· &7Bu eşya yalnızca meslek'
+      - '&r&8· &7puanlarıyla satın alınabilir.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.200 &fpuan&7.'
+      - '&r&8▸ &7Büyüler &8› &fVerimlilik III, Kırılmazlık III&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        points:
+          type: javascript
+          expression: '%jobsr_user_points_fixed% >= 2200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli meslek puanınız yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] give %player_name% diamond_axe 1 efficiency:3 unbreaking:3"
+      - "[console] jobs:jobs editpoints take %player_name% 2200"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+  'item_4':
+    material: NETHERITE_AXE
+    amount: 1
+    slot: 13
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    enchantments:
+      - MENDING;1
+    display_name: '&bNetherit Balta'
+    lore:
+      - '&r&8· &7Bu eşya yalnızca meslek'
+      - '&r&8· &7puanlarıyla satın alınabilir.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF12.000 &fpuan&7.'
+      - '&r&8▸ &7Büyüler &8› &fVerimlilik III, Kırılmazlık III, Onarım&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        points:
+          type: javascript
+          expression: '%jobsr_user_points_fixed% >= 12000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli meslek puanınız yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] give %player_name% netherite_axe 1 efficiency:3 unbreaking:3 mending:1"
+      - "[console] jobs:jobs editpoints take %player_name% 12000"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+  'item_5':
+    material: TRIDENT
+    amount: 1
+    slot: 14
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    enchantments:
+      - MENDING;1
+    display_name: '&bÜç Dişli Mızrak'
+    lore:
+      - '&r&8· &7Bu eşya yalnızca meslek'
+      - '&r&8· &7puanlarıyla satın alınabilir.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF8.000 &fpuan&7.'
+      - '&r&8▸ &7Büyüler &8› &fKazıklama IV, Kırılmazlık II, Sadakat II&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        points:
+          type: javascript
+          expression: '%jobsr_user_points_fixed% >= 8000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli meslek puanınız yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] give %player_name% trident 1 impaling:4 unbreaking:2 loyalty:2"
+      - "[console] jobs:jobs editpoints take %player_name% 8000"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+  'item_6':
+    material: BOW
+    amount: 1
+    slot: 15
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    enchantments:
+      - MENDING;1
+    display_name: '&bYay'
+    lore:
+      - '&r&8· &7Bu eşya yalnızca meslek'
+      - '&r&8· &7puanlarıyla satın alınabilir.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF7.500 &fpuan&7.'
+      - '&r&8▸ &7Büyüler &8› &fGüç IV, Sonsuzluk, Kırılmazlık III&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        points:
+          type: javascript
+          expression: '%jobsr_user_points_fixed% >= 7500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli meslek puanınız yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] give %player_name% bow 1 power:4 infinity:1 unbreaking:3"
+      - "[console] jobs:jobs editpoints take %player_name% 7500"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+  'item_7':
+    material: CROSSBOW
+    amount: 1
+    slot: 16
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    enchantments:
+      - MENDING;1
+    display_name: '&bArbalet'
+    lore:
+      - '&r&8· &7Bu eşya yalnızca meslek'
+      - '&r&8· &7puanlarıyla satın alınabilir.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF8.500 &fpuan&7.'
+      - '&r&8▸ &7Büyüler &8› &fDelicilik IV, Çoklu Atış II, Kırılmazlık III&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        points:
+          type: javascript
+          expression: '%jobsr_user_points_fixed% >= 8500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli meslek puanınız yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] give %player_name% crossbow 1 piercing:4 multishot:2 unbreaking:3"
+      - "[console] jobs:jobs editpoints take %player_name% 8500"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+  'item_8':
+    material: ENCHANTED_GOLDEN_APPLE
+    amount: 1
+    slot: 19
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&bBüyülü Altın Elma'
+    lore:
+      - '&r&8· &7Bu eşya yalnızca meslek'
+      - '&r&8· &7puanlarıyla satın alınabilir.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.000 &fpuan&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        points:
+          type: javascript
+          expression: '%jobsr_user_points_fixed% >= 2000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli meslek puanınız yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] give %player_name% enchanted_golden_apple 1"
+      - "[console] jobs:jobs editpoints take %player_name% 2000"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+  'item_9':
+    material: TOTEM_OF_UNDYING
+    amount: 1
+    slot: 20
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&bÖlümsüzlük Totemi'
+    lore:
+      - '&r&8· &7Bu eşya yalnızca meslek'
+      - '&r&8· &7puanlarıyla satın alınabilir.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF8.600 &fpuan&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        points:
+          type: javascript
+          expression: '%jobsr_user_points_fixed% >= 8600'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli meslek puanınız yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] give %player_name% totem_of_undying 1"
+      - "[console] jobs:jobs editpoints take %player_name% 8600"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+  'item_10':
+    material: NETHER_STAR
+    amount: 1
+    slot: 21
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&bNether Yıldızı'
+    lore:
+      - '&r&8· &7Bu eşya yalnızca meslek'
+      - '&r&8· &7puanlarıyla satın alınabilir.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF30.000 &fpuan&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        points:
+          type: javascript
+          expression: '%jobsr_user_points_fixed% >= 30000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli meslek puanınız yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] give %player_name% nether_star 1"
+      - "[console] jobs:jobs editpoints take %player_name% 30000"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+
+  'points':
+    material: head-%player_name%
+    model_data: 2
+    amount: 1
+    slot: 34
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#8f96ab&lᴍᴇsʟᴇᴋ ᴘᴜᴀɴʟᴀʀı'
+    lore:
+      - '&r&8▸ &7Puan &8› &#8f96ab%jobsr_user_points_fixed%&7.'
+
+
+  'back':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 40
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] lumberjack_job"

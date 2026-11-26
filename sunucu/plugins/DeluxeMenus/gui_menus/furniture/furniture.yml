@@ -1,0 +1,987 @@
+menu_title: '&f七七七七七七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'furniture1':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 0
+    update: true
+    display_name: '&#cf8a6d&lᴏᴋᴜʟ ᴍᴀsᴀsı'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF250 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF1x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 250'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give SchoolTable %player_name%"
+      - "[console] eco take %player_name% 250"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture2':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 1
+    update: true
+    display_name: '&#cf8a6d&lᴏᴋᴜʟ sᴀɴᴅᴀʟʏᴇsɪ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF300 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF1x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 300'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give SchoolChair %player_name%"
+      - "[console] eco take %player_name% 300"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture3':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 2
+    update: true
+    display_name: '&#cf8a6d&lᴋüçüᴋ ᴍᴀsᴀ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF280 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF1x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 280'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Table %player_name%"
+      - "[console] eco take %player_name% 280"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture4':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 3
+    update: true
+    display_name: '&#cf8a6d&lʙüʏüᴋ ᴍᴀsᴀ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF700 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x3&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 700'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give LargeTable %player_name%"
+      - "[console] eco take %player_name% 700"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture5':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 4
+    update: true
+    display_name: '&#cf8a6d&lᴜʏᴋᴜ ᴛᴜʟᴜᴍᴜ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF150 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF2x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 150'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give SleepingBag %player_name%"
+      - "[console] eco take %player_name% 150"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture6':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 5
+    update: true
+    display_name: '&#cf8a6d&lʙᴀʏʀᴀᴋ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF750 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF4x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 750'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Flag %player_name%"
+      - "[console] eco take %player_name% 750"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture7':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 6
+    update: true
+    display_name: '&#cf8a6d&lçɪᴛ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF80 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF1x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 80'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Fence %player_name%"
+      - "[console] eco take %player_name% 80"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture8':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 7
+    update: true
+    display_name: '&#cf8a6d&lᴀʀʙᴀʟᴇᴛ ᴀsᴋısı'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF1.275 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF1x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 1275'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Crossbow %player_name%"
+      - "[console] eco take %player_name% 1275"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture9':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 8
+    update: true
+    display_name: '&#cf8a6d&lᴋᴀᴋᴛüs'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF550 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 550'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give CactusPlant %player_name%"
+      - "[console] eco take %player_name% 550"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture10':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 9
+    update: true
+    display_name: '&#cf8a6d&lᴋᴀᴍᴘ ᴀᴛᴇşɪ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF1.109 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 1109'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Campfire2 %player_name%"
+      - "[console] eco take %player_name% 1109"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture11':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 10
+    update: true
+    display_name: '&#cf8a6d&lᴋᴀᴍᴘ sᴀɴᴅᴀʟʏᴇsɪ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF905 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 905'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give CampChair %player_name%"
+      - "[console] eco take %player_name% 905"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture12':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 11
+    update: true
+    display_name: '&#cf8a6d&lᴘɪʏᴀɴᴏ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF3.480 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x4&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 3480'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give TornPianoA %player_name%"
+      - "[console] eco take %player_name% 3480"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture13':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 12
+    update: true
+    display_name: '&#cf8a6d&lᴋüçüᴋ ᴋᴀɴᴇᴘᴇ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF1.540 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 1540'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give sofa %player_name%"
+      - "[console] eco take %player_name% 1540"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture14':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 13
+    update: true
+    display_name: '&#cf8a6d&lᴋüçüᴋ ᴍᴏᴅᴇʀɴ ᴋᴀɴᴇᴘᴇ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF1.820 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 1820'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give TornSofaA %player_name%"
+      - "[console] eco take %player_name% 1820"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture15':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 14
+    update: true
+    display_name: '&#cf8a6d&lᴍᴏᴅᴇʀɴ ᴋᴀɴᴇᴘᴇ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF2.560 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF5x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 2560'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give sofa1 %player_name%"
+      - "[console] eco take %player_name% 2560"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture16':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 15
+    update: true
+    display_name: '&#cf8a6d&lᴅᴏʟᴀᴘ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF4.280 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x3&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 4280'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give TornStorageFurnitureA1 %player_name%"
+      - "[console] eco take %player_name% 4280"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture17':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 16
+    update: true
+    display_name: '&#cf8a6d&lçöᴘ ᴋᴜᴛᴜsᴜ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF120 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF1x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 120'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give TrashCan %player_name%"
+      - "[console] eco take %player_name% 120"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture18':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 17
+    update: true
+    display_name: '&#cf8a6d&lsᴀɴᴅıᴋ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF518 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF1x4&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 518'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Trunk %player_name%"
+      - "[console] eco take %player_name% 518"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture19':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 18
+    update: true
+    display_name: '&#cf8a6d&lsᴏᴋᴀᴋ ʟᴀᴍʙᴀsı'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF1.478 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF4x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 1478'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Streetlamp %player_name%"
+      - "[console] eco take %player_name% 1478"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture20':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 19
+    update: true
+    display_name: '&#cf8a6d&lɢüɴᴇşʟɪᴋ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF6.820 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF4x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 6820'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Sunshade %player_name%"
+      - "[console] eco take %player_name% 6820"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture21':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 20
+    update: true
+    display_name: '&#cf8a6d&lʜᴀᴍᴀᴋ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF4.570 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF7x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 4570'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Hammock %player_name%"
+      - "[console] eco take %player_name% 4570"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+  'furniture22':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 21
+    update: true
+    display_name: '&#cf8a6d&lᴘᴇʀᴅᴇ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF1.870 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x3&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 1870'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give TornCurtainA2 %player_name%"
+      - "[console] eco take %player_name% 1870"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture23':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 22
+    update: true
+    display_name: '&#cf8a6d&lsᴇʜᴘᴀ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF1.590 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF1x1&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 1590'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give TornSidetableB2 %player_name%"
+      - "[console] eco take %player_name% 1590"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture24':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 23
+    update: true
+    display_name: '&#cf8a6d&lʙüʏüᴋ ʏᴀᴛᴀᴋ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF7.520 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x4&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 7520'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give TornBedB %player_name%"
+      - "[console] eco take %player_name% 7520"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'furniture25':
+    material: PAPER
+    model_data: 48
+    amount: 1
+    slot: 24
+    update: true
+    display_name: '&#cf8a6d&lʏᴀᴛᴀᴋ ʙᴀɴᴋı'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF5.510 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF1x3&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 5510'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give TornBedBenchB %player_name%"
+      - "[console] eco take %player_name% 5510"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'premium_furniture26':
+    material: PAPER
+    model_data: 50
+    amount: 1
+    slot: 25
+    update: true
+    display_name: '&6&lᴋüçüᴋ çᴀᴅıʀ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF100 &f altın&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x3&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        coins:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 100'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Tent3 %player_name%"
+      - "[console] coins take %player_name% 100"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'premium_furniture27':
+    material: PAPER
+    model_data: 50
+    amount: 1
+    slot: 26
+    update: true
+    display_name: '&6&lᴏʀᴛᴀ çᴀᴅıʀ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF210 &f altın&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF3x5&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        coins:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 210'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Tent1 %player_name%"
+      - "[console] coins take %player_name% 210"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+  'premium_furniture28':
+    material: PAPER
+    model_data: 50
+    amount: 1
+    slot: 27
+    update: true
+    display_name: '&6&lʙüʏüᴋ çᴀᴅıʀ'
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    lore:
+      - '&r&8· &7Bu mobilyayı satın alıp'
+      - '&r&8· &7evinize yerleştirebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Alış fiyatı &8› &#FF77FF450 &f altın&7.'
+      - '&r&8▸ &7Boyut &8› &#FF77FF4x6&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        coins:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 450'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] furniture give Tent2 %player_name%"
+      - "[console] coins take %player_name% 450"
+      - "[message] &f Eşya satın alındı. &8(&#5CFF8A✔&8)"
+
+
+
+
+  'home':
+    material: PAPER
+    model_data: 49
+    display_name: '&#eabc89&lᴀɴᴀ ᴍᴇɴü'
+    lore:
+      - '&r&#5CFF8A➥ &fÇıkmak için &#FFD84Dsol tıklayın&7.'
+    slot: 44
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+
+
+
+
+
+
+

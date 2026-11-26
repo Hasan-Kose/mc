@@ -1,0 +1,1826 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ ÇAĞ MENÜSÜ
+#  Yükselme: para + ruh + parça yakılır (kalıcı para yutağı).
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+menu_title: '&8ɪʟᴇʀʟᴇᴍᴇ'
+open_command:
+- cag
+- caglar
+- era
+size: 54
+update_interval: 2
+open_commands:
+- '[sound] BLOCK_ENDER_CHEST_OPEN'
+items:
+  cerceve:
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 17
+    - 18
+    - 26
+    - 27
+    - 35
+    - 36
+    - 44
+    - 45
+    - 46
+    - 47
+    - 48
+    - 50
+    - 51
+    - 52
+    - 53
+    priority: 100
+    display_name: ' '
+  zemin:
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    priority: 100
+    display_name: ' '
+  profil:
+    material: 'head-%player_name%'
+    slot: 4
+    priority: 1
+    update: true
+    display_name: '&#33EEBB&lÇağlar'
+    lore:
+    - '&r&8· &7Çağlar sırayla açılır; her yükselişin bedeli'
+    - '&r&8· &7kalıcı olarak yakılır ve asla geri alınamaz.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lʜᴇsᴀʙıɴıᴢ'
+    - '&r&8▸ &7Bakiye &8› &fHesabınızda &#FFC94D%vault_eco_balance_commas% ⛃&f akçe mevcut.'
+    - '&r&8▸ &7Ruh &8› &fHesabınızda &#7FDBFF%excellenteconomy_balance_raw_souls% ✧&f Ruh bulunuyor.'
+    - '&r&8▸ &7Kadim Parça &8› &fElinizde &#E8C46A%excellenteconomy_balance_raw_parca% ⚜&f parça var.'
+    - '&r&8▸ &7Oyun Süresi &8› &fToplam &#FFD84D%statistic_hours_played% saat&f oynadınız.'
+    - '&r&8▸ &7Yetenek Gücü &8› &fYetenek gücünüz &#FF77FF%auraskills_power%&f.'
+    - '&r&8▸ &7Meslek &8› &fMeslek seviyeniz toplam &#FF77FF%jobsr_user_totallevels%&f oldu.'
+  sira:
+    material: AMETHYST_SHARD
+    slot: 22
+    priority: 1
+    display_name: '&#33EEBB&lÇağ Sırası'
+    lore:
+    - '&r&8· &7Çağlar sırayla açılır ve atlama yapılamaz;'
+    - '&r&8· &7yükselmek için koşulların hepsi gerekir.'
+  cag_1_tamam:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 19
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        cag:
+          type: has permission
+          permission: hs.cag.1
+    enchantment_glint_override: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    display_name: '&7&l◇ Çakıl Çağı &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Yolculuk bu çağda başlar; temel dükkân ürünleri'
+    - '&r&8· &7ve günlük görevler ilk günden itibaren açıktır.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f2 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fTemel dükkân ürünlerini çarşıdan alabilirsiniz.'
+    - '&r&8▸ &fGünlük görevlerle düzenli gelir elde edersiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBu çağa ulaştınız; haklarınız açıldı. &8(&#5CFF8A✔&8)'
+  cag_2_tamam:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 20
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        cag:
+          type: has permission
+          permission: hs.cag.2
+    enchantment_glint_override: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    display_name: '&#E8834A&l◈ Bakır Çağı &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Oyuncular arasındaki ticaret bu çağda başlar;'
+    - '&r&8· &7takas, mezat ve kelle ödülü koyma yetkisi açılır.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f3 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fTakas ve mezat menülerine erişim kazanırsınız.'
+    - '&r&8▸ &fTakasla diğer oyunculara akçe aktarabilirsiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBu çağa ulaştınız; haklarınız açıldı. &8(&#5CFF8A✔&8)'
+  cag_2_hazir:
+    material: LIME_CONCRETE
+    slot: 20
+    priority: 2
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.1
+        para:
+          type: has money
+          amount: 7500
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '4'
+        guc:
+          type: '>='
+          input: '%auraskills_power%'
+          output: '20'
+        meslek:
+          type: '>='
+          input: '%jobsr_user_totallevels%'
+          output: '10'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 7500
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '4'
+        guc:
+          type: '>='
+          input: '%auraskills_power%'
+          output: '20'
+        meslek:
+          type: '>='
+          input: '%jobsr_user_totallevels%'
+          output: '10'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fGereksinimler karşılanmıyor. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 7500'
+    - '[console] lp user %player_name% promote cag'
+    - '[console] title %player_name% title {"text":"◈ Bakır Çağı","color":"#E8834A"}'
+    - '[console] title %player_name% subtitle {"text":"Yeni bir çağ başladı.","color":"#AAAAAA"}'
+    - '[broadcast] &r&8▸ &f%player_name% artık &#E8834A◈ Bakır Çağı &fmensubu. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+    display_name: '&#E8834A&l◈ Bakır Çağı &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Oyuncular arasındaki ticaret bu çağda başlar;'
+    - '&r&8· &7takas, mezat ve kelle ödülü koyma yetkisi açılır.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &fHesabınızdan &#FFC94D7.500 ⛃&f akçe yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D4 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF20&f, meslek &#FF77FF10&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f3 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fTakas ve mezat menülerine erişim kazanırsınız.'
+    - '&r&8▸ &fTakasla diğer oyunculara akçe aktarabilirsiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereksinimlerin tamamı karşılandı. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir üst çağa yükselmek için &#FFD84Dsol tıklayın&7.'
+  cag_2_yetersiz:
+    material: RED_STAINED_GLASS_PANE
+    slot: 20
+    priority: 3
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.1
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '4'
+    display_name: '&#E8834A&l◈ Bakır Çağı &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Oyuncular arasındaki ticaret bu çağda başlar;'
+    - '&r&8· &7takas, mezat ve kelle ödülü koyma yetkisi açılır.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &fHesabınızdan &#FFC94D7.500 ⛃&f akçe yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D4 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF20&f, meslek &#FF77FF10&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f3 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fTakas ve mezat menülerine erişim kazanırsınız.'
+    - '&r&8▸ &fTakasla diğer oyunculara akçe aktarabilirsiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel, güç veya meslek eksik. &8(&#FF5C5C✘&8)'
+  cag_2_bekliyor:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 20
+    priority: 4
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.1
+    display_name: '&#E8834A&l◈ Bakır Çağı &8(&#FFD84D⌛&8)'
+    lore:
+    - '&r&8· &7Oyuncular arasındaki ticaret bu çağda başlar;'
+    - '&r&8· &7takas, mezat ve kelle ödülü koyma yetkisi açılır.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &fHesabınızdan &#FFC94D7.500 ⛃&f akçe yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D4 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF20&f, meslek &#FF77FF10&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f3 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fTakas ve mezat menülerine erişim kazanırsınız.'
+    - '&r&8▸ &fTakasla diğer oyunculara akçe aktarabilirsiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken oyun süresi dolmadı. &8(&#FFD84D⌛&8)'
+  cag_2_kilit:
+    material: IRON_BARS
+    slot: 20
+    priority: 5
+    update: true
+    display_name: '&#E8834A&l◈ Bakır Çağı &8(&7⛓&8)'
+    lore:
+    - '&r&8· &7Oyuncular arasındaki ticaret bu çağda başlar;'
+    - '&r&8· &7takas, mezat ve kelle ödülü koyma yetkisi açılır.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &fHesabınızdan &#FFC94D7.500 ⛃&f akçe yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D4 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF20&f, meslek &#FF77FF10&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f3 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fTakas ve mezat menülerine erişim kazanırsınız.'
+    - '&r&8▸ &fTakasla diğer oyunculara akçe aktarabilirsiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fÖnce Çakıl Çağı''na ulaşmalısınız. &8(&7⛓&8)'
+  cag_3_tamam:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 21
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        cag:
+          type: has permission
+          permission: hs.cag.3
+    enchantment_glint_override: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    display_name: '&#D8D8D8&l◆ Demir Çağı &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Nether kapısı bu çağda açılır; üçüncü bir'
+    - '&r&8· &7meslek yuvasını da kullanmaya başlarsınız.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f4 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fNether''e açılan kapı bu çağda kullanıma girer.'
+    - '&r&8▸ &fÜçüncü bir meslek yuvası kullanımınıza sunulur.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBu çağa ulaştınız; haklarınız açıldı. &8(&#5CFF8A✔&8)'
+  cag_3_hazir:
+    material: LIME_CONCRETE
+    slot: 21
+    priority: 2
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.2
+        para:
+          type: has money
+          amount: 28000
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '15'
+        guc:
+          type: '>='
+          input: '%auraskills_power%'
+          output: '60'
+        meslek:
+          type: '>='
+          input: '%jobsr_user_totallevels%'
+          output: '35'
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '150'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 28000
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '15'
+        guc:
+          type: '>='
+          input: '%auraskills_power%'
+          output: '60'
+        meslek:
+          type: '>='
+          input: '%jobsr_user_totallevels%'
+          output: '35'
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '150'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fGereksinimler karşılanmıyor. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 28000'
+    - '[console] souls take %player_name% 150'
+    - '[console] lp user %player_name% promote cag'
+    - '[console] title %player_name% title {"text":"◆ Demir Çağı","color":"#D8D8D8"}'
+    - '[console] title %player_name% subtitle {"text":"Yeni bir çağ başladı.","color":"#AAAAAA"}'
+    - '[broadcast] &r&8▸ &f%player_name% artık &#D8D8D8◆ Demir Çağı &fmensubu. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+    display_name: '&#D8D8D8&l◆ Demir Çağı &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Nether kapısı bu çağda açılır; üçüncü bir'
+    - '&r&8· &7meslek yuvasını da kullanmaya başlarsınız.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D28.000 ⛃&f ve &#7FDBFF150 ✧&f hesaptan yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fToplam &#FFD84D15 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF60&f, meslek &#FF77FF35&f olmalı.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f4 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fNether''e açılan kapı bu çağda kullanıma girer.'
+    - '&r&8▸ &fÜçüncü bir meslek yuvası kullanımınıza sunulur.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereksinimlerin tamamı karşılandı. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir üst çağa yükselmek için &#FFD84Dsol tıklayın&7.'
+  cag_3_yetersiz:
+    material: RED_STAINED_GLASS_PANE
+    slot: 21
+    priority: 3
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.2
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '15'
+    display_name: '&#D8D8D8&l◆ Demir Çağı &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Nether kapısı bu çağda açılır; üçüncü bir'
+    - '&r&8· &7meslek yuvasını da kullanmaya başlarsınız.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D28.000 ⛃&f ve &#7FDBFF150 ✧&f hesaptan yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fToplam &#FFD84D15 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF60&f, meslek &#FF77FF35&f olmalı.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f4 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fNether''e açılan kapı bu çağda kullanıma girer.'
+    - '&r&8▸ &fÜçüncü bir meslek yuvası kullanımınıza sunulur.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel, güç veya meslek eksik. &8(&#FF5C5C✘&8)'
+  cag_3_bekliyor:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 21
+    priority: 4
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.2
+    display_name: '&#D8D8D8&l◆ Demir Çağı &8(&#FFD84D⌛&8)'
+    lore:
+    - '&r&8· &7Nether kapısı bu çağda açılır; üçüncü bir'
+    - '&r&8· &7meslek yuvasını da kullanmaya başlarsınız.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D28.000 ⛃&f ve &#7FDBFF150 ✧&f hesaptan yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fToplam &#FFD84D15 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF60&f, meslek &#FF77FF35&f olmalı.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f4 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fNether''e açılan kapı bu çağda kullanıma girer.'
+    - '&r&8▸ &fÜçüncü bir meslek yuvası kullanımınıza sunulur.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken oyun süresi dolmadı. &8(&#FFD84D⌛&8)'
+  cag_3_kilit:
+    material: IRON_BARS
+    slot: 21
+    priority: 5
+    update: true
+    display_name: '&#D8D8D8&l◆ Demir Çağı &8(&7⛓&8)'
+    lore:
+    - '&r&8· &7Nether kapısı bu çağda açılır; üçüncü bir'
+    - '&r&8· &7meslek yuvasını da kullanmaya başlarsınız.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D28.000 ⛃&f ve &#7FDBFF150 ✧&f hesaptan yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fToplam &#FFD84D15 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF60&f, meslek &#FF77FF35&f olmalı.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f4 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fNether''e açılan kapı bu çağda kullanıma girer.'
+    - '&r&8▸ &fÜçüncü bir meslek yuvası kullanımınıza sunulur.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fÖnce Bakır Çağı''na ulaşmalısınız. &8(&7⛓&8)'
+  cag_4_tamam:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 23
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        cag:
+          type: has permission
+          permission: hs.cag.4
+    enchantment_glint_override: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    display_name: '&#5CE6E6&l⬥ Elmas Çağı &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Zindan I bu çağda açılır; dükkânda Elmas'
+    - '&r&8· &7Çağı ürünleri de satın alınabilir hâle gelir.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f5 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fZindan I''e girip güçlü yaratıklarla savaşırsınız.'
+    - '&r&8▸ &fDükkânda Elmas Çağı ürünlerini satın alırsınız.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBu çağa ulaştınız; haklarınız açıldı. &8(&#5CFF8A✔&8)'
+  cag_4_hazir:
+    material: LIME_CONCRETE
+    slot: 23
+    priority: 2
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.3
+        para:
+          type: has money
+          amount: 86000
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '40'
+        guc:
+          type: '>='
+          input: '%auraskills_power%'
+          output: '130'
+        meslek:
+          type: '>='
+          input: '%jobsr_user_totallevels%'
+          output: '80'
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '600'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '4'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 86000
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '40'
+        guc:
+          type: '>='
+          input: '%auraskills_power%'
+          output: '130'
+        meslek:
+          type: '>='
+          input: '%jobsr_user_totallevels%'
+          output: '80'
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '600'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '4'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fGereksinimler karşılanmıyor. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 86000'
+    - '[console] souls take %player_name% 600'
+    - '[console] parca take %player_name% 4'
+    - '[console] lp user %player_name% promote cag'
+    - '[console] title %player_name% title {"text":"⬥ Elmas Çağı","color":"#5CE6E6"}'
+    - '[console] title %player_name% subtitle {"text":"Yeni bir çağ başladı.","color":"#AAAAAA"}'
+    - '[broadcast] &r&8▸ &f%player_name% artık &#5CE6E6⬥ Elmas Çağı &fmensubu. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+    display_name: '&#5CE6E6&l⬥ Elmas Çağı &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Zindan I bu çağda açılır; dükkânda Elmas'
+    - '&r&8· &7Çağı ürünleri de satın alınabilir hâle gelir.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &fYakılacak: &#FFC94D86.000 ⛃&f, &#7FDBFF600 ✧&f ve &#E8C46A4 ⚜&f.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D40 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF130&f, meslek &#FF77FF80&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f5 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fZindan I''e girip güçlü yaratıklarla savaşırsınız.'
+    - '&r&8▸ &fDükkânda Elmas Çağı ürünlerini satın alırsınız.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereksinimlerin tamamı karşılandı. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir üst çağa yükselmek için &#FFD84Dsol tıklayın&7.'
+  cag_4_yetersiz:
+    material: RED_STAINED_GLASS_PANE
+    slot: 23
+    priority: 3
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.3
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '40'
+    display_name: '&#5CE6E6&l⬥ Elmas Çağı &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Zindan I bu çağda açılır; dükkânda Elmas'
+    - '&r&8· &7Çağı ürünleri de satın alınabilir hâle gelir.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &fYakılacak: &#FFC94D86.000 ⛃&f, &#7FDBFF600 ✧&f ve &#E8C46A4 ⚜&f.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D40 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF130&f, meslek &#FF77FF80&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f5 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fZindan I''e girip güçlü yaratıklarla savaşırsınız.'
+    - '&r&8▸ &fDükkânda Elmas Çağı ürünlerini satın alırsınız.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel, güç veya meslek eksik. &8(&#FF5C5C✘&8)'
+  cag_4_bekliyor:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 23
+    priority: 4
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.3
+    display_name: '&#5CE6E6&l⬥ Elmas Çağı &8(&#FFD84D⌛&8)'
+    lore:
+    - '&r&8· &7Zindan I bu çağda açılır; dükkânda Elmas'
+    - '&r&8· &7Çağı ürünleri de satın alınabilir hâle gelir.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &fYakılacak: &#FFC94D86.000 ⛃&f, &#7FDBFF600 ✧&f ve &#E8C46A4 ⚜&f.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D40 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF130&f, meslek &#FF77FF80&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f5 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fZindan I''e girip güçlü yaratıklarla savaşırsınız.'
+    - '&r&8▸ &fDükkânda Elmas Çağı ürünlerini satın alırsınız.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken oyun süresi dolmadı. &8(&#FFD84D⌛&8)'
+  cag_4_kilit:
+    material: IRON_BARS
+    slot: 23
+    priority: 5
+    update: true
+    display_name: '&#5CE6E6&l⬥ Elmas Çağı &8(&7⛓&8)'
+    lore:
+    - '&r&8· &7Zindan I bu çağda açılır; dükkânda Elmas'
+    - '&r&8· &7Çağı ürünleri de satın alınabilir hâle gelir.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &fYakılacak: &#FFC94D86.000 ⛃&f, &#7FDBFF600 ✧&f ve &#E8C46A4 ⚜&f.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D40 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF130&f, meslek &#FF77FF80&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f5 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fZindan I''e girip güçlü yaratıklarla savaşırsınız.'
+    - '&r&8▸ &fDükkânda Elmas Çağı ürünlerini satın alırsınız.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fÖnce Demir Çağı''na ulaşmalısınız. &8(&7⛓&8)'
+  cag_5_tamam:
+    material: LIME_STAINED_GLASS_PANE
+    slot: 24
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        cag:
+          type: has permission
+          permission: hs.cag.5
+    enchantment_glint_override: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    display_name: '&#B08FA0&l⬢ Netherit Çağı &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7End kapısı ve Zindan II bu çağda açılır; Netherit'
+    - '&r&8· &7atölyesi de bu çağdan itibaren kullanıma girer.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f6 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fEnd kapısı ve Zindan II artık sizin için açıktır.'
+    - '&r&8▸ &fNetherit atölyesi bu çağda kullanıma açılır.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBu çağa ulaştınız; haklarınız açıldı. &8(&#5CFF8A✔&8)'
+  cag_5_hazir:
+    material: LIME_CONCRETE
+    slot: 24
+    priority: 2
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.4
+        para:
+          type: has money
+          amount: 250000
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '80'
+        guc:
+          type: '>='
+          input: '%auraskills_power%'
+          output: '230'
+        meslek:
+          type: '>='
+          input: '%jobsr_user_totallevels%'
+          output: '140'
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '2500'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '16'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 250000
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '80'
+        guc:
+          type: '>='
+          input: '%auraskills_power%'
+          output: '230'
+        meslek:
+          type: '>='
+          input: '%jobsr_user_totallevels%'
+          output: '140'
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '2500'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '16'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fGereksinimler karşılanmıyor. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 250000'
+    - '[console] souls take %player_name% 2500'
+    - '[console] parca take %player_name% 16'
+    - '[console] lp user %player_name% promote cag'
+    - '[console] title %player_name% title {"text":"⬢ Netherit Çağı","color":"#B08FA0"}'
+    - '[console] title %player_name% subtitle {"text":"Yeni bir çağ başladı.","color":"#AAAAAA"}'
+    - '[broadcast] &r&8▸ &f%player_name% artık &#B08FA0⬢ Netherit Çağı &fmensubu. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+    display_name: '&#B08FA0&l⬢ Netherit Çağı &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7End kapısı ve Zindan II bu çağda açılır; Netherit'
+    - '&r&8· &7atölyesi de bu çağdan itibaren kullanıma girer.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D250.000 ⛃&f, &#7FDBFF2.500 ✧&f ve &#E8C46A16 ⚜&f yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D80 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF230&f, meslek &#FF77FF140&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f6 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fEnd kapısı ve Zindan II artık sizin için açıktır.'
+    - '&r&8▸ &fNetherit atölyesi bu çağda kullanıma açılır.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereksinimlerin tamamı karşılandı. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir üst çağa yükselmek için &#FFD84Dsol tıklayın&7.'
+  cag_5_yetersiz:
+    material: RED_STAINED_GLASS_PANE
+    slot: 24
+    priority: 3
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.4
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '80'
+    display_name: '&#B08FA0&l⬢ Netherit Çağı &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7End kapısı ve Zindan II bu çağda açılır; Netherit'
+    - '&r&8· &7atölyesi de bu çağdan itibaren kullanıma girer.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D250.000 ⛃&f, &#7FDBFF2.500 ✧&f ve &#E8C46A16 ⚜&f yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D80 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF230&f, meslek &#FF77FF140&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f6 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fEnd kapısı ve Zindan II artık sizin için açıktır.'
+    - '&r&8▸ &fNetherit atölyesi bu çağda kullanıma açılır.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel, güç veya meslek eksik. &8(&#FF5C5C✘&8)'
+  cag_5_bekliyor:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 24
+    priority: 4
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.4
+    display_name: '&#B08FA0&l⬢ Netherit Çağı &8(&#FFD84D⌛&8)'
+    lore:
+    - '&r&8· &7End kapısı ve Zindan II bu çağda açılır; Netherit'
+    - '&r&8· &7atölyesi de bu çağdan itibaren kullanıma girer.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D250.000 ⛃&f, &#7FDBFF2.500 ✧&f ve &#E8C46A16 ⚜&f yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D80 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF230&f, meslek &#FF77FF140&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f6 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fEnd kapısı ve Zindan II artık sizin için açıktır.'
+    - '&r&8▸ &fNetherit atölyesi bu çağda kullanıma açılır.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken oyun süresi dolmadı. &8(&#FFD84D⌛&8)'
+  cag_5_kilit:
+    material: IRON_BARS
+    slot: 24
+    priority: 5
+    update: true
+    display_name: '&#B08FA0&l⬢ Netherit Çağı &8(&7⛓&8)'
+    lore:
+    - '&r&8· &7End kapısı ve Zindan II bu çağda açılır; Netherit'
+    - '&r&8· &7atölyesi de bu çağdan itibaren kullanıma girer.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D250.000 ⛃&f, &#7FDBFF2.500 ✧&f ve &#E8C46A16 ⚜&f yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D80 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF230&f, meslek &#FF77FF140&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f6 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fEnd kapısı ve Zindan II artık sizin için açıktır.'
+    - '&r&8▸ &fNetherit atölyesi bu çağda kullanıma açılır.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fÖnce Elmas Çağı''na ulaşmalısınız. &8(&7⛓&8)'
+  cag_6_tamam:
+    material: NETHER_STAR
+    slot: 25
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        cag:
+          type: has permission
+          permission: hs.cag.6
+    enchantment_glint_override: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    display_name: '&#E8C46A&l⚜ Kadim Çağ &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim unvanı ve etiketi bu çağda kazanılır;'
+    - '&r&8· &7Kadim Tezgâh da teçhizat dövmeye başlar.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f8 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fKadim unvanı ve etiketi adınızın yanında yer alır.'
+    - '&r&8▸ &fKadim teçhizatı Kadim Tezgâh''ta dövebilirsiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBu çağa ulaştınız; haklarınız açıldı. &8(&#5CFF8A✔&8)'
+  cag_6_hazir:
+    material: LIME_CONCRETE
+    slot: 25
+    priority: 2
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.5
+        para:
+          type: has money
+          amount: 570000
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '140'
+        guc:
+          type: '>='
+          input: '%auraskills_power%'
+          output: '380'
+        meslek:
+          type: '>='
+          input: '%jobsr_user_totallevels%'
+          output: '220'
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '8000'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '48'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 570000
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '140'
+        guc:
+          type: '>='
+          input: '%auraskills_power%'
+          output: '380'
+        meslek:
+          type: '>='
+          input: '%jobsr_user_totallevels%'
+          output: '220'
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '8000'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '48'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fGereksinimler karşılanmıyor. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 570000'
+    - '[console] souls take %player_name% 8000'
+    - '[console] parca take %player_name% 48'
+    - '[console] lp user %player_name% promote cag'
+    - '[console] title %player_name% title {"text":"⚜ Kadim Çağ","color":"#E8C46A"}'
+    - '[console] title %player_name% subtitle {"text":"Yeni bir çağ başladı.","color":"#AAAAAA"}'
+    - '[broadcast] &r&8▸ &f%player_name% artık &#E8C46A⚜ Kadim Çağ &fmensubu. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+    display_name: '&#E8C46A&l⚜ Kadim Çağ &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim unvanı ve etiketi bu çağda kazanılır;'
+    - '&r&8· &7Kadim Tezgâh da teçhizat dövmeye başlar.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D570.000 ⛃&f, &#7FDBFF8.000 ✧&f ve &#E8C46A48 ⚜&f yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D140 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF380&f, meslek &#FF77FF220&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f8 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fKadim unvanı ve etiketi adınızın yanında yer alır.'
+    - '&r&8▸ &fKadim teçhizatı Kadim Tezgâh''ta dövebilirsiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereksinimlerin tamamı karşılandı. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir üst çağa yükselmek için &#FFD84Dsol tıklayın&7.'
+  cag_6_yetersiz:
+    material: RED_STAINED_GLASS_PANE
+    slot: 25
+    priority: 3
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.5
+        sure:
+          type: '>='
+          input: '%statistic_hours_played%'
+          output: '140'
+    display_name: '&#E8C46A&l⚜ Kadim Çağ &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim unvanı ve etiketi bu çağda kazanılır;'
+    - '&r&8· &7Kadim Tezgâh da teçhizat dövmeye başlar.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D570.000 ⛃&f, &#7FDBFF8.000 ✧&f ve &#E8C46A48 ⚜&f yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D140 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF380&f, meslek &#FF77FF220&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f8 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fKadim unvanı ve etiketi adınızın yanında yer alır.'
+    - '&r&8▸ &fKadim teçhizatı Kadim Tezgâh''ta dövebilirsiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel, güç veya meslek eksik. &8(&#FF5C5C✘&8)'
+  cag_6_bekliyor:
+    material: YELLOW_STAINED_GLASS_PANE
+    slot: 25
+    priority: 4
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.5
+    display_name: '&#E8C46A&l⚜ Kadim Çağ &8(&#FFD84D⌛&8)'
+    lore:
+    - '&r&8· &7Kadim unvanı ve etiketi bu çağda kazanılır;'
+    - '&r&8· &7Kadim Tezgâh da teçhizat dövmeye başlar.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D570.000 ⛃&f, &#7FDBFF8.000 ✧&f ve &#E8C46A48 ⚜&f yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D140 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF380&f, meslek &#FF77FF220&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f8 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fKadim unvanı ve etiketi adınızın yanında yer alır.'
+    - '&r&8▸ &fKadim teçhizatı Kadim Tezgâh''ta dövebilirsiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken oyun süresi dolmadı. &8(&#FFD84D⌛&8)'
+  cag_6_kilit:
+    material: IRON_BARS
+    slot: 25
+    priority: 5
+    update: true
+    display_name: '&#E8C46A&l⚜ Kadim Çağ &8(&7⛓&8)'
+    lore:
+    - '&r&8· &7Kadim unvanı ve etiketi bu çağda kazanılır;'
+    - '&r&8· &7Kadim Tezgâh da teçhizat dövmeye başlar.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lɢᴇʀᴇᴋsɪɴɪᴍʟᴇʀ'
+    - '&r&8▸ &7Bedel &8› &f&#FFC94D570.000 ⛃&f, &#7FDBFF8.000 ✧&f ve &#E8C46A48 ⚜&f yakılır.'
+    - '&r&8▸ &7Oyun Süresi &8› &fEn az &#FFD84D140 saat&f oynamalısınız.'
+    - '&r&8▸ &7Yeterlilik &8› &fYetenek gücü &#FF77FF380&f, meslek &#FF77FF220&f.'
+    - ' '
+    - '&r&8❖ &#33EEBB&lᴀçıʟıʀ'
+    - '&r&8▸ &f8 ev noktası kurup dilediğinizde dönebilirsiniz.'
+    - '&r&8▸ &fKadim unvanı ve etiketi adınızın yanında yer alır.'
+    - '&r&8▸ &fKadim teçhizatı Kadim Tezgâh''ta dövebilirsiniz.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fÖnce Netherit Çağı''na ulaşmalısınız. &8(&7⛓&8)'
+  muhur_tam:
+    material: NETHER_STAR
+    slot: 40
+    priority: 1
+    update: true
+    view_requirement:
+      requirements:
+        p:
+          type: has permission
+          permission: hs.muhur.10
+    enchantment_glint_override: true
+    display_name: '&#E8C46A&l⚜ Kadim Mühür X &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Son mühür de kırıldı ve Kadim unvanınız'
+    - '&r&8· &7adınızın yanında kalıcı olarak görünecek.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fTüm mühürler kırıldı; unvan kalıcı. &8(&#5CFF8A✔&8)'
+  muhur_10_hazir:
+    material: ECHO_SHARD
+    slot: 40
+    priority: 2
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.9
+        para:
+          type: has money
+          amount: 11000000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '89000'
+    display_name: '&#E8C46A&l⚜ Kadim Mühür X &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılacak: &#FFC94D11.000.000 ⛃&f ve &#7FDBFF89.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ X&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF9&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel ve Ruh miktarınız yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir sonraki mührü kırmak için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 11000000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '89000'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fBedel ve Ruh yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 11000000'
+    - '[console] souls take %player_name% 89000'
+    - '[console] lp user %player_name% permission set hs.muhur.10 true'
+    - '[console] lp user %player_name% meta setsuffix 60 " &#E8C46A⚜X"'
+    - '[broadcast] &r&8▸ &f%player_name% Kadim Mühür &#E8C46AX &fkırdı. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+  muhur_10_yetersiz:
+    material: GRAY_DYE
+    slot: 40
+    priority: 3
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.9
+    display_name: '&#E8C46A&l⚜ Kadim Mühür X &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılacak: &#FFC94D11.000.000 ⛃&f ve &#7FDBFF89.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ X&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF9&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel veya Ruh yetersiz. &8(&#FF5C5C✘&8)'
+  muhur_9_hazir:
+    material: ECHO_SHARD
+    slot: 40
+    priority: 4
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.8
+        para:
+          type: has money
+          amount: 8300000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '66000'
+    display_name: '&#E8C46A&l⚜ Kadim Mühür IX &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fKalıcı yakılır: &#FFC94D8.300.000 ⛃&f ve &#7FDBFF66.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ IX&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF8&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel ve Ruh miktarınız yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir sonraki mührü kırmak için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 8300000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '66000'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fBedel ve Ruh yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 8300000'
+    - '[console] souls take %player_name% 66000'
+    - '[console] lp user %player_name% permission set hs.muhur.9 true'
+    - '[console] lp user %player_name% meta setsuffix 60 " &#E8C46A⚜IX"'
+    - '[broadcast] &r&8▸ &f%player_name% Kadim Mühür &#E8C46AIX &fkırdı. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+  muhur_9_yetersiz:
+    material: GRAY_DYE
+    slot: 40
+    priority: 5
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.8
+    display_name: '&#E8C46A&l⚜ Kadim Mühür IX &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fKalıcı yakılır: &#FFC94D8.300.000 ⛃&f ve &#7FDBFF66.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ IX&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF8&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel veya Ruh yetersiz. &8(&#FF5C5C✘&8)'
+  muhur_8_hazir:
+    material: ECHO_SHARD
+    slot: 40
+    priority: 6
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.7
+        para:
+          type: has money
+          amount: 6100000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '49000'
+    display_name: '&#E8C46A&l⚜ Kadim Mühür VIII &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılır: &#FFC94D6.100.000 ⛃&f ve &#7FDBFF49.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fKalıcı &#E8C46A⚜ VIII&f unvanını kazanırsınız.'
+    - '&r&8▸ &7Kırılan &8› &fŞimdiye dek &#FF77FF7&f / &#FF77FF10&f mühür kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel ve Ruh miktarınız yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir sonraki mührü kırmak için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 6100000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '49000'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fBedel ve Ruh yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 6100000'
+    - '[console] souls take %player_name% 49000'
+    - '[console] lp user %player_name% permission set hs.muhur.8 true'
+    - '[console] lp user %player_name% meta setsuffix 60 " &#E8C46A⚜VIII"'
+    - '[broadcast] &r&8▸ &f%player_name% Kadim Mühür &#E8C46AVIII &fkırdı. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+  muhur_8_yetersiz:
+    material: GRAY_DYE
+    slot: 40
+    priority: 7
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.7
+    display_name: '&#E8C46A&l⚜ Kadim Mühür VIII &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılır: &#FFC94D6.100.000 ⛃&f ve &#7FDBFF49.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fKalıcı &#E8C46A⚜ VIII&f unvanını kazanırsınız.'
+    - '&r&8▸ &7Kırılan &8› &fŞimdiye dek &#FF77FF7&f / &#FF77FF10&f mühür kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel veya Ruh yetersiz. &8(&#FF5C5C✘&8)'
+  muhur_7_hazir:
+    material: ECHO_SHARD
+    slot: 40
+    priority: 8
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.6
+        para:
+          type: has money
+          amount: 4500000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '36000'
+    display_name: '&#E8C46A&l⚜ Kadim Mühür VII &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılır: &#FFC94D4.500.000 ⛃&f ve &#7FDBFF36.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fKalıcı &#E8C46A⚜ VII&f unvanını kazanırsınız.'
+    - '&r&8▸ &7Kırılan &8› &fŞimdiye dek &#FF77FF6&f / &#FF77FF10&f mühür kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel ve Ruh miktarınız yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir sonraki mührü kırmak için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 4500000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '36000'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fBedel ve Ruh yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 4500000'
+    - '[console] souls take %player_name% 36000'
+    - '[console] lp user %player_name% permission set hs.muhur.7 true'
+    - '[console] lp user %player_name% meta setsuffix 60 " &#E8C46A⚜VII"'
+    - '[broadcast] &r&8▸ &f%player_name% Kadim Mühür &#E8C46AVII &fkırdı. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+  muhur_7_yetersiz:
+    material: GRAY_DYE
+    slot: 40
+    priority: 9
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.6
+    display_name: '&#E8C46A&l⚜ Kadim Mühür VII &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılır: &#FFC94D4.500.000 ⛃&f ve &#7FDBFF36.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fKalıcı &#E8C46A⚜ VII&f unvanını kazanırsınız.'
+    - '&r&8▸ &7Kırılan &8› &fŞimdiye dek &#FF77FF6&f / &#FF77FF10&f mühür kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel veya Ruh yetersiz. &8(&#FF5C5C✘&8)'
+  muhur_6_hazir:
+    material: ECHO_SHARD
+    slot: 40
+    priority: 10
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.5
+        para:
+          type: has money
+          amount: 3400000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '27000'
+    display_name: '&#E8C46A&l⚜ Kadim Mühür VI &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fKalıcı yakılır: &#FFC94D3.400.000 ⛃&f ve &#7FDBFF27.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ VI&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF5&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel ve Ruh miktarınız yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir sonraki mührü kırmak için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 3400000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '27000'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fBedel ve Ruh yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 3400000'
+    - '[console] souls take %player_name% 27000'
+    - '[console] lp user %player_name% permission set hs.muhur.6 true'
+    - '[console] lp user %player_name% meta setsuffix 60 " &#E8C46A⚜VI"'
+    - '[broadcast] &r&8▸ &f%player_name% Kadim Mühür &#E8C46AVI &fkırdı. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+  muhur_6_yetersiz:
+    material: GRAY_DYE
+    slot: 40
+    priority: 11
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.5
+    display_name: '&#E8C46A&l⚜ Kadim Mühür VI &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fKalıcı yakılır: &#FFC94D3.400.000 ⛃&f ve &#7FDBFF27.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ VI&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF5&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel veya Ruh yetersiz. &8(&#FF5C5C✘&8)'
+  muhur_5_hazir:
+    material: ECHO_SHARD
+    slot: 40
+    priority: 12
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.4
+        para:
+          type: has money
+          amount: 2500000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '20000'
+    display_name: '&#E8C46A&l⚜ Kadim Mühür V &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılacak: &#FFC94D2.500.000 ⛃&f ve &#7FDBFF20.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fKalıcı &#E8C46A⚜ V&f unvanı sohbette görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF4&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel ve Ruh miktarınız yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir sonraki mührü kırmak için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 2500000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '20000'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fBedel ve Ruh yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 2500000'
+    - '[console] souls take %player_name% 20000'
+    - '[console] lp user %player_name% permission set hs.muhur.5 true'
+    - '[console] lp user %player_name% meta setsuffix 60 " &#E8C46A⚜V"'
+    - '[broadcast] &r&8▸ &f%player_name% Kadim Mühür &#E8C46AV &fkırdı. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+  muhur_5_yetersiz:
+    material: GRAY_DYE
+    slot: 40
+    priority: 13
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.4
+    display_name: '&#E8C46A&l⚜ Kadim Mühür V &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılacak: &#FFC94D2.500.000 ⛃&f ve &#7FDBFF20.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fKalıcı &#E8C46A⚜ V&f unvanı sohbette görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF4&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel veya Ruh yetersiz. &8(&#FF5C5C✘&8)'
+  muhur_4_hazir:
+    material: ECHO_SHARD
+    slot: 40
+    priority: 14
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.3
+        para:
+          type: has money
+          amount: 1800000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '15000'
+    display_name: '&#E8C46A&l⚜ Kadim Mühür IV &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fKalıcı yakılır: &#FFC94D1.800.000 ⛃&f ve &#7FDBFF15.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ IV&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF3&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel ve Ruh miktarınız yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir sonraki mührü kırmak için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 1800000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '15000'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fBedel ve Ruh yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 1800000'
+    - '[console] souls take %player_name% 15000'
+    - '[console] lp user %player_name% permission set hs.muhur.4 true'
+    - '[console] lp user %player_name% meta setsuffix 60 " &#E8C46A⚜IV"'
+    - '[broadcast] &r&8▸ &f%player_name% Kadim Mühür &#E8C46AIV &fkırdı. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+  muhur_4_yetersiz:
+    material: GRAY_DYE
+    slot: 40
+    priority: 15
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.3
+    display_name: '&#E8C46A&l⚜ Kadim Mühür IV &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fKalıcı yakılır: &#FFC94D1.800.000 ⛃&f ve &#7FDBFF15.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ IV&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF3&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel veya Ruh yetersiz. &8(&#FF5C5C✘&8)'
+  muhur_3_hazir:
+    material: ECHO_SHARD
+    slot: 40
+    priority: 16
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.2
+        para:
+          type: has money
+          amount: 1400000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '11000'
+    display_name: '&#E8C46A&l⚜ Kadim Mühür III &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fKalıcı yakılır: &#FFC94D1.400.000 ⛃&f ve &#7FDBFF11.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ III&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF2&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel ve Ruh miktarınız yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir sonraki mührü kırmak için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 1400000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '11000'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fBedel ve Ruh yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 1400000'
+    - '[console] souls take %player_name% 11000'
+    - '[console] lp user %player_name% permission set hs.muhur.3 true'
+    - '[console] lp user %player_name% meta setsuffix 60 " &#E8C46A⚜III"'
+    - '[broadcast] &r&8▸ &f%player_name% Kadim Mühür &#E8C46AIII &fkırdı. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+  muhur_3_yetersiz:
+    material: GRAY_DYE
+    slot: 40
+    priority: 17
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.2
+    display_name: '&#E8C46A&l⚜ Kadim Mühür III &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fKalıcı yakılır: &#FFC94D1.400.000 ⛃&f ve &#7FDBFF11.000 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ III&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF2&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel veya Ruh yetersiz. &8(&#FF5C5C✘&8)'
+  muhur_2_hazir:
+    material: ECHO_SHARD
+    slot: 40
+    priority: 18
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.1
+        para:
+          type: has money
+          amount: 1000000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '8100'
+    display_name: '&#E8C46A&l⚜ Kadim Mühür II &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fKalıcı yakılır: &#FFC94D1.000.000 ⛃&f ve &#7FDBFF8.100 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ II&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF1&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel ve Ruh miktarınız yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir sonraki mührü kırmak için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 1000000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '8100'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fBedel ve Ruh yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 1000000'
+    - '[console] souls take %player_name% 8100'
+    - '[console] lp user %player_name% permission set hs.muhur.2 true'
+    - '[console] lp user %player_name% meta setsuffix 60 " &#E8C46A⚜II"'
+    - '[broadcast] &r&8▸ &f%player_name% Kadim Mühür &#E8C46AII &fkırdı. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+  muhur_2_yetersiz:
+    material: GRAY_DYE
+    slot: 40
+    priority: 19
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.muhur.1
+    display_name: '&#E8C46A&l⚜ Kadim Mühür II &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fKalıcı yakılır: &#FFC94D1.000.000 ⛃&f ve &#7FDBFF8.100 ✧&f.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ II&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF1&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel veya Ruh yetersiz. &8(&#FF5C5C✘&8)'
+  muhur_1_hazir:
+    material: ECHO_SHARD
+    slot: 40
+    priority: 20
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.6
+        para:
+          type: has money
+          amount: 750000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '6000'
+    display_name: '&#E8C46A&l⚜ Kadim Mühür I &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fToplam &#FFC94D750.000 ⛃&f ve &#7FDBFF6.000 ✧&f yakılır.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ I&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF0&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel ve Ruh miktarınız yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&8▸ &7Uyarı &8› &fBedel geri alınamaz biçimde yakılır. &8(&#FFA94D⚠&8)'
+    - '&r&#5CFF8A➥ &fBir sonraki mührü kırmak için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 750000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '6000'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fBedel ve Ruh yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_PLAYER_LEVELUP'
+    - '[takemoney] 750000'
+    - '[console] souls take %player_name% 6000'
+    - '[console] lp user %player_name% permission set hs.muhur.1 true'
+    - '[console] lp user %player_name% meta setsuffix 60 " &#E8C46A⚜I"'
+    - '[broadcast] &r&8▸ &f%player_name% Kadim Mühür &#E8C46AI &fkırdı. &8(&#5CFF8A✔&8)'
+    - '[refresh]'
+  muhur_1_yetersiz:
+    material: GRAY_DYE
+    slot: 40
+    priority: 21
+    update: true
+    view_requirement:
+      requirements:
+        onceki:
+          type: has permission
+          permission: hs.cag.6
+    display_name: '&#E8C46A&l⚜ Kadim Mühür I &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ sonrasında kalıcı unvan kazandıran'
+    - '&r&8· &7prestij mührüdür; güç vermez, öne çıkarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fToplam &#FFC94D750.000 ⛃&f ve &#7FDBFF6.000 ✧&f yakılır.'
+    - '&r&8▸ &7Ödül &8› &fAdınızın yanında &#E8C46A⚜ I&f unvanı görünür.'
+    - '&r&8▸ &7Kırılan &8› &fToplam &#FF77FF10&f mühürden &#FF77FF0&f tanesi kırıldı.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fBedel veya Ruh yetersiz. &8(&#FF5C5C✘&8)'
+  muhur_kilit:
+    material: IRON_BARS
+    slot: 40
+    priority: 22
+    display_name: '&7&l⚜ Kadim Mühür &8(&7⛓&8)'
+    lore:
+    - '&r&8· &7Mühürler Kadim Çağ sonrasında kırılır'
+    - '&r&8· &7ve her biri kalıcı bir unvan kazandırır.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fKadim Çağ''a ulaşınca açılır. &8(&7⛓&8)'
+  rehber:
+    material: BOOK
+    slot: 38
+    priority: 1
+    display_name: '&#33EEBB&lEkonomi Rehberi'
+    lore:
+    - '&r&8· &7Fiyatlar gün içinde değişir; ne kadar sattığınız'
+    - '&r&8· &7ve sunucunun ne kadar aldığı fiyatları belirler.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lɴᴀsıʟ ᴏᴋᴜɴᴜʀ'
+    - '&r&8▸ &fHer satış, o günkü satış fiyatınızı düşürür.'
+    - '&r&8▸ &fBütün fiyatlar her gece &#FFD84D00:00&f''da yenilenir.'
+    - '&r&8▸ &fÇok alınan ürünlerin alış fiyatı da yükselir.'
+    - ' '
+    - '&r&8❖ &#33EEBB&löʟüᴍ'
+    - '&r&8▸ &fBakiyenizin &#FF77FF%3&f''ü yanar; üst sınır &#FFC94D30.000 ⛃&f.'
+  carsi:
+    material: EMERALD
+    slot: 42
+    priority: 1
+    display_name: '&#33EEBB&lÇarşı'
+    lore:
+    - '&r&8· &7Madenler, çiftlik, ormancılık, ganimet ve yapı'
+    - '&r&8· &7blokları dükkânlarını bu düğmeyle açarsınız.'
+    - ' '
+    - '&r&#5CFF8A➥ &fSunucu çarşısını açmak için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+    - '[sound] UI_BUTTON_CLICK'
+    - '[player] shop menu hs-carsi'
+  kapat:
+    material: BARRIER
+    slot: 49
+    priority: 1
+    display_name: '&#FF5C5C&lKapat'
+    lore:
+    - '&r&8· &7Menüyü kapatırsınız.'
+    left_click_commands:
+    - '[sound] UI_BUTTON_CLICK'
+    - '[close]'

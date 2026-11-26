@@ -1,0 +1,34 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (1000 → 70 ⛃, çağ 1) değişti.
+tasks:
+  place:
+    type: "blockplace"
+    amount: 128
+    block: OAK_TRAPDOOR
+display:
+  name: "&#33EEBB&lİnşaat ▪ Meşe Tuzak Kapısı III"
+  lore-normal:
+    - "&r&8· &7Yerleştirdiğiniz her uygun blok, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF128 &fMeşe Tuzak Kapısı yerleştirin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF3&7/&#FF77FF3&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF70 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:building42oaktrapdoor_task:place_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:building42oaktrapdoor_task:place_goal}_fullbar:&f% &#FF77FF{place:progress}&7/&#FF77FF128 &fyerleştirildi."
+  type: "OAK_TRAPDOOR"
+rewards:
+  - "eco give {player} 70"
+progress-placeholders:
+  '*': "&#FF77FF{place:progress}&7/&#FF77FF128 &fyerleştirildi"
+options:
+  category: "building"
+  requires:
+    - "building41oaktrapdoor"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 42

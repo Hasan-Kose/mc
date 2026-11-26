@@ -1,0 +1,25 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ DESTANSI SATIŞ ÇUBUĞU (C)
+#  Çarpan 0.9 < 1: kolaylık bedeli = enflasyon emici. Kullanım canlıdan (sınırsız).
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+display-item:
+  material: STICK
+  name: '&#33EEBB&lDestansı Satış Çubuğu'
+  lore:
+  - '&r&8· &7Sandığa sağ tıklayıp içindeki eşyaları satarsınız;'
+  - '&r&8· &7satışta dükkândaki güncel fiyatlar geçerlidir.'
+  - ' '
+  - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+  - '&r&8▸ &7Kesinti &8› &fKolaylık bedeli &#FF77FF%10&f olarak düşülür.'
+  - '&r&8▸ &7Kullanım &8› &fBu çubuğun kullanım sınırı yoktur.'
+  - ' '
+  - '&r&#33EEBB➥ &fSandıktaki eşyaları satmak için &#FF5C5Csağ tıklayın&7.'
+usage-times: -1
+multiplier: 0.9
+actions:
+  1:
+    type: sound
+    sound: block.amethyst_block.chime
+conditions: []

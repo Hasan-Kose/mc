@@ -1,0 +1,360 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'trade_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 1
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴀᴋᴀs ɪsᴛᴇɢɪ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size takas isteği'
+      - '&r&8· &7gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: settings.trade.disabled
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.trade.disabled false"
+      - "[player] axtrade toggle"
+      - "[refresh]"
+  'trade_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 1
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴀᴋᴀs ɪsᴛᴇɢɪ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size takas isteği'
+      - '&r&8· &7gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.trade.disabled true"
+      - "[player] axtrade toggle"
+      - "[refresh]"
+
+  'chatgames_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 10
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴏʜʙᴇᴛ ᴏʏᴜɴʟᴀʀı'
+    lore:
+      - '&r&8· &7Sohbette on beş dakikada bir çıkan ödüllü'
+      - '&r&8· &7oyunları görüp görmeyeceğinizi seçersiniz.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: settings.chatgames.disabled
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.chatgames.disabled false"
+      - "[player] chatgame toggle"
+      - "[refresh]"
+  'chatgames_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 10
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴏʜʙᴇᴛ ᴏʏᴜɴʟᴀʀı'
+    lore:
+      - '&r&8· &7Sohbette on beş dakikada bir çıkan ödüllü'
+      - '&r&8· &7oyunları görüp görmeyeceğinizi seçersiniz.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.chatgames.disabled true"
+      - "[player] chatgame toggle"
+      - "[refresh]"
+
+  'mentions_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴏʏᴜɴᴄᴜ ʙᴀʜsᴇᴛᴍᴇʟᴇʀɪ'
+    lore:
+      - '&r&8· &7Sohbette adınız geçtiğinde sesli bir'
+      - '&r&8· &7bildirim alıp almayacağınızı belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: settings.mentions.disabled
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.mentions.disabled false"
+      - "[player] interactivechat mentiontoggle"
+      - "[refresh]"
+  'mentions_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 19
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴏʏᴜɴᴄᴜ ʙᴀʜsᴇᴛᴍᴇʟᴇʀɪ'
+    lore:
+      - '&r&8· &7Sohbette adınız geçtiğinde sesli bir'
+      - '&r&8· &7bildirim alıp almayacağınızı belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.mentions.disabled true"
+      - "[player] interactivechat mentiontoggle"
+      - "[refresh]"
+
+  'teleport_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 28
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lışıɴʟᴀɴᴍᴀ ɪsᴛᴇɢɪ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size ışınlanma isteği'
+      - '&r&8· &7gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        check:
+          type: string equals ignorecase
+          input: "%essentials_is_teleport_enabled%"
+          output: "no"
+        permission:
+          type: "has permission"
+          permission: essentials.tptoggle
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] tptoggle"
+      - "[refresh]"
+  'teleport_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 28
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lışıɴʟᴀɴᴍᴀ ɪsᴛᴇɢɪ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size ışınlanma isteği'
+      - '&r&8· &7gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: essentials.tptoggle
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] tptoggle"
+      - "[refresh]"
+  'teleport_disabled1':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 28
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lışıɴʟᴀɴᴍᴀ ɪsᴛᴇɢɪ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size ışınlanma isteği'
+      - '&r&8· &7gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Erişim &8› &fBu ayar için rütbe gerekir. &8(&7⛓&8)'
+    click_commands:
+      - "[sound] ENTITY_VILLAGER_NO"
+      - "[message] &f Bu ayarı değiştirmek için bir rütbeniz olmalı. &8(&#FF5C5C✘&8)"
+      - "[refresh]"
+
+
+  'message_enabled':
+    material: PAPER
+    model_data: 60
+    amount: 1
+    slot: 37
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&löᴢᴇʟ ᴍᴇsᴀᴊʟᴀʀ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size özel mesaj'
+      - '&r&8· &7gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda kapalı. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen açmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: settings.message.disabled
+        permission1:
+          type: "has permission"
+          permission: essentials.msgtoggle
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.message.disabled false"
+      - "[player] msgtoggle"
+      - "[refresh]"
+  'message_disabled':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 37
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&löᴢᴇʟ ᴍᴇsᴀᴊʟᴀʀ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size özel mesaj'
+      - '&r&8· &7gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu ayarı hemen kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: essentials.msgtoggle
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set settings.message.disabled true"
+      - "[player] msgtoggle"
+      - "[refresh]"
+  'message_disabled1':
+    material: PAPER
+    model_data: 59
+    amount: 1
+    slot: 37
+    priority: 3
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&löᴢᴇʟ ᴍᴇsᴀᴊʟᴀʀ'
+    lore:
+      - '&r&8· &7Diğer oyuncuların size özel mesaj'
+      - '&r&8· &7gönderip gönderemeyeceğini belirler.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fBu ayar şu anda açık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Erişim &8› &fBu ayar için rütbe gerekir. &8(&7⛓&8)'
+    click_commands:
+      - "[sound] ENTITY_VILLAGER_NO"
+      - "[message] &f Bu ayarı değiştirmek için bir rütbeniz olmalı. &8(&#FF5C5C✘&8)"
+      - "[refresh]"
+
+
+
+
+
+  'scrollup':
+    material: PAPER
+    model_data: 62
+    amount: 1
+    slot: 8
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&lʏᴜᴋᴀʀı ᴋᴀʏᴅıʀ ↑'
+    lore:
+      - '&r&#5CFF8A➥ &fİlk sayfaya çıkmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] settings_1"
+  'scrolldown':
+    material: PAPER
+    model_data: 61
+    amount: 1
+    slot: 44
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&lᴀşᴀɢı ᴋᴀʏᴅıʀ ↓'
+    lore:
+      - '&r&#5CFF8A➥ &fÜçüncü sayfaya inmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] settings_3"

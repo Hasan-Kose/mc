@@ -1,0 +1,77 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ SİSTEM OLAYLARI
+#  İlk giriş, ölüm cezası, çağ kapıları.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+Events:
+  hs_ilk_giris:
+    type: player_join
+    conditions:
+    - '%player_has_permission_hs.cag.1% == no'
+    actions:
+      default:
+      - 'console_command: lp user %player% parent add cag-1'
+      - 'wait: 2'
+      - 'message: &r        &8&m                                                            '
+      - 'message: &r                          &#33EEBB&lʜᴀʀᴅ sᴜʀᴠɪᴠᴀʟ'
+      - 'message: &r           &7Burada her eşyanın bir emek bedeli vardır.'
+      - 'message: &r          &7İlerlemenizi görmek için &f/cag &7komutunu yazın.'
+      - 'message: &r        &8&m                                                            '
+      - 'playsound: BLOCK_NOTE_BLOCK_PLING;10;1'
+  hs_olum_cezasi:
+    type: player_death
+    conditions:
+    - '%player_world% == world or %player_world% == world_nether or %player_world% == world_the_end'
+    - '%killer_type% != PLAYER'
+    - '%vault_eco_balance% >= 1000'
+    - '%vault_eco_balance% >= 1000000 execute tavan'
+    actions:
+      default:
+      - 'console_command: eco take %player% %math_0_{vault_eco_balance}*0.03%'
+      - 'message: &8[&#FFA94D&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fÖlüm bedeli olarak bakiyenizin &#FF77FF%3&f''ü yandı. &8(&#FFA94D⚠&8)'
+      - 'playsound: BLOCK_BELL_USE;10;1'
+      tavan:
+      - 'console_command: eco take %player% 30000'
+      - 'message: &8[&#FFA94D&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fÖlüm bedeli olarak &#FFC94D30.000 ⛃&f yandı. &8(&#FFA94D⚠&8)'
+      - 'playsound: BLOCK_BELL_USE;10;1'
+  hs_kapi_nether:
+    type: player_teleport
+    conditions:
+    - '%to_world% == world_nether'
+    - '%player_has_permission_hs.cag.3% == no'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'actionbar: &fNether kapısı, &#D8D8D8◆ Demir Çağı &file açılır. &8(&7⛓&8);60'
+      - 'playsound: ENTITY_VILLAGER_NO;10;1'
+  hs_kapi_end:
+    type: player_teleport
+    conditions:
+    - '%to_world% == world_the_end'
+    - '%player_has_permission_hs.cag.5% == no'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'actionbar: &fEnd kapısı, &#B08FA0⬢ Netherit Çağı &file açılır. &8(&7⛓&8);60'
+      - 'playsound: ENTITY_VILLAGER_NO;10;1'
+  hs_kapi_zindan1:
+    type: player_teleport
+    conditions:
+    - '%to_world% == dungeon1'
+    - '%player_has_permission_hs.cag.4% == no'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'actionbar: &fZindan I, &#5CE6E6⬥ Elmas Çağı &file açılır. &8(&7⛓&8);60'
+      - 'playsound: ENTITY_VILLAGER_NO;10;1'
+  hs_kapi_zindan2:
+    type: player_teleport
+    conditions:
+    - '%to_world% == dungeon2'
+    - '%player_has_permission_hs.cag.5% == no'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'actionbar: &fZindan II, &#B08FA0⬢ Netherit Çağı &file açılır. &8(&7⛓&8);60'
+      - 'playsound: ENTITY_VILLAGER_NO;10;1'

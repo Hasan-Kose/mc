@@ -1,0 +1,44 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca %math% ödeme ifadeleri yeni meslek
+# denklemine ve taban değerlerine çevrildi (J6). Tasarımla eklenen girdiler menüde gösterilmez.
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'info1':
+    material: FISHING_ROD
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lʙᴀʟıᴋçıʟıᴋ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Sıradan &8› &#FF77FF%math_2_3.7*(1+0.6*{jobsr_user_jlevel_fisherman}/({jobsr_user_jlevel_fisherman}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_fisherman}/({jobsr_user_jlevel_fisherman}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_60.63*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Nadir &8› &#FF77FF%math_2_4.94*(1+0.6*{jobsr_user_jlevel_fisherman}/({jobsr_user_jlevel_fisherman}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.23*(1+0.6*{jobsr_user_jlevel_fisherman}/({jobsr_user_jlevel_fisherman}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_80.84*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Destansı &8› &#FF77FF%math_2_5.43*(1+0.6*{jobsr_user_jlevel_fisherman}/({jobsr_user_jlevel_fisherman}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.36*(1+0.6*{jobsr_user_jlevel_fisherman}/({jobsr_user_jlevel_fisherman}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_88.92*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Efsanevi &8› &#FF77FF%math_2_6.17*(1+0.6*{jobsr_user_jlevel_fisherman}/({jobsr_user_jlevel_fisherman}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.54*(1+0.6*{jobsr_user_jlevel_fisherman}/({jobsr_user_jlevel_fisherman}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_101.05*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+
+  'back':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 40
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] fisherman_job"

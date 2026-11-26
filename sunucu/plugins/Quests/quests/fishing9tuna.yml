@@ -1,0 +1,34 @@
+tasks:
+  fish:
+    type: "evenmorefish_fishing"
+    amount: 35
+    rarity: "Common"
+    fish: "Tuna"
+display:
+  name: "&#33EEBB&lBalıkçılık ▪ Ton Balığı II"
+  lore-normal:
+    - "&r&8· &7Oltayla tuttuğunuz her uygun balık"
+    - "&r&8· &7ilerlemenize anında eklenip sayılır."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF35 &fTon Balığı tutun."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF2&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:fishing9tuna_task:fish_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:fishing9tuna_task:fish_goal}_fullbar:&f% &#FF77FF{fish:progress}&7/&#FF77FF35 &ftutuldu."
+  type: "COD"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{fish:progress}&7/&#FF77FF35 &ftutuldu"
+options:
+  category: "fishing"
+  requires:
+    - "fishing8tuna"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 9

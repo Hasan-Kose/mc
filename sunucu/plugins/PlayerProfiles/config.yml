@@ -1,0 +1,126 @@
+# Configuration Explanation:
+# (options)
+#   (disableNPC) Should we disable viewing the NPC's profile?
+#   (disableInCombat)
+#     (enabled) Should we prevent player from opening profile while in combat?
+#     (message) The message that will be sent if player trying to open profile while in combat
+#   (shiftClick) Should player open profile by shift clicking?
+#                If disabled, right click will open player profile
+options:
+  disableNPC: true
+  disableInCombat:
+    enabled: true
+    message: '&f &#33EEBB&lᴘʀᴏғɪʟ &8┃ &fSavaş esnasında oyuncu profili açamazsınız. &8(&#FF5C5C✘&8)'
+  shiftClick: true
+
+# This feature is to auto update the placeholder on every item
+# Configuration Explanation:
+# (autoRefresh)
+#   (enabled) Should we enabled this feature?
+#   (refreshEvery) How often should we update the item? (Time is in ticks - 20 ticks = 1 second)
+autoRefresh:
+  enabled: true
+  refreshEvery: 20
+
+# This feature is to give player cooldown to open profiles
+# (cooldown)
+#   (enabled) Should we enable this feature?
+#   (duration) How long is the cooldown? (Time in second)
+#   (message) Message that will be sent if player trying to open profile while on cooldown
+cooldown:
+  enabled: false
+  duration: 3
+  message: '{prefix}&7Yeni bir profil açmadan önce &#FFD84D{time} &7saniye bekleyin.
+    &8(&#FFD84D⌛&8)'
+
+# Aliases for commands in this plugin
+# Configuration Explanation:
+# (commandAliases)
+#   (playerProfiles) Aliases for /playerprofiles command (main command)
+#   (profile) Aliases for /profile command
+#   (lockProfile) Aliases for /lockprofile command
+#   (unlockProfile) Aliases for /unlockprofile command
+commandAliases:
+  playerProfiles:
+  - playerprofile
+  - playerp
+  - pp
+  profile:
+  - viewprofile
+  - p
+  lockProfile:
+  - profilelock
+  - lock
+  unlockProfile:
+  - profileunlock
+  - unlock
+
+# If the world name is in the list and players location is inside
+# the world that are on the list, player are unable to open any player profiles
+# Note: The world name is case sensitive
+disabledWorlds:
+  message: '{prefix}&fBulunduğunuz dünyada oyuncu profili görüntülenemez. &8(&#FF5C5C✘&8)'
+  worlds:
+  - pvpWorld
+  - testWorld
+
+# If the region name is in this list, player are unable to
+# open other's player profile with condition if the player/others location
+# is inside the disable regions (the region name is case-sensitive)
+disabledRegions:
+  playerInDisabledRegionMessage: '{prefix}&fBulunduğunuz bölgede oyuncu profili açamazsınız.
+    &8(&#FF5C5C✘&8)'
+  targetInDisabledRegionMessage: '{prefix}&fHedef oyuncu profil görüntülemeye kapalı
+    bir bölgededir. &8(&#FF5C5C✘&8)'
+  regions:
+  - disabledRegions
+  - pvp
+
+# This feature is to check between player1 (the player) and player2 (the target) location distance
+# if the distance is greater than the configured distance - player1 will close the profile inventory
+# Configuration Explanation:
+# (distanceCheck)
+#   (enabled) Should we enabled this feature?
+#   (distance) The maximum distance (number is in blocks)
+#   (tooFarMessage) Message if the distance is greater than the configured distance
+distanceCheck:
+  enabled: false
+  distance: 30
+  tooFarMessage: '{prefix}&f{player} &7adlı oyuncu profilini incelemek için çok uzaktadır.
+    &8(&#FFA94D⚠&8)'
+
+sounds:
+  onProfileOpen:
+    enabled: false
+    sound: UI_BUTTON_CLICK
+    volume: 1
+    pitch: 1
+
+messages:
+  prefix: '&#33EEBB&lᴘʀᴏғɪʟ &8┃ '
+  noPermission: '&f &#33EEBB&lᴘʀᴏғɪʟ &8┃ &fBu işlemi gerçekleştirmek için yetkiniz
+    yok. &8(&#FF5C5C✘&8)'
+  reload: '{prefix}&fProfil yapılandırması ve menüler başarıyla yenilendi. &8(&#5CFF8A✔&8)'
+  invalidPlayer: '&f &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{player} &7adlı oyuncu şu anda çevrimiçi
+    değildir. &8(&#FF5C5C✘&8)'
+  targetProfileLocked: '{prefix}&fGörüntülemek istediğiniz oyuncunun profili kilitlidir.
+    &8(&#777777⛓&8)'
+  lockProfile: '{prefix}&fProfil görünümünüzü diğer oyunculara karşı kilitlediniz. &8(&#5CFF8A✔&8)'
+  lockProfileOthers: '{prefix}&f{player} &7adlı oyuncunun profilini başarıyla kilitlediniz.
+    &8(&#5CFF8A✔&8)'
+  unlockProfile: '{prefix}&fProfil görünümünüzü tüm oyuncuların erişimine açtınız. &8(&#5CFF8A✔&8)'
+  unlockProfileOthers: '{prefix}&f{player} &7adlı oyuncunun profil kilidini başarıyla
+    açtınız. &8(&#5CFF8A✔&8)'
+  invalidGUIName: '{prefix}&f{gui} &7adında bir profil menüsü bulunamadı. &8(&7Liste
+    &8› &f/pp listgui&8) &8(&#FF5C5C✘&8)'
+  listGUI: '{prefix}&7Kayıtlı profil menüleri &8› &f{gui}. &8(&#5CC8FFℹ&8)'
+  help:
+  - ' '
+  - '&8❖ &#33EEBB&lᴏʏᴜɴᴄᴜ ᴘʀᴏғɪʟɪ ᴋᴏᴍᴜᴛ ʀᴇʜʙᴇʀɪ'
+  - '&8· &7Kendi profilinizi yönetmek veya diğer oyuncuların'
+  - '&8· &7istatistiklerini incelemek için komutları kullanın.'
+  - ' '
+  - '&8▸ &f/profile [oyuncu] &8› &7Seçilen oyuncunun profil menüsünü açar.'
+  - '&8▸ &f/lockprofile &8› &7Profilinizi diğer oyunculara karşı kilitler.'
+  - '&8▸ &f/unlockprofile &8› &7Kilitli olan profilinizi ziyarete açar.'
+  - ' '

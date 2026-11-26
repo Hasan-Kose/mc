@@ -1,0 +1,55 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ JOBS generalConfig.yml YAMASI
+#  Aşağıdaki anahtarları mevcut generalConfig.yml içinde güncelleyin.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+
+# Anahtarlar ve harf durumu Jobs 5.2.6.6 ile doğrulandı (Taxes/DynamicPayment: küçük "use",
+# Limit.Money: büyük "Use"). Bukkit YAML harf duyarlıdır; "Use" yazılırsa vergi devreye girmez.
+
+# max-jobs  →  Varsayılan 2; Demir Çağı (hs.cag.3) ile 3. meslek açılır (LuckPerms: jobs.max.3)
+max-jobs: 2
+
+# Spawner yakınında ödeme açık kalır; oran LuckPerms izniyle düşürülür:
+#   jobs.nearspawner.-0.85  → ödemenin %15'i (kurulum/luckperms_komutlari.txt)
+enable-pay-near-spawner: true
+
+Economy:
+  Taxes:
+    use: true
+    # Kesinti oyuncunun ödemesinden alınır ve hiçbir hesaba aktarılmaz → saf para yutağı
+    AccountName: Server
+    Amount: 8.0
+    TransferToServerAccount: false
+    TakeFromPlayersPayment: true
+  Limit:
+    Money:
+      Use: true
+      StopWithExp: false
+      # Saatlik para tavanı: 800 + 21 × toplam meslek seviyesi
+      MoneyLimit: 800+21*totallevel
+      TimeLimit: 3600
+      AnnouncementDelay: 30
+  DynamicPayment:
+    use: true
+    equation: totalworkers / totaljobs / jobstotalplayers - 1
+    MaxPenalty: 30.0
+    MaxBonus: 30.0
+
+ExploitProtections:
+  General:
+    PlaceAndBreak:
+      Enabled: true
+      # Yerleştirilen blok bu süre boyunca ödeme vermez (yerleştir-kır istismarı).
+      # Jobs üst sınırları: Place 900 sn, Break 60 sn. Daha uzun koruma
+      # restrictedBlocks.yml → blocksTimer içinde blok bazında tanımlanır (-1 = kalıcı).
+      GlobalBlockTimer:
+        Place:
+          Use: true
+          Timer: 900
+        Break:
+          Use: true
+          Timer: 60
+      # İpek dokunuşla kırılan restrictedBlocks blokları ödeme vermez
+      SilkTouchProtection: true

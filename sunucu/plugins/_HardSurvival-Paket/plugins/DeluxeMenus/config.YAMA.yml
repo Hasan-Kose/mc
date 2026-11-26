@@ -1,0 +1,14 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ DELUXEMENUS config.yml YAMASI
+#  Aşağıdaki kayıtları canlı config.yml → gui_menus: altına EKLEYİN (üzerine yazmayın).
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+#  Canlı dosyada 188 kayıt var; hiçbiri değiştirilmez.
+gui_menus:
+  caglar:
+    file: hardsurvival/caglar.yml
+  kadim_tezgah:
+    file: hardsurvival/kadim_tezgah.yml
+  rehber:
+    file: hardsurvival/rehber.yml

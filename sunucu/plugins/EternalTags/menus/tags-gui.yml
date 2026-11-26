@@ -1,0 +1,159 @@
+# pre-title - The title of the GUI before the page numbers are loaded
+# title - The title of the GUI
+# rows - The amount of rows in the GUI
+# sort-type - The type of sorting to use in the GUI [ALPHABETICAL, CUSTOM, NONE, RANDOM]
+# favourite-first - Whether to show favourite tags first
+# add-all-tags - Whether to add all tags to the GUI (Favourite tags will be shown first, Then the player's tags, Then the remaining tags)
+# description-format - The format of the %description% placeholder
+# scrolling-gui - Whether to use a scrolling GUI
+# scrolling-type - The type of scrolling for the GUI [HORIZONTAL, VERTICAL]
+# update-title - Whether to update the title of the GUI on load, If this is set to false, the title will be the "pre-title" option until the page is changed.
+# add-pages-asynchronously - Whether to add pages asynchronously (This will improve performance, however, it may take a few seconds for the GUI to load)
+#
+# The general options for the customising itemstacks.
+#  
+# material - The material of the reward.
+# amount - The amount of the reward.
+# name - The name of the reward.
+# lore - The logre of the reward, You can use the %description% placeholder to add the description of the tag.
+# glow - Whether the reward item should glow.
+# texture - The base64 texture of the reward item (Only for skulls), You can also use hdbLoader to load a texture if you have HeadDatabase installed.
+# potion-color - The color of the potion reward. (Only for potions)
+# model-data - The model data of the reward item. (Requires texture packs)
+# owner - The uuid of the player for the reward item (Only for skulls)
+# flags - The item flags for the reward item.
+# enchants - The enchantments for the reward item.
+#  
+# Icon Actions
+#  
+# Actions is an optional configuration option that can replace an item's functionality with a new one.
+# Available Actions: [BROADCAST, CLOSE, CONSOLE, MESSAGE, PLAYER, SOUND]
+# These actions can be defined in the `commands` section of the item, They require a ClickType to be defined.
+# Available ClickTypes: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/inventory/ClickType.html
+# Here is an example of how to use actions:
+# commands:
+#  LEFT:
+#    - '[message] You clicked the left button!'
+
+#  RIGHT:
+#    - '[message] You clicked the right button!'
+
+#  MIDDLE:
+#    - '[console] ban %player_name%'
+
+# GUI Settings
+gui-settings:
+  pre-title: '&8ᴇᴛɪᴋᴇᴛʟᴇʀ ʏüᴋʟᴇɴɪʏᴏʀ...'
+  title: '&8ᴇᴛɪᴋᴇᴛ ʟɪsᴛᴇsɪ | %page%/%total%'
+  rows: 5
+  sort-type: CUSTOM
+  favourite-first: true
+  add-all-tags: false
+  description-format: '&r&8· &7'
+  scrolling-gui: false
+  scrolling-type: HORIZONTAL
+  update-title: true
+  add-pages-asynchronously: true
+
+# Tag Item - The item that represents each tag in the GUI
+tag-item:
+  material: NAME_TAG
+  amount: 1
+  name: '%tag%'
+  lore:
+    - '&r&8· &7Kilidini açtığınız özel bir sohbet etiketidir.'
+    - '&r&8· &7Etiketi sohbet adınızın önünde kullanın.'
+    - ' '
+    - '&r&8❖ #00B4DB&lɪşʟᴇᴍʟᴇʀ'
+    - '&r#00B4DB➥ &fEtiketi etkinleştirmek için #00B4DBsol tıklayın&7.'
+    - '&r#00B4DB➥ &fFavorilere eklemek için #00B4DBshift + tıklayın&7.'
+  glow: true
+
+# Next Page Item - Changes the current page to the next page 
+next-page:
+  material: SPECTRAL_ARROW
+  name: '#00B4DB&lSonraki Sayfa'
+  lore:
+    - '&r&8· &7Bir sonraki sayfaya geçersiniz.'
+    - ' '
+    - '&r#00B4DB➥ &fİlerlemek için #00B4DBsol tıklayın&7.'
+  slot: 41
+
+# Previous Page Item - Changes the current page to the previous page
+previous-page:
+  material: SPECTRAL_ARROW
+  name: '#00B4DB&lÖnceki Sayfa'
+  lore:
+    - '&r&8· &7Bir önceki sayfaya dönersiniz.'
+    - ' '
+    - '&r#00B4DB➥ &fDönmek için #00B4DBsol tıklayın&7.'
+  slot: 39
+
+# Clear Tag Item - Clears the player's active tag
+clear-tag:
+  enabled: true
+  material: PLAYER_HEAD
+  name: '#00B4DB&lEtiketi Kaldır'
+  lore:
+    - '&r&8· &7Sohbette görünen etkin etiketi kaldırır.'
+    - '&r&8· &7Seçiminizi dilediğiniz an sıfırlayabilirsiniz.'
+    - ' '
+    - '&r&8❖ #00B4DB&lᴅᴜʀᴜᴍ ʙɪʟɢɪsɪ'
+    - '&r&8▸ &7Güncel Seçim &8› #00B4DB%eternaltags_tag_formatted% &fadlı etiket.'
+    - ' '
+    - '&r#00B4DB➥ &fEtiketi kaldırmak için #00B4DBsol tıklayın&7.'
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTljZGI5YWYzOGNmNDFkYWE1M2JjOGNkYTc2NjVjNTA5NjMyZDE0ZTY3OGYwZjE5ZjI2M2Y0NmU1NDFkOGEzMCJ9fX0=
+  slot: 37
+
+# Search Item - Allows the player to search for tags
+search:
+  enabled: true
+  material: OAK_SIGN
+  name: '#00B4DB&lEtiket Ara'
+  lore:
+    - '&r&8· &7Kayıtlı etiketler içinde isimle arama yapar.'
+    - '&r&8· &7Aradığınız etiketi isimle kolayca bulabilirsiniz.'
+    - ' '
+    - '&r#00B4DB➥ &fEtiket araması başlatmak için #00B4DBsol tıklayın&7.'
+  slot: 40
+
+# Favourites Tag Item - Shows the player's favourite tags
+favorite-tags:
+  enabled: true
+  material: PLAYER_HEAD
+  name: '#00B4DB&lFavori Etiketler'
+  lore:
+    - '&r&8· &7Favorilerinize eklediğiniz etiketleri listeler.'
+    - '&r&8· &7Seçili etiketlerinize buradan erişebilirsiniz.'
+    - ' '
+    - '&r#00B4DB➥ &fFavori menüsünü açmak için #00B4DBsol tıklayın&7.'
+  texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDVjNmRjMmJiZjUxYzM2Y2ZjNzcxNDU4NWE2YTU2ODNlZjJiMTRkNDdkOGZmNzE0NjU0YTg5M2Y1ZGE2MjIifX19
+  slot: 43
+
+# Extra Items - Allows you to add extra items to the GUI [These are placed in the gui first] 
+extra-items:
+  info-item:
+    enabled: true
+    material: BOOK
+    name: '#00B4DB&lEtiket Listesi'
+    lore:
+      - '&r&8· &7Kullanıma açık olan tüm etiketleri listeler.'
+      - '&r&8· &7İstediğiniz etiketi kolayca seçebilirsiniz.'
+    slot: 4
+  border-item:
+    enabled: true
+    material: GRAY_STAINED_GLASS_PANE
+    name: ' '
+    slots:
+      - 0-3
+      - 5-8
+      - 9
+      - 17
+      - 18
+      - 26
+      - 27
+      - 35
+      - 36
+      - 38
+      - 42
+      - 44

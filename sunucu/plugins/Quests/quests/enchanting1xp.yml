@@ -1,0 +1,30 @@
+tasks:
+  enchant:
+    type: "expearn"
+    amount: 100
+display:
+  name: "&#33EEBB&lBüyücülük ▪ XP Kazan I"
+  lore-normal:
+    - "&r&8· &7Herhangi bir yoldan topladığınız her"
+    - "&r&8· &7deneyim puanı ilerlemenize eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF100 &fdeneyim puanı kazanın."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF3&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF250 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:enchanting1xp_task:enchant_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:enchanting1xp_task:enchant_goal}_fullbar:&f% &#FF77FF{enchant:progress}&7/&#FF77FF100 &fpuan kazanıldı."
+  type: "EXPERIENCE_BOTTLE"
+rewards:
+  - "eco give {player} 250"
+progress-placeholders:
+  '*': "&#FF77FF{enchant:progress}&7/&#FF77FF100 &fpuan kazanıldı"
+options:
+  category: "enchanting"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 1

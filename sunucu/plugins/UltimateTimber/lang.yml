@@ -1,0 +1,40 @@
+# ═══════════════════════════════════════════════════════════
+#  UltimateTimber — GRAINLORD Türkçe dil dosyası (resmî dil)
+#  Biçim: MiniMessage. <prefix> aşağıdaki ön eki ekler.
+#  <player>, <type> ve <id> eklentinin doldurduğu değişkenlerdir; silmeyin.
+# ═══════════════════════════════════════════════════════════
+
+Custom Placeholders:
+  prefix: "<b><gradient:#FFD84D:#FFD27A>ɢʀᴀɪɴʟᴏʀᴅ</gradient></b> <dark_gray>›</dark_gray> <white>"
+
+Command:
+  Help:
+    Header: "  <dark_gray><st>                                                                      </st></dark_gray><newline>                    <#33EEBB>❖</#33EEBB> <b><#33EEBB>ᴀɢᴀç ᴅᴇᴠɪʀᴍᴇ ʏᴀʀᴅɪᴍɪ</#33EEBB></b> <#33EEBB>❖</#33EEBB>"
+    Toggle: " <white>/ut toggle</white> <dark_gray>›</dark_gray> <gray>Ağaç devirme modunu açar veya kapatır.</gray>"
+    Give: " <white>/ut give <oyuncu></white> <dark_gray>›</dark_gray> <gray>Oyuncuya Orman baltası verir.</gray>"
+    Leaderboard: " <white>/ut leaderboard spawn <tür></white> <dark_gray>›</dark_gray> <gray>Sıralama hologramı kurar.</gray>"
+    Reload: " <white>/ut reload</white> <dark_gray>›</dark_gray> <gray>Yapılandırmayı yeniden yükler.</gray><newline>  <dark_gray><st>                                                                      </st></dark_gray>"
+  Toggle:
+    Enabled: "<prefix> <white>Ağaç devirme modu açıldı; kütük kırıldığında ağaç devrilir.</white> <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+    Disabled: "<prefix> <white>Ağaç devirme modu kapatıldı; kütükler tek tek kırılır.</white> <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+  Give:
+    Given: "<prefix> <white>Orman baltası <#33EEBB><player></#33EEBB> adlı oyuncuya verildi.</white> <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+    No Axe: "<prefix> <white>Orman baltası yüklenemedi; config.yml dosyasını inceleyin.</white> <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+  Reload:
+    Reloaded: "<prefix> <white>Yapılandırma ve dil dosyası yeniden yüklendi.</white> <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+  Leaderboard:
+    Spawned: "<prefix> <white><#33EEBB><type></#33EEBB> sıralama hologramı kuruldu.</white> <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+    Already Exists: "<prefix> <white><#33EEBB><type></#33EEBB> sıralama hologramı zaten kurulu.</white> <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+    Removed: "<prefix> <white><#33EEBB><type></#33EEBB> sıralama hologramı kaldırıldı.</white> <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>"
+    Not Found: "<prefix> <white>Bu türde bir sıralama hologramı bulunamadı.</white> <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+    Invalid Type: "<prefix> <white>Geçersiz tür: blocks, trees, logs veya leaves yazın.</white> <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+    Disabled: "<prefix> <white>İstatistikler kapalı olduğundan hologram kurulamaz.</white> <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+
+Event:
+  On Cooldown: "<prefix> <white>Yeni bir ağaç devirmek için kısa bir süre bekleyin.</white> <dark_gray>(<#FFD84D>⌛</#FFD84D>)</dark_gray>"
+
+General:
+  Invalid Command Sender: "<prefix> <white>Bu komutu çalıştıramazsınız.</white> <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+  Player Only Command: "<prefix> <white>Bu komut yalnızca oyun içinden kullanılabilir.</white> <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+  Console Only Command: "<prefix> <white>Bu komut yalnızca konsoldan kullanılabilir.</white> <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"
+  No Permission: "<prefix> <white>Bunun için yetkiniz yok.</white> <dark_gray>(<#FF5C5C>✘</#FF5C5C>)</dark_gray>"

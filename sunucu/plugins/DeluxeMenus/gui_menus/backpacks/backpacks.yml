@@ -1,0 +1,284 @@
+menu_title: '&f七七七七七七七七七七七七七七七七七七七七七'
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  # ─────────────────────────────────────────────
+  #  KÜÇÜK SIRT ÇANTASI · 9 yuva · 1.800 akçe
+  #  priority 1 = yeterli bakiye, priority 2 = yetersiz bakiye
+  # ─────────────────────────────────────────────
+  'small_backpack_purchase':
+    material: PAPER
+    model_data: 1
+    amount: 1
+    slot: 11
+    priority: 1
+    tooltip_style: backpacks/small_backpack
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    view_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 1800'
+    lore:
+      - '&r&8· &7Az sayıda eşya taşımak isteyenler için uygun'
+      - '&r&8· &7bir sırt çantasıdır; ek depolama alanı sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &7Boyut &8› &#FF77FF9 &fyuva, tek sıralık depolama alanı.'
+      - '&r&8▸ &7Takma &8› &fDiğer elinize alarak takabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙᴇᴅᴇʟ'
+      - '&r&8▸ &7Fiyat &8› &#FFC94D1.800 ⛃ &fakçe, tek seferlik ödenir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FFC94D%vault_eco_balance% ⛃ &fakçe bulunuyor. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Sonraki Kademe &8› &fOrta çanta, 27 yuva.'
+      - ' '
+      - '&r&7&o"Küçük bir sırt, uzun bir yolun ilk adımıdır."'
+      - '&r&#5CFF8A➥ &fÇantayı hemen satın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 1800'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] backpack give 1 %player_name%"
+      - "[console] eco take %player_name% 1800"
+      - "[message] &f &#badc58Küçük &fsırt çantası satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'small_backpack_purchase_yetersiz':
+    material: PAPER
+    model_data: 1
+    amount: 1
+    slot: 11
+    priority: 2
+    tooltip_style: backpacks/small_backpack
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Az sayıda eşya taşımak isteyenler için uygun'
+      - '&r&8· &7bir sırt çantasıdır; ek depolama alanı sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &7Boyut &8› &#FF77FF9 &fyuva, tek sıralık depolama alanı.'
+      - '&r&8▸ &7Takma &8› &fDiğer elinize alarak takabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙᴇᴅᴇʟ'
+      - '&r&8▸ &7Fiyat &8› &#FFC94D1.800 ⛃ &fakçe, tek seferlik ödenir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FFC94D%vault_eco_balance% ⛃ &fakçe bulunuyor. &8(&#FF5C5C✘&8)'
+      - '&r&8▸ &7Sonraki Kademe &8› &fOrta çanta, 27 yuva.'
+      - ' '
+      - '&r&7&o"Küçük bir sırt, uzun bir yolun ilk adımıdır."'
+      - '&r&fSatın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)'
+    click_commands:
+      - "[sound] ENTITY_VILLAGER_NO"
+      - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+      - "[close]"
+
+  # ─────────────────────────────────────────────
+  #  ORTA SIRT ÇANTASI · 27 yuva · 3.200 akçe
+  # ─────────────────────────────────────────────
+  'medium_backpack_purchase':
+    material: PAPER
+    model_data: 2
+    amount: 1
+    slot: 13
+    priority: 1
+    tooltip_style: backpacks/medium_backpack
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    view_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 3200'
+    lore:
+      - '&r&8· &7Epeyce eşya taşımak isteyenler için uygun bir'
+      - '&r&8· &7sırt çantasıdır; geniş depolama alanı sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &7Boyut &8› &#FF77FF27 &fyuva, üç sıralık depolama alanı.'
+      - '&r&8▸ &7Takma &8› &fDiğer elinize alarak takabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙᴇᴅᴇʟ'
+      - '&r&8▸ &7Fiyat &8› &#FFC94D3.200 ⛃ &fakçe, tek seferlik ödenir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FFC94D%vault_eco_balance% ⛃ &fakçe bulunuyor. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Sonraki Kademe &8› &fBüyük çanta, 54 yuva.'
+      - ' '
+      - '&r&7&o"Yolu uzayan, yükünü sırtında taşımayı öğrenir."'
+      - '&r&#5CFF8A➥ &fÇantayı hemen satın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 3200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] backpack give 2 %player_name%"
+      - "[console] eco take %player_name% 3200"
+      - "[message] &f &#badc58Orta &fsırt çantası satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'medium_backpack_purchase_yetersiz':
+    material: PAPER
+    model_data: 2
+    amount: 1
+    slot: 13
+    priority: 2
+    tooltip_style: backpacks/medium_backpack
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Epeyce eşya taşımak isteyenler için uygun bir'
+      - '&r&8· &7sırt çantasıdır; geniş depolama alanı sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &7Boyut &8› &#FF77FF27 &fyuva, üç sıralık depolama alanı.'
+      - '&r&8▸ &7Takma &8› &fDiğer elinize alarak takabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙᴇᴅᴇʟ'
+      - '&r&8▸ &7Fiyat &8› &#FFC94D3.200 ⛃ &fakçe, tek seferlik ödenir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FFC94D%vault_eco_balance% ⛃ &fakçe bulunuyor. &8(&#FF5C5C✘&8)'
+      - '&r&8▸ &7Sonraki Kademe &8› &fBüyük çanta, 54 yuva.'
+      - ' '
+      - '&r&7&o"Yolu uzayan, yükünü sırtında taşımayı öğrenir."'
+      - '&r&fSatın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)'
+    click_commands:
+      - "[sound] ENTITY_VILLAGER_NO"
+      - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+      - "[close]"
+
+  # ─────────────────────────────────────────────
+  #  BÜYÜK SIRT ÇANTASI · 54 yuva · 50 altın
+  # ─────────────────────────────────────────────
+  'large_backpack_purchase':
+    material: PAPER
+    model_data: 3
+    amount: 1
+    slot: 15
+    priority: 1
+    tooltip_style: backpacks/large_backpack
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    view_requirement:
+      requirements:
+        coins:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 50'
+    lore:
+      - '&r&8· &7Çok sayıda eşya taşımak isteyenler için uygun'
+      - '&r&8· &7bir sırt çantasıdır; en geniş depolamayı sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &7Boyut &8› &#FF77FF54 &fyuva, altı sıralık depolama alanı.'
+      - '&r&8▸ &7Takma &8› &fDiğer elinize alarak takabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙᴇᴅᴇʟ'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &faltın, tek seferlik olarak ödenir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın bulunuyor. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Altın &8› &fMağaza sayfasından satın alınır. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&7&o"Büyük seferlerin yükü, geniş bir sırtta taşınır."'
+      - '&r&#5CFF8A➥ &fÇantayı hemen satın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        coins:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 50'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] backpack give 3 %player_name%"
+      - "[console] coins take %player_name% 50"
+      - "[message] &f &#badc58Büyük &fsırt çantası satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'large_backpack_purchase_yetersiz':
+    material: PAPER
+    model_data: 3
+    amount: 1
+    slot: 15
+    priority: 2
+    tooltip_style: backpacks/large_backpack
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Çok sayıda eşya taşımak isteyenler için uygun'
+      - '&r&8· &7bir sırt çantasıdır; en geniş depolamayı sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪçᴇʀɪᴋ'
+      - '&r&8▸ &7Boyut &8› &#FF77FF54 &fyuva, altı sıralık depolama alanı.'
+      - '&r&8▸ &7Takma &8› &fDiğer elinize alarak takabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙᴇᴅᴇʟ'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &faltın, tek seferlik olarak ödenir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın bulunuyor. &8(&#FF5C5C✘&8)'
+      - '&r&8▸ &7Altın &8› &fMağaza sayfasından satın alınır. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&7&o"Büyük seferlerin yükü, geniş bir sırtta taşınır."'
+      - '&r&fSatın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)'
+    click_commands:
+      - "[sound] ENTITY_VILLAGER_NO"
+      - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+      - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+      - "[close]"
+
+  # ─────────────────────────────────────────────
+  #  BİLGİ
+  # ─────────────────────────────────────────────
+  'info':
+    material: PAPER
+    model_data: 51
+    amount: 1
+    slot: 26
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#aa7046&lɴᴀsıʟ ᴛᴀᴋıʟıʀ'
+    lore:
+      - '&r&8· &7Sırt çantası, envanterinize ek depolama'
+      - '&r&8· &7alanı kazandıran taşınabilir bir eşyadır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴛᴀᴋıʟıʀ'
+      - '&r&8▸ &fSatın alınan çanta envanterinize verilir.'
+      - '&r&8▸ &fÇantayı diğer elinize alarak takabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙɪʟɢɪʟᴇʀ'
+      - '&r&8▸ &7Boyutlar &8› &#FF77FF9&f, &#FF77FF27 &fve &#FF77FF54 &fyuvalık üç çanta.'
+      - '&r&8▸ &7Ödeme &8› &fKüçük ve orta akçe, büyük altın ile.'

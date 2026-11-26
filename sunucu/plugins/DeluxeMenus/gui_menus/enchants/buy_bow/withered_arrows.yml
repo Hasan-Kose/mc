@@ -1,0 +1,153 @@
+menu_title: '&f七七七七七七七七'
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'enchants_purchase_1':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lWithered Arrows'
+    lore:
+      - '&r&8· &7Oklara Wither etkisi ekler.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.400 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - '&r&8▸ &7Koşul &8› &fBüyülenecek eşya elinizde olmalıdır. &8(&#FFA94D⚠&8)'
+      - ' '
+      - '&r&8▸ &7Çakıştığı büyüler &8› &fEnderbow, Ghast, Bomber&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_souls% >= 2400'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli ruhunuz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+        valid_tool:
+          type: regex matches
+          input: "%player_item_in_hand%"
+          regex: "^(?i)(crossbow|bow)$"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bu büyü elinizdeki eşyaya uygulanamıyor. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] eenchants enchant excellentenchants:withered_arrows 1 %player_name%"
+      - "[console] souls take %player_name% 2400"
+      - "[message] &f Büyü satın alındı ve elinizdeki eşyaya uygulandı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+      - "[refresh]"
+  'enchants_purchase_2':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lWithered Arrows'
+    lore:
+      - '&r&8· &7Oklara Wither etkisi ekler.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF2&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF4.200 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - '&r&8▸ &7Koşul &8› &fBüyülenecek eşya elinizde olmalıdır. &8(&#FFA94D⚠&8)'
+      - ' '
+      - '&r&8▸ &7Çakıştığı büyüler &8› &fEnderbow, Ghast, Bomber&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_souls% >= 4200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli ruhunuz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+        valid_tool:
+          type: regex matches
+          input: "%player_item_in_hand%"
+          regex: "^(?i)(crossbow|bow)$"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bu büyü elinizdeki eşyaya uygulanamıyor. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] eenchants enchant excellentenchants:withered_arrows 2 %player_name%"
+      - "[console] souls take %player_name% 4200"
+      - "[message] &f Büyü satın alındı ve elinizdeki eşyaya uygulandı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+      - "[refresh]"
+  'enchants_purchase_3':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lWithered Arrows'
+    lore:
+      - '&r&8· &7Oklara Wither etkisi ekler.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF3&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF6.600 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - '&r&8▸ &7Koşul &8› &fBüyülenecek eşya elinizde olmalıdır. &8(&#FFA94D⚠&8)'
+      - ' '
+      - '&r&8▸ &7Çakıştığı büyüler &8› &fEnderbow, Ghast, Bomber&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_souls% >= 6600'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli ruhunuz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+        valid_tool:
+          type: regex matches
+          input: "%player_item_in_hand%"
+          regex: "^(?i)(crossbow|bow)$"
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bu büyü elinizdeki eşyaya uygulanamıyor. &8(&#FF5C5C✘&8)"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] eenchants enchant excellentenchants:withered_arrows 3 %player_name%"
+      - "[console] souls take %player_name% 6600"
+      - "[message] &f Büyü satın alındı ve elinizdeki eşyaya uygulandı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+      - "[refresh]"
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_bow"

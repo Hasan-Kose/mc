@@ -1,0 +1,11 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ ODAILYQUESTS config.yml YAMASI
+#  Aşağıdaki anahtarları canlı config.yml içinde güncelleyin (üzerine yazmayın).
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+#  Neden: reroll_only_if_not_achieved: false iken tamamlanan görev yeniden çekilip tekrar
+#  ödül alınabilir (odailyquests.reroll izni verilirse sınırsız gelir). Canlıda
+#  global_reward ve categories_rewards kapalı (elmas ödülleri içerir, açmayın).
+reroll_only_if_not_achieved: true
+reroll_maximum: 1

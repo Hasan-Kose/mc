@@ -1,0 +1,33 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (250 → 45 ⛃, çağ 3) değişti.
+tasks:
+  mine:
+    type: "blockbreak"
+    amount: 30
+    block: NETHER_QUARTZ_ORE
+    reverse-if-placed: true
+display:
+  name: "&#33EEBB&lMadencilik ▪ Nether Kuvars Cevheri I"
+  lore-normal:
+    - "&r&8· &7Kazmanızla kırdığınız her uygun blok"
+    - "&r&8· &7sayılır; koyduğunuz bloklar sayılmaz."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF30 &fNether Kuvars Cevheri kazın."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF3&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF45 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:mining34netherquartzore_task:mine_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:mining34netherquartzore_task:mine_goal}_fullbar:&f% &#FF77FF{mine:progress}&7/&#FF77FF30 &fkazıldı."
+  type: "NETHER_QUARTZ_ORE"
+rewards:
+  - "eco give {player} 45"
+progress-placeholders:
+  '*': "&#FF77FF{mine:progress}&7/&#FF77FF30 &fkazıldı"
+options:
+  category: "mining"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 34

@@ -1,0 +1,180 @@
+# EssentialsX kit configuration.
+# If you don't have any kits defined in this file, the plugin will try to copy them from the config.yml
+
+# Note: All items MUST be followed by a quantity!
+# All kit names should be lower case, and will be treated as lower in permissions/costs.
+# Syntax: - name[:durability] amount [enchantment:level]... [itemmeta:value]...
+# For Item Meta information visit http://wiki.ess3.net/wiki/Item_Meta
+# To make the kit execute a command, add /<command> to the items list. Use {USERNAME} to specify the player receiving the kit.
+# {PLAYER} will show the player's displayname instead of username.
+# 'delay' refers to the cooldown between how often you can use each kit, measured in seconds.
+# Set delay to -1 for a one time kit.
+#
+# In addition, you can also organize your kits into separate files under the `kits` subdirectory.
+# Essentials will treat all .yml files in the `kits` subdirectory as kits files, and will add any kits from those files along with the kits in `kits.yml`.
+# Any file in the `kits` subdirectory must be formatted in the same way as this file. This allows you to define multiple kits in each file.
+# For more information, visit http://wiki.ess3.net/wiki/Kits
+kits:
+  firstjoin:
+    delay: -1
+    items:
+    - stone_sword 1 name:&#33EEBBBaşlangıç_Kılıcı sharpness:2 lore:&r&8·_&7Taş_kılıç,_ilk_günlerin_yakın_dövüş_silahıdır.|&r&8·_&7Demir_bulunca_güçlü_bir_kılıca_geçebilirsiniz.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Keskinlik_II_&8›_&fVuruş_başına_&#FF77FF+0,75_&fkalp_hasar.|&r|&r&8▸_&7Kaynak_&8›_&fBaşlangıç_kiti,_bir_kez_verilir.
+    - stone_pickaxe 1 name:&#33EEBBBaşlangıç_Kazması lore:&r&8·_&7Taş_kazma,_taş,_kömür_ve_demir|&r&8·_&7cevherini_kazabilir._Altın_ve_elmas|&r&8·_&7için_en_az_demir_kazma_gerekir.|&r|&r&8▸_&7Kaynak_&8›_&fBaşlangıç_kiti,_bir_kez_verilir.
+    - stone_axe 1 name:&#33EEBBBaşlangıç_Baltası lore:&r&8·_&7Taş_balta,_odunu_elden_çok_daha_hızlı_keser.|&r&8·_&7Ağaç_kesmek_ve_ahşap_sökmek_için_kullanılır.|&r|&r&8▸_&7Kaynak_&8›_&fBaşlangıç_kiti,_bir_kez_verilir.
+    - stone_shovel 1 name:&#33EEBBBaşlangıç_Küreği lore:&r&8·_&7Taş_kürek,_toprak,_kum_ve_çakılı_elden_hızlı|&r&8·_&7kazar._Arazi_düzeltirken_işinizi_hızlandırır.|&r|&r&8▸_&7Kaynak_&8›_&fBaşlangıç_kiti,_bir_kez_verilir.
+    - iron_chestplate 1 name:&#33EEBBBaşlangıç_Göğüslüğü lore:&r&8·_&7Göğüslük,_setteki_en_çok_koruyan_parçasıdır.|&r&8·_&7Demir,_erken_oyunda_dengeli_bir_koruma_sağlar.|&r|&r&8▸_&7Kaynak_&8›_&fBaşlangıç_kiti,_bir_kez_verilir.
+    - chainmail_boots 1 name:&#33EEBBBaşlangıç_Botları lore:&r&8·_&7Çizme,_zırh_setinin_ayakları_koruyan_parçasıdır.|&r&8·_&7Zincir_zırh,_demirden_daha_az_koruma_sağlar.|&r|&r&8▸_&7Kaynak_&8›_&fBaşlangıç_kiti,_bir_kez_verilir.
+    - oak_planks 16
+    - cooked_beef 8
+    - paper 1 name:&f lore:&#5A6080❙&7_sᴜɴᴜᴄᴜ_öᴢᴇʟʟɪᴋʟᴇʀɪɴᴇ|&#5A6080❙&7_ɢöᴢ_ᴀᴛᴍᴀᴋ_ɪçɪɴ_ᴛıᴋʟᴀʏıɴ.
+      custom-model-data:128 itemflags:HIDE_ATTRIBUTES
+    - golden_shovel 1 name:&#33EEBBAlan_Aracı
+    - stick 1 name:&#33EEBBAlan_İnceleyici
+  pvp:
+    delay: 86400
+    items:
+    - iron_sword 1 name:&#33EEBBPvP_Kılıcı sharpness:2 lore:&r&8·_&7Demir_kılıç,_yakın_dövüş_için_dengeli|&r&8·_&7bir_silahtır._Taş_kılıçtan_daha_güçlü|&r&8·_&7vurur_ve_çok_daha_uzun_dayanır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Keskinlik_II_&8›_&f&#FF77FF+0,75_&fkalp_ek_hasar.|&r|&r&8▸_&7Kaynak_&8›_&fPvP_kiti,_&#FF77FF24_&fsaatte_bir.
+    - iron_helmet 1 name:&#33EEBBPvP_Kaskı lore:&r&8·_&7Kask,_zırh_setinin_baş_parçasıdır._Demir,|&r&8·_&7erken_oyunda_dengeli_bir_koruma_sağlar.|&r|&r&8▸_&7Kaynak_&8›_&fPvP_kiti,_her_&#FF77FF24_&fsaatte_bir_alınır.
+    - iron_chestplate 1 name:&#33EEBBPvP_Göğüslüğü protection:2 lore:&r&8·_&7Göğüslük,_setteki_en_çok_koruyan_parçasıdır.|&r&8·_&7Demir,_erken_oyunda_dengeli_bir_koruma_sağlar.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_II_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%8_&fazaltır.|&r|&r&8▸_&7Kaynak_&8›_&fPvP_kiti,_her_&#FF77FF24_&fsaatte_bir_alınır.
+    - chainmail_leggings 1 name:&#33EEBBPvP_Pantolonu lore:&r&8·_&7Tozluk,_göğüslükten_sonra_en_çok|&r&8·_&7koruyan_zırh_parçadır._Zincir_zırh,|&r&8·_&7demirden_daha_az_koruma_sağlar.|&r|&r&8▸_&7Kaynak_&8›_&fPvP_kiti,_&#FF77FF24_&fsaatte_bir.
+    - golden_boots 1 name:&#33EEBBPvP_Botları lore:&r&8·_&7Çizme,_zırh_setinin_ayak_parçasıdır._Az_korur|&r&8·_&7ama_Piglinler_altın_giyen_oyunculara_saldırmaz.|&r|&r&8▸_&7Kaynak_&8›_&fPvP_kiti,_her_&#FF77FF24_&fsaatte_bir_alınır.
+    - bow 1 name:&#33EEBBPvP_Yayı lore:&r&8·_&7Yay,_uzaktaki_yaratık_ve_hedeflere|&r&8·_&7ok_atmanızı_sağlar._Yayı_ne_kadar|&r&8·_&7gererseniz_ok_o_kadar_güçlü_gider.|&r|&r&8▸_&7Kaynak_&8›_&fPvP_kiti,_&#FF77FF24_&fsaatte_bir.
+    - arrow 16
+    - cooked_beef 16
+  builder:
+    delay: 86400
+    items:
+    - stone_bricks 64
+    - oak_planks 64
+    - glass 32
+    - stone_slab 32
+    - iron_pickaxe 1 name:&#33EEBBİnşaatçı_Kazması efficiency:1 lore:&r&8·_&7Demir_kazma,_elmas,_redstone_ve_altın_cevherini|&r&8·_&7de_kazabilir._Obsidiyen_için_elmas_kazma_gerekir.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Verimlilik_I_&8›_&fTaş_ve_cevherleri_daha_hızlı_kırar.|&r|&r&8▸_&7Kaynak_&8›_&fİnşaatçı_kiti,_her_&#FF77FF24_&fsaatte_bir_alınır.
+    - iron_axe 1 name:&#33EEBBİnşaatçı_Baltası lore:&r&8·_&7Demir_balta,_odunu_elden_çok_daha_hızlı_keser.|&r&8·_&7Ağaç_kesmek_ve_ahşap_sökmek_için_kullanılır.|&r|&r&8▸_&7Kaynak_&8›_&fİnşaatçı_kiti,_&#FF77FF24_&fsaatte_bir.
+    - bread 16
+  farmer:
+    delay: 172800
+    items:
+    - iron_hoe 1 name:&#33EEBBÇiftçi_Çapası efficiency:1 lore:&r&8·_&7Demir_çapa,_toprağı_ekime_hazır|&r&8·_&7tarlaya_çevirir._Tohum_ekmeden|&r&8·_&7önce_toprağı_sürmeniz_gerekir.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Verimlilik_I_&8›_&fBlokları_daha_hızlı_kırar.|&r|&r&8▸_&7Kaynak_&8›_&fÇiftçi_kiti,_&#FF77FF48_&fsaatte_bir.
+    - wheat_seeds 16
+    - carrot 16
+    - potato 16
+    - bucket 2
+    - bone_meal 8
+  miner:
+    delay: 86400
+    items:
+    - iron_pickaxe 1 name:&#33EEBBMadenci_Kazması efficiency:1 unbreaking:1 lore:&r&8·_&7Demir_kazma,_elmas,_redstone_ve_altın_cevherini|&r&8·_&7de_kazabilir._Obsidiyen_için_elmas_kazma_gerekir.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Verimlilik_I_&8›_&fTaş_ve_cevherleri_daha_hızlı_kırar.|&r&8▸_&7Kırılmazlık_I_&8›_&fOrtalama_&#FF77FF2_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&fMadenci_kiti,_her_&#FF77FF24_&fsaatte_bir_alınır.
+    - iron_shovel 1 name:&#33EEBBMadenci_Küreği unbreaking:1 lore:&r&8·_&7Demir_kürek,_toprak,_kum_ve_çakılı_elden_hızlı|&r&8·_&7kazar._Arazi_düzeltirken_işinizi_çok_hızlandırır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Kırılmazlık_I_&8›_&fOrtalama_&#FF77FF2_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&fMadenci_kiti,_her_&#FF77FF24_&fsaatte_bir_alınır.
+    - stone_sword 1 name:&#33EEBBMadenci_Kılıcı lore:&r&8·_&7Taş_kılıç,_ilk_günlerin_yakın_dövüş_silahıdır.|&r&8·_&7Demir_bulunca_güçlü_bir_kılıca_geçebilirsiniz.|&r|&r&8▸_&7Kaynak_&8›_&fMadenci_kiti,_her_&#FF77FF24_&fsaatte_bir_alınır.
+    - bread 16
+    - cobblestone 15
+  explorer:
+    delay: 86400
+    items:
+    - iron_sword 1 name:&#33EEBBKâşif_Kılıcı unbreaking:1 lore:&r&8·_&7Demir_kılıç,_yakın_dövüş_için_dengeli|&r&8·_&7bir_silahtır._Taş_kılıçtan_daha_güçlü|&r&8·_&7vurur_ve_çok_daha_uzun_dayanır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Kırılmazlık_I_&8›_&f&#FF77FF2_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&fKâşif_kiti,_&#FF77FF24_&fsaatte_bir.
+    - iron_pickaxe 1 name:&#33EEBBKâşif_Kazması lore:&r&8·_&7Demir_kazma,_elmas_ve_altın|&r&8·_&7cevherini_kazabilir._Obsidiyen|&r&8·_&7için_ise_elmas_kazma_gerekir.|&r|&r&8▸_&7Kaynak_&8›_&fKâşif_kiti,_&#FF77FF24_&fsaatte_bir.
+    - iron_chestplate 1 name:&#33EEBBKâşif_Göğüslüğü lore:&r&8·_&7Göğüslük,_setteki_en_çok_koruyan_parçasıdır.|&r&8·_&7Demir,_erken_oyunda_dengeli_bir_koruma_sağlar.|&r|&r&8▸_&7Kaynak_&8›_&fKâşif_kiti,_her_&#FF77FF24_&fsaatte_bir_alınır.
+    - compass 1 name:&#33EEBBKâşif_Pusulası lore:&r&8·_&7Pusula_her_zaman_dünyanın_doğma|&r&8·_&7noktasını_gösterir._Keşifte_geri|&r&8·_&7dönüş_yolunu_bulmanızı_sağlar.|&r|&r&8▸_&7Kaynak_&8›_&fKâşif_kiti,_&#FF77FF24_&fsaatte_bir.
+    - oak_boat 1
+    - map 1
+    - torch 16
+    - cooked_beef 22
+  guardian:
+    delay: 604800
+    items:
+    - diamond_sword 1 name:&#2bc804&lGuardian_Kılıcı sharpness:1 unbreaking:2 lore:&r&8·_&7Elmas_kılıç,_demir_kılıçtan_daha_güçlü_vurur.|&r&8·_&7Dayanıklılığı_yüksektir_ve_uzun_süre_kullanılır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Keskinlik_I_&8›_&fVuruş_başına_&#FF77FF+0,5_&fkalp_hasar.|&r&8▸_&7Kırılmazlık_II_&8›_&fOrtalama_&#FF77FF3_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&f&#2BC804Guardian_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_helmet 1 name:&#2bc804&lGuardian_Kaskı protection:1 unbreaking:2 mending:1 lore:&r&8·_&7Kask,_zırh_setinin_başı_koruyan_parçasıdır.|&r&8·_&7Elmas_zırh,_güçlü_vuruşlarda_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_I_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%4_&fazaltır.|&r&8▸_&7Kırılmazlık_II_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#2BC804Guardian_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_chestplate 1 name:&#2bc804&lGuardian_Göğüslüğü protection:2 unbreaking:2 lore:&r&8·_&7Göğüslük,_en_çok_koruyan_zırh_parçasıdır.|&r&8·_&7Elmas_zırh,_güçlü_vuruşlarda_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_II_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%8_&fazaltır.|&r&8▸_&7Kırılmazlık_II_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r|&r&8▸_&7Kaynak_&8›_&f&#2BC804Guardian_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_leggings 1 name:&#2bc804&lGuardian_Pantolonu protection:1 unbreaking:2 lore:&r&8·_&7Tozluk,_göğüslükten_sonra_en_çok|&r&8·_&7koruyan_zırh_parçadır._Elmas,_güçlü|&r&8·_&7vuruşlarda_aldığınız_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_I_&8›_&fÇoğu_hasarı_&#FF77FF%4_&fazaltır.|&r&8▸_&7Kırılmazlık_II_&8›_&fParça_daha_geç_aşınır.|&r|&r&8▸_&7Kaynak_&8›_&f&#2BC804Guardian_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_boots 1 name:&#2bc804&lGuardian_Botları protection:1 unbreaking:2 lore:&r&8·_&7Çizme,_zırh_setinin_ayak_parçasıdır._Elmas,|&r&8·_&7güçlü_vuruşlarda_aldığınız_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_I_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%4_&fazaltır.|&r&8▸_&7Kırılmazlık_II_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r|&r&8▸_&7Kaynak_&8›_&f&#2BC804Guardian_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_pickaxe 1 name:&#2bc804&lGuardian_Kazması efficiency:1 unbreaking:2 lore:&r&8·_&7Elmas_kazma,_obsidiyen_dahil_her_madeni|&r&8·_&7kazabilir._Demir_kazmadan_hızlı_ve_dayanıklıdır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Verimlilik_I_&8›_&fBlokları_çok_daha_hızlı_kırar.|&r&8▸_&7Kırılmazlık_II_&8›_&fOrtalama_&#FF77FF3_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&f&#2BC804Guardian_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - bow 1 name:&#2bc804&lGuardian_Yayı power:1 infinity:1 unbreaking:2 lore:&r&8·_&7Yay,_uzaktaki_hedeflere_ok_atmanızı|&r&8·_&7sağlar._Yayı_ne_kadar_gererseniz|&r&8·_&7ok_o_kadar_güçlü_ve_uzağa_gider.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Güç_I_&8›_&fOkların_hasarı_&#FF77FF%50_&fartar.|&r&8▸_&7Sonsuzluk_I_&8›_&fTek_okla_oklar_tükenmez.|&r&8▸_&7Kırılmazlık_II_&8›_&f&#FF77FF3_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&f&#2BC804Guardian_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - enchanted_golden_apple 1
+    - arrow 8
+    - golden_apple 3
+    - cooked_beef 16
+    - ender_pearl 8
+    - iron_ingot 8
+  champion:
+    delay: 604800
+    items:
+    - diamond_sword 1 name:&#009ddb&lChampion_Kılıcı sharpness:2 unbreaking:3 lore:&r&8·_&7Elmas_kılıç,_demir_kılıçtan_daha_güçlü_vurur.|&r&8·_&7Dayanıklılığı_yüksektir_ve_uzun_süre_kullanılır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Keskinlik_II_&8›_&fVuruş_başına_&#FF77FF+0,75_&fkalp_hasar.|&r&8▸_&7Kırılmazlık_III_&8›_&fOrtalama_&#FF77FF4_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&f&#009DDBChampion_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_helmet 1 name:&#009ddb&lChampion_Kaskı protection:2 unbreaking:3 lore:&r&8·_&7Kask,_zırh_setinin_başı_koruyan_parçasıdır.|&r&8·_&7Elmas_zırh,_güçlü_vuruşlarda_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_II_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%8_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r|&r&8▸_&7Kaynak_&8›_&f&#009DDBChampion_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_chestplate 1 name:&#009ddb&lChampion_Göğüslüğü protection:3 unbreaking:3
+      mending:1 lore:&r&8·_&7Göğüslük,_setteki_en_çok_koruyan_parçasıdır.|&r&8·_&7Elmas_zırh,_güçlü_vuruşlarda_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_III_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%12_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#009DDBChampion_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_leggings 1 name:&#009ddb&lChampion_Pantolonu protection:2 unbreaking:3
+      mending:1 lore:&r&8·_&7Tozluk,_göğüslükten_sonra_en_çok|&r&8·_&7koruyan_zırh_parçadır._Elmas,_güçlü|&r&8·_&7vuruşlarda_aldığınız_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_II_&8›_&fÇoğu_hasarı_&#FF77FF%8_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fParça_daha_geç_aşınır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#009DDBChampion_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_boots 1 name:&#009ddb&lChampion_Botları protection:2 unbreaking:3 lore:&r&8·_&7Çizme,_zırh_setinin_ayak_parçasıdır._Elmas,|&r&8·_&7güçlü_vuruşlarda_aldığınız_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_II_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%8_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r|&r&8▸_&7Kaynak_&8›_&f&#009DDBChampion_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_pickaxe 1 name:&#009ddb&lChampion_Kazması efficiency:3 fortune:1 unbreaking:3 lore:&r&8·_&7Elmas_kazma,_obsidiyen_dahil_her_madeni|&r&8·_&7kazabilir._Demir_kazmadan_hızlı_ve_dayanıklıdır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Verimlilik_III_&8›_&fBlokları_çok_daha_hızlı_kırar.|&r&8▸_&7Servet_I_&8›_&fCevherler_en_fazla_&#FF77FF2_&fkat_düşer.|&r&8▸_&7Kırılmazlık_III_&8›_&fOrtalama_&#FF77FF4_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&f&#009DDBChampion_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - bow 1 name:&#009ddb&lChampion_Yayı power:2 infinity:1 unbreaking:3 lore:&r&8·_&7Yay,_uzaktaki_hedeflere_ok_atmanızı|&r&8·_&7sağlar._Yayı_ne_kadar_gererseniz|&r&8·_&7ok_o_kadar_güçlü_ve_uzağa_gider.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Güç_II_&8›_&fOkların_hasarı_&#FF77FF%75_&fartar.|&r&8▸_&7Sonsuzluk_I_&8›_&fTek_okla_oklar_tükenmez.|&r&8▸_&7Kırılmazlık_III_&8›_&f&#FF77FF4_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&f&#009DDBChampion_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - enchanted_golden_apple 3
+    - arrow 16
+    - golden_apple 8
+    - cooked_beef 24
+    - ender_pearl 12
+    - iron_ingot 16
+  warlord:
+    delay: 604800
+    items:
+    - diamond_sword 1 name:&#cd120a&lWarlord_Kılıcı sharpness:3 unbreaking:3 fireaspect:1
+      looting:2 lore:&r&8·_&7Elmas_kılıç,_demir_kılıçtan_daha_güçlü_vurur.|&r&8·_&7Dayanıklılığı_yüksektir_ve_uzun_süre_kullanılır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Keskinlik_III_&8›_&fVuruş_başına_&#FF77FF+1_&fkalp_hasar.|&r&8▸_&7Kırılmazlık_III_&8›_&fOrtalama_&#FF77FF4_&fkat_uzun_dayanır.|&r&8▸_&7Alevden_Çehre_I_&8›_&fHedefi_&#FF77FF4_&fsaniye_yakar.|&r&8▸_&7Ganimet_II_&8›_&fGanimete_&#FF77FF+2_&fadet_eklenir.|&r|&r&8▸_&7Kaynak_&8›_&f&#FF4436Warlord_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_helmet 1 name:&#cd120a&lWarlord_Kaskı protection:3 unbreaking:3 mending:1 lore:&r&8·_&7Kask,_zırh_setinin_başı_koruyan_parçasıdır.|&r&8·_&7Elmas_zırh,_güçlü_vuruşlarda_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_III_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%12_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FF4436Warlord_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_chestplate 1 name:&#cd120a&lWarlord_Göğüslüğü protection:3 unbreaking:3
+      mending:1 lore:&r&8·_&7Göğüslük,_setteki_en_çok_koruyan_parçasıdır.|&r&8·_&7Elmas_zırh,_güçlü_vuruşlarda_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_III_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%12_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FF4436Warlord_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_leggings 1 name:&#cd120a&lWarlord_Pantolonu protection:3 unbreaking:3
+      mending:1 lore:&r&8·_&7Tozluk,_göğüslükten_sonra_en_çok|&r&8·_&7koruyan_zırh_parçadır._Elmas,_güçlü|&r&8·_&7vuruşlarda_aldığınız_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_III_&8›_&fÇoğu_hasarı_&#FF77FF%12_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fParça_daha_geç_aşınır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FF4436Warlord_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_boots 1 name:&#cd120a&lWarlord_Botları protection:3 unbreaking:3 mending:1 lore:&r&8·_&7Çizme,_zırh_setinin_ayak_parçasıdır._Elmas,|&r&8·_&7güçlü_vuruşlarda_aldığınız_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_III_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%12_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FF4436Warlord_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_pickaxe 1 name:&#cd120a&lWarlord_Kazması efficiency:4 fortune:2 unbreaking:4 lore:&r&8·_&7Elmas_kazma,_obsidiyen_dahil_her_madeni|&r&8·_&7kazabilir._Demir_kazmadan_hızlı_ve_dayanıklıdır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Verimlilik_IV_&8›_&fBlokları_çok_daha_hızlı_kırar.|&r&8▸_&7Servet_II_&8›_&fCevherler_en_fazla_&#FF77FF3_&fkat_düşer.|&r&8▸_&7Kırılmazlık_IV_&8›_&fOrtalama_&#FF77FF5_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FF4436Warlord_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - bow 1 name:&#cd120a&lWarlord_Yayı power:3 infinity:1 unbreaking:3 lore:&r&8·_&7Yay,_uzaktaki_hedeflere_ok_atmanızı|&r&8·_&7sağlar._Yayı_ne_kadar_gererseniz|&r&8·_&7ok_o_kadar_güçlü_ve_uzağa_gider.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Güç_III_&8›_&fOkların_hasarı_&#FF77FF%100_&fartar.|&r&8▸_&7Sonsuzluk_I_&8›_&fTek_okla_oklar_tükenmez.|&r&8▸_&7Kırılmazlık_III_&8›_&f&#FF77FF4_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FF4436Warlord_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - enchanted_golden_apple 5
+    - arrow 32
+    - golden_apple 12
+    - cooked_beef 32
+    - ender_pearl 16
+    - iron_ingot 32
+  titan:
+    delay: 604800
+    items:
+    - diamond_sword 1 name:&#892bc4&lTitan_Kılıcı sharpness:5 unbreaking:3 fireaspect:2
+      looting:3 knockback:2 lore:&r&8·_&7Elmas_kılıç,_demir_kılıçtan_daha_güçlü_vurur.|&r&8·_&7Dayanıklılığı_yüksektir_ve_uzun_süre_kullanılır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Keskinlik_V_&8›_&fVuruş_başına_&#FF77FF+1,5_&fkalp_hasar.|&r&8▸_&7Kırılmazlık_III_&8›_&fOrtalama_&#FF77FF4_&fkat_uzun_dayanır.|&r&8▸_&7Alevden_Çehre_II_&8›_&fHedefi_&#FF77FF8_&fsaniye_yakar.|&r&8▸_&7Ganimet_III_&8›_&fGanimete_&#FF77FF+3_&fadet_eklenir.|&r&8▸_&7Savurma_II_&8›_&fHedefi_daha_uzağa_savurur.|&r|&r&8▸_&7Kaynak_&8›_&f&#B266FFTitan_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - netherite_helmet 1 name:&#892bc4&lTitan_Kaskı protection:3 unbreaking:3 mending:1 lore:&r&8·_&7Kask,_zırh_setinin_baş_parçasıdır._Netherit|&r&8·_&7lavda_yanmaz_ve_geri_savrulmayı_da_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_III_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%12_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#B266FFTitan_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_chestplate 1 name:&#892bc4&lTitan_Göğüslüğü protection:4 unbreaking:3
+      mending:1 lore:&r&8·_&7Göğüslük,_setteki_en_çok_koruyan_parçasıdır.|&r&8·_&7Elmas_zırh,_güçlü_vuruşlarda_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_IV_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%16_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#B266FFTitan_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_leggings 1 name:&#892bc4&lTitan_Pantolonu protection:4 unbreaking:3 mending:1 lore:&r&8·_&7Tozluk,_göğüslükten_sonra_en_çok|&r&8·_&7koruyan_zırh_parçadır._Elmas,_güçlü|&r&8·_&7vuruşlarda_aldığınız_hasarı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_IV_&8›_&fÇoğu_hasarı_&#FF77FF%16_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fParça_daha_geç_aşınır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#B266FFTitan_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - netherite_boots 1 name:&#892bc4&lTitan_Botları protection:4 unbreaking:3 mending:1
+      featherfalling:2 lore:&r&8·_&7Çizme,_zırh_setinin_ayak_parçasıdır._Netherit|&r&8·_&7zırh_lavda_yanmaz_ve_geri_savrulmayı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_IV_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%16_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r&8▸_&7Tüy_Düşüşü_II_&8›_&fDüşme_hasarını_&#FF77FF%24_&fazaltır.|&r|&r&8▸_&7Kaynak_&8›_&f&#B266FFTitan_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - netherite_pickaxe 1 name:&#892bc4&lTitan_Kazması efficiency:4 fortune:3 unbreaking:3
+      mending:1 lore:&r&8·_&7Netherit_kazma,_her_madeni_elmastan_daha_hızlı|&r&8·_&7kazar._Lavda_yanmaz_ve_daha_uzun_dayanır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Verimlilik_IV_&8›_&fBlokları_çok_daha_hızlı_kırar.|&r&8▸_&7Servet_III_&8›_&fCevherler_en_fazla_&#FF77FF4_&fkat_düşer.|&r&8▸_&7Kırılmazlık_III_&8›_&fOrtalama_&#FF77FF4_&fkat_uzun_dayanır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#B266FFTitan_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - diamond_pickaxe 1 name:&#892bc4&lTitan_İpeksi_Kazması efficiency:4 silktouch:1
+      unbreaking:3 lore:&r&8·_&7Elmas_kazma,_obsidiyen_ve_antik_kalıntı|&r&8·_&7dahil_her_madeni_kazabilir._Demir|&r&8·_&7kazmadan_daha_hızlı_ve_dayanıklıdır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Verimlilik_IV_&8›_&fBlokları_daha_hızlı_kırar.|&r&8▸_&7İpeksi_Dokunuş_I_&8›_&fBlok_olarak_düşer.|&r&8▸_&7Kırılmazlık_III_&8›_&f&#FF77FF4_&fkat_uzun_dayanır.|&r|&r&8▸_&7Kaynak_&8›_&f&#B266FFTitan_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - bow 1 name:&#892bc4&lTitan_Yayı power:4 infinity:1 unbreaking:3 mending:1 lore:&r&8·_&7Yay,_uzaktaki_hedeflere_ok_atmanızı|&r&8·_&7sağlar._Yayı_ne_kadar_gererseniz|&r&8·_&7ok_o_kadar_güçlü_ve_uzağa_gider.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Güç_IV_&8›_&fOkların_hasarı_&#FF77FF%125_&fartar.|&r&8▸_&7Sonsuzluk_I_&8›_&fTek_okla_oklar_tükenmez.|&r&8▸_&7Kırılmazlık_III_&8›_&f&#FF77FF4_&fkat_uzun_dayanır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#B266FFTitan_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - enchanted_golden_apple 8
+    - arrow 64
+    - golden_apple 24
+    - cooked_beef 64
+    - ender_pearl 24
+    - iron_ingot 42
+  king:
+    delay: 604800
+    items:
+    - netherite_sword 1 name:&#fd7e00&lKing_Kılıcı sharpness:5 unbreaking:3 fireaspect:2
+      looting:3 knockback:2 sweepingedge:3 lore:&r&8·_&7Netherit_kılıç,_oyundaki_en_yüksek|&r&8·_&7hasarlı_kılıçtır._Lavda_yanmaz_ve|&r&8·_&7elmas_kılıçtan_daha_uzun_dayanır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Keskinlik_V_&8›_&fVuruş_başına_&#FF77FF+1,5_&fkalp_hasar.|&r&8▸_&7Kırılmazlık_III_&8›_&f&#FF77FF4_&fkat_uzun_dayanır.|&r&8▸_&7Alevden_Çehre_II_&8›_&fHedefi_&#FF77FF8_&fsn_yakar.|&r&8▸_&7Ganimet_III_&8›_&fGanimete_&#FF77FF+3_&fadet_eklenir.|&r&8▸_&7Savurma_II_&8›_&fHedefi_daha_uzağa_savurur.|&r&8▸_&7Süpürücü_Kenar_III_&8›_&fSüpürme_&#FF77FF%75_&fhasar.|&r|&r&8▸_&7Kaynak_&8›_&f&#FD7E00King_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - netherite_helmet 1 name:&#fd7e00&lKing_Kaskı protection:4 unbreaking:3 mending:1 lore:&r&8·_&7Kask,_zırh_setinin_baş_parçasıdır._Netherit|&r&8·_&7lavda_yanmaz_ve_geri_savrulmayı_da_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_IV_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%16_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FD7E00King_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - netherite_chestplate 1 name:&#fd7e00&lKing_Göğüslüğü protection:4 unbreaking:3
+      mending:1 lore:&r&8·_&7Göğüslük,_setteki_en_çok_koruyan|&r&8·_&7zırh_parçasıdır._Netherit_zırh_lavda|&r&8·_&7yanmaz_ve_geri_savrulmayı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_IV_&8›_&fÇoğu_hasarı_&#FF77FF%16_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fParça_daha_geç_aşınır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FD7E00King_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - netherite_leggings 1 name:&#fd7e00&lKing_Pantolonu protection:4 unbreaking:3
+      mending:1 lore:&r&8·_&7Tozluk,_göğüslükten_sonra_en_çok_koruyan|&r&8·_&7zırh_parçadır._Netherit_zırh_lavda|&r&8·_&7yanmaz_ve_geri_savrulmayı_da_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_IV_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%16_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FD7E00King_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - netherite_boots 1 name:&#fd7e00&lKing_Botları protection:4 unbreaking:3 mending:1
+      featherfalling:4 lore:&r&8·_&7Çizme,_zırh_setinin_ayak_parçasıdır._Netherit|&r&8·_&7zırh_lavda_yanmaz_ve_geri_savrulmayı_azaltır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Koruma_IV_&8›_&fAldığınız_çoğu_hasarı_&#FF77FF%16_&fazaltır.|&r&8▸_&7Kırılmazlık_III_&8›_&fDaha_geç_aşınır_ve_geç_kırılır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_önce_bu_eşyayı_onarır.|&r&8▸_&7Tüy_Düşüşü_IV_&8›_&fDüşme_hasarı_&#FF77FF%48_&fazalır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FD7E00King_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - netherite_pickaxe 1 name:&#fd7e00&lKing_Kazması efficiency:5 fortune:3 unbreaking:3
+      mending:1 lore:&r&8·_&7Netherit_kazma,_her_madeni_elmastan_daha_hızlı|&r&8·_&7kazar._Lavda_yanmaz_ve_daha_uzun_dayanır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Verimlilik_V_&8›_&fTaş_ve_cevherleri_daha_hızlı_kırar.|&r&8▸_&7Servet_III_&8›_&fCevherler_en_fazla_&#FF77FF4_&fkat_düşer.|&r&8▸_&7Kırılmazlık_III_&8›_&fOrtalama_&#FF77FF4_&fkat_uzun_dayanır.|&r&8▸_&7Onarım_I_&8›_&fToplanan_tecrübe_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FD7E00King_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - netherite_pickaxe 1 name:&#fd7e00&lKing_İpeksi_Kazması efficiency:5 silktouch:1
+      unbreaking:3 mending:1 lore:&r&8·_&7Netherit_kazma,_her_madeni_elmastan|&r&8·_&7daha_hızlı_kazar._Lavda_yanmaz|&r&8·_&7ve_elmastan_daha_uzun_dayanır.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Verimlilik_V_&8›_&fBlokları_daha_hızlı_kırar.|&r&8▸_&7İpeksi_Dokunuş_I_&8›_&fBlok_olarak_düşer.|&r&8▸_&7Kırılmazlık_III_&8›_&f&#FF77FF4_&fkat_uzun_dayanır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FD7E00King_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - bow 1 name:&#fd7e00&lKing_Yayı power:5 infinity:1 unbreaking:3 mending:1 lore:&r&8·_&7Yay,_uzaktaki_hedeflere_ok_atmanızı|&r&8·_&7sağlar._Yayı_ne_kadar_gererseniz|&r&8·_&7ok_o_kadar_güçlü_ve_uzağa_gider.|&r|&r&8❖_&#33EEBB&lʙüʏü_ᴇᴛᴋɪʟᴇʀɪ|&r&8▸_&7Güç_V_&8›_&fOkların_hasarı_&#FF77FF%150_&fartar.|&r&8▸_&7Sonsuzluk_I_&8›_&fTek_okla_oklar_tükenmez.|&r&8▸_&7Kırılmazlık_III_&8›_&f&#FF77FF4_&fkat_uzun_dayanır.|&r&8▸_&7Onarım_I_&8›_&fTecrübe_bu_eşyayı_onarır.|&r|&r&8▸_&7Kaynak_&8›_&f&#FD7E00King_&frütbe_kiti,_&#FF77FF7_&fgünde_bir.
+    - enchanted_golden_apple 16
+    - arrow 64
+    - golden_apple 38
+    - cooked_beef 64
+    - ender_pearl 38
+    - iron_ingot 64
+    - totem_of_undying 1

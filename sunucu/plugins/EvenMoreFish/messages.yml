@@ -1,0 +1,178 @@
+prefix-regular: <#33EEBB>
+prefix-admin: <#FFA94D>
+prefix-error: <#FF5C5C>
+fish-caught: <white><bold>{player}</bold><white>, {rarity_colour}{length} cm {fish} <white>tuttu!
+lengthless-fish-caught: <white><bold>{player}</bold><white>, {rarity_colour}<bold>{rarity}</bold> {rarity_colour}{fish} <white>tuttu!
+fish-hunted: <white><bold>{player}</bold><white>, {rarity_colour}{length} cm <bold>{rarity}</bold> {rarity_colour}{fish} <white>avladı!
+lengthless-fish-hunted: <white><bold>{player}</bold><white>, {rarity_colour}<bold>{rarity}</bold> {rarity_colour}{fish} <white>avladı!
+no-permission: <white>Bu komutu kullanmak için yetkiniz yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+contest-start: <white><#33EEBB>{type} <white>türünde balık tutma yarışması başladı. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+contest-end: <white>Balık tutma yarışması sona erdi. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+contest-join: <white>Şu anda <#33EEBB>{type} <white>türünde bir balık tutma yarışması sürüyor. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+new-first: <white><bold>{player}</bold> <white>yarışmada <#FF77FF>1. <white>sıraya yükseldi! <dark_gray>(<#5CFF8A>✔<dark_gray>)
+action-bar-message: true
+action-bar-types:
+- MOST_FISH
+competition-types:
+  most: en çok balık
+  largest: en büyük balık
+  largest-total: en yüksek toplam balık uzunluğu
+  shortest: en kısa balık
+  shortest-total: en düşük toplam balık uzunluğu
+  specific: '<#FF77FF>{amount} <white>{rarity_colour}<bold>{rarity}</bold> {rarity_colour}{fish}<white>'
+  specific-rarity: '<#FF77FF>{amount} <white>{rarity_colour}<bold>{rarity}</bold> <white>balık'
+bossbar:
+  layout: '{prefix}<#FF77FF>{time-formatted} <gray>{remaining}'
+  remaining: kaldı
+duration:
+  day: <#FF77FF>{day}<white>g
+  hour: <#FF77FF>{hour}<white>sa
+  minute: <#FF77FF>{minute}<white>dk
+  second: <#FF77FF>{second}<white>sn
+fish-lore:
+- '{fisherman_lore}'
+- '{length_lore}'
+- ''
+- '{fish_lore}'
+- <dark_gray>▸ <gray>Nadirlik <dark_gray>› <white>{rarity}.
+fisherman-lore:
+- '<dark_gray>▸ <gray>Yakalayan <dark_gray>› <white>{player}.'
+length-lore:
+- '<dark_gray>▸ <gray>Uzunluk <dark_gray>› <#FF77FF>{length} <white>cm.'
+leaderboard:
+  largest-fish: <dark_gray>▸ <#FF77FF>#{position} <dark_gray>› <white>{player} <gray>(<white><bold>{rarity}</bold> <white>{fish}, <#FF77FF>{length} <white>cm<gray>).
+  largest-total: <dark_gray>▸ <#FF77FF>#{position} <dark_gray>› <white>{player} <gray>(<#FF77FF>{amount} <white>cm<gray>).
+  most-fish: <dark_gray>▸ <#FF77FF>#{position} <dark_gray>› <white>{player} <gray>(<#FF77FF>{amount} <white>balık<gray>).
+  shortest-fish: <dark_gray>▸ <#FF77FF>#{position} <dark_gray>› <white>{player} <gray>(<white><bold>{rarity}</bold> <white>{fish}, <#FF77FF>{length} <white>cm<gray>).
+  shortest-total: <dark_gray>▸ <#FF77FF>#{position} <dark_gray>› <white>{player} <gray>(<#FF77FF>{amount} <white>cm<gray>).
+  single-winner: <white><#33EEBB>{type} <white>yarışmasını <bold>{player}</bold> <white>kazandı. Tebrikler! <dark_gray>(<#5CFF8A>✔<dark_gray>)
+  total-players: <white>Sıralamada toplam <#FF77FF>{amount} <white>oyuncu yer alıyor. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+  leaderboard-count: 5
+  no-winners: <white>Henüz balık tutma kaydı bulunmuyor. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+  no-record: <white>Henüz hiç balık tutmadınız. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+invalid-type: <white>Geçersiz yarışma türü. Türler için <click:open_url:'https://evenmorefish.github.io/EvenMoreFish/docs/features/competitions/types'><u><#33EEBB>buraya</u></click><white> tıklayın. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+not-enough-players: <white>Yarışmayı başlatmak için yeterli çevrimiçi oyuncu yok. <dark_gray>(<#FFA94D>⚠<dark_gray>)
+time-alert: <white><#33EEBB>{type} <white>yarışmasının bitmesine <#FF77FF>{time_formatted} <white>kaldı. <dark_gray>(<#FFD84D>⌛<dark_gray>)
+fish-sale: <white> <#FF77FF>{amount} <white>balık <#FF77FF>{sell-price} <white>karşılığında satıldı! <dark_gray>(<#5CFF8A>✔<dark_gray>)
+no-sellable-fish: <white> <white>Satabileceğiniz herhangi bir balığınız yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+help-format: '[noPrefix]<dark_gray>▸ <#33EEBB>{command} <dark_gray>› <white>{description}'
+help-general:
+  title: '[noPrefix]<gradient:#33EEBB:#5CC8FF><st>         </st> <bold>EvenMoreFish</bold> <st>         </st>'
+  top: '[noPrefix]Süren yarışmanın sıralamasını gösterir.'
+  help: '[noPrefix]Bu yardım sayfasını gösterir.'
+  shop: '[noPrefix]Balıklarınızı satabileceğiniz dükkânı açar.'
+  toggle: '[noPrefix]Eklentinin çeşitli özelliklerini açar veya kapatır.'
+  gui: '[noPrefix]Ana menüyü açar.'
+  admin: '[noPrefix]Yönetici komutları yardım sayfasını gösterir.'
+  sellall: '[noPrefix]Envanterinizdeki tüm balıkları satar.'
+  next: '[noPrefix]Sonraki yarışmanın başlangıç zamanını gösterir.'
+  applybaits: '[noPrefix]Oltanıza yem takmanızı sağlar.'
+  journal: '[noPrefix]Tutulan balıkların ve istatistiklerin günlüğünü açar.'
+help-list:
+  fish: '[noPrefix]Belirli bir nadirlikteki tüm balıkları gösterir.'
+  rarities: '[noPrefix]Tüm balık nadirliklerini gösterir.'
+help-competition:
+  start: '[noPrefix]Yapılandırılmış bir yarışmayı başlatır.'
+  end: '[noPrefix]Geçerli yarışmayı sonlandırır.'
+  test: '[noPrefix]Seçilen türde bir deneme yarışması başlatır.'
+  extend: '[noPrefix]Etkin yarışmayı seçilen süre kadar uzatır.'
+help-admin:
+  bait: '[noPrefix]Bir oyuncuya yem verir.'
+  competition: '[noPrefix]Bir yarışmayı başlatır veya durdurur.'
+  clearbaits: '[noPrefix]Oltaya takılı tüm yemleri kaldırır.'
+  fish: '[noPrefix]Bir oyuncuya balık verir.'
+  nbt-rod: '[noPrefix]Bir oyuncuya özel NBT oltası verir.'
+  custom-rod: '[noPrefix]Bir oyuncuya özel bir olta verir.'
+  reload: '[noPrefix]Eklentinin yapılandırma dosyalarını yeniden yükler.'
+  migrate: '[noPrefix]Veritabanını Legacy (V2) sürümünden V3''e taşır.'
+  addons: '[noPrefix]Kayıtlı tüm eklentileri gösterir.'
+  version: '[noPrefix]Eklenti sürüm bilgilerini gösterir.'
+  rawitem: '[noPrefix]Ana elinizdeki eşyayı ham NBT olarak gösterir.'
+  database: '[noPrefix]Eklentinin veritabanını yönetir.'
+no-player-in-place: <white>Bu sırayı almak için balık tutmaya başlayın. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+no-fish-in-place: <white>Bu sırayı almak için balık tutmaya başlayın. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+no-size-in-place: <white>Bu sırayı almak için balık tutmaya başlayın. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+no-competition-running: <white>Şu anda süren bir yarışma yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+no-competition-running-fish: <white>Şu anda süren bir yarışma yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+no-competition-running-size: <white>Şu anda süren bir yarışma yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+no-competitions-scheduled: <white>Planlanmış bir yarışma bulunmuyor. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+competition-time-extended: <white>Etkin yarışma <#FF77FF>{duration} <white>süreyle uzatıldı! <dark_gray>(<#5CFF8A>✔<dark_gray>)
+custom-fishing-enabled: <#5CFF8A>Açık
+custom-fishing-disabled: <#FF5C5C>Kapalı
+emf-competition-fish-format: <white><#FF77FF>{length} cm <white><bold>{rarity}</bold> <white>{fish}
+emf-lengthless-fish-format: <white><bold>{rarity}</bold> <white>{fish}
+emf-most-fish-format: <white><#FF77FF>{amount} <white>balık
+emf-size-during-most-fish: Yok
+emf-time-remaining:
+  inactive: '<white>Sonraki yarışmaya kalan süre: <#FF77FF>{days}<white>g, <#FF77FF>{hours}<white>sa, <#FF77FF>{minutes}<white>dk. <dark_gray>(<#FFD84D>⌛<dark_gray>)'
+  active: '<white>Yarışmada kalan süre: <#FF77FF>{time-left}<white>. <dark_gray>(<#FFD84D>⌛<dark_gray>)'
+max-baits-reached: <white> <white>Oltaya bu yemlerden daha fazla takamazsınız. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+max-bait-reached: <white> <white>Oltaya daha fazla {bait_theme}{bait} <white>yemi takamazsınız. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+bait-catch: <white><bold>{player}</bold><white>, bir <#33EEBB><bold>{bait}</bold> <white>yemi yakaladı! <dark_gray>(<#5CFF8A>✔<dark_gray>)
+bait-use: <white>Oltanızdaki <#33EEBB><bold>{bait}</bold> <white>yemlerinden birini kullandınız. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+bait-survival-limited: <white>Yem takmak için <u><#33EEBB>hayatta kalma veya macera</u><white> modunda olun. <dark_gray>(<#FFA94D>⚠<dark_gray>)
+bait-rod-protection: <white>Yemli oltanız korundu. Onarım için oltayı ilk yuvaya koyun. <dark_gray>(<#FFA94D>⚠<dark_gray>)
+bait-invalid-rod: <white>Bu oltaya yem takamazsınız! <dark_gray>(<#FF5C5C>✘<dark_gray>)
+bait-purchased: <white><#FF77FF>{price} <white>karşılığında <#FF77FF>{amount}x <white><#33EEBB>{bait} <white>satın aldınız. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+bait-confirm-purchase: <white>Satın alımı onaylamak için <#FF77FF>5 <white>saniye içinde tekrar tıklayın. <dark_gray>(<#FFD84D>⌛<dark_gray>)
+bait-cannot-afford: <white>Bu yem için bakiyeniz yetersiz; <#FF77FF>{price} <white>gerekiyor. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+bait-not-for-sale: <white>Bu yem şu anda satılık değil. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+toggle:
+  fishing:
+    no-permission: <white>Özel balıkları açıp kapatmak için yetkiniz yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+    off: <white>Özel balık yakalama özelliği kapatıldı. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+    on: <white>Özel balık yakalama özelliği açıldı. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+  bossbar:
+    no-permission: <white>Yarışma çubuklarını açıp kapatmak için yetkiniz yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+    off: <white>Yarışma bilgi çubukları gizlendi. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+    on: <white>Yarışma bilgi çubukları etkinleştirildi. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+  catch-message:
+    no-permission: <white>Yakalama mesajlarını açıp kapatmak için yetkiniz yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+    off: <white>Balık yakalama bildirimleri kapatıldı. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+    on: <white>Balık yakalama bildirimleri açıldı. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+admin:
+  open-fish-shop: <white><#33EEBB>{player} <white>adlı oyuncu için dükkân envanteri açıldı. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+  given-player-fish: <white><#33EEBB>{player} <white>adlı oyuncuya <#33EEBB>{fish} <white>verildi. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+  given-player-bait: <white><#33EEBB>{player} <white>adlı oyuncuya <#33EEBB>{bait} <white>verildi. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+  no-bait-specified: <white>Lütfen bir yem adı belirtin. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  must-be-holding-rod: <white>Bu komutu kullanmak için elinizde olta tutmalısınız. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  all-baits-cleared: <white>Oltanızdaki <#FF77FF>{amount} <white>yemin tümü kaldırıldı. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+  no-baits-on-rod: <white>Oltaya takılı herhangi bir yem yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  economy-disabled: <white>EvenMoreFish ekonomi özellikleri şu anda devre dışı. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  player-not-found: <white><#33EEBB>{player} <white>adlı oyuncu bulunamadı. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  number-format-error: <white><#FF77FF>{amount} <white>geçerli bir sayı değil. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  number-range-error: <white><#FF77FF>{amount}<white>, <#FF77FF>1-64 <white>arasında bir sayı olmalıdır. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  cannot-run-on-console: <white>Bu komut konsoldan çalıştırılamaz. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  competition-already-running: <white>Zaten devam eden bir yarışma var. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  competition-type-invalid: <white>Geçersiz yarışma türü. Türler için <click:open_url:'https://evenmorefish.github.io/EvenMoreFish/docs/features/competitions/types'><u><#33EEBB>buraya</u></click><white> tıklayın. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  competition-id-invalid: <white>Geçerli bir yarışma kimliği girmediniz. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+  custom-rod-given: <white><#33EEBB>{player} <white>adlı oyuncuya özel bir olta verildi. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+  update-available: '<white>Yeni bir sürüm mevcut: <click:open_url:''https://modrinth.com/plugin/evenmorefish/versions?l=paper''><u><#33EEBB>Modrinth indirme sayfası</u></click><white>. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)'
+  reload: <white>Eklenti yapılandırması başarıyla yeniden yüklendi. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+  list-addons: '<white>Kayıtlı <#33EEBB>{addon-type} <white>eklentileri: '
+rarity-invalid: <white>Geçerli bir nadirlik adı girmediniz! <dark_gray>(<#FF5C5C>✘<dark_gray>)
+journal-disabled: <white>Balıkçılık Günlüğü kapalı. Lütfen veritabanını etkinleştirin. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+reward:
+  catch-up: <white>Çevrimdışı kazandığınız ödüller şimdi teslim ediliyor. <dark_gray>(<#5CFF8A>✔<dark_gray>)
+bait:
+  rod-lore:
+  - <white>
+  - '<dark_gray>▸ <gray>Yem Yuvaları <dark_gray>› <#FF77FF>{current_baits}<gray>/<#FF77FF>{max_baits}<white>.'
+  - <white>
+  - '{baits}'
+  - <gray>
+  bait-lore:
+  - '{lore}'
+  - <gray>
+  - <#5CFF8A>➥ <white>Oltaya takmak için <#FFD84D>sol tıklayın<gray>.
+  - <#5CC8FF>➥ <white>Tümünü takmak için <#FFD84D>shift + sol tıklayın<gray>.
+  baits: <dark_gray>▸ <#FF77FF>{amount} <white>{bait}.
+  boosts-rarity: '<dark_gray>▸ <white>{bait_theme}<#FF77FF>1 <white>nadirlik artışı.'
+  boosts-rarities: '<dark_gray>▸ <white>{bait_theme}<#FF77FF>{amount} <white>nadirlik artışı.'
+  boosts-fish: '<dark_gray>▸ <white>{bait_theme}<#FF77FF>{amount} <white>balık artışı.'
+  unused-slot: <dark_gray>▸ <gray>Boş yuva. <dark_gray>(<gray>⛓<dark_gray>)
+exploits:
+  afk-fishing:
+    detected: <white>Bu bölgede balık kalmadı; oltayı en az <#FF77FF>{range} <white>blok uzağa atın. <dark_gray>(<#FFA94D>⚠<dark_gray>)
+    blocked: <white>Bu bölgede balık kalmadı; oltayı en az <#FF77FF>{range} <white>blok uzağa atın. <dark_gray>(<#FFA94D>⚠<dark_gray>)
+version: 15

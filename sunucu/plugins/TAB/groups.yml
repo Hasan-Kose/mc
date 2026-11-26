@@ -1,0 +1,25 @@
+#Owner:
+#  tabprefix: "&0&l[&a&lOwner&0&l] &a"
+#  tagprefix: "&2&lOwner &a"
+Player:
+  tabprefix: "&0&l[&7&lPlayer&0&l] &3"
+  tagprefix: "&2&lPlayer &3"
+
+ # default settings for all groups, all groups will take properties from this section unless player's primary group overrides a specific setting
+_DEFAULT_:
+  tabprefix: "%luckperms-prefix%"
+  tagprefix: "%luckperms-prefix%%fancyglow_color%"
+  customtabname: "%player%"
+  tabsuffix: "%eternaltags_tag%"
+  tagsuffix: "%eternaltags_tag%"
+
+per-world:
+  world1:
+    Owner:
+      tabprefix: "&0&l[&a&lOwner&0&l] &a"
+      tagprefix: "&2&lOwner &a"
+
+#db7fd9d1-a39f-4673-88f8-72b461a6f139
+#1Yq1jwwqCcKfVawpvTwLFrE5CMhFKPteR
+# bbb-%%__BUILTBYBIT__%%
+# poly-%%__POLYMART__%%

@@ -1,0 +1,49 @@
+Sounds:
+  Enabled: true
+  ProtocolLibSound: false
+  # # More sounds at https://www.spigotmc.org/wiki/cc-sounds-list/
+  Delay: ENTITY_TNT_PRIMED # Eski ad, büyük harfle yazdık.
+  Success: ENTITY_GENERIC_EXPLODE # Eski ad, büyük harfle yazdık.
+Titles:
+  Enabled: true # Ekran üstü başlık mesajları gösterilsin mi?
+  NoDelay:
+    Title: '&6🚀 ɪsıɴʟᴀɴıʏᴏʀsᴜɴ…'
+    Subtitle: '&eLütfen bekleyiniz.'
+    SendMessage: true
+  Teleport:
+    Title: '&a✅ ʙᴀsᴀʀıʏʟᴀ ɪsıɴʟᴀɴᴅıɴıᴢ!'
+    Subtitle: '&e📍 ᴋᴏɴᴜᴍ: &f『&aX&f』%x% 『&aY&f』%y% 『&aZ&f』%z%'
+    SendMessage: true
+  Delay:
+    Title: ''
+    Subtitle: '&e⏳ %time% sᴀɴɪʏᴇ ɪᴄɪɴᴅᴇ ısıɴʟᴀɴıʏᴏʀsᴜɴᴜᴢ…'
+    SendMessage: true
+  Cancelled:
+    Title: '&c❗ ɪsıɴʟᴀɴᴍᴀ ıᴘᴛᴀʟ ᴇᴅɪʟᴅɪ'
+    Subtitle: '&c🚫 ʜᴀʀᴇᴋᴇᴛ ᴀʟɢıʟᴀɴᴅı, ʟᴜᴛғᴇɴ sᴀʙɪᴛ ᴋᴀʟıɴıᴢ.'
+    SendMessage: true
+  Loading:
+    Title: ''
+    Subtitle: '&e🔄 ɢᴜᴠᴇɴʟɪ ʙᴏʟɢᴇ ʏᴜᴋʟᴇɴɪʏᴏʀ, ʟᴜᴛғᴇɴ ʙᴇᴋʟᴇʏɪɴɪᴢ.'
+    SendMessage: true
+  Failed:
+    Title: ''
+    Subtitle: '&c❌ ʙᴀsᴀʀısıᴢ! ɢᴜᴠᴇɴʟɪ ɴᴏᴋᴛᴀ ʙᴜʟᴜɴᴀᴍᴀᴅı.'
+    SendMessage: true
+
+Particles:
+  Enabled: false # Işınlanma sırasında parçacık efektleri aktif mi?
+  Type:
+  - EXPLOSION_NORMAL
+  - CRIT
+  Shape: EXPLODE # Efektin yayılma şekli: Explode, Scan veya Teleport
+
+Invincible:
+  Enabled: true # Işınlanma sonrası zarar görmemek için geçici bağışıklık
+  Seconds: 5 # Bu süre (saniye)
+
+Potions:
+  Enabled: true # Işınlanma sonrası iksir etkileri uygulansın mı?
+  Types:
+  - Blindness:60:1
+  - Invisibility:60:1

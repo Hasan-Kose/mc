@@ -1,0 +1,106 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ AFK HAVUZU · ÖDÜLLER
+#  Canlıdan türetildi; AFK saati başına 155 → 5.8 ⛃ (hedef ≤ 6.0).
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+# AxAFKZone - Yapılandırma Dosyası
+# Mimari Standart: GRAINLORD Hard Survival v5.0
+# Dil: Türkçe (tr_TR) | Kodlama: UTF-8
+
+messages:
+  entered: '&#5BB8EDᴀғᴋ ʜᴀᴠᴜᴢᴜɴᴀ &7ɢɪʀɪş ʏᴀᴘᴛɪɴɪᴢ. sɪʀᴀᴅᴀᴋɪ öᴅüʟ: &#5BB8ED%time%&7.'
+  left: '&#5BB8EDᴀғᴋ ʜᴀᴠᴜᴢᴜɴᴅᴀɴ &7ᴀʏʀɪʟᴅɪɴɪᴢ. ᴛᴏᴘʟᴀᴍ süʀᴇ: &#5BB8ED%time%&7.'
+  # Çok satırlı ödül bildirimi (%reward% her kazanılan ödül için yinelenir)
+  reward:
+    - ' '
+    - '<white> &#5BB8ED%time% &7ʙᴏʏᴜɴᴄᴀ ʙᴇᴋʟᴇᴅɪɴɪᴢ, ʜᴀᴋ ᴇᴅɪʟᴇɴ öᴅüʟ:'
+    - '&r&8▸ &f%reward%'
+    - ' '
+
+# Ekran başlık ve alt başlık bildirimleri
+in-zone:
+  title: '&#5BB8ED&lᴀғᴋ ʜᴀᴠᴜᴢᴜ'
+  subtitle: '&7sɪʀᴀᴅᴀᴋɪ öᴅüʟ &8› &#648DC1%time%'
+  actionbar: ''
+
+# AFK bölgesinde ödül alabilmek için gereken yetki (herkes için boş bırakılmıştır)
+permission: ''
+
+# Kaç saniyede bir ödül çekilişi yapılsın? (Şu an: 600 saniye = 10 dakika)
+reward-time-seconds: 2700
+
+# Süre tamamlandığında kaç adet ödül verilsin?
+roll-amount: 1
+
+# Ödül havuzu ve şans oranları
+rewards:
+- chance: 30.0
+  permission: ''
+  minimum-time: 0
+  maximum-time: 100000
+  display: '<gray>1 ᴀᴅᴇᴛ ᴇᴋᴍᴇᴋ'
+  items:
+  - amount: 1
+    material: BREAD
+- chance: 20.0
+  permission: ''
+  minimum-time: 0
+  maximum-time: 100000
+  display: '<gray>1 ᴀᴅᴇᴛ ᴋöᴍüʀ'
+  items:
+  - amount: 1
+    material: COAL
+- chance: 15.0
+  permission: ''
+  minimum-time: 0
+  maximum-time: 100000
+  display: '<gray>1 ᴀᴅᴇᴛ ᴅᴇᴍɪʀ ᴋüʟçᴇsɪ'
+  items:
+  - amount: 1
+    material: IRON_INGOT
+- chance: 12.0
+  permission: ''
+  minimum-time: 0
+  maximum-time: 100000
+  display: '<gray>1 ᴀᴅᴇᴛ ʙüʏü şɪşᴇsɪ'
+  items:
+  - amount: 1
+    material: EXPERIENCE_BOTTLE
+- chance: 8.0
+  permission: ''
+  minimum-time: 0
+  maximum-time: 100000
+  display: '<#33EEBB>1 ᴀᴅᴇᴛ ᴀʟᴛɪɴ ᴋüʟçᴇsɪ'
+  items:
+  - amount: 1
+    material: GOLD_INGOT
+- chance: 6.0
+  permission: ''
+  minimum-time: 0
+  maximum-time: 100000
+  display: '<#33EEBB>1 ᴀᴅᴇᴛ ʟᴀᴘɪs ʟᴀᴢᴜʟɪ'
+  items:
+  - amount: 1
+    material: LAPIS_LAZULI
+- chance: 4.0
+  permission: hs.cag.4
+  minimum-time: 1800
+  maximum-time: 100000
+  display: '<aqua>1 ᴀᴅᴇᴛ ᴇʟᴍᴀs'
+  items:
+  - amount: 1
+    material: DIAMOND
+- chance: 3.0
+  permission: ''
+  minimum-time: 1800
+  maximum-time: 100000
+  display: '<aqua>1 ᴀᴅᴇᴛ ᴀʟᴛɪɴ ᴇʟᴍᴀ'
+  items:
+  - amount: 1
+    material: GOLDEN_APPLE
+
+# AFK Bölgesi Koordinatları
+zone:
+  location1: lobby;-39.0;136.0;-37.0;0.0;0.0
+  location2: lobby;-36.0;136.0;-40.0;0.0;0.0

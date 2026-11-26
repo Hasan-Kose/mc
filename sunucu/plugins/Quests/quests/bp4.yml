@@ -1,0 +1,33 @@
+tasks:
+  break:
+    type: "blockbreak"
+    amount: 20
+    blocks:
+     - IRON_ORE
+     - DEEPSLATE_IRON_ORE 
+display:
+  name: "&#33EEBB&lGörev 4"
+  lore-normal:
+    - "&r&8· &7Görevleri sırayla bitirerek Battlepass"
+    - "&r&8· &7kademelerinin kilidini teker teker açın."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF20 &fDemir Cevheri kazın."
+    - "&r&8▸ &7Ödül &8› &fBattlepass &#FF77FF4&f. kademesi."
+    - "&r&8▸ &7Sonraki &8› &fGörev &#FF77FF5 &fkilidi açılır."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:bp4_task:break_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:bp4_task:break_goal}_fullbar:&f% &#FF77FF{break:progress}&7/&#FF77FF20 &fkazıldı."
+  type: "BOOK"
+rewards:
+  - "lp user {player} permission set battlepass.quest.4 false"
+  - "lp user {player} permission set battlepass.tier.4 true"
+  - "lp user {player} permission set battlepass.quest.5 true"
+progress-placeholders:
+  '*': "&#FF77FF{break:progress}&7/&#FF77FF20 &fkazıldı"
+options:
+  category: "battlepass"
+  requires:
+    - "bp3"
+  repeatable: false

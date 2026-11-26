@@ -1,0 +1,33 @@
+tasks:
+  smelt:
+    type: "smelting"
+    amount: 64
+    item: COOKED_CHICKEN
+display:
+  name: "&#33EEBB&lEritici ▪ Tavuk Eti II"
+  lore-normal:
+    - "&r&8· &7Ocakta eritip aldığınız her ürün, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF64 &fTavuk Eti pişirin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF3&f, orta zorluk seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:smelter29cookedchicken_task:smelt_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:smelter29cookedchicken_task:smelt_goal}_fullbar:&f% &#FF77FF{smelt:progress}&7/&#FF77FF64 &feritildi."
+  type: "CHICKEN"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{smelt:progress}&7/&#FF77FF64 &feritildi"
+options:
+  category: "smelter"
+  requires:
+    - "smelter28cookedchicken"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 29

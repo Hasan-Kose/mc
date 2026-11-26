@@ -1,0 +1,70 @@
+# Configuration for the confirmation Sell GUI, shown when /emf shop is used, after clicking a sell button.
+
+title: <bold><green>Onayla
+layout:
+- iiiiiiiii
+- iiiiiiiii
+- iiiiiiiii
+- ' sss aaa '
+filler: lime_stained_glass_pane
+# The character to use for the slots where players can place fish.
+deposit-character: i
+
+sell-item:
+  item:
+    material: GOLD_INGOT
+    displayname: <bold><gold>SATIŞI ONAYLA
+    lore:
+    - <dark_gray>Balık Dükkânı
+    - ''
+    - <gray>Biraz ek para kazanmak için
+    - <gray>balıklarınızı buradan satabilirsiniz.
+    - ''
+    - <yellow>» Satmak için sol tıklayın.
+    - <gray>» İptal etmek için sağ tıklayın.
+  character: s
+  click-action:
+    left: sell-shop-confirm
+    right: full-exit
+  lore:
+  - <dark_gray>Balık Dükkânı
+  - ''
+  - <gray>Toplam değer » </gray><yellow>{sell-price}.
+  - ''
+  - <gray>Biraz ek para kazanmak için
+  - <gray>balıklarınızı buradan satabilirsiniz.
+  - ''
+  - <yellow>» Satmak için sol tıklayın.
+  - <gray>» İptal etmek için sağ tıklayın.
+
+sell-all-item:
+  item:
+    material: COD_BUCKET
+    displayname: <bold><gold>TÜMÜNÜ SATMAYI ONAYLA
+    lore:
+    - <dark_gray>Envanter
+    - ''
+    - <gray>Biraz ek para kazanmak için
+    - <gray>envanterinizdeki balıkları satmak
+    - <gray>üzere bu düğmeye tıklayın.
+    - ''
+    - <yellow>» Satmak için sol tıklayın.
+    - <gray>» İptal etmek için sağ tıklayın.
+  character: a
+  click-action:
+    left: sell-inventory-confirm
+    right: full-exit
+  lore:
+  - <dark_gray>Envanter
+  - ''
+  - <gray>Toplam değer » </gray><yellow>{sell-all-price}.
+  - ''
+  - <gray>Biraz ek para kazanmak için
+  - <gray>envanterinizdeki balıkları satmak
+  - <gray>üzere bu düğmeye tıklayın.
+  - ''
+  - <yellow>» Satmak için sol tıklayın.
+
+# ATTENTION ATTENTION ATTENTION
+# DO NOT EDIT THIS VALUE OR THINGS WILL BREAK!!!
+version: 1

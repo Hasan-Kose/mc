@@ -1,0 +1,126 @@
+emojis:
+  basic:
+    skull:
+      emoticon: ':skull:'
+      emoji: '&f'
+    clown:
+      emoticon: ':clown:'
+      emoji: '&f'
+    dead:
+      emoticon: ':dead:'
+      emoji: '&f'
+    poop:
+      emoticon: ':poop:'
+      emoji: '&f'
+    cool:
+      emoticon: ':cool:'
+      emoji: '&f'
+    evil:
+      emoticon: ':evil:'
+      emoji: '&f'
+    crying:
+      emoticon: ':crying:'
+      emoji: '&f'
+    sweat:
+      emoticon: ':sweat:'
+      emoji: '&f'
+    mindblown:
+      emoticon: ':mindblown:'
+      emoji: '&f'
+    wink:
+      emoticon: ':wink:'
+      emoji: '&f'
+    kiss:
+      emoticon: ':kiss:'
+      emoji: '&f'
+    scream:
+      emoticon: ':scream:'
+      emoji: '&f'
+    thinking:
+      emoticon: ':thinking:'
+      emoji: '&f'
+    joy:
+      emoticon: ':joy:'
+      emoji: '&f'
+    happy:
+      emoticon: ':happy:'
+      emoji: '&f'
+    melt:
+      emoticon: ':melt:'
+      emoji: '&f'
+    money:
+      emoticon: ':money:'
+      emoji: '&f'
+    begging:
+      emoticon: ':begging:'
+      emoji: '&f'
+    angry:
+      emoticon: ':angry:'
+      emoji: '&f'
+    sad:
+      emoticon: ':sad:'
+      emoji: '&f'
+    angel:
+      emoticon: ':angel:'
+      emoji: '&f'
+    love:
+      emoticon: ':love:'
+      emoji: '&f'
+    eyes:
+      emoticon: ':eyes:'
+      emoji: '&f'
+    heart:
+      emoticon: ':heart:'
+      emoji: '&f'
+    thumbsup:
+      emoticon: ':thumbsup:'
+      emoji: '&f'
+    beluga:
+      emoticon: ':beluga:'
+      emoji: '&f'
+    bruh:
+      emoticon: ':bruh:'
+      emoji: '&f'
+    cat_ok:
+      emoticon: ':cat_ok:'
+      emoji: '&f'
+    f:
+      emoticon: ':f:'
+      emoji: '&f'
+    sad_ham:
+      emoticon: ':sad_ham:'
+      emoji: '&f'
+    kekw:
+      emoticon: ':kekw:'
+      emoji: '&f'
+    nerd:
+      emoticon: ':nerd:'
+      emoji: '&f'
+    nice:
+      emoticon: ':nice:'
+      emoji: '&f'
+    cry:
+      emoticon: ':cry:'
+      emoji: '&f'
+    nervous:
+      emoticon: ':nervous:'
+      emoji: '&f'
+    pog:
+      emoticon: ':pog:'
+      emoji: '&f'
+    sad_blob:
+      emoticon: ':sad_blob:'
+      emoji: '&f'
+    shaking_eyes:
+      emoticon: ':shaking_eyes:'
+      emoji: '&f'
+    sus:
+      emoticon: ':sus:'
+      emoji: '&f'
+settings:
+  use:
+    books: false
+    signs: false
+    anvils: false
+  max-emojis-per-message: -1
+  max-duplicate-emojis: -1

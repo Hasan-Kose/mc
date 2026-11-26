@@ -1,0 +1,159 @@
+title: '&f七七七七七七七七'
+rows: 6
+filler: none
+
+content:
+  all:
+    item: CustomModel[PAPER]{54}
+    slots:
+    - 20
+    name: <#33EEBB>&lTüm Warplar
+    lore:
+    - '&r&8· &7Sunucudaki tüm oyuncu warplarını tek'
+    - '&r&8· &7listede görür, arar ve sıralayabilirsiniz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Kapsam &8› &fHer kategorideki açık warplar.'
+    - '&r&8▸ &7Sıralama &8› &fAlfabetik, ziyaret, en yeni, puan.'
+    - ' '
+    - '&r&#5CFF8A➥ &fKategori listesini açmak için &#FFD84Dsol tıklayın&7.'
+    actions:
+    - '[open] all'
+  
+  building:
+    item: CustomModel[PAPER]{55}
+    slots:
+    - 21
+    name: <#33EEBB>&lYapılar
+    lore:
+    - '&r&8· &7Oyuncuların ev, kasaba ve diğer yapı'
+    - '&r&8· &7warplarını bu kategoride bulursunuz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Kapsam &8› &fEv, kasaba, kale ve anıt yapılar.'
+    - '&r&8▸ &7Sıralama &8› &fAlfabetik, ziyaret, en yeni, puan.'
+    - ' '
+    - '&r&#5CFF8A➥ &fKategori listesini açmak için &#FFD84Dsol tıklayın&7.'
+    actions:
+    - '[open] building'
+  
+  farm:
+    item: CustomModel[PAPER]{56}
+    slots:
+    - 22
+    name: <#33EEBB>&lÇiftlikler
+    lore:
+    - '&r&8· &7Oyuncuların ekin, hayvan ve yaratık'
+    - '&r&8· &7çiftliklerini bu kategoride bulursunuz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Kapsam &8› &fEkin, hayvan ve yaratık çiftlikleri.'
+    - '&r&8▸ &7Sıralama &8› &fAlfabetik, ziyaret, en yeni, puan.'
+    - ' '
+    - '&r&#5CFF8A➥ &fKategori listesini açmak için &#FFD84Dsol tıklayın&7.'
+    actions:
+    - '[open] farm'
+  
+  shop:
+    item: CustomModel[PAPER]{58}
+    slots:
+    - 23
+    name: <#33EEBB>&lDükkânlar
+    lore:
+    - '&r&8· &7Alışveriş için kurulan oyuncu dükkânı'
+    - '&r&8· &7warplarını bu kategoride bulursunuz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Kapsam &8› &fOyuncu dükkânları ve pazarlar.'
+    - '&r&8▸ &7Sıralama &8› &fAlfabetik, ziyaret, en yeni, puan.'
+    - ' '
+    - '&r&#5CFF8A➥ &fKategori listesini açmak için &#FFD84Dsol tıklayın&7.'
+    actions:
+    - '[open] shop'
+  
+  other:
+    item: CustomModel[PAPER]{57}
+    slots:
+    - 24
+    name: <#33EEBB>&lDiğer
+    lore:
+    - '&r&8· &7Başka kategoriye girmeyen tüm oyuncu'
+    - '&r&8· &7warplarını bu kategoride bulursunuz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Kapsam &8› &fKeşif, etkinlik ve diğer alanlar.'
+    - '&r&8▸ &7Sıralama &8› &fAlfabetik, ziyaret, en yeni, puan.'
+    - ' '
+    - '&r&#5CFF8A➥ &fKategori listesini açmak için &#FFD84Dsol tıklayın&7.'
+    actions:
+    - '[open] other'
+  
+  sponsor1:
+    item: CustomModel[PAPER]{100009}
+    type: SHOW_FEATURED
+    slots:
+    - 47
+    name: <#FFAA00>&lSponsorlu Konum &7#1
+    lore:
+    - '&r&8· &7Öne çıkarılan oyuncu warpları burada'
+    - '&r&8· &7tanıtılır; bu alan henüz boş durumdadır.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɴᴀsıʟ ᴀʟıɴıʀ'
+    - '&r&8▸ &fWarplarım menüsünden warpınızı seçin.'
+    - '&r&8▸ &fWarpı Öne Çıkar butonuyla burada tanıtın.'
+  
+  sponsor2:
+    item: CustomModel[PAPER]{100009}
+    type: SHOW_FEATURED
+    slots:
+    - 48
+    name: <#FFAA00>&lSponsorlu Konum &7#2
+    lore:
+    - '&r&8· &7Öne çıkarılan oyuncu warpları burada'
+    - '&r&8· &7tanıtılır; bu alan henüz boş durumdadır.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɴᴀsıʟ ᴀʟıɴıʀ'
+    - '&r&8▸ &fWarplarım menüsünden warpınızı seçin.'
+    - '&r&8▸ &fWarpı Öne Çıkar butonuyla burada tanıtın.'
+  
+  sponsor3:
+    item: CustomModel[PAPER]{100009}
+    type: SHOW_FEATURED
+    slots:
+    - 49
+    name: <#FFAA00>&lSponsorlu Konum &7#3
+    lore:
+    - '&r&8· &7Öne çıkarılan oyuncu warpları burada'
+    - '&r&8· &7tanıtılır; bu alan henüz boş durumdadır.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɴᴀsıʟ ᴀʟıɴıʀ'
+    - '&r&8▸ &fWarplarım menüsünden warpınızı seçin.'
+    - '&r&8▸ &fWarpı Öne Çıkar butonuyla burada tanıtın.'
+  
+  sponsor4:
+    item: CustomModel[PAPER]{100009}
+    type: SHOW_FEATURED
+    slots:
+    - 50
+    name: <#FFAA00>&lSponsorlu Konum &7#4
+    lore:
+    - '&r&8· &7Öne çıkarılan oyuncu warpları burada'
+    - '&r&8· &7tanıtılır; bu alan henüz boş durumdadır.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɴᴀsıʟ ᴀʟıɴıʀ'
+    - '&r&8▸ &fWarplarım menüsünden warpınızı seçin.'
+    - '&r&8▸ &fWarpı Öne Çıkar butonuyla burada tanıtın.'
+  
+  sponsor5:
+    item: CustomModel[PAPER]{100009}
+    type: SHOW_FEATURED
+    slots:
+    - 51
+    name: <#FFAA00>&lSponsorlu Konum &7#5
+    lore:
+    - '&r&8· &7Öne çıkarılan oyuncu warpları burada'
+    - '&r&8· &7tanıtılır; bu alan henüz boş durumdadır.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɴᴀsıʟ ᴀʟıɴıʀ'
+    - '&r&8▸ &fWarplarım menüsünden warpınızı seçin.'
+    - '&r&8▸ &fWarpı Öne Çıkar butonuyla burada tanıtın.'

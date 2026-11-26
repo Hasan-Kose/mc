@@ -1,0 +1,236 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca ödeme/XP değerleri (income, points, experience,
+# *-progression-equation, max-level) yazıldı. Gelir = emek değeri × %40 payı, doygun seviye çarpanı (J6).
+Hunter:
+  fullname: Hunter
+  shortname: H
+  FullDescription:
+  - "Hayvan ve canavar öldürerek para kazanır."
+  ChatColour: RED
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: '60*joblevel+6*joblevel*joblevel+0.05*joblevel*joblevel*joblevel'
+  income-progression-equation: 'baseincome*(1+0.6*joblevel/(joblevel+40))*(1-0.1*(numjobs-1))'
+  points-progression-equation: 'basepoints*(1+0.6*joblevel/(joblevel+40))*(1-0.1*(numjobs-1))'
+  experience-progression-equation: 'baseexperience*(1-0.05*(numjobs-1))'
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Gui:
+    ItemStack: bow
+  Kill:
+    Chicken:
+      income: 1.11
+      points: 0.28
+      experience: 18.19
+    Cow:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Pig:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Sheep:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Wolf:
+      income: 3.7
+      points: 0.93
+      experience: 60.63
+    Creeper:
+      income: 2.59
+      points: 0.65
+      experience: 42.44
+    Skeleton:
+      income: 2.22
+      points: 0.56
+      experience: 36.38
+    Spider:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+    Zombie:
+      income: 2.22
+      points: 0.56
+      experience: 36.38
+    BLAZE:
+      income: 3.7
+      points: 0.93
+      experience: 60.63
+    CAVE_SPIDER:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    ENDERMAN:
+      income: 4.63
+      points: 1.16
+      experience: 75.79
+    GHAST:
+      income: 8.33
+      points: 2.08
+      experience: 136.42
+    GIANT:
+      income: 92.59
+      points: 23.15
+      experience: 1515.72
+    IRON_GOLEM:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    mushroom_cow:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+    SILVERFISH:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    SNOWMAN:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    SQUID:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    RABBIT:
+      income: 1.11
+      points: 0.28
+      experience: 18.19
+    GUARDIAN:
+      income: 3.33
+      points: 0.83
+      experience: 54.57
+    SHULKER:
+      income: 8.33
+      points: 2.08
+      experience: 136.42
+    PHANTOM:
+      income: 2.78
+      points: 0.69
+      experience: 45.47
+    DROWNED:
+      income: 2.22
+      points: 0.56
+      experience: 36.38
+    HUSK:
+      income: 2.22
+      points: 0.56
+      experience: 36.38
+    WITHER:
+      income: 444.44
+      points: 111.11
+      experience: 7275.47
+    ENDER_DRAGON:
+      income: 1111.11
+      points: 277.78
+      experience: 18188.67
+    stray:
+      income: 2.41
+      points: 0.6
+      experience: 39.41
+    bogged:
+      income: 2.41
+      points: 0.6
+      experience: 39.41
+    witch:
+      income: 5.56
+      points: 1.39
+      experience: 90.94
+    slime:
+      income: 1.11
+      points: 0.28
+      experience: 18.19
+    pillager:
+      income: 3.33
+      points: 0.83
+      experience: 54.57
+    vindicator:
+      income: 5.56
+      points: 1.39
+      experience: 90.94
+    evoker:
+      income: 22.22
+      points: 5.56
+      experience: 363.77
+    ravager:
+      income: 27.78
+      points: 6.94
+      experience: 454.72
+    elder_guardian:
+      income: 111.11
+      points: 27.78
+      experience: 1818.87
+    magma_cube:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    wither_skeleton:
+      income: 6.48
+      points: 1.62
+      experience: 106.1
+    hoglin:
+      income: 4.63
+      points: 1.16
+      experience: 75.79
+    zoglin:
+      income: 5.56
+      points: 1.39
+      experience: 90.94
+    piglin_brute:
+      income: 11.11
+      points: 2.78
+      experience: 181.89
+    breeze:
+      income: 7.41
+      points: 1.85
+      experience: 121.26
+    creaking:
+      income: 5.56
+      points: 1.39
+      experience: 90.94
+    parched:
+      income: 2.41
+      points: 0.6
+      experience: 39.41
+    camel_husk:
+      income: 3.7
+      points: 0.93
+      experience: 60.63
+    zombie_nautilus:
+      income: 2.96
+      points: 0.74
+      experience: 48.5
+    sulfur_cube:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    warden:
+      income: 222.22
+      points: 55.56
+      experience: 3637.73
+  MMKill:
+    hs_gece_avcisi:
+      income: 8.33
+      points: 2.08
+      experience: 136.42
+    hs_kemik_okcu:
+      income: 7.41
+      points: 1.85
+      experience: 121.26
+    hs_magara_dokumacisi:
+      income: 6.48
+      points: 1.62
+      experience: 106.1
+    hs_kul_muhafiz:
+      income: 12.96
+      points: 3.24
+      experience: 212.2
+    hs_hiclik_gezgini:
+      income: 16.67
+      points: 4.17
+      experience: 272.83
+    hs_curuk_lord:
+      income: 166.67
+      points: 41.67
+      experience: 2728.3

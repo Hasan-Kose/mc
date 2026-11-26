@@ -1,0 +1,244 @@
+Config:
+  update_notification: false
+  data_save_time: 5
+  retain_player_data_until_restart: true
+  debug_actions: true
+  experimental:
+    variable_replacement: false
+  item_meta_variable_enabled: false
+  use_minimessage: false
+  register_commands:
+    - "discord"
+    - "store"
+    - "help"
+    - "sellall"
+    - "sell"
+    - "skins"
+    - "toolskins"
+    - "farm"
+    - "farmer"
+    - "pets"
+  to_condition_groups:
+    group1:
+      - "%player_has_permission_conditionalevents.somepermission% == yes"
+Messages:
+  prefix: '&4[&bConditionalEvents&4] '
+  commandReload: '&aYapılandırma yeniden yüklendi.'
+  commandNoPermissions: '&cBu komutu kullanma yetkin yok.'
+  commandResetError: '&cKullanım: &7/ce reset <player> <event>/all'
+  eventDoesNotExists: '&cYapılandırmada böyle bir etkinlik yok.'
+  eventDataReset: '&e%player% &aadlı oyuncunun &e%event% &aetkinliğindeki verisi sıfırlandı!'
+  eventDataResetAll: '&e%player% &aadlı oyuncunun tüm verisi sıfırlandı!'
+  eventDataResetForAllPlayers: '&eTüm oyuncuların &e%event% &aetkinliğindeki verisi sıfırlandı!'
+  eventDataResetAllForAllPlayers: '&aTüm oyuncu verileri sıfırlandı.'
+  eventEnableError: '&cKullanım: &7/ce enable <event>'
+  eventDisableError: '&cKullanım: &7/ce disable <event>'
+  eventEnabled: '&7%event% &aetkinliği açıldı.'
+  eventDisabled: '&7%event% &aetkinliği kapatıldı.'
+  eventIsNotEnabled: '&cBu etkinlik açık değil.'
+  commandDebugError: '&cKullanım: &7/ce debug <event>'
+  debugEnabled: '&7%event% &aetkinliği için hata ayıklama açıldı!'
+  debugDisabled: '&7%event% &aetkinliği için hata ayıklama kapatıldı!'
+  debugEnabledPlayer: '&7%event% &aetkinliği ve &7%player% &aadlı oyuncu için hata ayıklama açıldı!'
+  debugDisabledPlayer: '&7%event% &aetkinliği ve &7%player% &aadlı oyuncu için hata ayıklama kapatıldı!'
+  onlyPlayerCommand: '&cBu komutu yalnızca oyuncular kullanabilir.'
+  playerHasNotPlayedRecentlyOrNoData: '&cBu oyuncu yakın zamanda oynamamış veya hiç verisi yok.'
+  seconds: s
+  minutes: m
+  hours: h
+  days: d
+  placeholderAPICooldownReady: "Ready!"
+  placeholderAPICooldownNameError: 'Bu adda bir etkinlik yok!'
+  commandCallError: '&cKullanım: &7/ce call <event> (isteğe bağlı)%variable1%=<value1>;%variableN%=<valueN> (isteğe bağlı)player:<player>'
+  commandCallInvalidEvent: '&cYalnızca CALL türündeki etkinlikleri çalıştırabilirsin.'
+  commandCallCorrect: '&aEvent &7%event% &asuccessfully executed.'
+  commandCallCorrectPlayer: '&7%event% &aetkinliği &7%player% &aadlı oyuncu için başarıyla çalıştırıldı.'
+  commandCallFailed: '&7%event% &cetkinliği çalıştırılamadı. Biçim hatası olabilir mi?'
+  playerNotOnline: '&cBu oyuncu çevrimiçi değil.'
+  commandItemError: '&cKullanım: &7/ce item <save/remove> <name>'
+  savedItemDoesNotExists: '&cBöyle bir kayıtlı eşya yok.'
+  savedItemRemoved: '&7%name% &aeşyası kaldırıldı.'
+  mustHaveItemInHand: '&cElinde bir eşya olmalı.'
+  savedItemAlreadyExists: '&cBu adda kayıtlı bir eşya zaten var.'
+  savedItemAdded: '&7%name% &aeşyası kaydedildi.'
+  commandInterruptError: '&cKullanım: &7/ce interrupt <event> (isteğe bağlı)<player>'
+  commandInterruptCorrect: '&7%event% &aetkinliğinin eylemleri durduruldu.'
+  commandInterruptCorrectPlayer: '&7%event% &aetkinliğinin eylemleri &7%player% &aadlı oyuncu için durduruldu.'
+Events:
+  soulscommand:
+    type: player_command
+    conditions:
+    - '%command% == /souls or %command% == /soul or %command% == /souls bal or %command% == /soul bal or %command% == /souls balance or %command% == /soul balance'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: #3580c7ʀᴜʜ: %excellenteconomy_balance_raw_souls%&f'
+  shopcommand:
+    type: player_command
+    conditions:
+    - '%command% == /shop or %command% == /shop menu blocks'
+    - '%floodgate_isbedrock% == true'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: &7▪ &fSatın almak için &a/buy&f komutunu kullan.'
+      - 'message: &7▪ &fSatmak için &a/sell&f komutunu kullan.'
+  buycommand:
+    type: player_command
+    conditions:
+    - '%command% == /buy'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'player_command: ultimateshop:shop menu blocks'
+  sellcommand:
+    type: player_command
+    conditions:
+    - '%command% == /sell or %command% == /sellall'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'player_command: ultimateshop:shop sellall'
+  farmcommand:
+    type: player_command
+    conditions:
+    - '%command% == /farm or %command% == /farmer'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'player_command: ultimateshop:shop menu farming'
+  discordcommand:
+    type: player_command
+    conditions:
+    - '%main_command% == /discord'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: #6190f7&lᴅɪsᴄᴏʀᴅ sᴜɴᴜᴄᴜsᴜ:'
+      - 'message: #6190f7%rp_discord%'
+  storecommand:
+    type: player_command
+    conditions:
+    - '%main_command% == /store'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: &6&lsᴜɴᴜᴄᴜ ᴍᴀğᴀᴢᴀsı:'
+      - 'message: &6%rp_store%'
+  helpcommand:
+    type: player_command
+    conditions:
+    - '%main_command% == /help'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'player_command: guide'
+  toolskinscommand:
+    type: player_command
+    conditions:
+    - '%main_command% == /skins or %main_command% == /toolskins'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'player_command: dm open toolskins_swords_1'
+  cosmetics:
+    type: player_command
+    conditions:
+    - '%command% == /cosmetics'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'player_command: dm open cosmetics_emotes'
+  pets:
+    type: player_command
+    conditions:
+    - '%command% == /pets'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'player_command: dm open petshop_1'
+  jobs:
+    type: player_command
+    conditions:
+    - '%command% == /jobs'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'player_command: dm open lumberjack_job'
+  tags:
+    type: player_command
+    conditions:
+    - '%command% == /eternaltags'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'player_command: dm open tags_flags'
+  emoji:
+    type: player_command
+    conditions:
+    - '%main_command% == /emoji or %main_command% == /emojis'
+    - '%arg_1% equals 1 execute default'
+    - '%arg_1% equals 2 execute page2'
+    - '%arg_1% equals 3 execute page3'
+    - '%arg_1% equals 4 execute page4'
+    actions:
+      default:
+      - 'cancel_event: true'
+      - 'message: &bEmojiler: &e1/4'
+      - 'message: &7'
+      - 'message: &7▪ &f &7- &f:skull:'
+      - 'message: &7▪ &f &7- &f:clown:'
+      - 'message: &7▪ &f &7- &f:dead:'
+      - 'message: &7▪ &f &7- &f:poop:'
+      - 'message: &7▪ &f &7- &f:cool:'
+      - 'message: &7▪ &f &7- &f:evil:'
+      - 'message: &7▪ &f &7- &f:crying:'
+      - 'message: &7▪ &f &7- &f:sweat:'
+      - 'message: &7'
+      - 'message: &fSonraki sayfa için &b/emoji 2 &fyaz.'
+      page2:
+      - 'cancel_event: true'
+      - 'message: &bEmojiler: &e2/4'
+      - 'message: &7'
+      - 'message: &7▪ &f &7- &f:mindblown:'
+      - 'message: &7▪ &f &7- &f:wink:'
+      - 'message: &7▪ &f &7- &f:kiss:'
+      - 'message: &7▪ &f &7- &f:scream:'
+      - 'message: &7▪ &f &7- &f:thinking:'
+      - 'message: &7▪ &f &7- &f:joy:'
+      - 'message: &7▪ &f &7- &f:happy:'
+      - 'message: &7▪ &f &7- &f:melt:'
+      - 'message: &7'
+      - 'message: &fSonraki sayfa için &b/emoji 3 &fyaz.'
+      page3:
+      - 'cancel_event: true'
+      - 'message: &bEmojiler: &e3/4'
+      - 'message: &7'
+      - 'message: &7▪ &f &7- &f:money:'
+      - 'message: &7▪ &f &7- &f:begging:'
+      - 'message: &7▪ &f &7- &f:angry:'
+      - 'message: &7▪ &f &7- &f:sad:'
+      - 'message: &7▪ &f &7- &f:angel:'
+      - 'message: &7▪ &f &7- &f:love:'
+      - 'message: &7▪ &f &7- &f:eyes:'
+      - 'message: &7▪ &f &7- &f:heart:'
+      - 'message: &7▪ &f &7- &f:thumbsup:'
+      - 'message: &fSonraki sayfa için &b/emoji 4 &fyaz.'
+      page4:
+      - 'cancel_event: true'
+      - 'message: &bEmojiler: &e4/4'
+      - 'message: &7'
+      - 'message: &7▪ &f &7- &f:beluga:'
+      - 'message: &7▪ &f &7- &f:bruh:'
+      - 'message: &7▪ &f &7- &f:cat_ok:'
+      - 'message: &7▪ &f &7- &f:f:'
+      - 'message: &7▪ &f &7- &f:sad_ham:'
+      - 'message: &7▪ &f &7- &f:shaking_eyes:'
+      - 'message: &7▪ &f &7- &f:sus:'
+      - 'message: &7▪ &f &7- &f:kekw:'
+      - 'message: &7▪ &f &7- &f:nerd:'
+      - 'message: &7▪ &f &7- &f:nice:'
+      - 'message: &7▪ &f &7- &f:cry:'
+      - 'message: &7▪ &f &7- &f:nervous:'
+      - 'message: &7▪ &f &7- &f:pog:'
+      - 'message: &7▪ &f &7- &f:sad_blob:'

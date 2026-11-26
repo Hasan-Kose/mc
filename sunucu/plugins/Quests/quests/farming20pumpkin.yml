@@ -1,0 +1,33 @@
+tasks:
+  farm:
+    type: "farming"
+    amount: 64
+    block: PUMPKIN
+display:
+  name: "&#33EEBB&lÇiftçilik ▪ Bal Kabağı II"
+  lore-normal:
+    - "&r&8· &7Yetiştirdiğiniz ürünleri hasat ettikçe"
+    - "&r&8· &7her biri ilerlemenize ayrı ayrı eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF64 &fBal Kabağı hasat edin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF3&f, orta zorluk seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:farming20pumpkin_task:farm_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:farming20pumpkin_task:farm_goal}_fullbar:&f% &#FF77FF{farm:progress}&7/&#FF77FF64 &fhasat edildi."
+  type: "PUMPKIN"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{farm:progress}&7/&#FF77FF64 &fhasat edildi"
+options:
+  category: "farming"
+  requires:
+    - "farming19pumpkin"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 20

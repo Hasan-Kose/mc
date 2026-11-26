@@ -1,0 +1,32 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (250 → 20 ⛃, çağ 1) değişti.
+tasks:
+  farm:
+    type: "farming"
+    amount: 100
+    block: BAMBOO
+display:
+  name: "&#33EEBB&lÇiftçilik ▪ Bambu I"
+  lore-normal:
+    - "&r&8· &7Yetiştirdiğiniz ürünleri hasat ettikçe"
+    - "&r&8· &7her biri ilerlemenize ayrı ayrı eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF100 &fBambu hasat edin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF3&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF20 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:farming25bamboo_task:farm_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:farming25bamboo_task:farm_goal}_fullbar:&f% &#FF77FF{farm:progress}&7/&#FF77FF100 &fhasat edildi."
+  type: "BAMBOO"
+rewards:
+  - "eco give {player} 20"
+progress-placeholders:
+  '*': "&#FF77FF{farm:progress}&7/&#FF77FF100 &fhasat edildi"
+options:
+  category: "farming"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 25

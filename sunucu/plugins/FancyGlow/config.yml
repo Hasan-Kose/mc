@@ -1,0 +1,135 @@
+#  ______                        _____ _
+# |  ____|                      / ____| |
+# | |__ __ _ _ __   ___ _   _  | |  __| | _____      __
+# |  __/ _` | '_ \ / __| | | | | | |_ | |/ _ \ \ /\ / /
+# | | | (_| | | | | (__| |_| | | |__| | | (_) \ V  V /
+# |_|  \__,_|_| |_|\___|\__, |  \_____|_|\___/ \_/\_/
+#                        __/ |
+#                        |___/
+
+# Faydalı bağlantılar:
+# Belgeler: https://hhitt-1.gitbook.io/fancy-glow-documentation
+# Destek, öneriler ve daha fazlası için Discord: https://discord.com/invite/6SgzfJFVwq
+# Değişiklikleri önizlemek için MiniMessage aracı: https://webui.advntr.dev/
+
+#db7fd9d1-a39f-4673-88f8-72b461a6f139
+#1Znum5U742VbUZlnR7YCMKBxAgMKAUsA9
+# bbb-%%__BUILTBYBIT__%%
+# poly-%%__POLYMART__%%
+
+# BUNU DEĞİŞTİRMEYİN.
+config-version: '6'
+
+# Oyuncu sunucudan ayrıldığında seçili parıltı modu kalıcı olsun mu?
+Persistent_Mode: true
+# Gökkuşağı modunda renk kaç tick'te bir değişmeli?
+# 1 saniye = 20 tick
+Rainbow_Update_Interval: 10
+
+# Yanıp sönme modu güncelleme aralığı
+# 1 saniye = 20 tick. Düşük değerler kullanmanın performansı etkileyebileceğini unutmayın.
+Flashing_Update_Interval: 6
+
+# Parıltı işlemlerini yönetmek için harici bir menü eklentisi kullanmak istiyorsanız false yapın.
+Open_Glow_Menu: true
+
+# Oyuncu gökkuşağı modunu kullanırken aynı zamanda yanıp sönme modunu da kullansın mı?
+# Bu seçeneği kullanırken sorun yaşarsanız lütfen eklenti geliştiricilerine bildirin.
+Flash_Rainbow: false
+
+# Yeni bir güncelleme mevcut olduğunda yetkili oyunculara ve sunucuya bildirim gönderilsin mi?
+Notify_Updates: true
+
+# Bu seçenek yalnızca sunucuda NEZNAMY tarafından yapılan TAB v5.0.4 (veya üzeri) varsa çalışır.
+# Oyuncu etiketi (tag) önekini otomatik olarak parıltı yer tutucusunu kullanacak şekilde ayarlar.
+Auto_Tag: false
+
+Messages:
+  # Tüm Fancy Glow mesaj çevirileri.
+  No_Permission: '<#FF5C5C>Bu işlemi gerçekleştirmek için yetkiniz bulunmuyor. <dark_gray>(<#FF5C5C>✘<dark_gray>)'
+  Reload_Message: '<#5CC8FF>Eklenti yapılandırması başarıyla yeniden yüklendi. <dark_gray>(<#5CFF8A>✔<dark_gray>)'
+  Enable_Glow: '<white> <#5CFF8A>ᴘᴀʀıʟᴛı ᴇғᴇᴋᴛɪɴɪᴢ ᴇᴛᴋɪɴʟᴇşᴛɪʀɪʟᴅɪ. <dark_gray>(<#5CFF8A>✔<dark_gray>)'
+  Disable_Glow: '<white> <#648DC1>ᴘᴀʀıʟᴛı ᴇғᴇᴋᴛɪɴɪᴢ ᴅᴇᴠʀᴇ ᴅışı ʙıʀᴀᴋıʟᴅı. <dark_gray>(<#FF5C5C>✘<dark_gray>)'
+  Enable_Flashing: '<#5CFF8A>Yanıp sönme efekti başarıyla etkinleştirildi. <dark_gray>(<#5CFF8A>✔<dark_gray>)'
+  Disable_Flashing: '<#FF5C5C>Yanıp sönme efekti devre dışı bırakıldı. <dark_gray>(<#FF5C5C>✘<dark_gray>)'
+  Enable_Rainbow: '<white> <#5CFF8A>ɢöᴋᴋᴜşᴀɢı ᴘᴀʀıʟᴛısı ᴇᴛᴋɪɴʟᴇşᴛɪʀɪʟᴅɪ. <dark_gray>(<#5CFF8A>✔<dark_gray>)'
+  Disable_Rainbow: '<white> <#648DC1>ɢöᴋᴋᴜşᴀɢı ᴘᴀʀıʟᴛısı ᴅᴇᴠʀᴇ ᴅışı ʙıʀᴀᴋıʟᴅı. <dark_gray>(<#FF5C5C>✘<dark_gray>)'
+  Disable_Usage: '<#FF5C5C>Hatalı komut kullanımı! Doğrusu: <white>/glow disable <oyuncu><#FF5C5C>. <dark_gray>(<#FFA94D>⚠<dark_gray>)'
+  Disable_Glow_Others: '<white>%player_name% <gray>adlı oyuncunun parıltı efektini kapattınız. <dark_gray>(<#5CFF8A>✔<dark_gray>)'
+  Disable_Glow_Everyone: '<gray>Çevrimiçi olan tüm oyuncuların parıltı efekti kapatıldı. <dark_gray>(<#5CFF8A>✔<dark_gray>)'
+  Not_Glowing: '<#FF5C5C>ᴘᴀʀıʟᴛı ᴇғᴇᴋᴛɪɴɪᴢ ᴢᴀᴛᴇɴ ᴋᴀᴘᴀʟı ᴅᴜʀᴜᴍᴅᴀ. <dark_gray>(<#FF5C5C>✘<dark_gray>)'
+  Not_Valid_Color: '<#FF5C5C>Geçerli bir renk belirtmediniz! Örnek: <#FFD84D>/glow color <renk><#FF5C5C>. <dark_gray>(<#FFA94D>⚠<dark_gray>)'
+  Color_Command_Usage: '<#FF5C5C>Hatalı komut kullanımı! Doğrusu: <white>/glow color <renk><#FF5C5C>. <dark_gray>(<#FFA94D>⚠<dark_gray>)'
+  Color_Set_Command_Usage: '<#FF5C5C>Hatalı komut kullanımı! Doğrusu: <white>/glow set <oyuncu> <renk><#FF5C5C>. <dark_gray>(<#FFA94D>⚠<dark_gray>)'
+  Unknown_Target: '<white>%player_name% <gray>adlı oyuncu şu anda çevrimiçi değil. <dark_gray>(<#FF5C5C>✘<dark_gray>)'
+  Target_Not_Glowing: '<gray>Belirtilen oyuncunun aktif bir parıltı efekti bulunmuyor. <dark_gray>(<#FF5C5C>✘<dark_gray>)'
+  Invalid_Sub_Command: '<#FF5C5C>Bilinmeyen bir alt komut girdiniz: <white>%sub_command%<#FF5C5C>. <dark_gray>(<#FFA94D>⚠<dark_gray>)'
+  Color_Already_Selected: '<#FFA94D>Seçmek istediğiniz parıltı rengini zaten kullanıyorsunuz. <dark_gray>(<#FFA94D>⚠<dark_gray>)'
+  Flashing_With_Rainbow: '<#FF5C5C>Gökkuşağı ve yanıp sönme modları aynı anda kullanılamaz. <dark_gray>(<#FF5C5C>✘<dark_gray>)'
+  
+  # Oyuncu parıltının devre dışı olduğu bir dünyaya girdiğinde aldığı mesaj.
+  Disabled_World_Message: '<#FFA94D>Bulunduğunuz dünyada parıltı efekti devre dışı bırakılmıştır. <dark_gray>(<#FFA94D>⚠<dark_gray>)'
+  
+  # %fancyglow_status% yer tutucusunun true veya false durumları için çevirisi:
+  Glow_Status_False: '<white>Kapalı. <dark_gray>(<#FF5C5C>✘<dark_gray>)'
+  Glow_Status_True: '<white>Aktif. <dark_gray>(<#5CFF8A>✔<dark_gray>) <gray>Devre dışı bırakmak için tıklayın.'
+  Glow_Status_None: NONE
+  # Dahili kullanım.
+  Message_Not_Found: 'İlgili mesaj yapılandırma dosyasında bulunamadı.'
+
+# Oyuncu parıltısının devre dışı bırakılacağı dünyaların listesi.
+Disabled_Worlds:
+- Example
+- DisabledGlowWorld
+
+Inventory:
+  # Menü (GUI) çevirisi için.
+  Title: <dark_gray>Parıltı Rengi Seçimi
+  Items:
+    Red_Glow_Name: <red>Kırmızı Parıltı</red>
+    Gold_Glow_Name: <gold>Altın Parıltı
+    Blue_Glow_Name: <blue>Mavi Parıltı
+    Aqua_Glow_Name: <aqua>Turkuaz Parıltı
+    Green_Glow_Name: <green>Yeşil Parıltı
+    White_Glow_Name: <white>Beyaz Parıltı
+    Yellow_Glow_Name: <yellow>Sarı Parıltı
+    Gray_Glow_Name: <color:#bdbdbd>Gri Parıltı
+    Black_Glow_Name: <color:#454545>Siyah Parıltı
+    Dark_Red_Glow_Name: <dark_red>Koyu Kırmızı Parıltı</dark_red>
+    Pink_Glow_Name: <light_purple>Pembe Parıltı
+    Purple_Glow_Name: <dark_purple>Mor Parıltı
+    Dark_Aqua_Glow_Name: <dark_aqua>Koyu Turkuaz Parıltı
+    Dark_Blue_Glow_Name: <dark_blue>Koyu Mavi Parıltı
+    Dark_Gray_Glow_Name: <color:#919191>Koyu Gri Parıltı
+    Dark_Green_Glow_Name: <dark_green>Koyu Yeşil Parıltı
+    Color_Lore: '<#5CFF8A>➥ <white>Karakterinize bu parıltıyı uygulamak için <#FFD84D>tıklayın<gray>.'
+  Filler:
+    Enabled: true
+    Material: GRAY_STAINED_GLASS_PANE
+    Name: ' '
+  Status:
+    Slot: 41
+    Name: '<#33EEBB><bold>Parıltı Durumunuz</bold>'
+    Lore:
+      Selected:
+      - '<dark_gray>▸ <gray>Aktif Görünüm <dark_gray>› <white>%mode%.'
+      - '<#FF5C5C>➥ <white>Mevcut parıltıyı kapatmak için <#FFD84D>tıklayın<gray>.'
+      Click:
+      - '<dark_gray>· <gray>Karakterinizi öne çıkarmak için yukarıdaki listeden bir renk seçin.'
+  Rainbow:
+    Slot: 39
+    Name: '<rainbow><bold>Gökkuşağı Modu</bold></rainbow>'
+    Lore:
+    - '<#5CFF8A>➥ <white>Tüm renkler arasında geçiş yapmak için <#FFD84D>tıklayın<gray>.'
+    Texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTI0OTMyYmI5NDlkMGM2NTcxN2IxMjFjOGNkOWEyMWI2OWU4NmMwZjdlMzQyMWFlOWI4YzY0ZDhiOTkwZWI2MCJ9fX0
+  Flashing:
+    Slot: 40
+    Name: '<gradient:#d6d6d6:#b6b6b6:#9f9f9f:#ececec><bold>Yanıp Sönme Modu</bold></gradient>'
+    Lore:
+    - '<#5CFF8A>➥ <white>Seçili parıltıya yanıp sönme efekti vermek için <#FFD84D>tıklayın<gray>.'
+    Texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTFjNTgxYThiNTk3NjkyYjViOTRkM2I4YmViOWM1MmY1Njk5OWQ2MmY3Mzk1NjY4ZmFjNTdhYzk1MmZlNGRjNCJ9fX0=
+COMMAND_MANAGER:
+  USAGE:
+    HEADER: '<#33EEBB><bold>FancyGlow</bold> <dark_gray>‣ <white><zorunlu> [isteğe bağlı]'
+    MESSAGE: '<#FF5C5C>Hatalı komut kullanımı! Lütfen doğru dizilimi kontrol edin. <dark_gray>(<#FFA94D>⚠<dark_gray>)'
+    PREFIX: '<#FF5C5C> '

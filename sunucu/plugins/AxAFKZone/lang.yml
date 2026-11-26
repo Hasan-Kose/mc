@@ -1,0 +1,67 @@
+# DOKÜMANTASYON: https://docs.artillex-studios.com/axafkzone.html
+
+help:
+- ' '
+- '<dark_gray>❖ <gradient:#33EEBB:#00AA88><b>ᴀꜰᴋ ʙöʟɢᴇꜱɪ ʏᴀʀᴅɪᴍ</b></gradient>'
+- '<dark_gray>▸ <white>/axafkzone reload <dark_gray>› <gray>ᴇᴋʟᴇɴᴛɪʏɪ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇʏɪɴ.'
+- '<dark_gray>▸ <white>/axafkzone wand <dark_gray>› <gray>ꜱᴇçɪᴍ ᴀꜱᴀꜱɪɴɪ ᴀʟɪɴ.'
+- '<dark_gray>▸ <white>/axafkzone create <bolge> <dark_gray>› <gray>ʏᴇɴɪ ʙɪʀ ʙöʟɢᴇ ᴏʟᴜşᴛᴜʀᴜɴ.'
+- '<dark_gray>▸ <white>/axafkzone delete <bolge> <dark_gray>› <gray>ʙᴇʟɪʀᴛɪʟᴇɴ ʙöʟɢᴇʏɪ ꜱɪʟɪɴ.'
+- '<dark_gray>▸ <white>/axafkzone redefine <bolge> <dark_gray>› <gray>ʙöʟɢᴇ ꜱɪɴɪʀʟᴀʀɪɴɪ ɢüɴᴄᴇʟʟᴇʏɪɴ.'
+- '<dark_gray>▸ <white>/axafkzone tp <bolge> <dark_gray>› <gray>ʙöʟɢᴇ ᴍᴇʀᴋᴇᴢɪɴᴇ ɪşɪɴʟᴀɴɪɴ.'
+- ' '
+
+reload:
+  success: '<gray>ᴇᴋʟᴇɴᴛɪ ʙᴀşᴀʀɪʏʟᴀ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇɴᴅɪ.'
+  failed: '<gray>ᴇᴋʟᴇɴᴛɪ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇɴᴇᴍᴇᴅɪ. <#33EEBB>%file%</#33EEBB> ᴅᴏꜱʏᴀꜱɪɴᴅᴀ ʙɪʀ ʜᴀᴛᴀ ᴠᴀʀ; ᴋᴏɴꜱᴏʟᴜ ᴋᴏɴᴛʀᴏʟ ᴇᴅɪɴɪᴢ ᴠᴇʏᴀ ʙɪʀ ʏᴀᴍʟ ᴅᴏɢʀᴜʟᴀʏɪᴄɪ ɪʟᴇ ʜᴀᴛᴀʟᴀʀɪ ᴅüᴢᴇʟᴛɪɴɪᴢ.'
+
+# Süre birimleri (kısa biçim)
+time:
+  second: ꜱɴ
+  minute: ᴅᴋ
+  hour: ꜱᴀ
+  day: ɢ
+
+selection-wand:
+  material: GOLDEN_AXE
+  name: '<!i><#33EEBB><b>ꜱᴇçɪᴍ ᴀꜱᴀꜱɪ</b>'
+  item-flags:
+  - attribute_modifiers
+  lore:
+  - '<!i><dark_gray>◆ <gray>ʙöʟɢᴇɴɪɴ ᴋöşᴇʟᴇʀɪɴɪ ʙᴇʟɪʀʟᴇʏɪɴ.'
+  - ' '
+  - '<!i><dark_gray>❋ <yellow>ꜱᴏʟ ᴛɪᴋ <dark_gray>› <white>1. ᴋᴏɴᴜᴍᴜ ꜱᴇçɪɴ.'
+  - '<!i><dark_gray>❋ <gold>ꜱᴀɢ ᴛɪᴋ <dark_gray>› <white>2. ᴋᴏɴᴜᴍᴜ ꜱᴇçɪɴ.'
+
+zone:
+  created: '<#33EEBB>%name%</#33EEBB> <gray>ᴀᴅʟɪ ʙöʟɢᴇʏɪ ᴏʟᴜşᴛᴜʀᴅᴜɴᴜᴢ.'
+  deleted: '<#33EEBB>%name%</#33EEBB> <gray>ᴀᴅʟɪ ʙöʟɢᴇʏɪ ꜱɪʟᴅɪɴɪᴢ.'
+  not-found: '<#33EEBB>%name%</#33EEBB> <gray>ᴀᴅʟɪ ʙɪʀ ʙöʟɢᴇ ʙᴜʟᴜɴᴀᴍᴀᴅɪ.'
+  already-exists: '<#33EEBB>%name%</#33EEBB> <gray>ᴀᴅʟɪ ʙɪʀ ʙöʟɢᴇ ᴢᴀᴛᴇɴ ᴍᴇᴠᴄᴜᴛ.'
+  ip-limit: '<gray>ʙᴜ ʙöʟɢᴇᴅᴇ ᴀʏɴɪ ɪᴘ ᴀᴅʀᴇꜱɪɴᴅᴇɴ ᴅᴀʜᴀ ꜰᴀᴢʟᴀ ʜᴇꜱᴀᴘʟᴀ ʙᴜʟᴜɴᴀᴍᴀᴢꜱɪɴɪᴢ.'
+  redefined: '<#33EEBB>%name%</#33EEBB> <gray>ᴀᴅʟɪ ʙöʟɢᴇɴɪɴ ᴀʟᴀɴɪɴɪ ɢüɴᴄᴇʟʟᴇᴅɪɴɪᴢ.'
+
+teleport:
+  success: '<#33EEBB>%name%</#33EEBB> <gray>ʙöʟɢᴇꜱɪɴᴇ ɪşɪɴʟᴀɴᴅɪɴɪᴢ.'
+  fail: '<#33EEBB>%name%</#33EEBB> <gray>ʙöʟɢᴇꜱɪɴᴇ ɪşɪɴʟᴀɴᴀᴍᴀᴢꜱɪɴɪᴢ, çüɴᴋü ʙöʟɢᴇɴɪɴ ʙᴜʟᴜɴᴅᴜɢᴜ ᴅüɴʏᴀ ʏüᴋʟü ᴅᴇɢɪʟ.'
+
+selection:
+  pos1: '<gray>1. ᴋᴏɴᴜᴍ ꜱᴇçɪʟᴅɪ <dark_gray>› <#33EEBB>%location%'
+  pos2: '<gray>2. ᴋᴏɴᴜᴍ ꜱᴇçɪʟᴅɪ <dark_gray>› <#33EEBB>%location%'
+  no-selection: '<gray>ʏᴇɴɪ ʙɪʀ ʙöʟɢᴇ ᴏʟᴜşᴛᴜʀᴍᴀᴋ ɪçɪɴ <white>/axafkzone wand</white> ᴋᴏᴍᴜᴛᴜʏʟᴀ 2 ᴋöşᴇ ꜱᴇçᴍᴇʟɪꜱɪɴɪᴢ.'
+  small-selection: '<gray>ꜱᴇçᴛɪɢɪɴɪᴢ ʙöʟɢᴇɴɪɴ ʏüᴋꜱᴇᴋʟɪɢɪ ʏᴀʟɴɪᴢᴄᴀ 1 ʙʟᴏᴋ. ʏᴀʟɴɪᴢᴄᴀ ᴢᴇᴍɪɴ ꜱᴇᴠɪʏᴇꜱɪɴɪ ꜱᴇçᴍᴇᴅɪɢɪɴɪᴢᴅᴇɴ ᴇᴍɪɴ ᴏʟᴜɴᴜᴢ. <gold>(⚠)'
+
+commands:
+  invalid-value: '<gray>ɢᴇçᴇʀꜱɪᴢ ᴘᴀʀᴀᴍᴇᴛʀᴇ <dark_gray>› <white>%value%'
+  invalid-command: '<gray>ɢᴇçᴇʀꜱɪᴢ ᴋᴏᴍᴜᴛ ᴠᴇʏᴀ ᴀʟᴛ ᴋᴏᴍᴜᴛ.'
+  missing-argument: '<gray>ᴇᴋꜱɪᴋ ᴀʀɢüᴍᴀɴ. <#33EEBB>%value%</#33EEBB> ɪçɪɴ ʙɪʀ ᴅᴇɢᴇʀ ʙᴇʟɪʀᴛᴍᴇʟɪꜱɪɴɪᴢ.'
+  no-permission: '<gray>ʙᴜ ᴋᴏᴍᴜᴛᴜ ᴋᴜʟʟᴀɴᴀᴍᴀᴢꜱɪɴɪᴢ. <red>(⚿)'
+  out-of-range: '<#33EEBB>%number%</#33EEBB> <gray>ᴅᴇɢᴇʀɪ <#33EEBB>%min%</#33EEBB> ɪʟᴇ <#33EEBB>%max%</#33EEBB> ᴀʀᴀꜱɪɴᴅᴀ ᴏʟᴍᴀʟɪᴅɪʀ.'
+  player-only: '<gray>ʙᴜ ᴋᴏᴍᴜᴛᴜ ʏᴀʟɴɪᴢᴄᴀ ᴏʏᴜɴᴄᴜʟᴀʀ ᴋᴜʟʟᴀɴᴀʙɪʟɪʀ.'
+  invalid-player: '<#33EEBB>%player%</#33EEBB> <gray>ᴀᴅʟɪ ᴏʏᴜɴᴄᴜ ʙᴜʟᴜɴᴀᴍᴀᴅɪ.'
+  invalid-selector: '<gray>ʙᴜ ᴋᴏᴍᴜᴛᴛᴀ ʙᴜ ꜱᴇçɪᴄɪʏɪ ᴋᴜʟʟᴀɴᴀᴍᴀᴢꜱɪɴɪᴢ.'
+
+update-notifier: '<gray>ᴀxᴀꜰᴋᴢᴏɴᴇ ᴇᴋʟᴇɴᴛɪꜱɪɴɪɴ ʏᴇɴɪ ʙɪʀ ꜱüʀüᴍü ᴍᴇᴠᴄᴜᴛ. <dark_gray>(<white>ᴍᴇᴠᴄᴜᴛ <dark_gray>› <red>%current% <dark_gray>| <white>ɢüɴᴄᴇʟ <dark_gray>› <green>%latest%<dark_gray>) <yellow>(!)'
+
+# Bu değeri değiştirmeyiniz.
+version: 3

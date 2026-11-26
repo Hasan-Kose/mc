@@ -1,0 +1,167 @@
+# PlayerAuctions — GRAINLORD Türkçe dil dosyası (resmî dil, AxPlayerWarps / Jobs standardı)
+# Belgeler: https://docs.olziedev.com/projects/playerauctions
+# Hex renk: {#RRGGBB} · MiniMessage desteklenir · Bir mesajı kapatmak için "" yapınız.
+
+lang:
+  cancel-chat-wait: 'iptal'
+  chat-wait-cancelled: '%prefix%&fİşleminiz isteğiniz üzerine iptal edildi. &8({#FF5C5C}✘&8)'
+  friendly-max-auctions: 'Sınırsız'
+  prefix: '<gradient:#33EEBB:#3388BB><b>ᴘᴀᴢᴀʀ</b></gradient> &8┃ '
+  auction-confirmation: "%prefix%&7{#33EEBB}%item_displayname% &8(&f%amount% adet&8) &7için ilan vergisi {#FFC94D}%cost% ⛃ &7akçedir.\n&7Satış fiyatı {#FFC94D}%price% ⛃&7; onaylamak için komutu tekrar yazın. &8({#FFD84D}⌛&8)"
+  auction-sell: "%prefix%&7{#33EEBB}%item_displayname% &8(&f%amount% adet&8) &7oyuncu pazarına çıkarıldı.\n&7Satış fiyatınız {#FFC94D}%price% ⛃ &7akçe olarak belirlendi. &8({#5CFF8A}✔&8)"
+  auction-added: "%prefix%&7Mevcut ilanınıza {#FF77FF}%amount% &7adet daha eşya eklendi.\n&7Toplam fiyat {#FFC94D}%price% ⛃ &8(&7Birim &8› {#FFC94D}%priceper% ⛃&8)&7. &8({#5CFF8A}✔&8)"
+  auction-bid: '%prefix%&7Eşyanız {#FFC94D}%price% ⛃ &7açılış bedeliyle artırmaya çıktı. &8({#5CFF8A}✔&8)'
+  reloaded: '%prefix%&fPazar ayarları ve dil dosyaları yenilendi. &8({#5CFF8A}✔&8)'
+  reloading: '%prefix%&fPazar ayarları ve verileri yeniden yükleniyor... &8({#FFD84D}⌛&8)'
+  money-taken: '%prefix%&7Hesabınızdan {#FFC94D}%price% ⛃ &7işlem bedeli düşüldü. &8({#5CFF8A}✔&8)'
+  auctions-cancelled: '%prefix%&fAktif ilanlarınız iptal edilip geri çekildi. &8({#5CFF8A}✔&8)'
+  auctions-collected: '%prefix%&7Süresi dolan {#FF77FF}%items% &7eşya envanterinize eklendi. &8({#5CFF8A}✔&8)'
+  bought-item: '%prefix%&7{#33EEBB}%item_displayname% &7eşyasını {#FFC94D}%price% ⛃ &7ödeyerek satın aldınız. &8({#5CFF8A}✔&8)'
+  someone-purchased: "%prefix%&f%player% &7adlı oyuncu pazardaki ilanınızı satın aldı.\n&7{#33EEBB}%item_displayname% &8(&f%amount% adet&8) &7için {#FFC94D}%price% ⛃ &7ödendi. &8({#5CFF8A}✔&8)"
+  offline-title: '%prefix%&fÇevrimdışıyken pazarda olan işlemler: &8({#5CC8FF}ℹ&8)'
+  bidder: "%prefix%&f%player% &7adlı oyuncu ilanınıza yeni bir teklif verdi.\n&7{#33EEBB}%item_displayname% &7için güncel teklif {#FFC94D}%price% ⛃ &7akçedir. &8({#5CC8FF}ℹ&8)"
+  bidded: '%prefix%&7{#33EEBB}%item_displayname% &7açık artırması için {#FFC94D}%price% ⛃ &7teklif verdiniz. &8({#5CFF8A}✔&8)'
+  bid-success: "%prefix%&f%player% &7adlı oyuncu açık artırmanızı kazandı.\n&7{#33EEBB}%item_displayname% &7kazanan teklifle {#FFC94D}%price% ⛃ &7akçeye satıldı. &8({#5CFF8A}✔&8)"
+  bidder-success: "%prefix%&7{#33EEBB}%item_displayname% &7açık artırmasını {#FFC94D}%price% ⛃ &7ile kazandınız.\n&7Eşyanızı &fSüresi Dolanlar &7menüsünden teslim alabilirsiniz. &8({#5CFF8A}✔&8)"
+  earned-offline: "%prefix%&7Çevrimdışıyken pazardaki ilanlarınız satıldı.\n&7Bu satışlardan toplam {#FFC94D}%total% ⛃ &7akçe kazandınız. &8({#5CFF8A}✔&8)"
+  given-more-auctions-success: "%prefix%&f%player% &7adlı oyuncuya {#FF77FF}%extra% &7ek ilan hakkı verildi.\n&7Oyuncunun toplam ilan hakkı artık {#FF77FF}%total% &7adettir. &8({#5CFF8A}✔&8)"
+  dbexec-successful: "%prefix%&7Veritabanında {#FF77FF}%count% &7satır başarıyla güncellendi.\n&7Değişiklik için &f/%cmd% reload &7komutunu kullanın. &8({#5CFF8A}✔&8)"
+
+  current-amount-of-auctions:
+    - ' '
+    - '&8❖ <gradient:#33EEBB:#3388BB><b>ᴘᴀᴢᴀʀ ɪʟᴀɴ ʜᴀᴋᴋıɴıᴢ</b></gradient>'
+    - '&8· &7Pazarda aynı anda açacağınız ilan sınırıdır.'
+    - '&8· &7Mevcut kullanım durumunuz aşağıda listelenir.'
+    - ' '
+    - '&8▸ &7Toplam Sınır &8› {#FF77FF}%auctionsmax% &fadet ilan &8(&7Sabit &8› &f%staticauctions%&8)&7.'
+    - '&8▸ &7Aktif İlanınız &8› {#FF77FF}%auctionsused% &fadet eşya satışta. &8({#5CC8FF}ℹ&8)'
+    - ' '
+
+  current-amount-of-auctions-other:
+    - ' '
+    - '&8❖ <gradient:#33EEBB:#3388BB><b>ᴏʏᴜɴᴄᴜ ɪʟᴀɴ ʜᴀᴋᴋı</b></gradient>'
+    - '&8· &f%player% &7adlı oyuncunun pazardaki ilan sınırıdır.'
+    - '&8· &7Aktif satış ve sabit hak sayısı aşağıda yer alır.'
+    - ' '
+    - '&8▸ &7Toplam Sınır &8› {#FF77FF}%auctionsmax% &fadet ilan &8(&7Sabit &8› &f%staticauctions%&8)&7.'
+    - '&8▸ &7Aktif İlanlar &8› {#FF77FF}%auctionsused% &fadet eşya satışta. &8({#5CC8FF}ℹ&8)'
+    - ' '
+
+  successfully-blacklisted-player: '%prefix%&f%player% &7artık ilanlarınızı satın alamaz. &8({#5CFF8A}✔&8)'
+  successfully-unblacklisted-player: '%prefix%&f%player% &7adlı oyuncu engelli listenizden çıkarıldı. &8({#5CFF8A}✔&8)'
+
+  blacklist-list:
+    - ' '
+    - '&8❖ <gradient:#33EEBB:#3388BB><b>ᴇɴɢᴇʟʟᴇɴᴇɴ ᴏʏᴜɴᴄᴜʟᴀʀ</b></gradient>'
+    - '&8· &7İlanlarınızı satın almasını önlediğiniz kişilerdir.'
+    - '&8· &7Engeli kaldırmak için komutu yeniden kullanın.'
+    - ' '
+    - '%blacklisted%'
+    - ' '
+  blacklist-entry: '&8▸ &7#%position% &8› &f%name% &7ilanlarınızdan alışveriş yapamaz. &8({#FF5C5C}✘&8)'
+  items-added-to-backpack: "%prefix%&7Envanteriniz dolu; {#FF77FF}%amount% &7eşya emanete aktarıldı.\n&7Emanette {#FF77FF}%total% &7eşya var; &f/pa open backpack &7ile alın. &8({#FFA94D}⚠&8)"
+
+  help-player:
+    - ' '
+    - '&8❖ <gradient:#33EEBB:#3388BB><b>ᴏʏᴜɴᴄᴜ ᴘᴀᴢᴀʀı ᴋᴏᴍᴜᴛ ʀᴇʜʙᴇʀɪ</b></gradient>'
+    - '&8· &7Eşyalarınızı oyuncu pazarında güvenle satarsınız.'
+    - '&8· &7Sabit fiyatla satış ve açık artırma kurabilirsiniz.'
+    - ' '
+    - '&8▸ &f/%cmd% &8› &7Oyuncu pazarı ana menüsünü hemen açar.'
+    - '&8▸ &f/%cmd% sell <fiyat> [adet] &8› &7Elinizdeki eşyayı sabit fiyatla satar.'
+    - '&8▸ &f/%cmd% bid <fiyat> &8› &7Elinizdeki eşyaya açık artırma açar.'
+    - '&8▸ &f/%cmd% auction &8› &7Menüden yeni satış ilanı oluşturur.'
+    - '&8▸ &f/%cmd% search <kelime> &8› &7Pazardaki ilanlar içinde arama yapar.'
+    - '&8▸ &f/%cmd% cancel [no] &8› &7Aktif satış ilanınızı geri kaldırır.'
+    - '&8▸ &f/%cmd% collect &8› &7Süresi dolan eşyaları teslim alır.'
+    - '&8▸ &f/%cmd% amount &8› &7Kalan ve aktif ilan hakkını gösterir.'
+    - '&8▸ &f/%cmd% blacklist <oyuncu> &8› &7Seçilen oyuncunun alımını önler.'
+    - ' '
+
+  help-console:
+    - ' '
+    - '&8❖ <gradient:#33EEBB:#3388BB><b>ᴘᴀᴢᴀʀ ʏöɴᴇᴛɪᴄɪ ᴋᴏᴍᴜᴛʟᴀʀı</b></gradient>'
+    - '&8· &7Oyuncu pazarını yönetmenizi sağlayan komutlardır.'
+    - '&8· &7Veritabanı ve menü işlemlerini hemen yürütürsünüz.'
+    - ' '
+    - '&8▸ &f/%cmd% auction <oyuncu> &8› &7Oyuncu için ilan menüsünü açtırır.'
+    - '&8▸ &f/%cmd% open <menü> [seçenek] &8› &7Pazar menüsünü açar.'
+    - '&8▸ &f/%cmd% search <kelime> [seçenek] &8› &7İlanlarda arar.'
+    - '&8▸ &f/%cmd% amount <oyuncu> &8› &7Oyuncunun ilan sınırını görüntüler.'
+    - '&8▸ &f/%cmd% reload &8› &7Yapılandırma ve dil dosyasını yeniler.'
+    - '&8▸ &f/%cmd% dbexec <sorgu> &8› &7Veritabanı sorgusunu hemen yürütür.'
+    - ' '
+
+  errors:
+    command-syntax: "%prefix%&fKomutu hatalı kullandınız. Doğru kullanım &8› &7%syntax%. &8({#FF5C5C}✘&8)"
+    player-only: '%prefix%&fBu komut yalnızca oyun içinden kullanılabilir. &8({#FF5C5C}✘&8)'
+    console-only: '%prefix%&fBu komut yalnızca konsoldan kullanılabilir. &8({#FF5C5C}✘&8)'
+    not-a-number: '%prefix%&fGirdiğiniz değer geçerli bir sayı değildir. &8({#FF5C5C}✘&8)'
+    no-permission: '%prefix%&fBu işlem için yetkiniz yok &8(&7%permission%&8)&f. &7%reason% &8({#FF5C5C}✘&8)'
+    auction-dont-exist: '%prefix%&fAradığınız pazar ilanı bulunamadı veya satıldı. &8({#FF5C5C}✘&8)'
+    too-many-auctions: '%prefix%&7İlan sınırınıza ulaştınız &8(&7Sınır &8› {#FF77FF}%amount% &fadet&8)&7. &8({#FF5C5C}✘&8)'
+    money-not-enough-sell: '%prefix%&7İlan vergisi için {#FFC94D}%price% ⛃ &7akçe gerekiyor. &8({#FF5C5C}✘&8)'
+    money-not-enough-buy: '%prefix%&7Satın almak için {#FFC94D}%price% ⛃ &7akçe gerekiyor. &8({#FF5C5C}✘&8)'
+    money-not-enough-bid: '%prefix%&7Bu teklifi verebilmek için {#FFC94D}%price% ⛃ &7akçe gerekiyor. &8({#FF5C5C}✘&8)'
+    disabled-world-sell: '%prefix%&fBulunduğunuz dünyada pazara eşya çıkarılamaz. &8({#FF5C5C}✘&8)'
+    invalid-item: '%prefix%&fElinizdeki eşya oyuncu pazarında satılamaz. &8({#FF5C5C}✘&8)'
+    damaged-item: '%prefix%&fHasarlı eşyalar pazarda satılamaz. &8({#FF5C5C}✘&8)'
+    invalid-gamemode: '%prefix%&fBu oyun modunda pazarda eşya satamazsınız. &8({#FF5C5C}✘&8)'
+    invalid-category: '%prefix%&fBelirttiğiniz pazar kategorisi geçersizdir. &8({#FF5C5C}✘&8)'
+    min-price: '%prefix%&7Satış fiyatı en az {#FFC94D}%min% ⛃ &7akçe olmalıdır. &8({#FF5C5C}✘&8)'
+    max-price: '%prefix%&7Satış fiyatı en fazla {#FFC94D}%max% ⛃ &7akçe olabilir. &8({#FF5C5C}✘&8)'
+    no-auctions: '%prefix%&fPazarda aktif bir satış ilanınız bulunmuyor. &8({#FF5C5C}✘&8)'
+    no-expired-auctions: '%prefix%&fTeslim alınacak süresi dolmuş eşyanız yok. &8({#FF5C5C}✘&8)'
+    purchase-own: '%prefix%&fKendi açtığınız ilanı satın alamazsınız. &8({#FF5C5C}✘&8)'
+    bid-own: '%prefix%&fKendi açık artırma ilanınıza teklif veremezsiniz. &8({#FF5C5C}✘&8)'
+    sell-cooldown: '%prefix%&7Yeni bir ilan açmadan önce {#FFD84D}%cooldown% &7bekleyin. &8({#FFD84D}⌛&8)'
+    bid-cooldown: '%prefix%&7Yeni bir açık artırma için {#FFD84D}%cooldown% &7bekleyin. &8({#FFD84D}⌛&8)'
+    offer-cooldown: '%prefix%&7Yeni bir teklif vermeden önce {#FFD84D}%cooldown% &7bekleyin. &8({#FFD84D}⌛&8)'
+    purchase-cooldown: '%prefix%&7Yeni bir eşya almadan önce {#FFD84D}%cooldown% &7bekleyin. &8({#FFD84D}⌛&8)'
+    no-player-joined: '%prefix%&fBu oyuncu sunucuya daha önce hiç katılmadı. &8({#FF5C5C}✘&8)'
+    bidder-no-money: "%prefix%&f%player% &7adlı oyuncunun bakiyesi yetersiz kaldı.\n&7Oyuncunun {#33EEBB}%item_displayname% &7için verdiği teklif silindi. &8({#FF5C5C}✘&8)"
+    bid-no-money: '%prefix%&7Bakiyeniz yetmediği için {#33EEBB}%item_displayname% &7teklifiniz iptal edildi. &8({#FF5C5C}✘&8)'
+    min-bid: '%prefix%&7Teklif artışı en az {#FFC94D}1.000 ⛃ &7akçe olmalıdır. &8({#FF5C5C}✘&8)'
+    gui-cooldown: '%prefix%&fMenü işlemi için birkaç saniye bekleyin. &8({#FFD84D}⌛&8)'
+    not-enough-add-bid: "%prefix%&7Teklifinize {#FFC94D}%amount% ⛃ &7eklemek için bakiyeniz yetersiz.\n&7Mevcut teklifiniz {#FFC94D}%bid% ⛃ &7akçe olarak kalıyor. &8({#FF5C5C}✘&8)"
+    cancel-bid: '%prefix%&fTeklif almış bir ilan artık iptal edilemez. &8({#FF5C5C}✘&8)'
+    auction-doesnt-exist: '%prefix%&fBu pazar ilanı artık mevcut değildir. &8({#FF5C5C}✘&8)'
+    dbexec-failed: '%prefix%&fVeritabanı sorgusu çalıştırılamadı &8(&f%error%&8)&f. &8({#FF5C5C}✘&8)'
+    sign-editor-out-of-bounds: '%prefix%&fBu yükseklikte tabela girişi açılamıyor. &8({#FF5C5C}✘&8)'
+    already-blacklisted-player: '%prefix%&fBu oyuncu zaten engelli listenizde yer alıyor. &8({#FF5C5C}✘&8)'
+    not-blacklisted-player: '%prefix%&fBu oyuncu engelli listenizde bulunmuyor. &8({#FF5C5C}✘&8)'
+    player-blacklisted: '%prefix%&fSatıcı, pazar ilanlarını satın almanızı engellemiştir. &8({#FF5C5C}✘&8)'
+    page-not-found: '%prefix%&fAradığınız pazar sayfası bulunamadı. &8({#FF5C5C}✘&8)'
+    no-blacklisted-players: '%prefix%&fEngelli listenizde henüz hiçbir oyuncu bulunmuyor. &8({#FF5C5C}✘&8)'
+    inventory-is-full: '%prefix%&fEnvanteriniz dolu; teslim için boş yuva açın. &8({#FFA94D}⚠&8)'
+    purchase-limit: '%prefix%&fGünlük satın alma sınırınıza ulaştınız. &8({#FF5C5C}✘&8)'
+
+  restapi:
+    help:
+      - ' '
+      - '&8❖ <gradient:#33EEBB:#3388BB><b>ᴘᴀᴢᴀʀ ᴀᴘɪ ᴋᴏᴍᴜᴛʟᴀʀı</b></gradient>'
+      - '&8· &7Harici bağlantılar için kullanılan API anahtarıdır.'
+      - '&8· &7Kişisel anahtarınızı aşağıdaki komutlarla yönetin.'
+      - ' '
+      - '&8▸ &f/%cmd% apitokens &8› &7API yardım menüsünü görüntüler.'
+      - '&8▸ &f/%cmd% apitokens generate &8› &7Yeni API anahtarı üretir.'
+      - '&8▸ &f/%cmd% apitokens delete &8› &7Mevcut API anahtarını siler.'
+      - ' '
+    no-api-token: "%prefix%&fŞu anda aktif bir API anahtarınız bulunmuyor.\n&7Üretmek için &f/%cmd% apitokens generate &7yazın. &8({#FF5C5C}✘&8)"
+    no-api-token-other: '%prefix%&fBu oyuncunun aktif bir API anahtarı yok. &8({#FF5C5C}✘&8)'
+    no-confirmation: '%prefix%&fOnaylanmayı bekleyen bir işlem bulunamadı. &8({#FF5C5C}✘&8)'
+    confirmation-expired: '%prefix%&fİşlem onaylama süreniz sona erdi. &8({#FFD84D}⌛&8)'
+    deleted-api-token: '%prefix%&fMevcut API anahtarınız kalıcı olarak silindi. &8({#5CFF8A}✔&8)'
+    confirm-delete: "%prefix%<gray>API anahtarınızı kalıcı olarak silmek üzeresiniz.</gray>\n<gray>Onaylamak için <red><hover:show_text:'<red>Silmeyi Onayla</red>'><click:run_command:'/%cmd% apitokens delete confirm'>buraya tıklayın</click></hover></red>.</gray> <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    confirm-delete-other: "%prefix%<gray><white>%player%</white> adlı oyuncunun API anahtarı silinecek.</gray>\n<gray>Onaylamak için <red><hover:show_text:'<red>Silmeyi Onayla</red>'><click:run_command:'/%cmd% apitokens delete %player% confirm'>buraya tıklayın</click></hover></red>.</gray> <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    confirm-generate: "%prefix%<gray>Yeni anahtar, mevcut anahtarınızı geçersiz kılar.</gray>\n<gray>Onaylamak için <red><hover:show_text:'<red>Üretimi Onayla</red>'><click:run_command:'/%cmd% apitokens generate %player% confirm'>buraya tıklayın</click></hover></red>.</gray> <dark_gray>(<#FFA94D>⚠</#FFA94D>)</dark_gray>"
+    generated-api-token: "%prefix%<green>API anahtarınız başarıyla üretildi.</green> <dark_gray>(<#5CFF8A>✔</#5CFF8A>)</dark_gray>\n<gray>Panoya kopyalamak için <click:copy_to_clipboard:'%token%'><hover:show_text:'<yellow>Anahtarı Kopyala</yellow>'><yellow>buraya tıklayın</yellow></hover></click>.</gray>\n<red>Bu anahtarı kimseyle paylaşmayın; tam erişim sağlar.</red>"
+
+n/a:
+  no-seller: 'Bilinmiyor'
+  no-expire: 'Süresiz'
+  no-category: 'Kategorisiz'
+  no-displayname: '%player%'
+
+item-names:
+  ARMOR_STAND: 'Zırh Askısı'

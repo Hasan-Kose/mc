@@ -1,0 +1,78 @@
+player_help: "&8&m          &r &8· &#33EEBB❖ &lᴏʏᴜɴᴄᴜ ᴋᴏᴍᴜᴛʟᴀʀɪ &r&#33EEBB❖ &8· &8&m          \n\
+  &8▸ &#33EEBB/dq, /dq me &8› &7Kendi görevlerinizi gösterir.\n\
+  &8▸ &#33EEBB/dq reroll <sıra> &8› &7Bir görevi yeniler (yetki gerektirir).\n\
+  &8▸ &#33EEBB/dq show <kategori> &8› &7Bir kategorinin görevlerini gösterir.\n"
+admin_help: "&8&m          &r &8· &#FF5C5C❖ &lʏöɴᴇᴛɪᴄɪ ᴋᴏᴍᴜᴛʟᴀʀɪ &r&#FF5C5C❖ &8· &8&m          \n\
+  &8▸ &#33EEBB/dqa complete <oyuncu> <sıra> &8› &7Oyuncunun bir görevini tamamlar.\n\
+  &8▸ &#33EEBB/dqa customcomplete <oyuncu> <tür> <miktar> &8› &7Özel türdeki bir oyuncu görevini tamamlar.\n\
+  &8▸ &#33EEBB/dqa reset <quests/total> <oyuncu> &8› &7Oyuncuya yeni görevler çeker veya toplam sayıyı sıfırlar.\n\
+  &8▸ &#33EEBB/dqa add total <oyuncu> <miktar> &8› &7Oyuncunun tamamladığı toplam görev sayısına ekleme yapar.\n\
+  &8▸ &#33EEBB/dqa add total <kategori> <oyuncu> <miktar> &8› &7Oyuncunun belirli kategorideki toplam sayısına ekleme yapar.\n\
+  &8▸ &#33EEBB/dqa remove total <oyuncu> <miktar> &8› &7Oyuncunun tamamladığı toplam görev sayısından düşer.\n\
+  &8▸ &#33EEBB/dqa remove total <kategori> <oyuncu> <miktar> &8› &7Oyuncunun belirli kategorideki toplam sayısından düşer.\n\
+  &8▸ &#33EEBB/dqa reroll <oyuncu> <sıra> &8› &7Oyuncuya belirli sırada yeni bir görev çeker.\n\
+  &8▸ &#33EEBB/dqa set <oyuncu> <yuva> <kategori> <dosya sırası> &8› &7Oyuncuya belirli bir görev atar.\n\
+  &8▸ &#33EEBB/dqa show <oyuncu> &8› &7Oyuncunun görevlerini gösterir.\n\
+  &8▸ &#33EEBB/dqa open <oyuncu> &8› &7Oyuncuya görev arayüzünü açtırır.\n\
+  &8▸ &#33EEBB/dqa convert <eski biçim> <yeni biçim> &8› &7Eklentinin depolama biçimini dönüştürür.\n"
+no_permission: '&fBunun için yetkiniz yok. &8(&#FF5C5C✘&8)'
+no_permission_category: '&fBu kategoriyi görme yetkiniz yok. &8(&#FF5C5C✘&8)'
+player_only: '&fBu komutu yalnızca oyuncular kullanabilir. &8(&#FF5C5C✘&8)'
+invalid_category: '&fGeçersiz görev kategorisi. &8(&#FF5C5C✘&8)'
+invalid_player: '&fBu oyuncu bulunamadı veya çevrimdışı. &8(&#FF5C5C✘&8)'
+invalid_quest_id: '&fGeçerli bir görev kimliği belirtmelisiniz. &8(&#FF5C5C✘&8)'
+quest_already_assigned: '&fBu görev oyuncuya zaten atanmış. &8(&#FFA94D⚠&8)'
+invalid_quest_index: '&fBelirtilen görev sırası geçersiz. &8(&#FF5C5C✘&8)'
+invalid_amount: '&fBelirtilen miktar geçersiz. &8(&#FF5C5C✘&8)'
+player_quests_not_loaded: '&fOyuncunun görevleri henüz yüklenmedi; lütfen birazdan yeniden deneyin. &8(&#FFD84D⌛&8)'
+already_achieved: '&fBu görev zaten tamamlandı. &8(&#FFA94D⚠&8)'
+quests_in_progress: '&f &fTamamlanmayı bekleyen günlük görevleriniz var. &8(&#5CC8FFℹ&8)'
+all_quests_achieved_connect: '&fTüm günlük görevlerinizi tamamladınız. &8(&#5CFF8A✔&8)'
+quests_renewed: '&f &fTamamlanacak yeni günlük görevleriniz hazır. &8(&#5CC8FFℹ&8)'
+quests_renewed_admin: '&f&#33EEBB%target% &fadlı oyuncunun görevlerini sıfırladınız. &8(&#5CFF8A✔&8)'
+quest_rerolled: '&f&#FF77FF%index% &fnumaralı görevinizi yenilediniz. Kalan yenileme hakkı: &#FF77FF%remaining%&f. &8(&#5CFF8A✔&8)'
+quest_rerolled_admin: '&f&#33EEBB%target% &fadlı oyuncunun &#FF77FF%index% &fnumaralı görevini yenilediniz. &8(&#5CFF8A✔&8)'
+no_available_quests_in_category: '&fBu kategoride atanabilecek görev yok. &8(&#FF5C5C✘&8)'
+quest_set_admin: '&f&#33EEBB%target% &fiçin &#33EEBB%category% &fkategorisinde &#FF77FF%slot% &fnumaralı yuvaya &#FF77FF%quest_id% &7(%quest%&7) &fgörevini atadınız. &8(&#5CFF8A✔&8)'
+quest_set_target: '&fBir yönetici, &#33EEBB%category% &fkategorisindeki &#FF77FF%slot% &fnumaralı görevinizi &f%quest% &7(%quest_id%) &folarak ayarladı. &8(&#5CC8FFℹ&8)'
+add_total_admin: '&f&#33EEBB%target% &fadlı oyuncunun tamamladığı toplam görev sayısına &#FF77FF%amount% &feklediniz. &8(&#5CFF8A✔&8)'
+add_total_target: '&fBir yönetici, tamamladığınız toplam görev sayısına &#FF77FF%amount% &fekledi. &8(&#5CC8FFℹ&8)'
+add_total_category_admin: '&f&#33EEBB%target% &fadlı oyuncunun &#33EEBB%category% &fkategorisinde tamamladığı toplam görev sayısına &#FF77FF%amount% &feklediniz. &8(&#5CFF8A✔&8)'
+add_total_category_target: '&fBir yönetici, &#33EEBB%category% &fkategorisinde tamamladığınız toplam görev sayısına &#FF77FF%amount% &fekledi. &8(&#5CC8FFℹ&8)'
+remove_total_admin: '&f&#33EEBB%target% &fadlı oyuncunun tamamladığı toplam görev sayısından &#FF77FF%amount% &fdüştünüz. &8(&#5CFF8A✔&8)'
+remove_total_target: '&fBir yönetici, tamamladığınız toplam görev sayısından &#FF77FF%amount% &fdüştü. &8(&#5CC8FFℹ&8)'
+remove_total_category_admin: '&f&#33EEBB%target% &fadlı oyuncunun &#33EEBB%category% &fkategorisinde tamamladığı toplam görev sayısından &#FF77FF%amount% &fdüştünüz. &8(&#5CFF8A✔&8)'
+remove_total_category_target: '&fBir yönetici, &#33EEBB%category% &fkategorisinde tamamladığınız toplam görev sayısından &#FF77FF%amount% &fdüştü. &8(&#5CC8FFℹ&8)'
+total_amount_reset: '&fTamamladığınız toplam görev sayısı bir yönetici tarafından sıfırlandı. &8(&#5CC8FFℹ&8)'
+total_amount_reset_admin: '&f&#33EEBB%target% &fadlı oyuncunun tamamladığı toplam görev sayısı sıfırlandı. &8(&#5CFF8A✔&8)'
+total_category_reset_admin: '&f&#33EEBB%target% &fadlı oyuncunun &#33EEBB%category% &fkategorisinde tamamladığı toplam görev sayısı sıfırlandı. &8(&#5CFF8A✔&8)'
+total_category_reset_target: '&f&#33EEBB%category% &fkategorisinde tamamladığınız toplam görev sayısı bir yönetici tarafından sıfırlandı. &8(&#5CC8FFℹ&8)'
+quest_achieved: '&f &fBir günlük görevi tamamladınız. &8(&#5CFF8A✔&8)'
+all_quests_achieved: '&f &fTüm günlük görevlerinizi tamamladınız. &8(&#5CFF8A✔&8)'
+category_quests_achieved: '&f&#33EEBB%category% &fkategorisindeki tüm görevlerinizi tamamladınız. &8(&#5CFF8A✔&8)'
+not_enough_items: '&fBu görevi tamamlamak için gereken miktar envanterinizde yok. &8(&#FF5C5C✘&8)'
+not_required_world: '&fBu görevi bu dünyada tamamlayamazsınız. &8(&#FF5C5C✘&8)'
+not_required_region: '&fBu görevi bu bölgede tamamlayamazsınız. &8(&#FF5C5C✘&8)'
+reward_command: '&fÖdül komutlarınız çalıştırıldı. &8(&#5CFF8A✔&8)'
+reward_command_error: '&fÖdül komutu çalıştırılırken bir hata oluştu: &#FFA94D%command%&f. Lütfen bir yöneticiye haber verin. &8(&#FF5C5C✘&8)'
+reward_exp_levels: '&f&#FF77FF%rewardAmount% &fTP seviyesi kazandınız. &8(&#5CFF8A✔&8)'
+reward_exp_points: '&f&#FF77FF%rewardAmount% &fTP puanı kazandınız. &8(&#5CFF8A✔&8)'
+reward_money: '&f &fÖdül olarak &#FFC94D%rewardAmount% ⛃ &fakçe kazandınız. &8(&#5CFF8A✔&8)'
+reward_points: '&f&#FF77FF%rewardAmount% &fpuan kazandınız. &8(&#5CFF8A✔&8)'
+reward_coins_engine: '&f&#FF77FF%rewardAmount% &f%currencyName% kazandınız. &8(&#5CFF8A✔&8)'
+new_day: '&fYeni bir gün başladı; görevleriniz yenilendi. &8(&#5CC8FFℹ&8)'
+too_far: '&fGereken konumdan çok uzaktasınız. &8(&#FF5C5C✘&8)'
+bad_world: '&fYanlış dünyadasınız. &8(&#FF5C5C✘&8)'
+placeholder_api_not_enabled: '&fPlaceholderAPI eklentisi etkin değil; lütfen bir yöneticiye haber verin. &8(&#FF5C5C✘&8)'
+placeholder_not_number: '&f&#FFA94D%placeholder% &fyer tutucusu bir sayı değil; lütfen bir yöneticiye haber verin. &8(&#FF5C5C✘&8)'
+cannot_complete_quest_with_off_hand: '&fGereken tüm eşyalar diğer elinizde değil, envanterinizde olmalı. &8(&#FFA94D⚠&8)'
+cannot_reroll_if_achieved: '&fZaten tamamladığınız bir görevi yenileyemezsiniz. &8(&#FF5C5C✘&8)'
+cannot_reroll_if_max: '&fDaha fazla görev yenileyemezsiniz. &8(&#FF5C5C✘&8)'
+plugin_reloaded: '&fEklenti başarıyla yeniden yüklendi. &8(&#5CFF8A✔&8)'
+error_inventory: '&fEnvanter açılırken bir hata oluştu. &8(&#FF5C5C✘&8)'
+conversion_failed: '&fDönüştürme başarısız oldu; ayrıntılar için lütfen konsola bakın. &8(&#FF5C5C✘&8)'
+conversion_success: '&fDönüştürme başarılı; yeni depolama modunu seçip sunucuyu yeniden başlatın. &8(&#5CFF8A✔&8)'
+check_console: '&fAyrıntılar için lütfen konsola bakın. &8(&#FFA94D⚠&8)'
+impossible_to_open_inventory: '&fGörev arayüzü açılamıyor; eklenti hâlâ yükleniyor olabilir. &8(&#FFD84D⌛&8)'
+contact_admin: '&fSorun sürerse lütfen sunucu yöneticisine ulaşın. &8(&#FFA94D⚠&8)'
+configuration_error: '&fBir yapılandırma hatası arayüzün gösterilmesini engelliyor; lütfen bir yöneticiye haber verin. &8(&#FF5C5C✘&8)'

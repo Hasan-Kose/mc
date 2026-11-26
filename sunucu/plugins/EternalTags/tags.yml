@@ -1,0 +1,584 @@
+# Configure all the tags you want to use in your server here.
+# Here are all the options you can use
+# tags:
+#  test: # The ID of the tag
+#    name: Test # The name of the tag
+#    description: # The description of the tag
+#     - '&7This is a test tag'
+#     - '&7It has multiple lines'
+#    permission: # The permission required to use this tag
+#    order: 1 # The order of the tag in the GUI
+#    icon: # The icon of the tag, Item Names, Lore, Are Overwritten by the tag
+#      material: PLAYER_HEAD # The material of the icon
+#      texture: You can use a base64 texture here # The texture of the icon, if using HeadDB you can use 'hdb:<id>'
+#      glow: true # Whether the icon should glow (You can use a placeholder here too)
+#      owner: <username> # The owner of the icon, if using a player head (Set to 'self' to use the player's name)
+#      model-data: 1 # The model data of the icon
+#      enchantments: # The enchantments of the icon
+#       DURABILITY: 1 # The enchantment and level
+#      flags: # The item flags of the icon
+#       - HIDE_ENCHANTS # The item flags
+tags:
+  beluga:
+    name: beluga
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.beluga
+    order: -1
+    category: memes
+  bruh:
+    name: bruh
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.bruh
+    order: -1
+    category: memes
+  cat_ok:
+    name: cat_ok
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.cat_ok
+    order: -1
+    category: memes
+  f:
+    name: f
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.f
+    order: -1
+    category: memes
+  hamster:
+    name: hamster
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.hamster
+    order: -1
+    category: memes
+  kekw:
+    name: kekw
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.kekw
+    order: -1
+    category: memes
+  nerd:
+    name: nerd
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.nerd
+    order: -1
+    category: memes
+  nice:
+    name: nice
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.nice
+    order: -1
+    category: memes
+  pepe_cry:
+    name: pepe_cry
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.pepe_cry
+    order: -1
+    category: memes
+  pepe_nervous:
+    name: pepe_nervous
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.pepe_nervous
+    order: -1
+    category: memes
+  poggers:
+    name: poggers
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.poggers
+    order: -1
+    category: memes
+  sad_blob:
+    name: sad_blob
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.sad_blob
+    order: -1
+    category: memes
+  shaking_eyes:
+    name: sad_blob
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.shaking_eyes
+    order: -1
+    category: memes
+  sus:
+    name: sus
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.sus
+    order: -1
+    category: memes
+  sus_eyes:
+    name: sus_eyes
+    tag: '&f'
+    description:
+      - Yok
+    permission: eternaltags.tag.sus_eyes
+    order: -1
+    category: memes
+  argentina:
+    name: Argentina
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  austria:
+    name: Austria
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  australia:
+    name: Australia
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  belgium:
+    name: Belgium
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  brazil:
+    name: Brazil
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  canada:
+    name: Canada
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  chile:
+    name: Chile
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  china:
+    name: China
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  czechia:
+    name: Czechia
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  germany:
+    name: Germany
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  denmark:
+    name: Denmark
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  spain:
+    name: Spain
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  finland:
+    name: Finland
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  france:
+    name: France
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  uae:
+    name: United Arab Emirates
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  uk:
+    name: United Kingdom
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  hongkong:
+    name: Hong Kong
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  hungary:
+    name: Hungary
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  indonesia:
+    name: Indonesia
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  israel:
+    name: Israel
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  india:
+    name: India
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  italy:
+    name: Italy
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  southkorea:
+    name: South Korea
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  mexico:
+    name: Mexico
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  netherlands:
+    name: Netherlands
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  norway:
+    name: Norway
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  newzealand:
+    name: New Zealand
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  peru:
+    name: Peru
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  poland:
+    name: Poland
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  romania:
+    name: Romania
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  saudiarabia:
+    name: Saudi Arabia
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  sweden:
+    name: Sweden
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  thailand:
+    name: Thailand
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  turkey:
+    name: Turkey
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  taiwan:
+    name: Taiwan
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  ukraine:
+    name: Ukraine
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  unitedstates:
+    name: United States
+    tag: '&f'
+    description:
+      - Yok
+    order: -1
+    category: flags
+  cool:
+    name: cool
+    tag: <gradient:#fcb14d:#fcef99>[♦ ᴄᴏᴏʟ ♦]
+    description:
+      - Yok
+    permission: eternaltags.tag.cool
+    order: -1
+    category: texts
+  girly:
+    name: girly
+    tag: <gradient:#f82dc6:#fc85e5>[♥ ɢɪʀʟʏ ♥]
+    description:
+      - Yok
+    permission: eternaltags.tag.girly
+    order: -1
+    category: texts
+  slay:
+    name: slay
+    tag: <gradient:#ff4ce7:#6c07fc>[ὣ ꜱʟᴀʏ ὣ]
+    description:
+      - Yok
+    permission: eternaltags.tag.slay
+    order: -1
+    category: texts
+  rockstar:
+    name: rockstar
+    tag: <gradient:#f32a2a:#fc7600>[✦ ʀᴏᴄᴋꜱᴛᴀʀ ✦]
+    description:
+      - Yok
+    permission: eternaltags.tag.rockstar
+    order: -1
+    category: texts
+  singer:
+    name: singer
+    tag: <gradient:#00ffe0:#e800fc>[✴ ꜱɪɴɢᴇʀ ✴]
+    description:
+      - Yok
+    permission: eternaltags.tag.singer
+    order: -1
+    category: texts
+  zzz:
+    name: zzz
+    tag: <gradient:#1d9be6:#2a31b0>[⭒ zzZ ⭒]
+    description:
+      - Yok
+    permission: eternaltags.tag.zzz
+    order: -1
+    category: texts
+  popstar:
+    name: popstar
+    tag: <gradient:#ff206e:#fc77e5>[◆ ᴘᴏᴘꜱᴛᴀʀ ◆]
+    description:
+      - Yok
+    permission: eternaltags.tag.popstar
+    order: -1
+    category: texts
+  ice:
+    name: ice
+    tag: <gradient:#3affff:#FFFFFF>[❄ ɪᴄᴇ ❄]
+    description:
+      - Yok
+    permission: eternaltags.tag.ice
+    order: -1
+    category: texts
+  mysthic:
+    name: mysthic
+    tag: <gradient:#55FFFF:#5555FF>[♣ ᴍʏꜱᴛɪᴄ ♣]
+    description:
+      - Yok
+    permission: eternaltags.tag.mysthic
+    order: -1
+    category: texts
+  toasty:
+    name: toasty
+    tag: <gradient:#FFAA00:#AA0000>[☀ ᴛᴏᴀꜱᴛʏ ☀]
+    description:
+      - Yok
+    permission: eternaltags.tag.toasty
+    order: -1
+    category: texts
+  cyber:
+    name: cyber
+    tag: <gradient:#00ff87:#60efff>[⚡ ᴄʏʙᴇʀ ⚡]
+    description:
+      - Yok
+    permission: eternaltags.tag.cyber
+    order: -1
+    category: texts
+  toxic:
+    name: toxic
+    tag: <gradient:#a8ff78:#78ffd6>[☣ ᴛᴏxɪᴄ ☣]
+    description:
+      - Yok
+    permission: eternaltags.tag.toxic
+    order: -1
+    category: texts
+  demon:
+    name: demon
+    tag: <gradient:#ff0844:#ffb199>[⛧ ᴅᴇᴍᴏɴ ⛧]
+    description:
+      - Yok
+    permission: eternaltags.tag.demon
+    order: -1
+    category: texts
+  angel:
+    name: angel
+    tag: <gradient:#fff1eb:#ace0f9>[✳ ᴀɴɢᴇʟ ✳]
+    description:
+      - Yok
+    permission: eternaltags.tag.angel
+    order: -1
+    category: texts
+  vampire:
+    name: vampire
+    tag: <gradient:#800080:#ff0000>[✝ ᴠᴀᴍᴘɪʀᴇ ✝]
+    description:
+      - Yok
+    permission: eternaltags.tag.vampire
+    order: -1
+    category: texts
+  galaxy:
+    name: galaxy
+    tag: <gradient:#654ea3:#eaafc8>[✦ ɢᴀʟᴀxʏ ✦]
+    description:
+      - Yok
+    permission: eternaltags.tag.galaxy
+    order: -1
+    category: texts
+  venom:
+    name: void
+    tag: <gradient:#FF416C:#FF4B2B>[⚔ ᴠᴇɴᴏᴍ ⚔]
+    description:
+      - Yok
+    permission: eternaltags.tag.venom
+    order: -1
+    category: texts
+  divine:
+    name: divine
+    tag: <gradient:#ffe066:#f72585>[✧ ᴅɪᴠɪɴᴇ ✧]
+    description:
+      - Yok
+    permission: eternaltags.tag.divine
+    order: -1
+    category: texts
+  phantom:
+    name: phantom
+    tag: <gradient:#43e97b:#38f9d7>[⚛ ᴘʜᴀɴᴛᴏᴍ ⚛]
+    description:
+      - Yok
+    permission: eternaltags.tag.phantom
+    order: -1
+    category: texts
+  matcha:
+    name: matcha
+    tag: <gradient:#96e6a1:#d4fc79>[☘ ᴍᴀᴛᴄʜᴀ ☘]
+    description:
+      - Yok
+    permission: eternaltags.tag.matcha
+    order: -1
+    category: texts
+  royal:
+    name: royal
+    tag: <gradient:#f12711:#f5af19>[♚ ʀᴏʏᴀʟ ♚]
+    description:
+      - Yok
+    permission: eternaltags.tag.royal
+    order: -1
+    category: texts
+  arcade:
+    name: arcade
+    tag: <gradient:#f72585:#7209b7>[❖ ᴀʀᴄᴀᴅᴇ ❖]
+    description:
+      - Yok
+    permission: eternaltags.tag.arcade
+    order: -1
+    category: texts
+  ace:
+    name: ace
+    tag: <gradient:#ffe259:#ffa751>[♠ ᴀᴄᴇ ♠]
+    description:
+      - Yok
+    permission: eternaltags.tag.ace
+    order: -1
+    category: texts

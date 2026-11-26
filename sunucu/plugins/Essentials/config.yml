@@ -1,0 +1,1373 @@
+############################################################
+# +------------------------------------------------------+ #
+# |                       Notlar                         | #
+# +------------------------------------------------------+ #
+############################################################
+
+# Bu dosya EssentialsX yapılandırma (config) dosyasıdır.
+# Bu yapılandırma 2.22.1-dev+25-cfb6f12 sürümü için oluşturulmuştur.
+# Güncel varsayılan yapılandırmayı şu adreste görebilirsiniz: https://git.io/JG4z1
+
+# Bu belgede aksanlı veya Türkçe özel karakterler kullanmak istiyorsanız dosyayı ANSI değil, mutlaka UTF-8 olarak kaydetmelisiniz.
+# Essentials yüklenirken bir hata alırsanız şunlardan emin olun:
+#  - Sekme (Tab) karakteri bulunmamalıdır: YAML yalnızca boşluk karakterine izin verir.
+#  - Girintiler doğru olmalıdır: YAML hiyerarşisi tamamen girintilere dayanır.
+#  - Metin içindeki tüm kesme işaretlerini (') çiftlemelisiniz: Örneğin "Steve'in" yazmak için "Steve''in" yazın.
+#  - Sembol içeren metinleri tek veya çift tırnak işareti içine alın.
+
+# Yapılandırmayı düzenledikten sonra değişiklikleri uygulamak için oyun içinden '/essentials reload' komutunu çalıştırın.
+
+# Yardıma ihtiyacınız olursa EssentialsX topluluğuna katılabilirsiniz: https://essentialsx.net/community.html
+
+############################################################
+# +------------------------------------------------------+ #
+# |                 EssentialsX (Genel)                  | #
+# +------------------------------------------------------+ #
+############################################################
+
+# 0-9 veya a-f arasında bir renk kodu girin. Devre dışı bırakmak için 'none' yapın.
+# 1.16+ sürümlerinde burada HEX renk kodları da kullanabilirsiniz (örneğin kahverengi için #613e1d).
+ops-name-color: ''
+
+# Gerçek kullanıcı adı olmadıklarını belli etmek için tüm takma adların (nickname) başına eklenecek karakter(ler).
+# 'essentials.nick.hideprefix' yetkisine sahip oyuncuların takma adlarının başına bu karakter(ler) eklenmez.
+nickname-prefix: '~'
+
+# Takma adlarda izin verilen maksimum karakter uzunluğu. Takma ad ön eki bu uzunluğa dahil değildir.
+max-nick-length: 16
+
+# İstenen takma adın kullanıma uygun olup olmadığını belirlemek için kullanılan regex deseni.
+# İstenen takma ad bu desenle eşleşmezse reddedilir.
+# 'essentials.nick.allowunsafe' yetkisine sahip oyuncular bu kontrolü atlayabilir.
+allowed-nicks-regex: '^[a-zA-Z_0-9§]+$'
+
+# Takma adlarda kullanılamayacak ifadelerin listesi. Buraya düzenli ifadeler (regex) ekleyebilirsiniz.
+# 'essentials.nick.blacklist.bypass' yetkisine sahip oyuncular bu filtreyi atlayabilir.
+nick-blacklist:
+  #- Notch
+  #- '^Dinnerbone'
+
+# Bu seçenek etkinleştirildiğinde, takma ad uzunluğu kontrolü oyuncu adlarındaki renk kodlarını hesaba katmaz.
+# Örneğin "&6Notch" 7 karakterdir (2'si renk kodudur); bu ayar true yapıldığında uzunluk 5 olarak hesaplanır.
+ignore-colors-in-max-nick-length: false
+
+# Bu seçenek etkinleştirildiğinde, oyuncunun Minecraft hesap adı değiştiğinde belirlediği takma ad sıfırlanır.
+# Bu ayar, isim değişikliğinden sonra eski takma adların (RGB biçimli olanlar dahil) kalmasını önler.
+reset-nick-on-name-change: false
+
+# Bu seçenek etkinleştirildiğinde, görünmez (vanish) durumdaki oyuncuların görünen adları gösterilmez.
+# Bu sayede diğer oyuncular, görünmez durumdaki yetkililerin çevrimiçi olduğunu göremez.
+hide-displayname-in-vanish: true
+
+# Oyuncunun görünen adını (display name) değiştiren başka bir eklentiniz varsa bunu devre dışı bırakın.
+change-displayname: true
+
+# Bu seçenek, Essentials komutlarını Tab ile tamamlarken kullanıcı adları yerine oyuncuların görünen adlarını göstermesini sağlar.
+# Tab tamamlamalarınızda ön ekler ve son ekler görünüyorsa bu seçeneği false yapın.
+change-tab-complete-name: false
+
+# EssentialsChat.jar kullanılmadığında, Essentials'ı yetki eklentilerindeki ön ek ve son ekleri görünen adlara eklemeye zorlar.
+# EssentialsChat.jar kullanılıyorsa bu ayar yok sayılır ve varsayılan olarak true kabul edilir.
+# Yukarıdaki 'change-displayname' değerinin true olması gerekir.
+# Ne yaptığınızdan emin değilseniz bu ayarı değiştirmeyin!
+#add-prefix-suffix: false
+
+# Bu seçenek etkinleştirildiğinde, (Tab) oyuncu listesi görünen adla güncellenir.
+# Yukarıdaki 'change-displayname' değerinin true olması gerekir.
+#change-playerlist: true
+
+# Bu seçenek etkinleştirildiğinde, (Tab) oyuncu listesinde oyuncu ön ekleri (prefix) gösterilir.
+# Bu özellik yalnızca Minecraft 1.8 ve üzeri sürümlerde çalışır.
+# Yukarıdaki 'change-playerlist' değerinin true olması gerekir.
+#add-prefix-in-playerlist: true
+
+# Bu seçenek etkinleştirildiğinde, (Tab) oyuncu listesinde oyuncu son ekleri (suffix) gösterilir.
+# Bu özellik yalnızca Minecraft 1.8 ve üzeri sürümlerde çalışır.
+# Yukarıdaki 'change-playerlist' değerinin true olması gerekir.
+#add-suffix-in-playerlist: true
+
+# Işınlanma hedefi güvenli değilse oyuncular en yakın güvenli konuma ışınlansın mı?
+# True olarak ayarlanırsa Essentials, oyuncuları hedeflenen konuma yakın güvenli bir yere ışınlamaya çalışır.
+# False olarak ayarlanırsa güvenli olmayan konumlara yapılan ışınlanma girişimleri bir uyarıyla iptal edilir.
+teleport-safety: true
+
+# Güvenli olmayan konumlara ışınlanmaya çalışılırken uyarı vermeden ışınlanma güvenlik kontrollerini zorla devre dışı bırakır.
+# Tehlikeli konumlara ışınlanmayı zorlamak için hem yukarıdaki 'teleport-safety' hem de bu seçenek true olmalıdır.
+force-disable-teleport-safety: false
+
+# Bir oyuncu yaratıcı (creative), macera (adventure) veya ölümsüzlük (god) modundayken güvenli olmayan bir konuma ışınlanırsa güvenli bir konuma taşınmaz.
+# Oyuncuların her zaman güvenli bir konuma ışınlanmasını istiyorsanız bu seçeneği true yapın.
+force-safe-teleport-location: false
+
+# Güvenli olmayan bir konuma ışınlanırken Essentials güvenli bir hedef bulmak için dünyanın mantıksal yüksekliğini dikkate alsın mı?
+# Bu ayar, istenen hedef zaten Nether tavanının üzerinde değilse güvenlik kontrollerinin oyuncuları Nether tavanının üstüne taşımasını önler.
+consider-world-height-for-teleport-safety: true
+
+# Su bloklarını "güvenli" olarak kabul eder; böylece oyuncuların /home veya /spawn gibi komutlarla
+# su bloklarıyla kaplı bir konuma ışınlanmasına izin verir.
+is-water-safe: false
+
+# Bir oyuncunun üzerinde yolcu (binek/varlık) varsa ışınlanma başarısız olur. Işınlanmadan önce yolcular indirilsin mi?
+# True olarak ayarlanırsa Essentials, ışınlamadan önce oyuncunun yolcularını indirir.
+# False olarak ayarlanırsa ışınlanma girişimleri bir uyarıyla iptal edilir.
+teleport-passenger-dismount: true
+
+# /home, /tp vb. komutlar arasında gereken bekleme süresi (saniye cinsinden).
+teleport-cooldown: 5
+
+# Oyuncunun gerçekten ışınlanmasından önceki bekleme süresi (saniye cinsinden).
+# Oyuncu bu süre içinde hareket ederse veya saldırıya uğrarsa ışınlanma iptal edilir.
+teleport-delay: 0
+
+# Bir komutla ışınlandıktan sonra oyuncunun diğer oyuncular tarafından saldırıya uğrayamayacağı süre (saniye cinsinden).
+# Bu ayar aynı zamanda oyuncunun başkalarına saldırmasını da engeller.
+teleport-invulnerability: 4
+
+# Tüm ışınlanmaların bloğun tam merkezine (x ve z koordinatlarının ondalık kısımları .5 olacak şekilde) yapılıp yapılmayacağını belirler.
+teleport-to-center: true
+
+# /heal veya /feed kullanımları arasında gereken bekleme süresi (saniye cinsinden).
+heal-cooldown: 3600
+
+# Bir oyuncu iyileştirildiğinde (/heal) iksir efektleri kaldırılsın mı?
+remove-effects-on-heal: true
+
+# /near komutu kullanıldığında varsayılan tarama yarıçapı.
+near-radius: 200
+
+# /item ve /give komutlarıyla verilmesi engellenecek eşyalar.
+# Örnek: item-spawn-blacklist: lava_bucket,tnt,end_crystal
+item-spawn-blacklist:
+
+# Yetki tabanlı eşya oluşturma kuralları istiyorsanız bunu true yapın.
+# Not: Bu ayar true yapılırsa yukarıdaki 'item-spawn-blacklist' yok sayılır.
+# Örnek yetkiler (bunlar yetki eklentinize eklenir):
+#  - essentials.itemspawn.item-all
+#  - essentials.itemspawn.item-[eşya_adı]
+#  - essentials.give.item-all
+#  - essentials.give.item-[eşya_adı]
+#  - essentials.unlimited.item-all
+#  - essentials.unlimited.item-[eşya_adı]
+#  - essentials.unlimited.item-waterbucket (Sınırsız su koyma)
+#
+# Daha fazla bilgi için ziyaret edin: https://wiki.ess3.net/wiki/Command_Reference/ICheat#Item.2FGive
+permission-based-item-spawn: false
+
+# /spawnmob komutunun tek kullanımında oluşturulabilecek maksimum varlık sayısı.
+spawnmob-limit: 10
+
+# /lightning komutu kullanıldığında yıldırım çarpan oyunculara bildirim gönderilsin mi?
+warn-on-smite: true
+
+# Oyuncunun envanteri doluysa eşyaları vermemek yerine ayaklarının dibine düşürsün mü?
+drop-items-if-full: false
+
+# Yeni postaları yoksa Essentials oyunculara bildirim göndersin mi?
+notify-no-new-mail: true
+
+# Bir oyuncuya gönderilen posta bildirimleri arasındaki bekleme süresini (saniye cinsinden) belirler.
+# Posta trafiği yoğun olan sunucular için kullanışlıdır.
+notify-player-of-mail-cooldown: 60
+
+# Bir komut başka bir eklentiyle çakıştığında Essentials varsayılan olarak DİĞER eklentinin öncelik almasını sağlamaya çalışır.
+# Bu listeye komut eklemek, Essentials'a komutu diğer eklentilere "devretmemesini" söyler.
+# Bu durumda hangi eklentinin "kazanacağı" neredeyse rastgele görünebilir.
+#
+# Aynı komuta sahip iki eklentiniz varsa ve Essentials'ın devralmasını zorlamak istiyorsanız bir takma ad (alias) tanımlamalısınız.
+# Essentials'ın '/god' komutunu işlemesini zorlamak için sunucu kök klasöründeki 'commands.yml' dosyasında 'god' komutunu 'essentials:god $1-' olarak yönlendirin.
+# Daha fazla bilgi için bakın: https://breezewiki.com/bukkit/wiki/Commands.yml#aliases
+overridden-commands:
+  #- god
+  #- info
+
+# Komutları buradan devre dışı bırakmak Essentials'ın komutu işlemesini önler; bu durum komut çakışmalarını etkilemez.
+# Diğer eklentiler otomatik olarak öncelik alacağı için onların kullandığı komutları devre dışı bırakmanıza gerek yoktur.
+# Komutları diğer eklentilere yönlendirmek için bakın: https://breezewiki.com/bukkit/wiki/Commands.yml#aliases
+disabled-commands:
+  #- nick
+  #- clear
+
+# Essentials'ın ayrıntılı komut kullanımlarını gösterip göstermeyeceğini belirler.
+# False olarak ayarlanırsa Essentials tüm kullanımları tek bir kullanım mesajında birleştirir.
+verbose-command-usages: true
+
+# Bu komutlar SocialSpy etkin olan oyunculara gösterilir.
+# Takip etmek istediğiniz diğer eklentilerin komutlarını ekleyebilirsiniz.
+# İzlemek istemediğiniz komutları listeden kaldırın.
+# Mümkün olan tüm komutları dinlemek için '*' başındaki # işaretini kaldırın.
+socialspy-commands:
+  #- '*'
+  - action
+  - describe
+  - eaction
+  - edescribe
+  - email
+  - eme
+  - emsg
+  - er
+  - ereply
+  - etell
+  - ewhisper
+  - m
+  - mail
+  - msg
+  - pm
+  - r
+  - reply
+  - t
+  - tell
+  - w
+  - whisper
+
+# Susturulmuş (mute) oyuncuların özel ve genel mesajlarının SocialSpy'da görünüp görünmeyeceğini belirler.
+# True ise normal oyuncuların gönderdiği mesajlardan ayırt edilecek şekilde gösterilir.
+socialspy-listen-muted-players: true
+
+# SocialSpy'ın yukarıdaki listedeki komutlara ek olarak özel mesajları da izleyip izlemeyeceğini belirler.
+# False ise yalnızca yukarıdaki listede yer alan komutları izler.
+socialspy-messages: true
+
+# SocialSpy'ın renk içerebilen biçimlendirilmiş görünen adları kullanıp kullanmayacağını belirler.
+# False ise yalnızca gerçek oyuncu adlarını kullanır.
+socialspy-uses-displaynames: true
+
+# Aşağıdaki dünya ayarları bir oyuncunun dünya değiştirdiği anları dinler.
+# Hız ve uçuşu kontrol etmek için başka bir eklenti kullanıyorsanız bunları false yapmalısınız.
+
+# Bir oyuncu dünya değiştirdiğinde Essentials uçuşunu sıfırlasın mı?
+# Oyuncunun 'essentials.fly' yetkisi yoksa uçuş devre dışı bırakılır.
+world-change-fly-reset: true
+
+# 1.17 sürümünden itibaren Minecraft, oyuncular dünya değiştirdiğinde yeteneklerini artık korumaz.
+# Bunu true yapmak, Essentials'ın oyuncular dünya değiştirdiğinde uçuş durumlarını korumasını sağlar.
+# Bu özellik yalnızca oyuncunun 'essentials.fly' yetkisi varsa çalışır.
+world-change-preserve-flying: true
+
+# Oyuncular oyun modu değiştirdiğinde Essentials uçuş durumlarını korusun mu?
+# Etkinleştirildiğinde, oyuncu oyun modu değiştirirken uçuyorsa uçuşu devam eder.
+# Bu özellik yalnızca oyuncunun 'essentials.fly' yetkisi varsa çalışır.
+gamemode-change-preserve-flying: false
+
+# Bir oyuncu dünya değiştirdiğinde Essentials hızını yetkilerine göre sıfırlasın mı?
+# Oyuncunun 'essentials.speed' yetkisi yoksa hızı varsayılana sıfırlar.
+# Oyuncunun 'essentials.speed.bypass' yetkisi yoksa hızı aşağıdaki 'max-walk-speed' ve 'max-fly-speed'
+# ayarlarında belirtilen maksimum değerlere sıfırlanır.
+world-change-speed-reset: true
+
+# Bir oyuncu susturulduğunda (mute) bu komutlar devre dışı bırakılır.
+# Essentials, kendi mesajlaşma komutlarını varsayılan olarak zaten devre dışı bırakır.
+# Yalnızca kök komuta bakar, sonrasındaki argümanlara bakmaz ('/f chat' ile '/f' komutunu aynı görür).
+# Susturulmuşken tüm komutları devre dışı bırakmak için '*' başındaki # işaretini kaldırın.
+mute-commands:
+  #- '*'
+  - f
+  - kittycannon
+
+# Bir yetki sistemi kullanmak istemiyorsanız aşağıda bir "oyuncu yetkileri" listesi tanımlayabilirsiniz.
+# Desteklenen bir yetki sistemi kullanıyorsanız bu listenin hiçbir etkisi yoktur.
+# Desteklenmeyen bir yetki sistemi kullanıyorsanız bu bölümü silebilirsiniz.
+# Oyunculara varsayılan olarak vermek istediğiniz komutları ve yetkileri beyaz listeye ekleyin (diğer her şey yalnızca OP içindir).
+# Bunlar başında 'essentials.' olmayan yetki düğümleridir.
+#
+# Bu özelliği etkinleştirmek için aşağıdaki 'use-bukkit-permissions' ayarının false olduğundan emin olun.
+player-commands:
+  - afk
+  - afk.auto
+  - back
+  - back.ondeath
+  - balance
+  - balance.others
+  - balancetop
+  - build
+  - chat.color
+  - chat.format
+  - chat.shout
+  - chat.question
+  - clearinventory
+  - compass
+  - depth
+  - delhome
+  - getpos
+  - geoip.show
+  - help
+  - helpop
+  - home
+  - home.others
+  - ignore
+  - info
+  - itemdb
+  - kit
+  - kits.tools
+  - list
+  - mail
+  - mail.send
+  - me
+  - motd
+  - msg
+  - msg.color
+  - nick
+  - near
+  - pay
+  - ping
+  - protect
+  - r
+  - rules
+  - renamehome
+  - realname
+  - seen
+  - sell
+  - sethome
+  - setxmpp
+  - signs.create.protection
+  - signs.create.trade
+  - signs.break.protection
+  - signs.break.trade
+  - signs.use.balance
+  - signs.use.buy
+  - signs.use.disposal
+  - signs.use.enchant
+  - signs.use.free
+  - signs.use.gamemode
+  - signs.use.heal
+  - signs.use.info
+  - signs.use.kit
+  - signs.use.mail
+  - signs.use.protection
+  - signs.use.repair
+  - signs.use.sell
+  - signs.use.time
+  - signs.use.trade
+  - signs.use.warp
+  - signs.use.weather
+  - spawn
+  - suicide
+  - time
+  - tpa
+  - tpaccept
+  - tpahere
+  - tpdeny
+  - warp
+  - warp.list
+  - world
+  - worth
+  - xmpp
+
+# Algılanan yüklü yetki eklentisinden bağımsız olarak superperms tabanlı yetki işleyicisini zorlamak için bu seçeneği kullanın.
+# Özel yetki eklentileri için superperms tabanlı yetkiler (joker karakterler dahil) kullanmak istiyorsanız bu yararlıdır.
+# Yukarıdaki 'player-commands' bölümünü kullanarak Essentials'ın yerleşik yetkilerini kullanmak istiyorsanız bunu false yapın.
+use-bukkit-permissions: true
+
+# Bu seçenek etkinleştirildiğinde, tek kullanımlık kitler (yani delay < 0 olanlar)
+# oyuncu artık bunları kullanamadığında '/kit list' listesinden kaldırılır.
+skip-used-one-time-kits-from-kit-list: false
+
+# Etkinleştirildiğinde, oyuncunun zırh yuvaları boş olduğu sürece kitlerdeki zırhlar otomatik olarak giydirilir.
+kit-auto-equip: false
+
+# /createkit komutunun işlevselliğini belirler.
+# True ise /createkit kullanıcıya kit kodunu içeren bir bağlantı verir.
+# False ise /createkit kiti doğrudan 'kits.yml' yapılandırma dosyasına ekler.
+pastebin-createkit: false
+
+# /createkit komutunun kitleri NBT eşya serileştirmesi kullanarak oluşturup oluşturmayacağını belirler.
+# True ise /createkit eşyaları NBT olarak depolar. Aksi takdirde Essentials'ın okunabilir eşya biçimini kullanır.
+# NBT serileştirmesi kullanarak /createkit; shulker kutuları ve özel nitelikli silahlar gibi karmaşık meta verilere sahip eşyaları saklayabilir.
+# UYARI: Bu seçenek yalnızca 1.15.2+ Paper sunucularında çalışır ve Magic gibi diğer eklentilerin özel serileştiricilerini atlar.
+# UYARI: Bu seçenek etkinken /createkit ile kit oluşturduğunuzda bu kit eşyalarıyla sunucu sürümünüzü düşüremezsiniz.
+# Bu seçenek yalnızca /createkit komutunu etkiler; Essentials'ın okunabilir eşya biçimini kullanarak 'kits.yml' dosyasında elle kit oluşturmaya devam edebilirsiniz.
+use-nbt-serialization-in-createkit: false
+
+# Tabelaları etkinleştirmek için # sembolünü kaldırın. Tüm tabelaları devre dışı bırakmak için her birini yorum satırı yapın veya silin.
+# Bunların nasıl kullanılacağına dair talimatlar için bakın: https://wiki.ess3.net/wiki/Sign_Tutorial
+# Herhangi bir tabela türü etkinleştirildiğinde Essentials'ın renkli tabela desteği de etkinleşir.
+# Not: 'color' gerçek bir tabela türü değildir; doğru yetkiler verildiğinde tabelalarda renk kodları kullanılmasını sağlar.
+enabledSigns:
+  - color
+  #- balance
+  #- buy
+  #- free
+  #- sell
+  #- trade
+  #- enchant
+  #- repair
+  #- gamemode
+  #- heal
+  #- info
+  #- kit
+  #- mail
+  #- randomteleport
+  #- warp
+  #- anvil
+  #- cartography
+  #- disposal
+  #- grindstone
+  #- loom
+  #- smithing
+  #- workbench
+  #- spawnmob
+  #- time
+  #- weather
+
+# Oyuncu başına saniyede Essentials tabelalarıyla kaç kez etkileşime girilebileceğini belirler.
+# Değerler 1-20 arasında olmalıdır; 20 neredeyse hiç gecikme (lag) koruması olmadığı anlamına gelir.
+# Düşük sayılar gecikme olasılığını azaltır ancak oyuncuları rahatsız edebilir.
+sign-use-per-second: 4
+
+# 1.13 ve üzeri sürümlerde önceden var olan tabelalarda eşya ID'lerine izin verir.
+# Yeni tabelalarda eşya ID'leri kullanamazsınız ancak bu ayar oyuncuların 1.13 öncesinde yerleştirilmiş
+# tabelalarla etkileşime girmesine olanak tanır.
+allow-old-id-signs: false
+
+# Essentials'ın korumaması gereken tabela adlarının listesi. Bu özellik özellikle başka bir eklenti
+# Essentials'ın sağladığı bir tabelayı sağlıyorsa ve Essentials onu eziyorsa kullanışlıdır.
+# Örneğin başka bir eklenti [kit] tabelası sağlıyorsa ve Essentials yerine onunkini kullanmak istiyorsanız,
+# aşağıya 'kit' eklemeniz yeterlidir; Essentials o tabelayı korumaz.
+#
+# Daha fazla bilgi için bakın: https://github.com/drtshock/Essentials/pull/699
+unprotected-sign-names:
+  #- kit
+
+# Yedekleme (backup), belirtilen aralıklarla özel bir batch/bash komutu çalıştırır.
+# Sunucu, yedekleme komutunu çalıştırmadan önce dünyayı kaydeder ve dünya bozulmasını veya
+# diğer çakışmaları önlemek için yedekleme sırasında kaydetmeyi devre dışı bırakır.
+# Yedeklemeler /backup komutu ile elle de tetiklenebilir.
+backup:
+  # Dakika cinsinden yedekleme aralığı.
+  interval: 30
+  # True ise çevrimiçi oyuncu olmasa bile yedekleme görevi çalışır.
+  always-run: false
+  # Buraya geçerli bir yedekleme komutu veya betiği eklemediğiniz sürece bu özellik işe yaramaz.
+  # Aşağıdaki örnek komut rdiff-backup kullanır: https://rdiff-backup.net
+  #command: 'rdiff-backup World1 backups/World1'
+
+# Işınlanma noktası (warp) başına yetki sistemini etkinleştirmek için bunu true yapın.
+per-warp-permission: false
+
+# /list komutunun çıktısını gruplara göre sıralar.
+# İstenen davranışı burada tanımlayarak /list içinde görüntülenen grupları gizleyebilir ve birleştirebilirsiniz.
+# Ayrıntılı talimatlar ve örnekler wikide bulunabilir: https://wiki.ess3.net/wiki/List
+list:
+    # Grupları /list altında tek bir isimde birleştirmek için her grubu tek bir satırda boşluklarla ayırarak listeleyin.
+    #Staff: owner admin moderator
+    Admins: owner admin
+    # Grup listelerini kısaltmak için maksimum oyuncu sınırı belirleyin.
+    #builder: 20
+    # Grupları gizlemek için grubu hidden olarak ayarlayın.
+    #default: hidden
+    # Tüm oyuncuları gruplama olmadan listelemek için aşağıdaki satırın yorum işaretini kaldırın.
+    #Players: '*'
+
+# Takma ad kullanan oyuncuların yanında /list çıktısında gerçek adlarını gösterir.
+real-names-on-list: false
+
+# Konsola daha fazla hata ayıklama çıktısı gönderir.
+debug: false
+
+# Tüm mesajlar için yerel dili (locale) ayarlayın.
+# Bunu ayarlamazsanız sunucunun varsayılan yerel dili kullanılır.
+# Örneğin dili İngilizce yapmak için locale değerini 'en' yapın. Bu durumda 'messages_en.properties' dosyası kullanılır.
+# Satırın başındaki # işaretini kaldırmayı unutmayın.
+# Daha fazla bilgi için ziyaret edin: https://essentialsx.net/wiki/Locale.html
+locale: tr
+
+# Essentials mesaj gönderirken sunucunun dili yerine oyuncunun dilini kullansın mı?
+# Sunucunuz için oyuncularınızdan farklı bir dil kullanmak istiyorsanız bu kullanışlıdır.
+# Örneğin sunucunuz İngilizceye ayarlıysa ve bir oyuncu Fransızca konuşuyorsa bunu true yapabilirsiniz.
+# Essentials oyuncuya mesajları Fransızca gönderirken konsoldaki mesajlar İngilizce kalır.
+# Oyuncunun dili bilinmiyorsa sunucunun dili (veya yukarıda tanımlanan dil) kullanılır.
+per-player-locale: false
+
+# Essentials mesajlarında kullanılan varsayılan birincil ve ikincil renkleri değiştirin.
+# Bazı mesajlar özel renkler kullanabilir; bunların ilgili mesaj dosyalarından düzenlenmesi gerekir.
+# Mesajları özelleştirme hakkında daha fazla bilgi için bakın: https://essentialsx.net/wiki/Locale.html
+message-colors:
+  primary: '#7da2d2'
+  secondary: '#5BB8ED'
+
+# Oyuncu sunucudan ayrıldığında ölümsüzlük (god) modunu kapatır.
+remove-god-on-disconnect: false
+
+# Saniye cinsinden bu süre dolduktan sonra oyuncu AFK olarak işaretlenir.
+# Bu özellik oyuncunun 'essentials.afk.auto' yetkisine sahip olmasını gerektirir.
+# Zaman aşımı olmaması için -1 yapın.
+auto-afk: 300
+
+# Saniye cinsinden bu süre dolduktan sonra oyuncu ya sunucudan atılır
+# ya da 'afk-timeout-commands' içindeki komutlar çalıştırılır.
+# 'essentials.afk.kickexempt' yetkisi bu özelliği geçersiz kılar.
+# Zaman aşımı olmaması için -1 yapın.
+auto-afk-timeout: -1
+
+# Yukarıdaki 'auto-afk-timeout' eşiğine ulaşıldığında oyuncuyu sunucudan atmak yerine çalıştırılacak komutların listesi.
+# Bu liste boşsa ve 'auto-afk-timeout' -1 olarak ayarlanmamışsa, Essentials zaman aşımı eşiğine ulaşan
+# oyuncuyu varsayılan olarak sunucudan atar.
+#
+# UYARI: Buraya oyuncuyu sunucudan çıkaran veya AFK durumundan çıkaran bir komut eklemelisiniz.
+# Aksi takdirde oyuncu AFK olmaktan çıkana kadar bu komutlar her saniye çalışacaktır!
+#
+# Kullanılabilir yer tutucular:
+# {USERNAME} - Oyuncunun kullanıcı adı.
+# {KICKTIME} - Oyuncunun AFK kaldığı süre (dakika cinsinden).
+afk-timeout-commands:
+  #- eco take {USERNAME} 10
+  #- kick {USERNAME} {KICKTIME} dakika hareketsiz kaldığınız için atıldınız! $10 kaybettiniz.
+
+# Oyuncular AFK iken dondurulmalarını istiyorsanız bunu true yapın.
+# Diğer oyuncular veya canavarlar onları iterek AFK modundan çıkaramaz.
+# Bu ayar aynı zamanda AFK oyuncu için geçici ölümsüzlük (god) modunu etkinleştirir.
+# Oyuncunun AFK modundan çıkmak için /afk komutunu kullanması gerekir.
+freeze-afk-players: false
+
+# Bir oyuncu AFK iken yerden eşya toplayabilsin mi?
+# İnsanların yaratık tuzaklarında (mob trap) boşta bekleyerek eşya toplamasını önlemek için bunu etkinleştirin.
+disable-item-pickup-while-afk: false
+
+# Bu ayar, bir oyuncunun etkileşimde bulunduğunda aktif olarak işaretlenip işaretlenmeyeceğini kontrol eder.
+cancel-afk-on-interact: true
+
+# Oyuncu hareket ettiğinde Essentials AFK durumunu otomatik olarak kaldırsın mı?
+# Bu ayardan bağımsız olarak oyuncular sohbet veya komut kullandıklarında AFK modundan çıkarlar.
+# Sunucu gecikmesini (lag) azaltmak için bunu devre dışı bırakın.
+cancel-afk-on-move: true
+
+# Oyuncu bir sohbet mesajı gönderdiğinde Essentials AFK durumunu otomatik olarak kaldırsın mı?
+cancel-afk-on-chat: true
+
+# Oyuncu olta kullandığında Essentials AFK durumunu otomatik olarak kaldırsın mı?
+cancel-afk-on-fish: true
+
+# Diğer oyuncular uyumaya çalışırken AFK oyuncular yok sayılsın mı?
+# Bu ayar false olduğunda, bazı oyuncular AFK ise diğer oyuncular geceyi atlayamaz.
+# 'essentials.sleepingignored' yetkisine sahip oyuncular her zaman yok sayılır.
+sleep-ignores-afk-players: true
+
+# Diğer oyuncular uyumaya çalışırken görünmez (vanish) oyuncular yok sayılsın mı?
+# Bu ayar false olduğunda, görünmez oyuncular uyumuyorsa diğer oyuncular geceyi atlayamaz.
+# 'essentials.sleepingignored' yetkisine sahip oyuncular her zaman yok sayılır.
+sleep-ignores-vanished-player: true
+
+# Oyuncu AFK iken /list içindeki adını değiştirir. Varsayılan olarak none değerindedir; bu da Essentials'ın
+# AFK oyuncunun /list adına müdahale etmeyeceğini belirtir.
+# Renk kodlarını, oyuncunun kullanıcı adı için {USERNAME} veya görünen adı için {PLAYER} yer tutucusunu kullanabilirsiniz.
+afk-list-name: "none"
+
+# Bir oyuncu AFK moduna girdiğinde veya çıktığında, AFK bildirimi tüm sunucuya mı yayınlansın
+# yoksa yalnızca oyuncuya mı gösterilsin?
+# Bu ayar false olduğunda, AFK durumu değiştiğinde yalnızca oyuncuya bildirim gönderilir.
+broadcast-afk-message: true
+
+# Minecraft ölüm mesajlarını buradan devre dışı bırakabilirsiniz.
+death-messages: true
+
+# 'essentials.keepinv' yetkisine sahip oyuncular öldüğünde üzerlerindeki Kaybolma Laneti (Curse of Vanishing)
+# büyülü eşyalara Essentials nasıl davranmalıdır?
+# Geçerli seçenekler: 'keep' (koru), 'drop' (düşür) ve 'delete' (sil).
+vanishing-items-policy: keep
+
+# 'essentials.keepinv' yetkisine sahip oyuncular öldüğünde üzerlerindeki Bağlanma Laneti (Curse of Binding)
+# büyülü eşyalara Essentials nasıl davranmalıdır?
+# Geçerli seçenekler: 'keep' (koru), 'drop' (düşür) ve 'delete' (sil).
+binding-items-policy: keep
+
+# Oyuncular öldüğünde öldükleri koordinatları mesaj olarak alsınlar mı?
+send-info-after-death: false
+
+# Yetkisi olan oyuncular sunucuya sessizce giriş ve çıkış yapabilsin mi?
+# Etkinleştirilirse bunu 'essentials.silentjoin' ve 'essentials.silentquit' yetkileriyle kontrol edebilirsiniz.
+# Ayrıca 'essentials.silentjoin.vanish' yetkisine sahip kişiler giriş yaptıklarında görünmez (vanish) olurlar.
+allow-silent-join-quit: false
+
+# Buradan özel giriş ve çıkış mesajları ayarlayabilirsiniz. Varsayılan Minecraft mesajını kullanmak için "none",
+# mesajı tamamen gizlemek için "" olarak ayarlayın.
+#
+# Kullanılabilir yer tutucular:
+# {PLAYER} - Oyuncunun görünen adı.
+# {USERNAME} - Oyuncunun kullanıcı adı.
+# {PREFIX} - Oyuncunun ön eki.
+# {SUFFIX} - Oyuncunun son eki.
+# {ONLINE} - Çevrimiçi oyuncu sayısı.
+# {UNIQUE} - Sunucuya katılan toplam tekil oyuncu sayısı.
+# {UPTIME} - Sunucunun açık kalma süresi.
+custom-join-message: ""
+custom-quit-message: ""
+
+# Kullanıcı adını güncellemiş (değiştirmiş) olarak katılan oyuncular için buradan özel bir giriş mesajı ayarlayabilirsiniz.
+# Bu mesaj yalnızca daha önce sunucuya katılmış ve o zamandan beri kullanıcı adını değiştirmiş bir oyuncu için kullanılır.
+# Yukarıdaki 'custom-join-message' YERİNE gösterilir; bu nedenle benzer kalmalarını istiyorsanız uyumlu olduklarından emin olun.
+# Her girişte 'custom-join-message' ayarını kullanmak için bunu "none" olarak ayarlayın.
+#
+# Kullanılabilir yer tutucular:
+# {PLAYER} - Oyuncunun görünen adı.
+# {USERNAME} - Oyuncunun kullanıcı adı.
+# {OLDUSERNAME} - Oyuncunun eski kullanıcı adı.
+# {PREFIX} - Oyuncunun ön eki.
+# {SUFFIX} - Oyuncunun son eki.
+# {ONLINE} - Çevrimiçi oyuncu sayısı.
+# {UNIQUE} - Sunucuya katılan toplam tekil oyuncu sayısı.
+# {UPTIME} - Sunucunun açık kalma süresi.
+custom-new-username-message: "none"
+
+# Essentials varsayılan "Sunucu Dolu" mesajını dil dosyasındaki kendi mesajıyla geçersiz kılsın mı?
+# Varsayılan (vanilla) mesajı korumak için false yapın.
+use-custom-server-full-message: true
+
+# Essentials varsayılan "Bu sunucuda beyaz listede değilsiniz" mesajını dil dosyasındaki kendi mesajıyla geçersiz kılsın mı?
+# Varsayılan (vanilla) mesajı korumak için false yapın.
+use-custom-whitelist-message: true
+
+# Oyuncu sayısı belirli bir sınıra ulaştığında giriş ve çıkış mesajlarını devre dışı bırakabilirsiniz.
+# Oyuncu sayısı bu sayının altındayken giriş/çıkış mesajları her zaman gösterilir.
+# Oyuncu sayısından bağımsız olarak giriş ve çıkış mesajlarını her zaman göstermek için -1 yapın.
+hide-join-quit-messages-above: -1
+
+# Ölümsüzlük (god) modunun otomatik olarak devre dışı bırakılmasını istediğiniz dünyaları bu listeye ekleyin.
+no-god-in-worlds:
+  #- world_nether
+
+# Essentials komutlarıyla dünyalar arasında ışınlanmak için dünya bazlı yetkileri etkinleştirmek üzere true yapın.
+# Bu ayar /world, /back, /tp[a|o|here|all] komutları için geçerlidir ancak ışınlanma noktaları (warp) için geçerli değildir.
+# Bir oyuncuya bir dünyaya ışınlanma yetkisi vermek için 'essentials.worlds.<dünya_adı>' yetkisini verin.
+# Bu ayar /home komutunu etkilemez; bunun için aşağıdaki 'world-home-permissions' ayarını kullanın.
+world-teleport-permissions: false
+
+# /item veya /give komutlarında miktar parametresi boş bırakılırsa verilecek eşya sayısı.
+# Bu sayı 1'in altındaysa maksimum yığın (stack) boyutu verilir. Aşağıdaki 'oversized-stacksize'
+# değiştirilmezse, maksimum yığın boyutundan yüksek her sayı birden fazla yığın olarak verilir.
+default-stack-size: -1
+
+# Aşırı boyutlu yığınlar (oversized stacks), normal maksimum yığın boyutunu yok sayan yığınlardır.
+# Oyuncunun 'essentials.oversizedstacks' yetkisi varsa /give ve /item kullanılarak elde edilebilirler.
+# Aşırı boyutlu bir yığında kaç eşya bulunmalıdır?
+oversized-stacksize: 64
+
+# Büyülü silah ve zırhların onarılmasına (/repair) izin ver.
+# Bunu false olarak ayarlarsanız, 'essentials.repair.enchanted' yetkisini kullanarak
+# belirli oyuncular için yine de izin verebilirsiniz.
+repair-enchanted: true
+
+# Kitlerde ve eşya oluşturmada "güvensiz" (normal sınırların üzerindeki) büyülere izin ver.
+# UYARI: Bazı büyüleri karıştırmak ve aşırı seviyelendirmek istemcilerde, sunucularda ve eklentilerde sorunlara yol açabilir.
+unsafe-enchantments: false
+
+# /tree ve /bigtree komutlarının ağaç oluşturabileceği oyuncudan blok cinsinden maksimum mesafe.
+tree-command-range-limit: 300
+
+# Essentials, /back komutu için oyuncunun önceki konumunu ışınlanma dinleyicisinde takip etsin mi?
+# Bunu true yaparsanız ışınlanma kullanan herhangi bir eklentinin önceki konumu kaydedilir.
+register-back-in-listener: false
+
+# Oyuncular sunucuya giriş yaptıktan sonra saldırı hasarı verebilmeleri için gereken gecikme süresi (saniye cinsinden).
+# Bu ayar, oyuncuların girişte aldıkları geçici ölümsüzlüğü kötüye kullanmalarını önler.
+login-attack-delay: 5
+
+# Maksimum yürüme ve uçma hızlarını 0.1 ile 1.0 arasında bir değere ayarlayın.
+# Not: Bu değerler, 0 ile 10 arasında değişen oyun içi hız seviyelerine oran olarak çalışır.
+# Örneğin maksimum hız 0.8 olarak ayarlanırsa ve oyuncu '/speed 10' kullanırsaa gerçek hızı 0.8 olur.
+max-walk-speed: 0.8
+max-fly-speed: 0.8
+
+# Bir dakika içinde gönderilebilecek maksimum posta sayısını belirleyin.
+mails-per-minute: 1000
+
+# /mute komutunun uygulanabileceği maksimum süreyi (saniye cinsinden) belirleyin.
+# Sınırı devre dışı bırakmak için -1 yapın. 'essentials.mute.unlimited' yetkisine sahip oyuncular bu kısıtlamayı atlayabilir.
+max-mute-time: -1
+
+# /tempban komutunun uygulanabileceği maksimum süreyi (saniye cinsinden) belirleyin.
+# Sınırı devre dışı bırakmak için -1 yapın. 'essentials.tempban.unlimited' yetkisine sahip oyuncular bu kısıtlamayı atlayabilir.
+max-tempban-time: -1
+
+# Varsayılan /reply (/r) işlevini değiştirir. Bu ayar oyuncu bazında /rtoggle komutuyla değiştirilebilir.
+# True ise /r en son mesaj gönderdiğiniz kişiye, aksi takdirde size ilk mesaj atan kişiye gider.
+# False ise /r size en son mesaj atan kişiye gider.
+last-message-reply-recipient: true
+
+# Belirli bir oyuncu için 'last-message-reply-recipient' etkinleştirilmişse, bir mesaj alındığında
+# yanıt alıcısının güncellenmesi için geçmesi gereken süreyi (saniye cinsinden) belirtir.
+# 180 saniye = 3 dakika
+last-message-reply-recipient-timeout: 180
+
+# Varsayılan /reply işlevini değiştirir.
+# True ise /reply, yanıt verdiğiniz kişinin görünmez (vanish) olup olmadığını kontrol etmez.
+# False ise oyuncular göremedikleri görünmez oyunculara /reply ile yanıt veremez.
+last-message-reply-vanished: false
+
+# Yaratıklara süt kovasıyla sol tıklamanın onları yavruya dönüştürüp dönüştürmeyeceğini belirler.
+milk-bucket-easter-egg: true
+
+# Oyuncular sunucuya katıldığında uçuş durumu mesajının gönderilip gönderilmeyeceğini belirler.
+send-fly-enable-on-join: true
+
+# Essentials komutlarıyla tek tek dünyaların saatini ayarlamak için dünya bazlı yetkileri etkinleştirmek üzere true yapın.
+# Bu ayar /time, /day ve /night komutları için geçerlidir.
+# Bir oyuncuya bir dünyada saati ayarlama yetkisi vermek için 'essentials.time.world.<dünya_adı>' yetkisini verin.
+world-time-permissions: false
+
+# Hem Essentials komutları hem de harici komutlar için bekleme sürelerini (cooldown) belirleyin.
+# Komutlar eğik çizgi (/) ile başlamaz. Örneğin '/msg' yerine 'msg' yazın.
+#
+# Joker karakterler desteklenir. Örneğin,
+# - '*i*': 50
+# içinde "i" harfi geçen tüm komutlara 50 saniyelik bekleme süresi ekler.
+#
+# Essentials, komutu şapka işareti (^) ile başlatarak regex destekler.
+# Örneğin "ban" ile başlayan ancak "banip" olmayan komutları hedeflemek için şunu kullanın:
+#  '^ban([^ip])( .*)?': 60 # 60 saniyelik /ban bekleme süresi
+# Not: ^ ile başlayan bir komutunuz varsa ters eğik çizgi (\) ile kaçış yapın. Örn: \^komut: 123
+command-cooldowns:
+ repair: 5 # 1 dakika 10 saniye
+  #'*': 5 # Tüm komutlarda 5 saniyelik bekleme süresi
+
+# Komut bekleme sürelerinin sunucu kapatılıp açıldığında korunup korunmayacağını belirler.
+command-cooldown-persistence: true
+
+# /balancetop gibi bakiye sıralama özelliklerine NPC bakiyelerinin dahil edilip edilmeyeceğini belirler.
+# NPC bakiyeleri, FactionsUUID eklentisindeki klanlar gibi öğeleri içerebilir.
+npcs-in-balance-ranking: false
+
+# Oyuncu eğilirken (sneak) tabelalarla toplu alım ve satım yapılmasına izin verir.
+# Bir tabela tek seferde bir eşya alıp satıyorsa ve oyuncu bir kerede çok sayıda satmak istiyorsa kullanışlıdır.
+allow-bulk-buy-sell: true
+
+# /sell komutuyla özel isme sahip eşyaların satılmasına izin verir.
+# Bunu false yapmak, oyuncuların isimlendirilmiş eşyalarını yanlışlıkla satmasını önlemeye yardımcı olabilir.
+allow-selling-named-items: false
+
+# Oyuncular giriş yaptığında MOTD (günün mesajı) gösterilmesi için milisaniye cinsinden gecikme süresi.
+# MOTD komutu veya yetkisi devre dışıysa bu ayarın etkisi yoktur.
+# Giriş MOTD mesajını tamamen devre dışı bırakmak için -1 yapın.
+delay-motd: 0
+
+# Tamamlayıcı onay komutları varsayılan olarak etkinleştirilecek komutların listesi.
+# Varsayılan olarak boştur. Geçerli komutların en güncel listesi için en son kaynak 'config.yml' dosyasına bakın.
+default-enabled-confirm-commands:
+  #- pay
+  #- clearinventory
+
+# Oyuncular hapisten çıktıklarında Essentials onları nereye ışınlamalıdır?
+# Hapse atılmadan önceki konumlarına ışınlamak için 'back', doğma noktasına göndermek için 'spawn',
+# serbest bırakıldığında ışınlanmayı devre dışı bırakmak için 'off' olarak ayarlayın.
+teleport-when-freed: back
+
+# Hapis cezasının yalnızca oyuncu çevrimiçiyken işleyip işlemeyeceğini belirler.
+# True ise hapsedilen oyuncunun cezası yalnızca çevrimiçi olduğu süre boyunca azalır.
+jail-online-time: false
+
+# Oyuncuların bir ışınlanma isteğini iptal edilmeden önce kabul etmeleri için saniye cinsinden zaman aşımı süresi.
+# Zaman aşımı olmaması için 0 yapın.
+tpa-accept-cancellation: 120
+
+# Herhangi bir oyuncu için aynı anda bekleyebilecek maksimum eşzamanlı ışınlanma isteği sayısı.
+# Bu eşik aşıldığında eski istekler anında zaman aşımına uğrar.
+tpa-max-requests: 5
+
+# Oyuncuların kask yuvalarına bir eşyayla tıklayarak şapka takmalarına izin verir.
+allow-direct-hat: false
+
+# Oyun içi oyuncuların /broadcastworld çalıştırırken bir dünya belirtmesine izin verir.
+# False ise oyun içinde /broadcastworld çalıştırmak her zaman oyuncunun bulunduğu dünyaya mesaj gönderir.
+# Her zaman dünya belirtilmesi gereken konsoldan komut çalıştırmayı etkilemez.
+allow-world-in-broadcastworld: true
+
+# Essentials kullanıcı adlarını kaydetmeden önce temizlemeye (sanitize) çalışsın mı?
+# Bunu yalnızca Minecraft China kullanıyorsanız false yapmalısınız.
+safe-usermap-names: true
+
+# Bir komut bloğu komut çalıştırdığında Essentials konsola kayıt (log) düşsün mü?
+# Örnek: CommandBlock at <x>,<y>,<z> issued server command: /<komut>
+log-command-block-commands: true
+
+# Konsol bir komut çalıştırdığında Essentials kayıt (log) düşsün mü?
+# Örnek: CONSOLE issued server command: /<komut>
+log-console-commands: true
+
+# /fireball ile fırlatılan mermilerin maksimum hızını belirleyin.
+max-projectile-speed: 8
+
+# Bir kullanıcının /itemlore komutuyla ayarlayabileceği maksimum açıklama (lore) satırı sayısını belirleyin.
+# 'essentials.itemlore.bypass' yetkisine sahip oyuncular bu sınırı atlayabilir.
+max-itemlore-lines: 10
+
+# Essentials güncellemeleri kontrol etsin mi?
+# True olarak ayarlanırsa yeni bir sürüm mevcut olduğunda Essentials bildirim gösterir.
+# Bu özellik herkese açık GitHub API'sini kullanır ve hiçbir tanımlayıcı bilgi gönderilmez veya saklanmaz.
+update-check: false
+
+############################################################
+# +------------------------------------------------------+ #
+# |                     Evler (Homes)                    | #
+# +------------------------------------------------------+ #
+############################################################
+
+# İnsanların gündüz vakti yatak noktalarını belirlemelerine izin verir.
+# Minecraft 1.15+ sürümlerinde oyuncunun gündüz yatak konumu belirlemesine zaten izin verildiği için bu ayarın etkisi yoktur.
+update-bed-at-daytime: true
+
+# Dünyalar arasında ışınlanmak üzere evleri kullanmak için dünya bazlı yetkileri etkinleştirmek üzere true yapın.
+# Bu ayar yalnızca /home komutu için geçerlidir.
+# Bir oyuncuya bir dünyaya ışınlanma yetkisi vermek için 'essentials.worlds.<dünya_adı>' yetkisini verin.
+world-home-permissions: false
+
+# Oyuncuların birden fazla eve sahip olmasına izin verir.
+# Oyuncuların 1'den fazla eve sahip olabilmesi için 'essentials.sethome.multiple' yetkisine ihtiyacı vardır.
+# Aşağıdaki 'default' rütbesini kullanarak varsayılan çoklu ev sayısını ayarlayabilirsiniz.
+# Ev sınırını tamamen kaldırmak için oyunculara 'essentials.sethome.multiple.unlimited' yetkisini verin.
+#
+# Farklı kişilere farklı ev sayıları tanımlamak için aşağıda bir "ev rütbesi" tanımlamanız gerekir.
+# Oluşturduktan sonra eşleşen yetkiyi verin: 'essentials.sethome.multiple.<ev_rütbesi>'.
+# Not: Aşağıda tanımlanan "ev rütbelerinin" yetki eklentinizdeki grup adlarıyla eşleşmesi gerekmez.
+#
+# Bu örnekte 'essentials.sethome.multiple' ve 'essentials.sethome.multiple.vip' yetkilerine sahip birinin 5 evi olur.
+# Birden fazla ev belirleyebilmek için HER İKİ yetki düğümüne de sahip olmaları gerektiğini unutmayın.
+# Daha fazla bilgi için ziyaret edin: https://wiki.ess3.net/wiki/Multihome
+sethome-multiple:
+  default: 3
+  guardian: 5
+  champion: 10
+  warlord: 20
+
+# Oyuncunun pusulasını ilk evine yönlendirmek için 'essentials.home.compass' yetkisinin gerekip gerekmediğini kontrol eder.
+# Bunu false olarak bırakmak, pusula yönünü her zaman oyuncunun ilk evine çeviren varsayılan davranışı korur.
+compass-towards-home-perm: false
+
+# Hiç ev belirlenmemişse oyuncuyu doğma noktasına (spawn) göndermek ister misiniz?
+# False olarak ayarlanırsa oyuncular önce bir ev belirlemeden /home çalıştırdıklarında ışınlanmazlar.
+spawn-if-no-home: true
+
+# Üzerine yazmaya çalıştıkları mevcut bir ev için oyunculardan onay istenmeli mi?
+confirm-home-overwrite: false
+
+############################################################
+# +------------------------------------------------------+ #
+# |                       Ekonomi                        | #
+# +------------------------------------------------------+ #
+############################################################
+
+# Daha fazla bilgi için ziyaret edin: https://wiki.ess3.net/wiki/Essentials_Economy
+
+# /setworth komutunu ve 'worth.yml' dosyasını kullanarak sunucuya satılan eşyaların değerlerini kontrol edebilirsiniz.
+
+# Yeni oyuncuların başlayacağı başlangıç bakiyesini belirler.
+starting-balance: 1000
+
+# Belirtilen komutların KULLANIM BAŞINA maliyetini belirler.
+# /repair gibi bazı komutların alt maliyetleri vardır. Daha fazla bilgi için wikiye göz atın.
+command-costs:
+  # /example komutunun KULLANIM BAŞINA $1000 tutması için:
+  #example: 1000
+  # '/kit tools' komutunun KULLANIM BAŞINA $1500 tutması için:
+  #kit-tools: 1500
+
+# Kullanmak istediğiniz para birimi sembolünü ayarlayın.
+# Unutmayın, bu belgede aksanlı harfler gibi özel karakterler kullanmak istiyorsanız
+# dosyayı ANSI değil, mutlaka UTF-8 olarak kaydetmelisiniz.
+currency-symbol: '$'
+
+# Para birimi sembolünün tutarın başında değil sonunda görünmesini sağlamak için bunu etkinleştirin.
+# Örneğin euro sembolü genellikle tutarın sonunda yer alır.
+currency-symbol-suffix: false
+
+# Bir oyuncunun sahip olabileceği maksimum para miktarını belirleyin.
+# Not: Aşırı büyük sayılar istenmeyen sonuçlara yol açabilir.
+max-money: 10000000000000
+
+# Bir oyuncunun sahip olabileceği minimum para miktarını belirleyin (max-money negatif değerinden büyük olmalıdır).
+# Bunu 0 olarak ayarlamak eksi bakiyeyi/borçlanmayı tamamen devre dışı bırakır.
+# Oyuncuların negatif bakiyeye sahip olabilmesi için 'essentials.eco.loan' yetkisine ihtiyacı vardır.
+min-money: -10000
+
+# Alım/satım/takas tabelaları ve /sell komutu ile yapılan tüm etkileşimleri kaydetmek için bunu etkinleştirin.
+economy-log-enabled: false
+
+# trade.log dosyasında kullanıcı adlarını UUID'lerle değiştirmek için bunu etkinleştirin.
+# False ise UUID'ler yerine kullanıcı adları kullanılır.
+economy-log-uuids: false
+
+# Vault aracılığıyla diğer eklentilerden gelen tüm işlemleri de kaydetmek için bunu etkinleştirin.
+# Bu ayar ekonomi günlüğünün çok hızlı dolmasına neden olabileceğinden yalnızca test amacıyla etkinleştirilmelidir!
+economy-log-update-enabled: false
+
+# /pay komutunda kullanılabilecek kabul edilebilir minimum tutar.
+minimum-pay-amount: 0.001
+
+# Kendilerini yok sayan (ignore) birine /pay göndermeye çalışan oyuncuları engellemek için bunu etkinleştirin.
+pay-excludes-ignore-list: false
+
+# Bakiyesi $0 veya daha az olan oyuncuların en zenginler (/baltop) listesinde gösterilip gösterilmeyeceğini belirler.
+# Bunu false olarak ayarlamak $0 veya daha az bakiyeleri gizler.
+# Not: Yapılandırmayı yeniden yükledikten sonra değişikliklerin geçerli olması için '/baltop force' çalıştırın.
+show-zero-baltop: true
+
+# Oyuncuların en zenginler listesinde adlarının görünmesi için karşılamaları gereken gereksinimler.
+# Oynama süresi saniye cinsinden ölçülür.
+baltop-requirements:
+  minimum-balance: 0
+  minimum-playtime: 0
+
+# Önbelleğe alınan en zenginler listesi girişlerinin sayısını sınırlandırır.
+# Bellek kullanımını azalttığı için çok sayıda oyuncusu olan sunucular için önerilir.
+# Sınırı devre dışı bırakmak için -1 yapın.
+baltop-entry-limit: -1
+
+# Semboller hariç para birimi biçimi. Sembol yapılandırması için aşağıdaki 'currency-symbol-format-locale' ayarına bakın.
+#
+# "#,##0.00" ülkelerin çoğunun para birimini görüntüleme biçimidir.
+#currency-format: "#,##0.00"
+
+# Para birimi sembollerini biçimlendirir. Bazı yerel ayarlar , ve . işaretlerini birbirinin yerine kullanır.
+# Minecraft yazı tipi oluşturma sorunları nedeniyle bazı biçimler oyun içinde düzgün görünmeyebilir.
+#
+# Örnek yerel ayarlar:
+#  - 1.234,50 biçimi için de-DE
+#  - 1,234.50 biçimi için en-US
+#  - 1'234,50 biçimi için fr-CH
+#
+# Tüm Alpha-2 ülke kodları için bakın: https://www.iban.com/country-codes
+#currency-symbol-format-locale: en-US
+
+# Oyuncuların /sell veya satış tabelası ile satılan eşyalar için çarpan almasına izin verir.
+# Aşağıdaki 'default' rütbesini kullanarak varsayılan çarpanı ayarlayabilirsiniz.
+#
+# Farklı kişilere farklı çarpanlar tanımlamak için aşağıda bir "çarpan rütbesi" tanımlamanız gerekir.
+# Oluşturduktan sonra eşleşen yetkiyi verin: 'essentials.sell.multiplier.<çarpan_rütbesi>'.
+# Not: Aşağıda tanımlanan "çarpan rütbelerinin" yetki eklentinizdeki grup adlarıyla eşleşmesi gerekmez.
+sell-multipliers:
+  default: 1.0
+
+############################################################
+# +------------------------------------------------------+ #
+# |                        Yardım                        | #
+# +------------------------------------------------------+ #
+############################################################
+
+# Essentials yardım listesinde diğer eklentilerin komutlarını göster.
+non-ess-in-help: true
+
+# Oyuncuların kullanma yetkisi olmayan eklentileri gizle.
+# Bir oyuncuya veya gruba 'essentials.help.<eklenti>' yetkisi ekleyerek bunu geçersiz kılabilirsiniz.
+# 'essentials.*' veya '*' yetkisine sahip oyuncular her şeye bakılmaksızın tüm yardımları görür.
+# Bu etkinleştirilmişse belirli bir eklentinin yardımına erişimi kaldırmak için negatif yetkiler de kullanabilirsiniz.
+hide-permissionless-help: true
+
+############################################################
+# +------------------------------------------------------+ #
+# |                   EssentialsX Chat                   | #
+# +------------------------------------------------------+ #
+############################################################
+
+# Bu bölümün çalışması için EssentialsX Chat modülünü yüklemeniz gerekir.
+# Daha fazla bilgi için ziyaret edin: https://essentialsx.net/wiki/Module-Breakdown.html
+
+chat:
+
+  # Essentials Chat yüklüyse, bir oyuncunun sohbet mesajının kaç blok uzağa gideceğini belirler. Genel sohbet için 0 yapın.
+  # 'essentials.chat.spy' yetkisine sahip oyuncular bu ayardan bağımsız olarak her şeyi görür.
+  # 'essentials.chat.shout' yetkisine sahip oyuncular mesajlarının başına ünlem işareti (!) koyarak bunu aşabilir.
+  # 'essentials.chat.question' yetkisine sahip oyuncular mesajlarının başına soru işareti (?) koyarak bunu aşabilir.
+  # Yukarıdaki 'command-costs' bölümüne 'chat-shout' ve 'chat-question' ekleyerek bağırma/soru için komut ücreti tanımlayabilirsiniz.
+  radius: 0
+
+  # Sohbet biçimlendirmesi iki şekilde yapılandırılabilir:
+  #  - Tüm sohbet için standart bir biçim ('format' bölümü)
+  #  - Ekstra çeşitlilik için gruba özel sohbet biçimleri ('group-formats' bölümü)
+  #
+  # Oyuncuların sohbet mesajlarında biçimlendirme kodları kullanıp kullanamayacağını kontrol etmek için yetkileri kullanabilirsiniz.
+  # Daha fazla bilgi için ziyaret edin: https://essentialsx.net/wiki/Color-Permissions.html
+  #
+  # Ayrıca her sohbet türü için bir alt biçim belirleyebilirsiniz.
+  # Sohbet biçimlendirme hakkında daha fazla bilgi için wikiyi ziyaret edin: https://wiki.ess3.net/wiki/Chat_Formatting#Chat_Formatting
+  #
+  # Kullanılabilir yer tutucular:
+  # {MESSAGE} - Sohbet mesajının içeriği.
+  # {USERNAME} - Gönderenin kullanıcı adı.
+  # {DISPLAYNAME} - Gönderenin görünen adı.
+  # {NICKNAME} - Gönderenin Essentials takma adı. Takma adı yoksa kullanıcı adı gösterilir.
+  # {PREFIX} - Yetki eklentisi tarafından sağlanan gönderen ön eki.
+  # {SUFFIX} - Yetki eklentisi tarafından sağlanan gönderen son eki.
+  # {GROUP} - Yetki eklentisi tarafından sağlanan gönderenin birincil grup adı.
+  # {WORLD} - Gönderenin bulunduğu dünyanın takma adı. Ayrıntılar için aşağıdaki world-aliases bölümüne bakın.
+  # {WORLDNAME} - Gönderenin bulunduğu dünyanın tam adı.
+  # {SHORTWORLDNAME} - Gönderenin bulunduğu dünyanın ilk karakteri.
+  # {TEAMNAME} - Gönderenin skor tablosu (scoreboard) takım adı.
+  # {TEAMPREFIX} - Gönderenin skor tablosu takım ön eki.
+  # {TEAMSUFFIX} - Gönderenin skor tablosu takım son eki.
+  #
+  # Not: {DISPLAYNAME} yer tutucusu varsayılan olarak {PREFIX} ve {SUFFIX} değerlerini içerir.
+  # Bunları birlikte kullanmak sohbette çift ön ek/son ek görünmesine neden olabilir.
+
+  format: '<{DISPLAYNAME}> {MESSAGE}'
+  #format: '&7[{GROUP}]&r {DISPLAYNAME}&7:&r {MESSAGE}'
+  #format: '&7{PREFIX}&r {NICKNAME}&r &7{SUFFIX}&r: {MESSAGE}'
+
+  # Ayrıca her sohbet türü için ayrı bir biçim belirleyebilirsiniz.
+  #format:
+  #  normal: '{WORLDNAME} {DISPLAYNAME}&7:&r {MESSAGE}'
+  #  question: '{WORLDNAME} &4{DISPLAYNAME}&7:&r {MESSAGE}'
+  #  shout: '{WORLDNAME} &c[{GROUP}]&r &4{DISPLAYNAME}&7:&c {MESSAGE}'
+
+  # Ayrıca her grup için ayrı bir biçim belirleyebilirsiniz.
+  # Grup biçimlerini kullanıyorsanız ayarı etkinleştirmek için # işaretini kaldırın.
+  # Not: Grup adları büyük/küçük harfe duyarlıdır; yetki eklentinizle birebir eşleşmelidir.
+  # Not: Bir LuckPerms grup görünen adı (alias) ayarlanmışsa, orijinal grup adı yerine onu kullanmalısınız.
+  group-formats:
+    #default: '{WORLDNAME} {DISPLAYNAME}&7:&r {MESSAGE}'
+    #admins: '{WORLDNAME} &c[{GROUP}]&r {DISPLAYNAME}&7:&c {MESSAGE}'
+
+    # Ayrıca her grup için her sohbet türüne özel bir biçim belirleyebilirsiniz.
+    #admins:
+    #  question: '{WORLDNAME} &4{DISPLAYNAME}&7:&r {MESSAGE}'
+    #  shout: '{WORLDNAME} &c[{GROUP}]&r &4{DISPLAYNAME}&7:&c {MESSAGE}'
+
+  # Dünya takma adları, sohbet biçiminde dünya adını farklı bir şeyle değiştirmenize olanak tanır.
+  # Dünya takma adlarını kullanıyorsanız ayarı etkinleştirmek için # işaretini kaldırın.
+  world-aliases:
+    #plots: "&dP&r"
+    #creative: "&eC&r"
+
+  # Oyuncuların varsayılan olarak bağırma (shout) moduna alınıp alınmayacağını belirler.
+  shout-default: false
+
+  # Bir oyuncunun bağırma modunun sunucu yeniden başlatmalarında korunup korunmayacağını belirler.
+  persist-shout: false
+
+  # Sohbet sorularının etkinleştirilip etkinleştirilmeyeceğini belirler.
+  question-enabled: true
+
+  # Essentials'ın 1.16.5+ sürümlerinde Paper'ın modern sohbet olay sistemini kullanıp kullanmayacağını belirler.
+  # Üzerine gelme (hover) ve tıklama (click) olayları gibi modern sohbet özellikleri için bu gereklidir.
+  # Sohbet olay sistemini kullanan diğer eklentilerle sorun yaşıyorsanız bunu devre dışı bırakabilirsiniz.
+  # Bu ayarı değiştirdikten sonra sunucunuzu yeniden başlatmalısınız.
+  paper-chat-events: true
+
+############################################################
+# +------------------------------------------------------+ #
+# |                  EssentialsX Protect                 | #
+# +------------------------------------------------------+ #
+############################################################
+
+# Bu bölümün çalışması için EssentialsX Protect modülünü yüklemeniz gerekir.
+# Daha fazla bilgi için ziyaret edin: https://essentialsx.net/wiki/Module-Breakdown.html
+
+protect:
+
+  # Genel fizik/davranış değişiklikleri. İlgili davranışları devre dışı bırakmak için bunları true yapın.
+  prevent:
+    lava-flow: false
+    water-flow: false
+    water-bucket-flow: false
+    fire-spread: true
+    lava-fire-spread: true
+    lava-itemdamage: false
+    flint-fire: false
+    lightning-fire-spread: true
+    portal-creation: false
+    tnt-explosion: false
+    tnt-playerdamage: false
+    tnt-itemdamage: false
+    tnt-minecart-explosion: false
+    tnt-minecart-playerdamage: false
+    tnt-minecart-itemdamage: false
+    fireball-explosion: false
+    fireball-fire: false
+    fireball-playerdamage: false
+    fireball-itemdamage: false
+    windcharge-explosion: false
+    witherskull-explosion: false
+    witherskull-playerdamage: false
+    witherskull-itemdamage: false
+    wither-spawnexplosion: false
+    wither-blockreplace: false
+    creeper-explosion: false
+    creeper-playerdamage: false
+    creeper-itemdamage: false
+    creeper-blockdamage: false
+    ender-crystal-explosion: false
+    enderdragon-blockdamage: true
+    enderman-pickup: false
+    villager-death: false
+    bed-explosion: false
+    respawn-anchor-explosion: false
+    # Canavarların oyuncuları takip etmesini önler.
+    # 'essentials.protect.entitytarget.bypass' yetkisi bu ayarı devre dışı bırakır.
+    entitytarget: false
+    # Zombilerin kapıları kırmasını önler.
+    zombie-door-break: false
+    # Yağmacı (Ravager) yaratıklarının blokları yıkmasını önler.
+    ravager-thief: false
+    # Koyunların çimleri toprağa dönüştürmesini önler.
+    sheep-eat-grass: false
+    transformation:
+      # Yıldırım çarptığında Creeper'ların şarjlı (charged) hâle gelmesini önler.
+      charged-creeper: false
+      # Köylülerin zombi köylüye dönüşmesini önler.
+      zombie-villager: false
+      # Zombi köylülerin iyileştirilmesini önler.
+      villager: false
+      # Yıldırım çarptığında köylülerin cadıya dönüşmesini önler.
+      witch: false
+      # Yıldırım çarptığında domuzların zombileşmiş pigline dönüşmesini önler.
+      zombie-pigman: false
+      # Zombilerin boğulmuşa (drowned), zombi kuruların (husk) zombiye dönüşmesini önler.
+      drowned: false
+      # Yıldırım çarptığında mantar ineklerinin renk değiştirmesini önler.
+      mooshroom: false
+    # Yaratıkların doğmasını (spawn) engeller. Eksik bir yaratık varsa aşağıdaki biçimi izleyerek ekleyebilirsiniz.
+    spawn:
+      creeper: false
+      skeleton: false
+      spider: false
+      giant: false
+      zombie: false
+      slime: false
+      ghast: false
+      pig_zombie: false
+      enderman: false
+      cave_spider: false
+      silverfish: false
+      blaze: false
+      magma_cube: false
+      ender_dragon: false
+      pig: false
+      sheep: false
+      cow: false
+      chicken: false
+      squid: false
+      wolf: false
+      mushroom_cow: false
+      snowman: false
+      ocelot: false
+      iron_golem: false
+      villager: false
+      wither: false
+      bat: false
+      witch: false
+      horse: false
+      phantom: false
+      zombified_piglin: false
+      mooshroom: false
+      snow_golem: false
+      rabbit: false
+      guardian: false
+      elder_guardian: false
+      endermite: false
+      shulker: false
+      polar_bear: false
+      stray: false
+      husk: false
+      wither_skeleton: false
+      zombie_villager: false
+      skeleton_horse: false
+      zombie_horse: false
+      donkey: false
+      mule: false
+      llama: false
+      evoker: false
+      vex: false
+      vindicator: false
+      illusioner: false
+      parrot: false
+      turtle: false
+      cod: false
+      salmon: false
+      pufferfish: false
+      tropical_fish: false
+      dolphin: false
+      drowned: false
+      cat: false
+      fox: false
+      panda: false
+      pillager: false
+      ravager: false
+      trader_llama: false
+      wandering_trader: false
+      bee: false
+      hoglin: false
+      piglin: false
+      piglin_brute: false
+      strider: false
+      zoglin: false
+      axolotl: false
+      glow_squid: false
+      goat: false
+      allay: false
+      frog: false
+      tadpole: false
+      warden: false
+      camel: false
+      sniffer: false
+      armadillo: false
+      bogged: false
+      breeze: false
+      creaking: false
+      happy_ghast: false
+      copper_golem: false
+      camel_husk: false
+      nautilus: false
+      zombie_nautilus: false
+      parched: false
+      sulfur_cube: false
+      cushion: false
+
+  # Bir Creeper'ın patlayabileceği maksimum yükseklik. -1 her yerde patlamalarına izin verir.
+  # Creeper patlamalarını tamamen devre dışı bırakmak istiyorsanız yukarıdaki 'creeper-explosion' ayarını true yapın.
+  creeper:
+    max-height: -1
+
+  # Çeşitli varsayılan fizik/davranışları devre dışı bırakın.
+  disable:
+    # Düşme hasarı devre dışı bırakılsın mı?
+    fall: false
+
+    # PvP devre dışı bırakılsın mı?
+    # Bu ayar true olsa bile 'essentials.protect.pvp' yetkisine sahip oyuncular birbirlerine saldırabilir.
+    # Ancak bu yetki düğümüne sahip olmayan oyunculara saldıramazlar.
+    pvp: false
+
+    # Boğulma hasarı devre dışı bırakılsın mı?
+    drown: false
+
+    # Blokların içinde boğulma hasarı devre dışı bırakılsın mı?
+    suffocate: false
+
+    # Lav hasarı devre dışı bırakılsın mı?
+    # Lava düşen eşyalar yine de yanıp kül olacaktır. ;)
+    lavadmg: false
+
+    # Oklar gibi fırlatılan cisimlerin hasarı devre dışı bırakılsın mı?
+    projectiles: false
+
+    # Temas hasarı devre dışı bırakılsın mı?
+    # Buna kaktüs, damlataş, meyve çalıları vb. dokunma hasarları dahildir.
+    contactdmg: false
+
+    # Ateş hasarı devre dışı bırakılsın mı?
+    firedmg: false
+
+    # Yıldırım çarpması hasarı devre dışı bırakılsın mı?
+    lightning: false
+
+    # Wither hasarı devre dışı bırakılsın mı?
+    wither: false
+
+    # Bu hava durumu türleri devre dışı bırakılsın mı?
+    weather:
+      storm: false
+      thunder: false
+      lightning: false
+
+############################################################
+# +------------------------------------------------------+ #
+# |                 EssentialsX AntiBuild                | #
+# +------------------------------------------------------+ #
+############################################################
+
+  # Bu bölümün çalışması için EssentialsX AntiBuild modülünü yüklemeniz gerekir.
+  # Daha fazla bilgi için ziyaret edin: https://essentialsx.net/wiki/Module-Breakdown.html ve https://wiki.ess3.net/wiki/AntiBuild
+
+    # 'essentials.build' yetkisine sahip olmayanlar için blok koyma/kırma (inşa) devre dışı bırakılsın mı?
+    # Bunu false olarak ayarlamak, Essentials AntiBuild'in oyuncuların inşa etmesini asla engellemeyeceği anlamına gelir.
+    build: true
+
+    # 'essentials.build' yetkisine sahip olmayan kişilerin eşya kullanması engellensin mi?
+    # Bunu false olarak ayarlamak, Essentials AntiBuild'in oyuncuların eşya kullanmasını asla engellemeyeceği anlamına gelir.
+    use: true
+
+    # İnşa etmelerine izin verilmediğinde Essentials oyunculara uyarı mesajı göndersin mi?
+    warn-on-build-disallow: true
+
+  # Hangi blok türleri için uyarı bildirimi almak istersiniz?
+  # Eşya listesini şu adreste bulabilirsiniz: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+  alert:
+    on-placement: LAVA,TNT,LAVA_BUCKET
+    on-use: LAVA_BUCKET
+    on-break:
+
+  blacklist:
+
+    # İnsanların hangi blokları yerleştirmesi engellenmelidir?
+    placement: LAVA,TNT,LAVA_BUCKET
+
+    # İnsanların hangi eşyaları kullanması engellenmelidir?
+    usage: LAVA_BUCKET
+
+    # İnsanların hangi blokları kırması engellenmelidir?
+    break:
+
+    # Hangi bloklar pistonlar tarafından hareket ettirilmemelidir?
+    piston:
+
+    # Hangi bloklar fırlatıcılar (dispenser) tarafından fırlatılmamalıdır?
+    dispenser:
+
+############################################################
+# +------------------------------------------------------+ #
+# |       EssentialsX Spawn + Yeni Oyuncular             | #
+# +------------------------------------------------------+ #
+############################################################
+
+# Bu bölümün çalışması için EssentialsX Spawn modülünü yüklemeniz gerekir.
+# Daha fazla bilgi için ziyaret edin: https://essentialsx.net/wiki/Module-Breakdown.html
+
+newbies:
+  # Birisi sunucuya ilk kez giriş yaptığında Essentials sunucuya duyuru yapsın mı?
+  # {DISPLAYNAME} yerine oyuncunun adı yazılacaktır.
+  # Devre dışı bırakmak için '' yapın.
+  #announce-format: ''
+  announce-format: ''
+
+  # Oyuncular ilk kez doğduklarında hangi doğma noktası (spawn) kullanılmalıdır?
+  # Dünyanın varsayılan doğma noktasını kullanmak için 'none' yapın.
+  # '/setspawn <grup>' komutu kullanılarak farklı doğma noktası adları belirlenebilir.
+  spawnpoint: default
+
+  # Oyuncular ilk girişlerinde başlangıç eşyaları alsınlar mı?
+  # Bu kit, maliyet ve yetkilerden bağımsız olarak verilir ve herhangi bir kit bekleme süresini (cooldown) tetiklemez.
+  # Devre dışı bırakmak için '' yapın.
+  #kit: ''
+  kit: firstjoin
+
+# Essentials yeniden doğmaları (respawn) işlerken hangi önceliği kullanmalıdır?
+# Varsayılan (vanilla) yeniden doğma davranışı istiyorsanız 'none' yapın.
+# Yeniden doğmayı dünya eklentilerinin yönetmesini istiyorsanız 'lowest' yapın.
+# Yeniden doğmayı Essentials Spawn'ın yönetmesini istiyorsanız 'high' yapın.
+# Essentials Spawn'ı yeniden doğmayı yönetmeye zorlamak istiyorsanız 'highest' yapın.
+# Not: Değişiklikler sunucu yeniden başlatılana kadar uygulanmaz.
+respawn-listener-priority: high
+
+# Essentials sunucuya katılırken doğmayı işlerken hangi önceliği kullanmalıdır?
+# Olası değerler için yukarıdaki 'respawn-listener-priority' ayarına bakın.
+# Not: Bunu değiştirmek aşağıdaki 'spawn-on-join' işlevini etkileyebilir veya bozabilir.
+# Not: Değişiklikler sunucu yeniden başlatılana kadar uygulanmaz.
+spawn-join-listener-priority: high
+
+# Oyuncular öldüğünde doğma noktası (spawn) yerine ilk evlerinde veya yataklarında mı yeniden doğsunlar?
+respawn-at-home: false
+
+# Oyuncular öldüğünde ilk evleri veya doğma noktası yerine yataklarında mı yeniden doğsunlar?
+# Bunun etkili olması için yukarıdaki 'respawn-at-home' ayarının da true olması gerekir.
+respawn-at-home-bed: true
+
+# Oyuncular öldüğünde Essentials onların yeniden doğma okuyucularını (respawn anchor) dikkate alsın mı?
+respawn-at-anchor: false
+
+# Yapılandırılırsa oyuncular doğma noktaları yerine rastgele bir konumda doğarlar.
+# Bu ayar yukarıda belirlenen yeni oyuncu (newbies) doğma noktasını geçersiz kılar.
+#
+# Konumun önce /settpr komutuyla veya 'tpr.yml' dosyasında ayarlanması gerekir.
+# Bir tpr konumu oluşturulduktan sonra aşağıya dünya adını (veya 'tpr.yml' içinde tanımlanan adı) yazın.
+random-spawn-location: "none"
+
+# Yapılandırılırsa oyuncular öldüklerinde rastgele yeniden doğma konumunda doğarlar.
+# Ek konum bilgileri için yukarıdaki 'random-spawn-location' ayarına bakın.
+random-respawn-location: "none"
+
+# Sunucuya katılan tüm oyuncuları doğma noktalarına (spawn) ışınla.
+spawn-on-join: false
+# Aşağıdaki 'guests' değeri, 'guests' grubundaki tüm oyuncuların katıldıklarında doğma noktasına ışınlanacağını belirtir.
+#spawn-on-join: guests
+# Aşağıdaki liste değeri, 'guests' veya 'admin' gruplarındaki tüm oyuncuların katıldıklarında doğma noktasına ışınlanacağını belirtir.
+#spawn-on-join:
+#  - guests
+#  - admin
+
+# Dosya sonu <-- Hayır cidden, yapılandırmayı bitirdiniz.

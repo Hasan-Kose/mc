@@ -1,0 +1,85 @@
+player:
+  survival-only: '{prefix}<red>Kupon kullanmak için hayatta kalma modunda olmalısın.'
+  no-permission: '{prefix}<red>Bu komutu kullanma yetkin yok!'
+  voucher:
+    no-permission: '{prefix}<red>Bu kuponu kullanma yetkin yok.'
+    already-used:
+      value: '{prefix}<red>Bu kupon zaten kullanılmış; büyük olasılıkla kopyalanmış bir kupon.'
+      notify-staff: '{prefix}{player}, {id} kimlikli kopyalanmış bir kuponu kullanırken yakalanmış olabilir.'
+    no-permission-offhand: '{prefix}<red>Kuponları diğer elinde kullanma yetkin yok.'
+    cant-put-in-crafting-table: '{prefix}<red>Kuponları çalışma masasına koyamazsın.'
+    migrated: '{prefix}<red>Envanterindeki eski kuponlar başarıyla dönüştürüldü.'
+  target-not-online: '{prefix}<red>Bu oyuncu çevrimiçi değil.'
+  hit-limit: '{prefix}<red>Bu kuponu kullanma sınırına ulaştın.'
+  two-step-authentication: '{prefix}<gray>Bu kuponu kullanmak istediğini onaylamak için yeniden sağ tıkla.'
+voucher:
+  requirements:
+    not-a-number: '{prefix}<red>{arg} bir sayı değil.'
+    not-a-voucher: '{prefix}<red>Bu bir kupon türü değil.'
+    un-stack-item: '{prefix}<red>Üzgünüz, engellenen bir yetkin olduğu için bu kuponu kullanamazsın.'
+    not-in-world: '{prefix}<red>Bu kuponu burada kullanamazsın; kuponun izin verilen dünyalarından birinde değilsin.'
+    has-blacklist-perm: '{prefix}<red>Bu eşyayı kullanmadan önce destesinden ayırmalısın.'
+  code:
+    unavailable: '{prefix}<red>Kupon kodu <gold>{arg} <red>hatalı veya şu anda kullanılamıyor.'
+    used: '{prefix}<red>Kupon kodu <gold>{arg} <red>zaten kullanılmış.'
+  sent-voucher: '{prefix}<gold>{player} <aqua>adlı oyuncuya bir <gold>{voucher} <aqua>kuponu verdin.'
+  cooldown: '{prefix}Kuponu yeniden kullanmadan önce lütfen {time} bekle.'
+  sent-everyone-voucher: '{prefix}<aqua>Tüm oyunculara bir <gold>{voucher} <aqua>kuponu verdin.'
+misc:
+  config-reload: '{prefix}<gray>Yapılandırma dosyaları yeniden yüklendi.'
+  player-only: '{prefix}<red>Bu komutu yalnızca oyuncular kullanabilir.'
+  help:
+  - <dark_gray>- <gold>/crazyvouchers help <aqua>Tüm kupon komutlarını listeler.
+  - <dark_gray>- <gold>/crazyvouchers list <aqua>Mevcut tüm kupon türlerini ve kodları listeler.
+  - <dark_gray>- <gold>/crazyvouchers redeem <code> <aqua>Oyuncunun bir kupon kodu kullanmasını sağlar.
+  - <dark_gray>- <gold>/crazyvouchers give <voucher> [amount] [player] [arguments] <aqua>Bir oyuncuya kupon verir.
+  - <dark_gray>- <gold>/crazyvouchers giveall <voucher> [amount] [arguments] <aqua>Tüm oyunculara kupon verir.
+  - <dark_gray>- <gold>/crazyvouchers open [page] <aqua>Kuponları kolayca alabileceğin bir arayüz açar.
+  - <dark_gray>- <gold>/crazyvouchers migrate -mt [type] <aqua>Geçişi kolaylaştırmak için dönüştürme türlerini çalıştırır.
+  - <dark_gray>- <gold>/crazyvouchers reload <aqua>Yapılandırma dosyalarını yeniden yükler.
+  unknown-command: '{prefix}<red>{command} bilinen bir komut değil.'
+  correct-usage: '{prefix}<red>Bu komutun doğru kullanımı: <yellow>{usage}'
+  feature-disabled: '{prefix}<red>Bu özellik devre dışı.'
+  must-be-console-sender: '{prefix}<red>Bu komutu yalnızca konsoldan kullanabilirsin.'
+  target-same-player: '{prefix}<red>Bu komutu kendi üzerinde kullanamazsın.'
+  inventory-not-empty: '{prefix}<red>Envanterin dolu, lütfen biraz yer aç.'
+  lacking-flag: '{prefix}<red>Komutta {flag} eksik. Beklenen biçim: {usage}'
+  vouchers-list:
+  - <bold><gold>━━━━━━━━━━━━━━━━━━━ Eklenti İstatistikleri ━━━━━━━━━━━━━━━━━━━</gold></bold>
+  - <dark_gray>»</dark_gray> <gold>Kod İstatistikleri <dark_gray>[</dark_gray><green>{active_codes}</green><dark_gray>/</dark_gray><gold>{total_codes}</gold><dark_gray>]</dark_gray>
+  - <dark_gray>-</dark_gray> {codes}
+  - <dark_gray>»</dark_gray> <gold>Kupon İstatistikleri <dark_gray>[</dark_gray><green>{active_vouchers}</green><dark_gray>/</dark_gray><gold>{total_vouchers}</gold><dark_gray>]</dark_gray>
+  - <dark_gray>-</dark_gray> {vouchers}
+  - <bold><gold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</gold></bold>
+command:
+  migrate:
+    error: '{prefix}<green>{file} <red>dosyası <green>{type} <red>dönüştürmesiyle dönüştürülemedi. Neden: <green>{reason}.'
+    not-available: '{prefix}<green>Bu dönüştürme türü kullanılamıyor.'
+    plugin-not-available: '{prefix}<red>{name} <green>eklentisi etkin değil. Dönüştürme için kullanılamaz!'
+    no-vouchers-available: '{prefix}<green>Dönüştürülecek kupon yok!'
+    no-codes-available: '{prefix}<green>Dönüştürülecek kod yok!'
+    success-users:
+    - <bold><gold>━━━━━━━━━━━━━━━━━━━ Dönüştürme İstatistikleri ━━━━━━━━━━━━━━━━━━━</gold></bold>
+    - '<dark_gray>»</dark_gray> <green>Başarılı dönüştürme: '
+    - ' ⤷ {succeeded_amount}</green>'
+    - '<dark_gray>»</dark_gray> <red>Başarısız dönüştürme: '
+    - ' ⤷ {failed_amount}</red>'
+    - ''
+    - '<red>Dönüştürme süresi: <yellow>{time}'
+    - '<red>Dönüştürme türü: <yellow>{type}'
+    - ''
+    - <bold><gold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</gold></bold>
+    success:
+    - <bold><gold>━━━━━━━━━━━━━━━━━━━ Dönüştürme İstatistikleri ━━━━━━━━━━━━━━━━━━━</gold></bold>
+    - '<dark_gray>»</dark_gray> <green>Başarılı dönüştürme: '
+    - ' ⤷ {succeeded_amount}</green>'
+    - '<dark_gray>»</dark_gray> <red>Başarısız dönüştürme: '
+    - ' ⤷ {failed_amount}</red>'
+    - ''
+    - '<red>Dönüştürme süresi: <yellow>{time}'
+    - '<red>Dönüştürme türü: <yellow>{type}'
+    - ''
+    - '<red>Dönüştürülen dosyalar:'
+    - '{files}'
+    - ''
+    - <bold><gold>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</gold></bold>

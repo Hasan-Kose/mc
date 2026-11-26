@@ -1,0 +1,1874 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'pets_toggle_1':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWUwMTFhYWM4MTcyNTlmMmI0OGRhM2U1ZWYyNjYwOTQ3MDM4NjY2MDhiM2Q3ZDE3NTQ0MzJiZjI0OWNkMjIzNCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 0
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴇʏʏᴀʀ ᴛüᴄᴄᴀʀ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF27.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.wanderingtrader
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets wanderingtrader"
+      - "[close]"
+
+  'pets_purchase_1':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWUwMTFhYWM4MTcyNTlmMmI0OGRhM2U1ZWYyNjYwOTQ3MDM4NjY2MDhiM2Q3ZDE3NTQ0MzJiZjI0OWNkMjIzNCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 0
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴇʏʏᴀʀ ᴛüᴄᴄᴀʀ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF27.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 27000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.wanderingtrader true"
+      - "[console] eco take %player_name% 27000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_2':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMThlNTc4NDE2MDdmNDQ5ZTc2YjdjODIwZmNiZDE5MTNlYzFiODBjNGFjODE3Mjg4NzRkYjIzMGY1ZGYyYjNiIn19fQ=='
+    model_data: 2
+    amount: 1
+    slot: 1
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏᴀɢᴍᴀᴄı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF48.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.pillager
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets pillager"
+      - "[close]"
+
+  'pets_purchase_2':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMThlNTc4NDE2MDdmNDQ5ZTc2YjdjODIwZmNiZDE5MTNlYzFiODBjNGFjODE3Mjg4NzRkYjIzMGY1ZGYyYjNiIn19fQ=='
+    model_data: 2
+    amount: 1
+    slot: 1
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏᴀɢᴍᴀᴄı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF48.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 48000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.pillager true"
+      - "[console] eco take %player_name% 48000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_3':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2QyMGJmNTJlYzM5MGEwNzk5Mjk5MTg0ZmM2NzhiZjg0Y2Y3MzJiYjFiZDc4ZmQxYzRiNDQxODU4ZjAyMzVhOCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 2
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏıᴋıᴄı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF96.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.ravager
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets ravager"
+      - "[close]"
+
+  'pets_purchase_3':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2QyMGJmNTJlYzM5MGEwNzk5Mjk5MTg0ZmM2NzhiZjg0Y2Y3MzJiYjFiZDc4ZmQxYzRiNDQxODU4ZjAyMzVhOCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 2
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏıᴋıᴄı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF96.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 96000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.ravager true"
+      - "[console] eco take %player_name% 96000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_4':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGZlZWZmNGI3ZmNmY2U2OGIwZjc0ZGYwZGIwYWQwYzAxZjczMDFkMGM2ZDg5MzY5OWI0MDJiZDUwYmIzNzZiMCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 3
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴏʀɪɴᴀ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF18.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.cod
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets cod"
+      - "[close]"
+
+  'pets_purchase_4':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGZlZWZmNGI3ZmNmY2U2OGIwZjc0ZGYwZGIwYWQwYzAxZjczMDFkMGM2ZDg5MzY5OWI0MDJiZDUwYmIzNzZiMCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 3
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴏʀɪɴᴀ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF18.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 18000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.cod true"
+      - "[console] eco take %player_name% 18000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_5':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODI0YTBmNTdmNWUwZTc1ZmJjNGY0NzE0MGYwNzZlMDJhMWUxN2UyMTQ1Y2E4MmNmNjQ5ZmFmOTBjZjBmZDk4MiJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 4
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋɪʀᴘɪ ʙᴀʟıɢı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF21.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.pufferfish
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets pufferfish"
+      - "[close]"
+
+  'pets_purchase_5':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODI0YTBmNTdmNWUwZTc1ZmJjNGY0NzE0MGYwNzZlMDJhMWUxN2UyMTQ1Y2E4MmNmNjQ5ZmFmOTBjZjBmZDk4MiJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 4
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋɪʀᴘɪ ʙᴀʟıɢı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF21.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 21000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.pufferfish true"
+      - "[console] eco take %player_name% 21000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_6':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWYwYjVjZTc4MWNmMDE3MjI0YmFjY2Q5ZGUzNjdlNDE2OTFiMzNhZDRkODRjMDNlNDk4NDQwNTIxNTM0NjVhNyJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 5
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴏᴍᴏɴ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF21.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.salmon
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets salmon"
+      - "[close]"
+
+  'pets_purchase_6':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWYwYjVjZTc4MWNmMDE3MjI0YmFjY2Q5ZGUzNjdlNDE2OTFiMzNhZDRkODRjMDNlNDk4NDQwNTIxNTM0NjVhNyJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 5
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴏᴍᴏɴ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF21.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 21000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.salmon true"
+      - "[console] eco take %player_name% 21000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_7':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2ZiZGMwNzIyNTQ5Y2U5ZjcyZmVkMThjZTRmMjc4ZjI3Y2EzMmEwMzk2NWM2MzU3NzhiNTRkMDVkM2NhODBmNCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 6
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛʀᴏᴘɪᴋᴀʟ ʙᴀʟıᴋ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF22.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.tropicalfish
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets tropicalfish"
+      - "[close]"
+
+  'pets_purchase_7':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2ZiZGMwNzIyNTQ5Y2U5ZjcyZmVkMThjZTRmMjc4ZjI3Y2EzMmEwMzk2NWM2MzU3NzhiNTRkMDVkM2NhODBmNCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 6
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛʀᴏᴘɪᴋᴀʟ ʙᴀʟıᴋ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF22.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 22500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.tropicalfish true"
+      - "[console] eco take %player_name% 22500"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_8':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWU5ZmUwZDM0OWY3OTk4NzdjYzVlODk0YTQ4MmY3NjI5ODRhNmYyZjQwZDIxMzk0N2MwZTkyZTIyZjliMTFlNiJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 7
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋᴀᴘʟᴜᴍʙᴀɢᴀ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF33.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.turtle
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets turtle"
+      - "[close]"
+
+  'pets_purchase_8':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWU5ZmUwZDM0OWY3OTk4NzdjYzVlODk0YTQ4MmY3NjI5ODRhNmYyZjQwZDIxMzk0N2MwZTkyZTIyZjliMTFlNiJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 7
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋᴀᴘʟᴜᴍʙᴀɢᴀ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF33.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 33000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.turtle true"
+      - "[console] eco take %player_name% 33000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_9':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzU2ZjEzYjVmMjJkMmE0YTU2ZTY3NzNmZjNmMDk1MjRkZjA4NmY0Y2FkY2JlZDU0M2U2MjEyNzI1ZGZkMDVkZSJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 8
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏᴜɴᴜs'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF60.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.dolphin
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets dolphin"
+      - "[close]"
+
+  'pets_purchase_9':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzU2ZjEzYjVmMjJkMmE0YTU2ZTY3NzNmZjNmMDk1MjRkZjA4NmY0Y2FkY2JlZDU0M2U2MjEyNzI1ZGZkMDVkZSJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 8
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏᴜɴᴜs'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF60.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 60000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.dolphin true"
+      - "[console] eco take %player_name% 60000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_10':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzg0ZGY3OWM0OTEwNGIxOThjZGFkNmQ5OWZkMGQwYmNmMTUzMWM5MmQ0YWI2MjY5ZTQwYjdkM2NiYmI4ZTk4YyJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 9
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʙᴏɢᴜᴋ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF39.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.drowned
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets drowned"
+      - "[close]"
+
+  'pets_purchase_10':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYzg0ZGY3OWM0OTEwNGIxOThjZGFkNmQ5OWZkMGQwYmNmMTUzMWM5MmQ0YWI2MjY5ZTQwYjdkM2NiYmI4ZTk4YyJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 9
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʙᴏɢᴜᴋ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF39.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 39000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.drowned true"
+      - "[console] eco take %player_name% 39000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_11':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQ0ODJhNjVkMDA0YmNlYjcxNDEzNDk2MzY5MTE2MzBkZmZiYTY4ZmYyMWI4ZDUxZDkxNzc4NTBmOTQ0YzZmZiJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 10
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴀᴘᴀɢᴀɴ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF36.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.parrot
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets parrot"
+      - "[close]"
+
+  'pets_purchase_11':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGQ0ODJhNjVkMDA0YmNlYjcxNDEzNDk2MzY5MTE2MzBkZmZiYTY4ZmYyMWI4ZDUxZDkxNzc4NTBmOTQ0YzZmZiJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 10
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴀᴘᴀɢᴀɴ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF36.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 36000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.parrot true"
+      - "[console] eco take %player_name% 36000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_12':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDYzOWQzMjVmNDQ5NDI1OGE0NzNhOTNhM2I0N2YzNGEwYzUxYjNmY2VhZjU5ZmVlODcyMDVhNWU3ZmYzMWY2OCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 11
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʜᴏᴋᴋᴀʙᴀᴢ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF90.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.illusioner
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets illusioner"
+      - "[close]"
+
+  'pets_purchase_12':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDYzOWQzMjVmNDQ5NDI1OGE0NzNhOTNhM2I0N2YzNGEwYzUxYjNmY2VhZjU5ZmVlODcyMDVhNWU3ZmYzMWY2OCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 11
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʜᴏᴋᴋᴀʙᴀᴢ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF90.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 90000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.illusioner true"
+      - "[console] eco take %player_name% 90000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_13':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWY3ZDkwYjMwNWFhNjQzMTNjOGQ0NDA0ZDhkNjUyYTk2ZWJhOGE3NTRiNjdmNDM0N2RjY2NkZDVhNmE2MzM5OCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 12
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʟᴀᴍᴀ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF24.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.llama
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets llama"
+      - "[close]"
+
+  'pets_purchase_13':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWY3ZDkwYjMwNWFhNjQzMTNjOGQ0NDA0ZDhkNjUyYTk2ZWJhOGE3NTRiNjdmNDM0N2RjY2NkZDVhNmE2MzM5OCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 12
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʟᴀᴍᴀ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF24.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 24000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.llama true"
+      - "[console] eco take %player_name% 24000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_14':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWU3MzMwYzdkNWNkOGEwYTU1YWI5ZTk1MzIxNTM1YWM3YWUzMGZlODM3YzM3ZWE5ZTUzYmVhN2JhMmRlODZiIn19fQ=='
+    model_data: 2
+    amount: 1
+    slot: 13
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsɪɴɪʀʙᴏᴢᴀɴ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF66.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.vex
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets vex"
+      - "[close]"
+
+  'pets_purchase_14':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWU3MzMwYzdkNWNkOGEwYTU1YWI5ZTk1MzIxNTM1YWM3YWUzMGZlODM3YzM3ZWE5ZTUzYmVhN2JhMmRlODZiIn19fQ=='
+    model_data: 2
+    amount: 1
+    slot: 13
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsɪɴɪʀʙᴏᴢᴀɴ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF66.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 66000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.vex true"
+      - "[console] eco take %player_name% 66000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_15':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjMwY2U3NzVlZGI2NWRiOGMyNzQxYmRmYWU4NGYzYzBkMDI4NWFiYTkzYWZhZGM3NDkwMGQ1NWRmZDk1MDRhNSJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 14
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴜʏᴀɴᴅıʀıᴄı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF75.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.evoker
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets evoker"
+      - "[close]"
+
+  'pets_purchase_15':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjMwY2U3NzVlZGI2NWRiOGMyNzQxYmRmYWU4NGYzYzBkMDI4NWFiYTkzYWZhZGM3NDkwMGQ1NWRmZDk1MDRhNSJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 14
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴜʏᴀɴᴅıʀıᴄı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF75.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 75000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.evoker true"
+      - "[console] eco take %player_name% 75000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_16':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWYzZmM3OWVkMGYxOGMxMzFlZTc0OTM3NzYwZmRiNjExZTE4OGMwZDJmMzg4ZjM1ZWM3YTdhMjUxZjMzMDJkZCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɪɴᴛɪᴋᴀᴍᴄı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF54.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.vindicator
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets vindicator"
+      - "[close]"
+
+  'pets_purchase_16':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWYzZmM3OWVkMGYxOGMxMzFlZTc0OTM3NzYwZmRiNjExZTE4OGMwZDJmMzg4ZjM1ZWM3YTdhMjUxZjMzMDJkZCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 15
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɪɴᴛɪᴋᴀᴍᴄı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF54.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 54000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.vindicator true"
+      - "[console] eco take %player_name% 54000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_17':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjE0NGJkYWQ2YmMxOGEzNzE2YjE5NmRjNGE0YmQ2OTUyNjVlY2NhYWRkMGQ5NDViZWI5NzY0NDNmODI2OTNiIn19fQ=='
+    model_data: 2
+    amount: 1
+    slot: 16
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴇşᴇᴋ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF24.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.donkey
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets donkey"
+      - "[close]"
+
+  'pets_purchase_17':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjE0NGJkYWQ2YmMxOGEzNzE2YjE5NmRjNGE0YmQ2OTUyNjVlY2NhYWRkMGQ5NDViZWI5NzY0NDNmODI2OTNiIn19fQ=='
+    model_data: 2
+    amount: 1
+    slot: 16
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴇşᴇᴋ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF24.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 24000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.donkey true"
+      - "[console] eco take %player_name% 24000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_18':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTA0ODZhNzQyZTdkZGEwYmFlNjFjZTJmNTVmYTEzNTI3ZjFjM2IzMzRjNTdjMDM0YmI0Y2YxMzJmYjVmNWYifX19'
+    model_data: 2
+    amount: 1
+    slot: 17
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋᴀᴛıʀ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF24.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.mule
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets mule"
+      - "[close]"
+
+  'pets_purchase_18':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTA0ODZhNzQyZTdkZGEwYmFlNjFjZTJmNTVmYTEzNTI3ZjFjM2IzMzRjNTdjMDM0YmI0Y2YxMzJmYjVmNWYifX19'
+    model_data: 2
+    amount: 1
+    slot: 17
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋᴀᴛıʀ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF24.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 24000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.mule true"
+      - "[console] eco take %player_name% 24000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_19':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDdlZmZjZTM1MTMyYzg2ZmY3MmJjYWU3N2RmYmIxZDIyNTg3ZTk0ZGYzY2JjMjU3MGVkMTdjZjg5NzNhIn19fQ=='
+    model_data: 2
+    amount: 1
+    slot: 18
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɪsᴋᴇʟᴇᴛ ᴀᴛ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF72.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.skeletonhorse
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets skeletonhorse"
+      - "[close]"
+
+  'pets_purchase_19':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDdlZmZjZTM1MTMyYzg2ZmY3MmJjYWU3N2RmYmIxZDIyNTg3ZTk0ZGYzY2JjMjU3MGVkMTdjZjg5NzNhIn19fQ=='
+    model_data: 2
+    amount: 1
+    slot: 18
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɪsᴋᴇʟᴇᴛ ᴀᴛ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF72.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 72000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.skeletonhorse true"
+      - "[console] eco take %player_name% 72000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_20':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2U2MmVmODNiYzdkZGM5Yjg2YTZhMWE5MTZkMWRkYjgwMmY0ZDE0ZmQ3NWJlOGNhYzZkNjljN2I2ZTFjZjk3In19fQ=='
+    model_data: 2
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴢᴏᴍʙɪ ᴀᴛ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF72.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.zombiehorse
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets zombiehorse"
+      - "[close]"
+
+  'pets_purchase_20':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2U2MmVmODNiYzdkZGM5Yjg2YTZhMWE5MTZkMWRkYjgwMmY0ZDE0ZmQ3NWJlOGNhYzZkNjljN2I2ZTFjZjk3In19fQ=='
+    model_data: 2
+    amount: 1
+    slot: 19
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴢᴏᴍʙɪ ᴀᴛ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF72.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 72000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.zombiehorse true"
+      - "[console] eco take %player_name% 72000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_21':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWM3OTc0ODJhMTRiZmNiODc3MjU3Y2IyY2ZmMWI2ZTZhOGI4NDEzMzM2ZmZiNGMyOWE2MTM5Mjc4YjQzNmIifX19'
+    model_data: 2
+    amount: 1
+    slot: 20
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏᴀşʟı ɢᴀʀᴅɪʏᴀɴ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF96.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.elderguardian
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets elderguardian"
+      - "[close]"
+
+  'pets_purchase_21':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWM3OTc0ODJhMTRiZmNiODc3MjU3Y2IyY2ZmMWI2ZTZhOGI4NDEzMzM2ZmZiNGMyOWE2MTM5Mjc4YjQzNmIifX19'
+    model_data: 2
+    amount: 1
+    slot: 20
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʏᴀşʟı ɢᴀʀᴅɪʏᴀɴ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF96.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 96000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.elderguardian true"
+      - "[console] eco take %player_name% 96000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_22':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWU0ZDIwNGViYzI0MmVjYTIxNDhmNTg1M2UzYWYwMGY4NGYwZDY3NDA5OWRjMzk0ZjZkMjkyNGIyNDBjYTJlMyJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 21
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lWither İskeleti'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF84.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.witherskeleton
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets witherskeleton"
+      - "[close]"
+
+  'pets_purchase_22':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMWU0ZDIwNGViYzI0MmVjYTIxNDhmNTg1M2UzYWYwMGY4NGYwZDY3NDA5OWRjMzk0ZjZkMjkyNGIyNDBjYTJlMyJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 21
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lWither İskeleti'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF84.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 84000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.witherskeleton true"
+      - "[console] eco take %player_name% 84000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_23':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzQ4NWVhNjk0ZjY1ZTczZWI1NDZkYzJjNTg4Y2YyZDA3MDZiYzVlMDhjMTRlNzEyNWY5NzNiMzAzZmY0YzhlOCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 22
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴢᴏᴍʙɪ ᴋöʏʟü'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF30.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.zombievillager
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets zombievillager"
+      - "[close]"
+
+  'pets_purchase_23':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzQ4NWVhNjk0ZjY1ZTczZWI1NDZkYzJjNTg4Y2YyZDA3MDZiYzVlMDhjMTRlNzEyNWY5NzNiMzAzZmY0YzhlOCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 22
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴢᴏᴍʙɪ ᴋöʏʟü'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF30.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 30000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.zombievillager true"
+      - "[console] eco take %player_name% 30000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_24':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjY5Yjk3MzRkMGU3YmYwNjBmZWRjNmJmN2ZlYzY0ZTFmN2FkNmZjODBiMGZkODQ0MWFkMGM3NTA4Yzg1MGQ3MyJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴢᴏᴍʙɪ ᴋᴜʀᴜsᴜ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF30.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.husk
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets husk"
+      - "[close]"
+
+  'pets_purchase_24':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjY5Yjk3MzRkMGU3YmYwNjBmZWRjNmJmN2ZlYzY0ZTFmN2FkNmZjODBiMGZkODQ0MWFkMGM3NTA4Yzg1MGQ3MyJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 23
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴢᴏᴍʙɪ ᴋᴜʀᴜsᴜ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF30.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 30000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.husk true"
+      - "[console] eco take %player_name% 30000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_25':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjU3Mjc0N2E2MzlkMjI0MGZlZWFlNWM4MWM2ODc0ZTZlZTc1NDdiNTk5ZTc0NTQ2NDkwZGM3NWZhMjA4OTE4NiJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴇʀsᴇʀɪ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF36.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.stray
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets stray"
+      - "[close]"
+
+  'pets_purchase_25':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjU3Mjc0N2E2MzlkMjI0MGZlZWFlNWM4MWM2ODc0ZTZlZTc1NDdiNTk5ZTc0NTQ2NDkwZGM3NWZhMjA4OTE4NiJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 24
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴇʀsᴇʀɪ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF36.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fEvet. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 36000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.stray true"
+      - "[console] eco take %player_name% 36000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_26':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWUzNjU3MjNhMzEwYzU5YWI5ZWUxN2U3OWU5ZTFhNmIyOWU1OWUwYjIzZDE0NWIxMzM0MjQzNmUwNzE5ZjE5MCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋᴜᴛᴜᴘ ᴀʏısı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF45.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.polarbear
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets polarbear"
+      - "[close]"
+
+  'pets_purchase_26':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWUzNjU3MjNhMzEwYzU5YWI5ZWUxN2U3OWU5ZTFhNmIyOWU1OWUwYjIzZDE0NWIxMzM0MjQzNmUwNzE5ZjE5MCJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 25
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴋᴜᴛᴜᴘ ᴀʏısı'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF45.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 45000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.polarbear true"
+      - "[console] eco take %player_name% 45000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'pets_toggle_27':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTQxNjkzZDYwNGVkOGViMzFmNTUwZDNjOGIxMjRhZDNmMGY0YTM0ZjVmODNhNzJkZWYxNzdmY2U0YWM5MDkxNiJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 26
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴀʀᴍᴀᴅɪʟʟᴏ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF81.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: ultracosmetics.pets.armadillo
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] ultracosmetics toggle pets armadillo"
+      - "[close]"
+
+  'pets_purchase_27':
+    material: 'basehead-eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTQxNjkzZDYwNGVkOGViMzFmNTUwZDNjOGIxMjRhZDNmMGY0YTM0ZjVmODNhNzJkZWYxNzdmY2U0YWM5MDkxNiJ9fX0='
+    model_data: 2
+    amount: 1
+    slot: 26
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴀʀᴍᴀᴅɪʟʟᴏ'
+    lore:
+      - '&r&8· &7Maceralarınızda size eşlik'
+      - '&r&8· &7edecek sadık bir yol arkadaşıdır.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF81.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - '&r&8▸ &7Yetişkin &8› &fHayır. &8(&#FF5C5C✘&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 81000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set ultracosmetics.pets.armadillo true"
+      - "[console] eco take %player_name% 81000"
+      - "[message] &f Evcil hayvan satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+
+
+
+
+  'exit':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 49
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#FF5C5C&lKapat'
+    lore:
+      - '&r&8· &7Menüyü kapatırsınız.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[close]"
+
+  'previous_arrow':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 47
+     - 48
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&l← öɴᴄᴇᴋɪ sᴀʏғᴀ'
+    lore:
+      - '&r&8· &7Önceki sayfaya dönersiniz.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] petshop_1"
+
+  'remove':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 53
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#5963a7&lᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴı ᴋᴀʟᴅıʀ'
+    lore:
+      - '&r&8· &7Aktif evcil hayvanınızı geri çağırırsınız.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] uc clear %player_name% pets"
+      - "[close]"

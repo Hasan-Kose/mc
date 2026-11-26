@@ -1,0 +1,258 @@
+menu_title: '&f七七七七七七七七'
+open_requirement:
+  requirements:
+    permission:
+      type: has permission
+      permission: open.menu.rankedrewards
+  deny_commands:
+    - '[sound] ENTITY_VILLAGER_NO'
+    - '[message] &f Rütbe ödüllerini açmak için bir rütbeniz olmalı. &8(&#FF5C5C✘&8)'
+size: 36
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'daily_claimed':
+    material: PAPER
+    model_data: 23
+    slot: 10
+    update: true
+    tooltip_style: rewards/ranked
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - ' '
+      - '&r&8· &7Rütbeli oyunculara özel günlük ödüldür;'
+      - '&r&8· &7ücretsiz günlük ödüle ek olarak alınır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&löᴅüʟ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &7Akçe &8› &#FF77FF500 &#FFC94D⛃ &fakçe hesabınıza eklenir.'
+      - '&r&8▸ &7Altın &8› &#FF77FF5 &fadet altın hesabınıza eklenir.'
+      - '&r&8▸ &7Anahtar &8› &#FF77FF1 &fadet Oy kasası anahtarı.'
+      - ' '
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınabilir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &f%luckperms_inherited_expiry_time_rewards.cooldown.rdaily% &fsonra hazır olur.'
+    priority: 1
+    view_requirement:
+      requirements:
+        perm:
+          type: has permission
+          permission: 'rewards.cooldown.rdaily'
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu ödülü zaten aldınız; &#FF77FF%luckperms_inherited_expiry_time_rewards.cooldown.rdaily% &fsonra yeniden alabilirsiniz. &8(&#FFD84D⌛&8)'
+
+  'daily_unclaimed':
+    material: PAPER
+    model_data: 20
+    slot: 10
+    update: true
+    tooltip_style: rewards/ranked
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - ' '
+      - '&r&8· &7Rütbeli oyunculara özel günlük ödüldür;'
+      - '&r&8· &7ücretsiz günlük ödüle ek olarak alınır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&löᴅüʟ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &7Akçe &8› &#FF77FF500 &#FFC94D⛃ &fakçe hesabınıza eklenir.'
+      - '&r&8▸ &7Altın &8› &#FF77FF5 &fadet altın hesabınıza eklenir.'
+      - '&r&8▸ &7Anahtar &8› &#FF77FF1 &fadet Oy kasası anahtarı.'
+      - ' '
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF24 &fsaatte bir alınabilir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fÖdülü hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+    priority: 2
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission settemp rewards.cooldown.rdaily true 1d'
+      - '[console] eco give %player_name% 500'
+      - '[console] coins give %player_name% 5'
+      - '[console] excellentcrates key give %player_name% vote 1'
+      - '[message] &f Günlük rütbe ödülünüz hesabınıza eklendi. &8(&#5CFF8A✔&8)'
+      - '[refresh]'
+
+  'weekly_claimed':
+    material: PAPER
+    model_data: 24
+    slot: 13
+    update: true
+    tooltip_style: rewards/ranked
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - ' '
+      - '&r&8· &7Rütbeli oyunculara özel haftalık ödüldür; iki'
+      - '&r&8· &7farklı kasa için toplam dört anahtar içerir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&löᴅüʟ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &7Akçe &8› &#FF77FF3.500 &#FFC94D⛃ &fakçe hesabınıza eklenir.'
+      - '&r&8▸ &7Altın &8› &#FF77FF10 &fadet altın hesabınıza eklenir.'
+      - '&r&8▸ &7Anahtar &8› &#FF77FF2 &fadet Oy kasası anahtarı.'
+      - '&r&8▸ &7Anahtar &8› &#FF77FF2 &fadet Sunshine kasası anahtarı.'
+      - ' '
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınabilir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &f%luckperms_inherited_expiry_time_rewards.cooldown.rweekly% &fsonra hazır olur.'
+    priority: 1
+    view_requirement:
+      requirements:
+        perm:
+          type: has permission
+          permission: 'rewards.cooldown.rweekly'
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu ödülü zaten aldınız; &#FF77FF%luckperms_inherited_expiry_time_rewards.cooldown.rweekly% &fsonra yeniden alabilirsiniz. &8(&#FFD84D⌛&8)'
+
+  'weekly_unclaimed':
+    material: PAPER
+    model_data: 21
+    slot: 13
+    update: true
+    tooltip_style: rewards/ranked
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - ' '
+      - '&r&8· &7Rütbeli oyunculara özel haftalık ödüldür; iki'
+      - '&r&8· &7farklı kasa için toplam dört anahtar içerir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&löᴅüʟ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &7Akçe &8› &#FF77FF3.500 &#FFC94D⛃ &fakçe hesabınıza eklenir.'
+      - '&r&8▸ &7Altın &8› &#FF77FF10 &fadet altın hesabınıza eklenir.'
+      - '&r&8▸ &7Anahtar &8› &#FF77FF2 &fadet Oy kasası anahtarı.'
+      - '&r&8▸ &7Anahtar &8› &#FF77FF2 &fadet Sunshine kasası anahtarı.'
+      - ' '
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınabilir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fÖdülü hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+    priority: 2
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission settemp rewards.cooldown.rweekly true 7d'
+      - '[console] eco give %player_name% 3500'
+      - '[console] coins give %player_name% 10'
+      - '[console] excellentcrates key give %player_name% vote 2'
+      - '[console] excellentcrates key give %player_name% sunshine 2'
+      - '[message] &f Haftalık rütbe ödülünüz hesabınıza eklendi. &8(&#5CFF8A✔&8)'
+      - '[refresh]'
+
+  'monthly_claimed':
+    material: PAPER
+    model_data: 25
+    slot: 16
+    update: true
+    tooltip_style: rewards/ranked
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - ' '
+      - '&r&8· &7Rütbeli oyunculara özel aylık ödüldür;'
+      - '&r&8· &7en yüksek akçe ve altın miktarını verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&löᴅüʟ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &7Akçe &8› &#FF77FF5.000 &#FFC94D⛃ &fakçe hesabınıza eklenir.'
+      - '&r&8▸ &7Altın &8› &#FF77FF20 &fadet altın hesabınıza eklenir.'
+      - '&r&8▸ &7Anahtar &8› &#FF77FF2 &fadet Sunshine kasası anahtarı.'
+      - '&r&8▸ &7Anahtar &8› &#FF77FF1 &fadet Blaze kasası anahtarı.'
+      - ' '
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF30 &fgünde bir alınabilir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &f%luckperms_inherited_expiry_time_rewards.cooldown.rmonthly% &fsonra hazır olur.'
+    priority: 1
+    view_requirement:
+      requirements:
+        perm:
+          type: has permission
+          permission: 'rewards.cooldown.rmonthly'
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu ödülü zaten aldınız; &#FF77FF%luckperms_inherited_expiry_time_rewards.cooldown.rmonthly% &fsonra yeniden alabilirsiniz. &8(&#FFD84D⌛&8)'
+
+  'monthly_unclaimed':
+    material: PAPER
+    model_data: 22
+    slot: 16
+    update: true
+    tooltip_style: rewards/ranked
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - ' '
+      - '&r&8· &7Rütbeli oyunculara özel aylık ödüldür;'
+      - '&r&8· &7en yüksek akçe ve altın miktarını verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&löᴅüʟ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &7Akçe &8› &#FF77FF5.000 &#FFC94D⛃ &fakçe hesabınıza eklenir.'
+      - '&r&8▸ &7Altın &8› &#FF77FF20 &fadet altın hesabınıza eklenir.'
+      - '&r&8▸ &7Anahtar &8› &#FF77FF2 &fadet Sunshine kasası anahtarı.'
+      - '&r&8▸ &7Anahtar &8› &#FF77FF1 &fadet Blaze kasası anahtarı.'
+      - ' '
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF30 &fgünde bir alınabilir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fÖdülü hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+    priority: 2
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[console] lp user %player_name% permission settemp rewards.cooldown.rmonthly true 30d'
+      - '[console] eco give %player_name% 5000'
+      - '[console] coins give %player_name% 20'
+      - '[console] excellentcrates key give %player_name% sunshine 2'
+      - '[console] excellentcrates key give %player_name% blaze 1'
+      - '[message] &f Aylık rütbe ödülünüz hesabınıza eklendi. &8(&#5CFF8A✔&8)'
+      - '[refresh]'
+
+  'normal':
+    material: PAPER
+    model_data: 100009
+    slots:
+      - 28
+      - 29
+      - 30
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Her oyuncunun alabileceği ücretsiz günlük,'
+      - '&r&8· &7haftalık ve aylık ödüllerin tam listesidir.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBu sekmeye geçmek için &#FFD84Dsol tıklayın&7.'
+    left_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] rewards'
+
+  'ranked':
+    material: PAPER
+    model_data: 100009
+    slots:
+      - 32
+      - 33
+      - 34
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Mağazadan rütbe alarak sunucuya destek'
+      - '&r&8· &7olan oyunculara özel ek ödüllerin listesidir.'
+      - ' '
+      - '&r&8▸ &7Mevcut Sekme &8› &fŞu anda bu sayfadasınız. &8(&#5CC8FFℹ&8)'

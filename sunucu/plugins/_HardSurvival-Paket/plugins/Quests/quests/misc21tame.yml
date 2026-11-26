@@ -1,0 +1,33 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (1000 → 70 ⛃, çağ 1) değişti.
+tasks:
+  tame:
+    type: "taming"
+    amount: 8
+display:
+  name: "&#33EEBB&lÇeşitli ▪ Hayvan Evcilleştir II"
+  lore-normal:
+    - "&r&8· &7Evcilleştirdiğiniz her bir hayvan, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF8 &fhayvan evcilleştirin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF2&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF70 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:misc21tame_task:tame_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:misc21tame_task:tame_goal}_fullbar:&f% &#FF77FF{tame:progress}&7/&#FF77FF8 &fevcilleştirildi."
+  type: "BONE"
+rewards:
+  - "eco give {player} 70"
+progress-placeholders:
+  '*': "&#FF77FF{tame:progress}&7/&#FF77FF8 &fevcilleştirildi"
+options:
+  category: "misc"
+  requires:
+    - "misc20tame"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 21

@@ -1,0 +1,72 @@
+prefix: ''
+no-permission: <white> <red>ʙᴜɴᴜ ʏᴀᴘᴍᴀ ʏᴇᴛᴋɪɴ ʏᴏᴋ!
+only-player: Bu komutu yalnızca oyuncular kullanabilir.
+only-console: Bu komut yalnızca konsoldan kullanılabilir.
+unknown-command: 'Bilinmeyen komut, ayrıntı için #00B4DB/%cmd%&f help yaz.'
+command-tags-description: Etiketler menüsünü açar.
+command-categories-description: Kategoriler menüsünü açar.
+command-clear-description: Etkin etiketini kaldırır.
+command-clear-cleared: '&f &#648DC1ᴇᴛɪᴋᴇᴛɪɴ ᴋᴀʟᴅıʀıʟᴅı.'
+command-clear-cleared-other: '%player% adlı oyuncunun etkin etiketini kaldırdın.'
+command-convert-description: Etiketleri EternalTags biçimine dönüştürür.
+command-convert-converted: '%total% etiketi EternalTags biçimine dönüştürdün.'
+command-convert-invalid-plugin: Lütfen dönüştürülecek geçerli bir eklenti belirt. [%options%]
+command-create-description: Oyun içinde yeni bir etiket oluşturur.
+command-create-created: 'Yeni etiket başarıyla oluşturuldu: %tag%&f!'
+command-create-tag-exists: Bu etiket zaten var.
+command-create-tag-missing: Lütfen bir etiket görünümü belirt.
+command-delete-description: Yapılandırmadan bir etiketi siler.
+command-delete-deleted: 'Etiket başarıyla silindi: %tag%&f!'
+command-favorite-description: Bir etiketi favorilere ekler veya çıkarır.
+command-favorite-no-permission: Bu etiketi favorilere ekleme yetkin yok.
+command-favorite-toggled: '%tag% &fetiketi için favori durumu: %toggled%!'
+command-favorite-cleared: Tüm favori etiketlerini temizledin.
+command-favorite-on: açık
+command-favorite-off: kapalı
+command-random-description: Sahip olduğun rastgele bir etiketi takar.
+command-reload-description: Eklentiyi yeniden yükler.
+command-reload-reloaded: Yapılandırma ve dil dosyaları yeniden yüklendi.
+command-search-description: Sahip olduğun bir etiketi arar.
+command-search-start: Aramak istediğin etiketin adını yaz.
+command-search-timeout: Yanıt vermen çok uzun sürdü, lütfen yeniden dene.
+command-set-description: Etkin etiketini değiştirir.
+command-set-changed: '&f &aʙᴀşᴀʀıʏʟᴀ ᴛᴀᴋıʟᴅı:&f%tag%'
+command-set-changed-other: '%player% adlı oyuncunun etkin etiketini %tag%&f olarak değiştirdin!'
+command-set-no-permission: Bu etiketi kullanma yetkin yok.
+command-setall-description: Tüm oyuncuların etkin etiketini değiştirir.
+command-setall-changed: Herkesin etiketini %tag% olarak değiştirdin.
+command-help-title: '&fKullanılabilir Komutlar:'
+command-help-description: Yardım menüsünü gösterir.
+command-help-list-description: '&8 - #00B4DB/%cmd% %subcmd% %args% &7- %desc%'
+command-help-list-description-no-args: '&8 - #00B4DB/%cmd% %subcmd% &7- %desc%'
+command-edit-description: Bir etiketin değerlerini düzenler.
+command-edit-edited: Etiketin %option% değerini %value%&f olarak değiştirdin!
+command-edit-invalid-item: Lütfen elinde geçerli bir eşya tut.
+no-tags: Şu anda hiç etiketin yok.
+tag-doesnt-exist: Belirttiğin etiket mevcut değil.
+argument-handler-player: Lütfen çevrimiçi bir oyuncu adı belirt.
+argument-handler-plugins: Lütfen geçerli bir eklenti belirt.
+argument-handler-tags: '%input% geçerli bir etiket kimliği değil.'
+argument-handler-edit-option: Lütfen geçerli bir etiket değeri seçeneği belirt.
+argument-handler-category: Lütfen geçerli bir kategori belirt.
+argument-handler-material: Lütfen geçerli bir malzeme belirt.
+
+# en_US translation by Oribuin
+# Plugin Message Prefix
+# Generic Command Messages
+# Main Tags Command
+# Categories Command
+# Clear Command
+# Convert Command
+# Create Command
+# Delete Command
+# Favorite Command
+# Random Command
+# Reload Command
+# Search Command
+# Set Command
+# Set All Command
+# Help Command
+# Edit Command
+# Plugin Error Messages
+# Argument Handler Error Messages

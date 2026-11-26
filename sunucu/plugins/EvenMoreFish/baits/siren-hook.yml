@@ -1,0 +1,19 @@
+id: sirenhook
+disabled: false
+
+item:
+  material: TRIPWIRE_HOOK
+  displayname: "<#0d71b3>Siren Kancası"
+  lore:
+    - "<i><gray>Bir sirenin şarkısından ve denizcinin kederinden dövülen</gray></i>"
+    - "<i><gray>bu büyülü kanca, dalgaların derinlerinde yankılanarak</gray></i>"
+    - "<i><gray>cesur ve eşsiz olanları cezbeder.</gray></i>"
+    - "<gray>"
+    - "<#0d71b3>♦ <#0d71b3>Destansı ve efsanevi balıkları <white>çeker."
+can-be-caught: false
+catch-weight: 2
+application-weight: 28
+max-baits: 48
+rarity-modifiers:
+  Rare: '*2'
+  Legendary: '*2'

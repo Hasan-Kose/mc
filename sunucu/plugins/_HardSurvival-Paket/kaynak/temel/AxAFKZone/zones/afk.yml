@@ -1,0 +1,111 @@
+# AxAFKZone - Yapılandırma Dosyası
+# Mimari Standart: GRAINLORD Hard Survival v5.0
+# Dil: Türkçe (tr_TR) | Kodlama: UTF-8
+
+messages:
+  entered: '&#5BB8EDᴀғᴋ ʜᴀᴠᴜᴢᴜɴᴀ &7ɢɪʀɪş ʏᴀᴘᴛɪɴɪᴢ. sɪʀᴀᴅᴀᴋɪ öᴅüʟ: &#5BB8ED%time%&7.'
+  left: '&#5BB8EDᴀғᴋ ʜᴀᴠᴜᴢᴜɴᴅᴀɴ &7ᴀʏʀɪʟᴅɪɴɪᴢ. ᴛᴏᴘʟᴀᴍ süʀᴇ: &#5BB8ED%time%&7.'
+  # Çok satırlı ödül bildirimi (%reward% her kazanılan ödül için yinelenir)
+  reward:
+    - ' '
+    - '<white> &#5BB8ED%time% &7ʙᴏʏᴜɴᴄᴀ ʙᴇᴋʟᴇᴅɪɴɪᴢ, ʜᴀᴋ ᴇᴅɪʟᴇɴ öᴅüʟ:'
+    - '&r&8▸ &f%reward%'
+    - ' '
+
+# Ekran başlık ve alt başlık bildirimleri
+in-zone:
+  title: '&#5BB8ED&lᴀғᴋ ʜᴀᴠᴜᴢᴜ'
+  subtitle: '&7sɪʀᴀᴅᴀᴋɪ öᴅüʟ &8› &#648DC1%time%'
+  actionbar: ''
+
+# AFK bölgesinde ödül alabilmek için gereken yetki (herkes için boş bırakılmıştır)
+permission: ''
+
+# Kaç saniyede bir ödül çekilişi yapılsın? (Şu an: 600 saniye = 10 dakika)
+reward-time-seconds: 600
+
+# Süre tamamlandığında kaç adet ödül verilsin?
+roll-amount: 1
+
+# Ödül havuzu ve şans oranları
+rewards:
+  # ── Sıradan ──
+  - chance: 30.0
+    permission: ''
+    minimum-time: 0
+    maximum-time: 100000
+    display: '<gray>4 ᴀᴅᴇᴛ ᴇᴋᴍᴇᴋ'
+    items:
+    - amount: 4
+      material: BREAD
+  - chance: 20.0
+    permission: ''
+    minimum-time: 0
+    maximum-time: 100000
+    display: '<gray>16 ᴀᴅᴇᴛ ᴋöᴍüʀ'
+    items:
+    - amount: 16
+      material: COAL
+  - chance: 15.0
+    permission: ''
+    minimum-time: 0
+    maximum-time: 100000
+    display: '<gray>3 ᴀᴅᴇᴛ ᴅᴇᴍɪʀ ᴋüʟçᴇsɪ'
+    items:
+    - amount: 3
+      material: IRON_INGOT
+  - chance: 12.0
+    permission: ''
+    minimum-time: 0
+    maximum-time: 100000
+    display: '<gray>8 ᴀᴅᴇᴛ ʙüʏü şɪşᴇsɪ'
+    items:
+    - amount: 8
+      material: EXPERIENCE_BOTTLE
+  # ── Yaygın ──
+  - chance: 8.0
+    permission: ''
+    minimum-time: 0
+    maximum-time: 100000
+    display: '<#33EEBB>2 ᴀᴅᴇᴛ ᴀʟᴛɪɴ ᴋüʟçᴇsɪ'
+    items:
+    - amount: 2
+      material: GOLD_INGOT
+  - chance: 6.0
+    permission: ''
+    minimum-time: 0
+    maximum-time: 100000
+    display: '<#33EEBB>4 ᴀᴅᴇᴛ ʟᴀᴘɪs ʟᴀᴢᴜʟɪ'
+    items:
+    - amount: 4
+      material: LAPIS_LAZULI
+  # ── Nadir (30dk kesintisiz AFK sonrası) ──
+  - chance: 4.0
+    permission: ''
+    minimum-time: 1800
+    maximum-time: 100000
+    display: '<aqua>1 ᴀᴅᴇᴛ ᴇʟᴍᴀs'
+    items:
+    - amount: 1
+      material: DIAMOND
+  - chance: 3.0
+    permission: ''
+    minimum-time: 1800
+    maximum-time: 100000
+    display: '<aqua>1 ᴀᴅᴇᴛ ᴀʟᴛɪɴ ᴇʟᴍᴀ'
+    items:
+    - amount: 1
+      material: GOLDEN_APPLE
+  # ── Destansı (1sa kesintisiz AFK sonrası) ──
+  - chance: 5.0
+    permission: ''
+    minimum-time: 3600
+    maximum-time: 100000
+    display: '<gold>1 ᴀᴅᴇᴛ ɢüɴışığı sᴀɴᴅıᴋ ᴀɴᴀʜᴛᴀʀı'
+    commands:
+    - excellentcrates key give %player% sunshine 1
+
+# AFK Bölgesi Koordinatları
+zone:
+  location1: lobby;-39.0;136.0;-37.0;0.0;0.0
+  location2: lobby;-36.0;136.0;-40.0;0.0;0.0

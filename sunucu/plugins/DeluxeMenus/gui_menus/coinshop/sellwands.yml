@@ -1,0 +1,206 @@
+menu_title: '&f七七七七七七七七'
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'sellwand_1':
+    material: PAPER
+    model_data: 215
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#48e040&lsᴀᴛış ᴀsᴀsı &7- &f&lᴋᴀᴅᴇᴍᴇ ɪ'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙɪʟɢɪ'
+      - '&r&8▸ &7Çarpan &8› &#FF77FF0.8x&7.'
+      - '&r&8▸ &7Kullanım &8› &#FF77FF75&7.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 50'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] sellwand give %player_name% sellwand-1"
+      - "[console] coins take %player_name% 50"
+      - "[message] &f &#badc58Kademe İ &fsatış asası satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'sellwand_2':
+    material: PAPER
+    model_data: 216
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#19c3f1&lsᴀᴛış ᴀsᴀsı &7- &f&lᴋᴀᴅᴇᴍᴇ ɪɪ'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙɪʟɢɪ'
+      - '&r&8▸ &7Çarpan &8› &#FF77FF1.0x&7.'
+      - '&r&8▸ &7Kullanım &8› &#FF77FF150&7.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF75 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 75'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] sellwand give %player_name% sellwand-2"
+      - "[console] coins take %player_name% 75"
+      - "[message] &f &#badc58Kademe İi &fsatış asası satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'sellwand_3':
+    material: PAPER
+    model_data: 217
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#fc8000&lsᴀᴛış ᴀsᴀsı &7- &f&lᴋᴀᴅᴇᴍᴇ ɪɪɪ'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙɪʟɢɪ'
+      - '&r&8▸ &7Çarpan &8› &#FF77FF1.0x&7.'
+      - '&r&8▸ &7Kullanım &8› &#FF77FF250&7.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF120 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 120'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] sellwand give %player_name% sellwand-3"
+      - "[console] coins take %player_name% 120"
+      - "[message] &f &#badc58Kademe İii &fsatış asası satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'sellwand_4':
+    material: PAPER
+    model_data: 218
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#ff1a40&lsᴀᴛış ᴀsᴀsı &7- &f&lᴋᴀᴅᴇᴍᴇ ɪᴠ'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙɪʟɢɪ'
+      - '&r&8▸ &7Çarpan &8› &#FF77FF1.0x&7.'
+      - '&r&8▸ &7Kullanım &8› &#FF77FF500&7.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF200 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] sellwand give %player_name% sellwand-4"
+      - "[console] coins take %player_name% 200"
+      - "[message] &f &#badc58Kademe İv &fsatış asası satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'sellwand_5':
+    material: PAPER
+    model_data: 219
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f444a7&lsᴀᴛış ᴀsᴀsı &7- &f&lᴋᴀᴅᴇᴍᴇ ᴠ'
+    lore:
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙɪʟɢɪ'
+      - '&r&8▸ &7Çarpan &8› &#FF77FF1.0x&7.'
+      - '&r&8▸ &7Kullanım &8› &#FF77FF750&7.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF350 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 350'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] sellwand give %player_name% sellwand-5"
+      - "[console] coins take %player_name% 350"
+      - "[message] &f &#badc58Kademe V &fsatış asası satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+
+
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] coinshop"

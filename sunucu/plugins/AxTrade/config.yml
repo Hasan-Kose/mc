@@ -1,0 +1,77 @@
+# AxTrade — GRAINLORD yapılandırması
+# Belgeler: https://docs.artillex-studios.com/axtrade.html
+
+prefix: '&f <dark_gray>› <gray>'
+
+# Biçim: dil_ÜLKE. Değiştirildiğinde eşya adları bu dilde indirilir (takas özetinde kullanılır).
+language: tr_TR
+
+# En az bir komut tanımlanmalıdır. Değişiklik için yeniden başlatma önerilir.
+command-aliases:
+- axtrade
+- takas
+- trade
+
+# Her iki oyuncu onayladıktan sonra takasın tamamlanması için geçecek süre (saniye)
+trade-confirm-seconds: 5
+
+# Takas tekliflerinin geçerlilik süresi (saniye)
+trade-request-expire-seconds: 60
+
+# İki oyuncu arasındaki en fazla mesafe (blok). Kapatmak için -1 yazınız.
+trade-max-distance: 10
+
+# Shift + sağ tık ile başka bir oyuncuya takas teklifi gönderilsin mi?
+shift-click-send-request: true
+
+# Takas bittiğinde oyunculara özet gönderilsin mi?
+enable-trade-summaries: true
+
+# Bir oyuncunun envanteri dolduğunda takasa daha fazla eşya eklenmesi engellensin mi?
+prevent-adding-items-when-inventory-full: true
+
+# Aynı IP adresine sahip hesapların takas yapması engellensin mi?
+disallow-same-ip-trade: false
+
+# true: Onay düğmesi geri sayımı eşya adediyle göstermez.
+static-accept-item-amount: false
+
+number-formatting:
+  # 0: biçimli (aşağıdaki desen), 1: kısa (1K), 2: ham (1000.4242)
+  mode: 0
+  # https://docs.oracle.com/javase/tutorial/i18n/format/decimalFormat.html
+  formatted: '#,###.##'
+  short: en_US
+
+# Bu oyun modlarında takas yapılamaz (yaratıcı mod ile eşya aktarımı engellenir).
+disallowed-gamemodes:
+- SPECTATOR
+- CREATIVE
+
+# Takasın çalışmayacağı dünyalar
+blacklisted-worlds:
+- example_world
+
+# Takas edilemeyecek eşyalar
+# Ad için düzenli ifade desteği: 'ad', 'ad*', '*ad', '*ad*'
+# Kullanılabilir alanlar: name, material / type, custom-model-data
+blacklist-items: []
+
+# Takas sırasında bu eylemler takası iptal etsin mi? (Hata ve açıkları önlemek için açık bırakınız.)
+abort:
+  move: true
+  interact: true
+  command: true
+
+update-notifier:
+  # Yeni sürüm bilgisini konsola yazar.
+  enabled: true
+  # Yeni sürüm bilgisini <eklenti-adı>.update-notify iznine sahip oyunculara gösterir.
+  on-join: true
+
+# Bir açık tespit edilirse eklenti, kötüye kullanımı önlemek için ilgili özellikleri kapatır.
+# Değişiklik için yeniden başlatma gerekir.
+enable-safety: true
+
+# Değiştirmeyiniz
+version: 9

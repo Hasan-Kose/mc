@@ -1,0 +1,10 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ AURASKILLS XP EĞRİSİ
+#  XP(L) = 70 × (L−1)^2.25 + 200
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+default:
+  expression: 'multiplier * (level - 1) ^ 2.25 + base'
+  multiplier: 70.0
+  base: 200.0

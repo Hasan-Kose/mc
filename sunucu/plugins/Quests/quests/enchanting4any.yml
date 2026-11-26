@@ -1,0 +1,30 @@
+tasks:
+  enchant:
+    type: "enchanting"
+    amount: 5
+display:
+  name: "&#33EEBB&lBüyücülük ▪ Eşya Büyüle I"
+  lore-normal:
+    - "&r&8· &7Büyü masasında büyülediğiniz her"
+    - "&r&8· &7eşya ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF5 &feşya büyüleyin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF3&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF250 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:enchanting4any_task:enchant_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:enchanting4any_task:enchant_goal}_fullbar:&f% &#FF77FF{enchant:progress}&7/&#FF77FF5 &fbüyülendi."
+  type: "ENCHANTING_TABLE"
+rewards:
+  - "eco give {player} 250"
+progress-placeholders:
+  '*': "&#FF77FF{enchant:progress}&7/&#FF77FF5 &fbüyülendi"
+options:
+  category: "enchanting"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 4

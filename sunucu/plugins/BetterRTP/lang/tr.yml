@@ -1,0 +1,72 @@
+Messages:
+  Prefix: '&l&8 › '
+  Success:
+    Paid: '&f『&ax&f』&f%x% 『&ay&f』&f%y% 『&az&f』&f%z% &akonumuna ışınlandınız. &7Ücret:
+      &6$%price%&7. &8(&a✔&8)'
+    Bypass: '&f『&ax&f』&f%x% 『&ay&f』&f%y% 『&az&f』&f%z% &akonumuna ışınlandınız. &8(&a✔&8)'
+    Loading: '&7Güvenli bir nokta aranıyor, lütfen bekleyin. &8(&e⌛&8)'
+    Teleport: '&fRüzgârlar sizi yeni bir konuma taşıyor. &8(&e⌛&8)'
+  Failed:
+    Price: '&fBu yolculuk için bakiyenizde en az &d$%price% &fbulunmalıdır. &8(&c✘&8)'
+    NotSafe: '&7%attempts% denemede güvenli bir zemin bulunamadı, lütfen tekrar deneyin.
+      &8(&6⚠&8)'
+    Hunger: '&fIşınlanmak için fazla açsınız, karnınızı doyurduktan sonra tekrar deneyin.
+      &8(&6⚠&8)'
+  Other:
+    Success: '&f&d%player% &fadlı oyuncu &f%x%, %y%, %z% konumuna gönderildi. &8(&a✔&8)'
+    NotSafe: '&7&d%player% &7için &d%attempts% &7denemede güvenli bir nokta bulunamadı.
+      &8(&6⚠&8)'
+    Biome: '&7Aradığınız &f%biome% &7biyomu bu dünyada bulunmuyor, geçerli biyomları
+      kontrol edin. &8(&c✘&8)'
+  Reload: '&fEklenti yapılandırması başarıyla yeniden yüklendi. &8(&a✔&8)'
+  NoPermission:
+    Basic: '&fBu komutu kullanmak için &7%permission% &fyetkisine sahip olmalısınız.
+      &8(&c✘&8)'
+    World: '&f&7%world% &fdünyasına ışınlanmak için &7%permission% &fyetkiniz bulunmuyor.
+      &8(&c✘&8)'
+  DisabledWorld: '&f&7%world% &fdünyasında rastgele ışınlanma devre dışı bırakılmıştır.
+    &8(&c✘&8)'
+  Cooldown: '&fBu özelliği tekrar kullanmak için &e%time% saniye &fbeklemelisiniz.
+    &8(&e⌛&8)'
+  Locked: '&fRastgele ışınlanma hakkınız kalmadı, bir sonraki hakkı bekleyin. &8(&c✘&8)'
+  Invalid: '&fGeçersiz komut. Komutlar için &7/%command% help &fyazın. &8(&bℹ&8)'
+  NotOnline: '&f&d%player% &fadlı oyuncu şu anda çevrimdışı. &8(&c✘&8)'
+  Delay: '&f&e%time% saniye &fiçinde ışınlanacaksınız, hareket etmeyin. &8(&e⌛&8)'
+  Moved: '&fHareket ettiniz, ışınlanma iptal edildi. &8(&c✘&8)'
+  NotExist: '&f&7%world% &fadında bir dünya bulunamadı. &8(&c✘&8)'
+  Already: '&fZaten devam eden bir ışınlanma işleminiz bulunuyor. &8(&6⚠&8)'
+  Sign: '&fKomut tabelası oluşturuldu: &7/%command% %command%&f. &8(&a✔&8)'
+  Edit:
+    Error: '&fGeçersiz bir değer girdiniz, lütfen kontrol edin. &8(&c✘&8)'
+    Set: '&f&b%type% &fdeğeri &f%value% olarak ayarlandı. &8(&a✔&8)'
+    Remove: '&f&7%world% &fdünyası özel ayarlar listesinden kaldırıldı. &8(&a✔&8)'
+Help:
+  Prefix: '&8——— &bʀᴀsᴛɢᴇʟᴇ ışıɴʟᴀɴᴍᴀ &8| &fʏᴀʀᴅıᴍ ᴍᴇɴüsÜ &8———'
+  Main: '&b/%command% &8› &fRastgele bir konuma ışınlar.'
+  Biome: '&b/%command% biome <biyom> &8› &fBelirtilen biyoma ışınlar.'
+  Edit: '&b/%command% edit <argümanlar> &8› &fAyarları düzenler.'
+  Help: '&b/%command% help &8› &fYardım menüsünü açar.'
+  Info: '&b/%command% info &8› &fEklenti bilgilerini gösterir.'
+  Player: '&b/%command% player <oyuncu> &8› &fOyuncuyu ışınlar.'
+  Reload: '&b/%command% reload &8› &fAyarları yeniden yükler.'
+  Settings: '&b/%command% settings &8› &fAyar menüsünü açar.'
+  Test: '&b/%command% test &8› &fIşınlanma efektlerini test eder.'
+  Version: '&b/%command% version &8› &fEklenti sürümünü gösterir.'
+  World: '&b/%command% world <dünya> &8› &fBelirtilen dünyada ışınlar.'
+  Location: '&b/%command% location <konum> &8› &fBelirtilen konuma ışınlar.'
+Usage:
+  Player: '&7Kullanım: &f/%command% player <oyuncu> [dünya] [biyom].'
+  World: '&7Kullanım: &f/%command% world <dünya> [biyom].'
+  Biome: '&7Kullanım: &f/%command% biome <biyom>.'
+  Location: '&7Kullanım: &f/%command% location <konum_adı>.'
+  Edit:
+    Base: '&7Kullanım: &f/%command% edit <default/world> [args...].'
+    Default: '&7Kullanım: &f/%command% edit default <tür> <değer>.'
+    World: '&7Kullanım: &f/%command% edit customworld <dünya> <tür> <değer>.'
+    PermissionGroup: '&7Kullanım: &f/%command% edit permission_group <grup> <dünya>
+      <tür> <değer>.'
+    Location: '&7Kullanım: &f/%command% edit location <konum_adı> <tür> <değer>.'
+    Worldtype: '&7Kullanım: &f/%command% edit world_type <dünya> <tip>.'
+    Override: '&7Kullanım: &f/%command% edit override <dünya> <hedef_dünya>.'
+    BlacklistedBlocks: '&7Kullanım: &f/%command% edit blacklistedblocks <add/remove>
+      <blok_id>.'

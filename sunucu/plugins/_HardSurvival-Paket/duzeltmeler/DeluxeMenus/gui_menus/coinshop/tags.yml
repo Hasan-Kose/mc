@@ -1,0 +1,454 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+#texts
+  'texts':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Tüm yazı etiketleri.'
+
+  'texts_tags_toggle_1':
+    material: NAME_TAG
+    amount: 1
+    slot: 11
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʀᴏᴄᴋsᴛᴀʀ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &#f32a2a[&#f43027✦&#f43624 &#f53c20ʀ&#f6411dᴏ&#f6471aᴄ&#f74d17ᴋ&#f85313s&#f95910ᴛ&#f95f0dᴀ&#fa640aʀ&#fb6a06 &#fb7003✦&#fc7600]&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF25 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.rockstar
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set rockstar"
+      - "[close]"
+  'texts_tags_purchase_1':
+    material: NAME_TAG
+    amount: 1
+    slot: 11
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʀᴏᴄᴋsᴛᴀʀ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &#f32a2a[&#f43027✦&#f43624 &#f53c20ʀ&#f6411dᴏ&#f6471aᴄ&#f74d17ᴋ&#f85313s&#f95910ᴛ&#f95f0dᴀ&#fa640aʀ&#fb6a06 &#fb7003✦&#fc7600]&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF25 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 25'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.rockstar true"
+      - "[console] coins take %player_name% 25"
+      - "[message] &fOyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'texts_tags_toggle_2':
+    material: NAME_TAG
+    amount: 1
+    slot: 12
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍʏsᴛɪᴄ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &#55ffff[&#55f0ff♣&#55e0ff &#55d1ffᴍ&#55c1ffʏ&#55b2ffs&#55a2ffᴛ&#5593ffɪ&#5583ffᴄ&#5574ff &#5564ff♣&#5555ff]&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF75 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.mystic
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set mystic"
+      - "[close]"
+  'texts_tags_purchase_2':
+    material: NAME_TAG
+    amount: 1
+    slot: 12
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍʏsᴛɪᴄ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &#55ffff[&#55f0ff♣&#55e0ff &#55d1ffᴍ&#55c1ffʏ&#55b2ffs&#55a2ffᴛ&#5593ffɪ&#5583ffᴄ&#5574ff &#5564ff♣&#5555ff]&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF75 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 75'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.mysthic true"
+      - "[console] coins take %player_name% 75"
+      - "[message] &fOyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'texts_tags_toggle_3':
+    material: NAME_TAG
+    amount: 1
+    slot: 13
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴅᴇᴍᴏɴ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &#ff0844[&#ff194c⛧&#ff2a55 &#ff3b5eᴅ&#ff4c66ᴇ&#ff5c6eᴍ&#ff6d77ᴏ&#ff7e80ɴ&#ff8f88 &#ffa090⛧&#ffb199]&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.demon
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set demon"
+      - "[close]"
+  'texts_tags_purchase_3':
+    material: NAME_TAG
+    amount: 1
+    slot: 13
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴅᴇᴍᴏɴ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &#ff0844[&#ff194c⛧&#ff2a55 &#ff3b5eᴅ&#ff4c66ᴇ&#ff5c6eᴍ&#ff6d77ᴏ&#ff7e80ɴ&#ff8f88 &#ffa090⛧&#ffb199]&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 50'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.demon true"
+      - "[console] coins take %player_name% 50"
+      - "[message] &fOyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'texts_tags_toggle_4':
+    material: NAME_TAG
+    amount: 1
+    slot: 14
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʀᴏʏᴀʟ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &#f12711[&#f13512♚&#f24213 &#f25013ʀ&#f35d14ᴏ&#f36b15ʏ&#f37916ᴀ&#f48617ʟ&#f49417 &#f5a118♚&#f5af19]&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF100 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.royal
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set royal"
+      - "[close]"
+  'texts_tags_purchase_4':
+    material: NAME_TAG
+    amount: 1
+    slot: 14
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʀᴏʏᴀʟ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &#f12711[&#f13512♚&#f24213 &#f25013ʀ&#f35d14ᴏ&#f36b15ʏ&#f37916ᴀ&#f48617ʟ&#f49417 &#f5a118♚&#f5af19]&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF100 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 100'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.royal true"
+      - "[console] coins take %player_name% 100"
+      - "[message] &fOyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+#flags
+  'flags':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 19
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Tüm bayrak etiketleri.'
+
+#memes
+  'memes':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 28
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Tüm mim etiketleri.'
+
+  'memes_tags_toggle_1':
+    material: PAPER
+    model_data: 225
+    amount: 1
+    slot: 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lKekw'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF150 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.kekw
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set kekw"
+      - "[close]"
+  'memes_tags_purchase_1':
+    material: PAPER
+    model_data: 225
+    amount: 1
+    slot: 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lKekw'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF150 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 150'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.kekw true"
+      - "[console] coins take %player_name% 150"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'memes_tags_toggle_2':
+    material: PAPER
+    model_data: 234
+    amount: 1
+    slot: 30
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴜs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF200 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.sus
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set sus"
+      - "[close]"
+  'memes_tags_purchase_2':
+    material: PAPER
+    model_data: 234
+    amount: 1
+    slot: 30
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴜs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF200 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.sus true"
+      - "[console] coins take %player_name% 200"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 40
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] coinshop"

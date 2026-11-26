@@ -1,0 +1,716 @@
+# Challenge types:
+#
+# Claim x bounties
+# Set bounties for a certain amount
+# Have one of your set bounties be claimed
+# Multiple of your bounty
+# Total bounty increase
+# Purchase immunity
+# Be near a claimed bounty
+# Set a whitelisted bounty
+# Hold your own bounty poster
+# Have a bounty set on you by the server
+# Have x number of people set a bounty on you
+# Claim a bounty with no armor on
+# Claim a bounty with 2 hearts or fewer left
+# Buy your own bounty
+# Custom challenges
+#
+# Whether challenges will be enabled
+enabled: false
+# The time limit that players have to complete the challenges before new ones appear
+time-limit-days: 7
+# number of challenges that will be active
+concurrent-challenges: 3
+# whether everyone has the same
+global-challenges: true
+
+challenge-types:
+  # Claim a certain number of bounties
+  claim:
+    item:
+      material: DIAMOND_SWORD
+      amount: 1
+      custom-model-data: 5
+      enchanted: false
+      hide-nbt: true
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/diamond_sword.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&l{x} Kelle Ödülü Tahsili &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Aranan hedefleri avlayıp ödüllerini alırsınız.'
+      - '&r&8· &7Her başarılı av size elmas kazancı sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &fAranan &#FF77FF{x} &foyuncuyu etkisiz kılın.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fHedefleri ihbar menüsünden seçin. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fadet elmas envantere verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fHedef listesi için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&l{x} Kelle Ödülü Tahsili &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Aranan hedefleri avlayıp ödüllerini alırsınız.'
+      - '&r&8· &7Her başarılı av size elmas kazancı sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &fAranan &#FF77FF{x} &foyuncu etkisiz kılındı.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 1
+      - 2
+      - 3
+    reward: 3
+    commands:
+      - 'minecraft:give {player} diamond {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # Spend money on setting bounties
+  amount-set:
+    item:
+      material: DIAMOND
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/diamond.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&l{c_prefix}{x}{c_suffix} İhbar Harcaması &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Rakiplere ödül koyarak yeni av başlatırsınız.'
+      - '&r&8· &7Yaptığınız ödeme size antik kalıntı getirir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &fİhbarlara &#FFC94D{c_prefix}{x}{c_suffix} &fharcayın.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fFarklı ihbarlar toplam tutara sayılır. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fantik kalıntı hesabınıza verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fİhbar oluşturmak için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&l{c_prefix}{x}{c_suffix} İhbar Harcaması &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Rakiplere ödül koyarak yeni av başlatırsınız.'
+      - '&r&8· &7Yaptığınız ödeme size antik kalıntı getirir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &fİhbarlara &#FFC94D{c_prefix}{x}{c_suffix} &födendi.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 5
+      - 10
+      - 15
+      - 20
+      - 25
+    reward: 0.2
+    commands:
+      - 'minecraft:give {player} ancient_debris {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # Have x of your set bounties be claimed
+  successful-bounty:
+    item:
+      material: CARROT_ON_A_STICK
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/carrot_on_a_stick.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&l{x} Başarılı Kelle İhbarı &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Seçtiğiniz hedeflerin avlanmasını sağlarsınız.'
+      - '&r&8· &7Sonuçlanan her ihbar size elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &fKoyduğunuz &#FF77FF{x} &födül tahsil edilsin.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fYüksek ödüller avcıları kendine çeker. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fadet elmas envantere verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fAçık ihbarlar için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&l{x} Başarılı Kelle İhbarı &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Seçtiğiniz hedeflerin avlanmasını sağlarsınız.'
+      - '&r&8· &7Sonuçlanan her ihbar size elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &fKoyduğunuz &#FF77FF{x} &födül tahsil edildi.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 1
+      - 2
+      - 3
+    reward: 4
+    commands:
+      - 'minecraft:give {player} diamond {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # have your bounty increase by a multiple
+  bounty-multiple:
+    item:
+      material: FIREWORK_ROCKET
+      hide-nbt: true
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/fireworks.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&lÖdülü {x} Katına Çıkarma &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Başınızdaki ödülü katlayarak öne çıkarsınız.'
+      - '&r&8· &7Artan tehlike düzeyi size elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &fİlk ödülünüz &#FF77FF{x} &fkatına ulaşsın.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fRakip eledikçe ödül tutarınız büyür. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fadet elmas envantere verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fÖdülünüzü görmek için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&lÖdülü {x} Katına Çıkarma &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Başınızdaki ödülü katlayarak öne çıkarsınız.'
+      - '&r&8· &7Artan tehlike düzeyi size elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &fİlk ödülünüz &#FF77FF{x} &fkatına ulaştı.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 1.2
+      - 2
+      - 3
+    reward: 5
+    commands:
+      - 'minecraft:give {player} diamond {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # have your bounty increase by a fixed amount
+  bounty-increase:
+    item:
+      material: NETHER_WART
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/nether_wart.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&l{c_prefix}{x}{c_suffix} Ödül Artışı &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Savaşta üstün gelerek ödülünüzü büyütürsünüz.'
+      - '&r&8· &7Hedeflenen artışa ulaşmak elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &fÖdülünüz &#FFC94D{c_prefix}{x}{c_suffix} &fartsın.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fSürekli çatışmak ihbarları artırır. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fadet elmas envantere verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fArtış durumu için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&l{c_prefix}{x}{c_suffix} Ödül Artışı &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Savaşta üstün gelerek ödülünüzü büyütürsünüz.'
+      - '&r&8· &7Hedeflenen artışa ulaşmak elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &fÖdülünüz &#FFC94D{c_prefix}{x}{c_suffix} &farttı.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 6
+      - 10
+      - 20
+      - 50
+    reward: 0.5
+    commands:
+      - 'minecraft:give {player} diamond {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # spend money on immunity
+  purchase-immunity:
+    item:
+      material: TURTLE_HELMET
+      hide-nbt: true
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/turtle_helmet.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&l{c_prefix}{x}{c_suffix} Koruma Alımı &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Dokunulmazlık alıp ihbarlardan korunursunuz.'
+      - '&r&8· &7Güvenliğe yapılan yatırım size ödül getirir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &fKorumaya &#FFC94D{c_prefix}{x}{c_suffix} &födeyin.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fKoruma varken başınıza ödül konmaz. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fantik kalıntı hesabınıza verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fKoruma almak için &#FFD84D/bounty immunity &fyazın&7.'
+    completed:
+      - '&#5CFF8A&l{c_prefix}{x}{c_suffix} Koruma Alımı &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Dokunulmazlık alıp ihbarlardan korunursunuz.'
+      - '&r&8· &7Güvenliğe yapılan yatırım size ödül getirir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &fKorumaya &#FFC94D{c_prefix}{x}{c_suffix} &födendi.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 5
+      - 10
+      - 15
+      - 20
+    reward: 0.2
+    commands:
+      - 'minecraft:give {player} ancient_debris {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # be within 50 blocks of a bounty claim
+  witness-bounty-claim:
+    item:
+      material: ENDER_EYE
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/ender_eye.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&l{x} Kelle Avına Tanıklık &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Bölgedeki kelle avlarını yakından izlersiniz.'
+      - '&r&8· &7Av anında yakında bulunmak elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &#FF77FF{x} &favın &#FF77FF50 &fblok yakınında olun.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fTakip pusulasıyla av yerini bulun. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fadet elmas envantere verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fAktif hedefler için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&l{x} Kelle Avına Tanıklık &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Bölgedeki kelle avlarını yakından izlersiniz.'
+      - '&r&8· &7Av anında yakında bulunmak elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &#FF77FF{x} &favın &#FF77FF50 &fblok yakınında olundu.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 1
+      - 2
+      - 3
+      - 5
+    reward: 3
+    commands:
+      - 'minecraft:give {player} diamond {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # have players on your whitelisted bounty
+  whitelisted-bounty-set:
+    item:
+      material: PAPER
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/paper.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&l{x} İzinli Avcıyla İhbar &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Ödülü sadece seçtiğiniz avcılara açarsınız.'
+      - '&r&8· &7Özel av sözleşmesi antik kalıntı kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &#FF77FF{x} &fizinli avcı seçip ödül koyun.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fÖnce &#FFD84D/bounty whitelist &fuygulayın. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fantik kalıntı hesabınıza verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fAvcı seçmek için &#FFD84D/bounty whitelist &fyazın&7.'
+    completed:
+      - '&#5CFF8A&l{x} İzinli Avcıyla İhbar &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Ödülü sadece seçtiğiniz avcılara açarsınız.'
+      - '&r&8· &7Özel av sözleşmesi antik kalıntı kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &#FF77FF{x} &fizinli avcı seçilip ödül kondu.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 1
+      - 2
+      - 3
+    reward: 1
+    commands:
+      - 'minecraft:give {player} ancient_debris {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # hold your own bounty poster
+  hold-poster:
+    item:
+      material: MAP
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/map_empty.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&lAranıyor Afişini Tutma &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Adınıza çıkan aranıyor afişini edinirsiniz.'
+      - '&r&8· &7Kendi afişinizi tutmak size elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &fKendi aranıyor afişinizi elde tutun.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fAfişinizi ihbar menüsünden çıkarın. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fadet elmas envantere verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fAfiş menüsü için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&lAranıyor Afişini Tutma &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Adınıza çıkan aranıyor afişini edinirsiniz.'
+      - '&r&8· &7Kendi afişinizi tutmak size elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &fKendi aranıyor afişiniz elde tutuldu.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 1
+    reward: 1
+    commands:
+      - 'minecraft:give {player} diamond {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # obtain a bounty from the server
+  auto-bounty:
+    item:
+      material: PUFFERFISH
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/fish_pufferfish_raw.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&l{c_prefix}{x}{c_suffix} Otomatik İhbar &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Peş peşe avlarla sistem dikkatini çekersiniz.'
+      - '&r&8· &7Otomatik ödül sınırını aşmak ödül kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &#FFC94D{c_prefix}{x}{c_suffix} &fotomatik ödül alın.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fRakip eledikçe sistem ödül koyar. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fantik kalıntı hesabınıza verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fÖdül durumu için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&l{c_prefix}{x}{c_suffix} Otomatik İhbar &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Peş peşe avlarla sistem dikkatini çekersiniz.'
+      - '&r&8· &7Otomatik ödül sınırını aşmak ödül kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &#FFC94D{c_prefix}{x}{c_suffix} &fotomatik ödül alındı.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 4
+      - 8
+      - 16
+      - 20
+    reward: 0.25
+    commands:
+      - 'minecraft:give {player} ancient_debris {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # have x number of people set a bounty on you
+  receive-bounty:
+    item:
+      material: SWEET_BERRIES
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/sweet_berries.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&l{x} Oyuncudan İhbar Alma &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Savaşta üstünlük kurup rakipleri çekersiniz.'
+      - '&r&8· &7Adınıza açılan her yeni ihbar elmas getirir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &#FF77FF{x} &foyuncu başınıza ödül koysun.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fSavaş bölgelerinde aktif çarpışın. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fadet elmas envantere verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fİhbar listesi için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&l{x} Oyuncudan İhbar Alma &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Savaşta üstünlük kurup rakipleri çekersiniz.'
+      - '&r&8· &7Adınıza açılan her yeni ihbar elmas getirir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &#FF77FF{x} &foyuncu başınıza ödül koydu.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 1
+      - 2
+      - 3
+    reward: 3
+    commands:
+      - 'minecraft:give {player} diamond {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # claim a bounty without any armor on
+  naked-bounty-claim:
+    item:
+      material: IRON_HORSE_ARMOR
+      hide-nbt: true
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/iron_horse_armor.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&lZırhsız Kelle Ödülü Avı &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Hiç zırh giymeden aranan hedefi avlarsınız.'
+      - '&r&8· &7Bu yüksek riskli av bolca elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &fÜzerinizde zırh yokken ödül alın.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fSon vuruş öncesi zırhları çıkarın. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fadet elmas envantere verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fUygun hedefler için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&lZırhsız Kelle Ödülü Avı &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Hiç zırh giymeden aranan hedefi avlarsınız.'
+      - '&r&8· &7Bu yüksek riskli av bolca elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &fÜzerinizde zırh yokken ödül alındı.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 1
+    reward: 10
+    commands:
+      - 'minecraft:give {player} diamond {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # claim a bounty with certain amount of health left
+  close-bounty:
+    item:
+      material: TOTEM_OF_UNDYING
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/totem.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&l{x} Canla Kelle Ödülü Avı &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Ölüm eşiğindeyken hedefi avlayıp kazanırsınız.'
+      - '&r&8· &7Zorlu şarttaki zafer yüksek elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &fEn çok &#FF77FF{x} &fcanla kelle ödülü alın.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fBir kalp iki can puanına eşittir. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fadet elmas envantere verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fHedef seçmek için &#FFD84D/bounty &fkomutunu yazın&7.'
+    completed:
+      - '&#5CFF8A&l{x} Canla Kelle Ödülü Avı &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Ölüm eşiğindeyken hedefi avlayıp kazanırsınız.'
+      - '&r&8· &7Zorlu şarttaki zafer yüksek elmas kazandırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &fEn çok &#FF77FF{x} &fcanla kelle ödülü alındı.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 2
+      - 4
+      - 6
+    reward:
+      - 10
+      - 8
+      - 6
+    commands:
+      - 'minecraft:give {player} diamond {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+  # buy your own bounty
+  buy-own:
+    item:
+      material: NETHERITE_HELMET
+      hide-nbt: true
+    bedrock-item:
+      type: BUTTON
+      image: 'textures/items/netherite_helmet.png'
+      image-url: false
+    in-progress:
+      - '&#33EEBB&lKendi Ödülünü Kaldırma &8(&#FFD84D⌛&8)'
+      - '&r&8· &7Başınızdaki ödülü ödeyerek avı bitirirsiniz.'
+      - '&r&8· &7Adınızı temize çıkarmak antik kalıntı verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Koşul &8› &fKendi kelle ödülünüzü satın alın.'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7İpucu &8› &fİşlem için &#FFD84D/bounty buy &fuygulayın. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+      - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fantik kalıntı hesabınıza verilir.'
+      - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+      - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+      - ' '
+      - '&r&#5CC8FF➥ &fÖdülü kapatmak için &#FFD84D/bounty buy &fyazın&7.'
+    completed:
+      - '&#5CFF8A&lKendi Ödülünü Kaldırma &8(&#5CFF8A✔&8)'
+      - '&r&8· &7Başınızdaki ödülü ödeyerek avı bitirirsiniz.'
+      - '&r&8· &7Adınızı temize çıkarmak antik kalıntı verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+      - '&r&8▸ &7Koşul &8› &fKendi kelle ödülünüz satın alındı.'
+      - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+      - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+    variations:
+      - 1
+    reward: 1
+    commands:
+      - 'minecraft:give {player} ancient_debris {reward}'
+      - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+
+# Create custom challenges with placeholders. Requires PlaceholderAPI
+  custom-challenges:
+    set-bounty:
+      item:
+        material: NETHERITE_SWORD
+        hide-nbt: true
+      bedrock-item:
+        type: BUTTON
+        image: 'textures/items/netherite_sword.png'
+        image-url: false
+      requirement: '%notbounties_set% >= {x}'
+      in-progress:
+        - '&#33EEBB&l{x} Kelle Ödülü Belirleme &8(&#FFD84D⌛&8)'
+        - '&r&8· &7Seçtiğiniz hedeflerin başına ödül koyarsınız.'
+        - '&r&8· &7Yeni ihbarlar başlatmak antik kalıntı verir.'
+        - ' '
+        - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+        - '&r&8▸ &7Koşul &8› &fRakiplere toplam &#FF77FF{x} &födül koyun.'
+        - '&r&8▸ &7Yenilenme &8› &fHer &#FFD84D7 &fgünde bir yenilenir. &8(&#FFD84D⌛&8)'
+        - '&r&8▸ &7İpucu &8› &fMenüden hedef seçerek ödül koyun. &8(&#5CC8FFℹ&8)'
+        - ' '
+        - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ ᴠᴇ öᴅüʟ'
+        - '&r&8▸ &7Ödül &8› &#FF77FF{reward} &fantik kalıntı hesabınıza verilir.'
+        - '&r&8▸ &7İlerleme &8› &f{progress_bar} &7({progress_value}) &fdüzeyindedir.'
+        - '&r&8▸ &7Mevcut Durum &8› &fGörev devam ediyor. &8(&#FFD84D⌛&8)'
+        - ' '
+        - '&r&#5CC8FF➥ &fÖdül belirlemek için &#FFD84D/bounty &fkomutunu yazın&7.'
+      completed:
+        - '&#5CFF8A&l{x} Kelle Ödülü Belirleme &8(&#5CFF8A✔&8)'
+        - '&r&8· &7Seçtiğiniz hedeflerin başına ödül koyarsınız.'
+        - '&r&8· &7Yeni ihbarlar başlatmak antik kalıntı verir.'
+        - ' '
+        - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ sᴏɴᴜᴄᴜ'
+        - '&r&8▸ &7Koşul &8› &fRakiplere toplam &#FF77FF{x} &födül konuldu.'
+        - '&r&8▸ &7Ödül &8› &fGörev ödülü envanterinize aktarıldı.'
+        - '&r&8▸ &7Mevcut Durum &8› &fBaşarıyla tamamlandı. &8(&#5CFF8A✔&8)'
+        - ' '
+        - '&r&#5CFF8A➥ &fYeni görevler için haftalık süreyi bekleyin&7.'
+      variations:
+        - 1
+        - 2
+        - 3
+      reward: 1
+      commands:
+        - 'minecraft:give {player} ancient_debris {reward}'
+        - '[message_player] &fGörevi başarıyla tamamladınız: {challenge}&f. &8(&#5CFF8A✔&8)'
+        - '[sound] ENTITY_PLAYER_LEVELUP'

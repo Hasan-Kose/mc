@@ -1,0 +1,818 @@
+
+# The phrases support full color (hex) code, and some variables.
+
+# Keep in mind that some variables will not work for certain lines.
+
+# Just keep them where there are now and everything will be okay :)
+
+# Some lines can have global variables set. For the player who will be affected. For example /heal Zrips then Zrips data will be used as variable
+
+# [serverName] to show server name
+
+# [playerName] to show target player name
+
+# [playerDisplayName] to show target player display name
+
+# [lvl] to show target player level
+
+# [exp] to show target player total exp
+
+# [hp] to show target player health
+
+# [maxHp] to show target player max health
+
+# [hunger] to show target player hunger level
+
+# [gameMode] to show target player gamemode
+
+# [prefix] to show target player prefix if possible
+
+# [suffix] to show target player suffix if possible
+
+# Sender is console or player who performs the command. For example Zrips performs /heal Zhax then Zrips data will be used
+
+# [senderName] to show Sender player name
+
+# [senderDisplayName] to show Sender player display name
+
+# [senderLvl] to show Sender player level
+
+# [senderExp] to show Sender player total exp
+
+# [senderHp] to show Sender player health
+
+# [senderMaxHp] to show Sender player max health
+
+# [senderHunger] to show Sender player hunger level
+
+# [senderGameMode] to show Sender player gamemode
+
+# [senderPrefix] to show Sender player prefix if possible
+
+# [senderSuffix] to show Sender player suffix if possible
+
+# Source is player which is being used for extra info. For example Zrips performs /tp Zhax Zrips then Zhax data will be used as its location is being taken for new player location
+
+# [sourceName] to show source player name
+
+# [sourceDisplayName] to show source player display name
+
+# [sourceLvl] to show source player level
+
+# [sourceExp] to show source player total exp
+
+# [sourceHp] to show source player health
+
+# [sourceMaxHp] to show source player max health
+
+# [sourceHunger] to show source player hunger level
+
+# [sourceGameMode] to show source player gamemode
+
+# [sourcePrefix] to show source player prefix if possible
+
+# [sourceSuffix] to show source player suffix if possible
+
+# ***********************************************
+
+# Some lines support the option to send them to custom places, like action bar, title, sub-title, or even create JSON/clickable messages
+
+# If the line starts with !toast! then player will get toast message (advancement popup, only 1.12 and up). Some extra variables can be used to define type and icon. example: !toast! -t:goal -icon:paper Hello world!
+
+# If the line starts with !actionbar! then player will get action bar message defined after this variable
+
+# If the line starts with !actionbar:[seconds]! then player will get action bar message for a defined amount of time
+
+# If the line starts with !broadcast! then everyone will receive message. You can add extra !toast! !actionbar! or !title! to send message for everyone to specific place, in example !broadcast!!title!
+
+# If the line starts with !customtext:[cTextName]! then custom text will be taken by name provided and shown for player. In case it is used after !broadcast! then everyone who is online will get this custom text message
+
+# If the line starts with !title! then player will get title message defined after this variable, in addition it can contain !subtitle! which will add subtitle message
+
+# If the line starts with !bossbar:[name]-[timer]! then player will get bossbar message defined after this variable, in addition you can define how long this message will be visible. You need to define bossbar name which can be anything you want, but lines with same name will override each other to prevent stacking
+
+# To include clickable messages: <T>Text</T><H>Hover text</H><C>command</C><SC>Suggested text</SC>
+
+# <T> and </T> required, other is optional
+
+# Use /n to break line
+
+# To have more than one JSON message use <Next>
+
+# <C> performs command as a player who clicked
+
+# <CC> performs command from console once
+
+# <CCI> performs command from console every time player clicks text
+
+# <URL> includes url
+
+info:
+  # Use !prefix! in any locale line to automatically include this prefix
+  prefix: '&8[&#33EEBBCMI&8] '
+  NoPermission: '&fBunun için yetkiniz yok. &8(&#FF5C5C✘&8)'
+  CantHavePermission: '&fBu yetkiye sahip olamazsınız. &8(&#FF5C5C✘&8)'
+  WrongGroup: '&fBunun için doğru grupta değilsiniz. &8(&#FF5C5C✘&8)'
+  NoPlayerPermission: '&f[playerName] adlı oyuncunun &7[permission] &fyetkisi yok.
+    &8(&#FF5C5C✘&8)'
+  Ingame: '&fBunu yalnızca oyun içinde kullanabilirsiniz. &8(&#FF5C5C✘&8)'
+  NoInformation: '&fHiçbir bilgi bulunamadı. &8(&#FF5C5C✘&8)'
+  Console: '&fSunucu'
+  FromConsole: '&fBunu yalnızca konsoldan kullanabilirsiniz. &8(&#FF5C5C✘&8)'
+  NotOnline: '&fBu oyuncu çevrim içi değil. &8(&#FF5C5C✘&8)'
+  NotOffline: '&fBu oyuncu çevrim dışı değil. &8(&#FF5C5C✘&8)'
+  NobodyOnline: '&fŞu anda çevrim içi kimse yok. &8(&#FF5C5C✘&8)'
+  NoPlayer: '&fBu adda bir oyuncu bulunamadı. &8(&#FF5C5C✘&8)'
+  NoCommand: '&fBu adda bir komut yok. &8(&#FF5C5C✘&8)'
+  cantFindCommand: '&7[%1] &fkomutu bulunamadı. &7[%2] &fkomutunu mu demek istediniz?
+    &8(&#5CC8FFℹ&8)'
+  nolocation: '&fUygun bir konum bulunamadı. &8(&#FF5C5C✘&8)'
+  FeatureNotEnabled: '&fBu özellik etkin değil. &8(&#FF5C5C✘&8)'
+  ModuleNotEnabled: '&fBu modül etkin değil. &8(&#FF5C5C✘&8)'
+  versionNotSupported: '&fSunucu sürümü bu özelliği desteklemiyor. &8(&#FF5C5C✘&8)'
+  spigotNotSupported: '&fBu özellik yalnızca Paper tabanlı sunucularda çalışır. &8(&#FF5C5C✘&8)'
+  bungeeNoGo: '&fBu özellik BungeeCord ağındaki sunucularda çalışmaz. &8(&#FF5C5C✘&8)'
+  clickToTeleport: '&#5CFF8A➥ &fIşınlanmak için tıklayın.'
+  UseMaterial: '&fLütfen bir materyal adı girin. &8(&#FFA94D⚠&8)'
+  IncorrectMaterial: '&fMateryal adı hatalı. &8(&#FF5C5C✘&8)'
+  UseInteger: '&fLütfen bir sayı girin. &8(&#FFA94D⚠&8)'
+  UseBoolean: '&fLütfen true ya da false girin. &8(&#FFA94D⚠&8)'
+  NoLessThan: '&fDeğer en az &#FF77FF[amount] &folmalıdır. &8(&#FF5C5C✘&8)'
+  NoMoreThan: '&fDeğer en fazla &#FF77FF[amount] &folabilir. &8(&#FF5C5C✘&8)'
+  NoWorld: '&fBu adda bir dünya bulunamadı. &8(&#FF5C5C✘&8)'
+  IncorrectLocation: '&fKonum hatalı tanımlanmış. &8(&#FF5C5C✘&8)'
+  Show: '&fGöster'
+  Remove: '&#FF5C5CKaldır'
+  Back: '&fGeri'
+  Forward: '&fİleri'
+  Update: '&fGüncelle'
+  Save: '&#5CFF8AKaydet'
+  Delete: '&#FF5C5CSil'
+  Click: '&fTıklayın'
+  Preview: '&fÖnizleme'
+  PasteOld: '&fEskisini yapıştır'
+  ClickToPaste: '&#5CFF8A➥ &fSohbete yapıştırmak için tıklayın.'
+  CantTeleportWorld: '&fBu dünyaya ışınlanamazsınız. &8(&#FF5C5C✘&8)'
+  CantTeleportNoWorld: '&fHedef dünya mevcut değil; ışınlanma iptal edildi. &8(&#FF5C5C✘&8)'
+  ClickToConfirmDelete: '&#5CFF8A➥ &#33EEBB[name] &fkaydını silmeyi onaylamak için
+    tıklayın.'
+  ClickToConfirm: '&#5CFF8A➥ &fOnaylamak için tıklayın.'
+  teleported: '&fIşınlandınız. &8(&#5CFF8A✔&8)'
+  PlayerSpliter: '&8----- &#33EEBB[playerDisplayName] &8-----'
+  Spliter: '&8--------------------------------------------------'
+  SpliterValue: '&8------------------ &#33EEBB[value] &8------------------'
+  singleSpliter: '&8-'
+  SpliterMiddle: ' &#33EEBB[value] '
+  ListSpliter: '&7, '
+  ProgressBarFill: '&#5CFF8A▏'
+  ProgressBarEmpty: '&7▏'
+  nothingInHand: '!actionbar!&fElinizde bir eşya tutmalısınız. &8(&#FFA94D⚠&8)'
+  nothingInHandLeather: '&fElinizde deri bir eşya tutmalısınız. &8(&#FFA94D⚠&8)'
+  nothingToShow: '&fGösterilecek bir şey yok. &8(&#5CC8FFℹ&8)'
+  noItem: '&fEşya bulunamadı. &8(&#FF5C5C✘&8)'
+  dontHaveItem: '&fEnvanterinizde &#FF77FF[amount]x &f[itemName] yok. &8(&#FF5C5C✘&8)'
+  wrongWorld: '&fBunu bu dünyada yapamazsınız. &8(&#FF5C5C✘&8)'
+  differentWorld: '&fKonumlar farklı dünyalarda. &8(&#FF5C5C✘&8)'
+  HaveItem: '&fEnvanterinizde &#FF77FF[amount]x &f[itemName] var. &8(&#FF5C5C✘&8)'
+  cantDoInGamemode: '&fBunu bu oyun modunda yapamazsınız. &8(&#FF5C5C✘&8)'
+  cantDoForPlayer: '&fBunu &#33EEBB[playerDisplayName] &fadlı oyuncuya yapamazsınız.
+    &8(&#FF5C5C✘&8)'
+  cantDoForYourSelf: '&fBunu kendinize yapamazsınız. &8(&#FF5C5C✘&8)'
+  cantDetermineMobType: '&7[type] &fdeğerinden yaratık türü belirlenemedi. &8(&#FF5C5C✘&8)'
+  cantRename: '!actionbar!&fBu adı kullanamazsınız. &8(&#FF5C5C✘&8)'
+  confirmRedefine: '&#5CFF8A➥ &fYeniden tanımlamayı onaylamak için tıklayın.'
+  cantEdit: '&fBunu düzenleyemezsiniz. &8(&#FF5C5C✘&8)'
+  wrongName: '&fAd hatalı. &8(&#FF5C5C✘&8)'
+  unknown: bilinmiyor
+  invalidName: '&fGeçersiz ad. &8(&#FF5C5C✘&8)'
+  alreadyexist: '&fBu ad zaten kullanılıyor. &8(&#FF5C5C✘&8)'
+  dontexist: '&fBu adda bir kayıt bulunamadı. &8(&#FF5C5C✘&8)'
+  worldDontExist: '&fHedef dünyaya artık erişilemiyor; oraya ışınlanamazsınız. &8(&#FF5C5C✘&8)'
+  notSet: belirlenmedi
+  lookAtSign: '&fBir tabelaya bakın. &8(&#FFA94D⚠&8)'
+  lookAtBlock: '&fBir bloğa bakın. &8(&#FFA94D⚠&8)'
+  lookAtEntity: '&fBir varlığa bakın. &8(&#FFA94D⚠&8)'
+  noSpace: '&fYeterli boş yer yok. &8(&#FF5C5C✘&8)'
+  notOnGround: '&fBunu uçarken yapamazsınız. &8(&#FF5C5C✘&8)'
+  bungee:
+    Online: '&#5CFF8AÇevrim içi'
+    Offline: '&#FF5C5CÇevrim dışı'
+    not: '&fBu sunucu bir BungeeCord ağına bağlı değil. &8(&#FF5C5C✘&8)'
+    noserver: '&fBu adda bir sunucu bulunamadı. &8(&#FF5C5C✘&8)'
+    server: '&7Sunucu &8› &f[name]&f.'
+  variables:
+    am: '&fÖÖ'
+    pm: '&fÖS'
+    Online: '&#5CFF8AÇevrim içi'
+    Offline: '&#FF5C5CÇevrim dışı'
+    TrueColor: '&#5CFF8A'
+    FalseColor: '&#FF5C5C'
+    'True': '&#5CFF8AAçık'
+    'False': '&#FF5C5CKapalı'
+    Enabled: '&#5CFF8AEtkin'
+    Disabled: '&#FF5C5CDevre dışı'
+    survival: '&fHayatta Kalma'
+    creative: '&fYaratıcı'
+    adventure: '&fMacera'
+    spectator: '&fİzleyici'
+    flying: '&fUçuyor'
+    notflying: '&fUçmuyor'
+  Inventory:
+    Full: '&fEnvanteriniz dolu; eşya eklenemedi. &8(&#FF5C5C✘&8)'
+    FullDrop: '&fEşyalar envanterinize sığmadı; kalanlar yere bırakıldı. &8(&#FFA94D⚠&8)'
+  TimeNotRecorded: '&7Kayıt yok'
+  months: '&#FF77FF[months] &fay '
+  oneMonth: '&#FF77FF[months] &fay '
+  weeks: '&#FF77FF[weeks] &fhafta '
+  oneWeek: '&#FF77FF[weeks] &fhafta '
+  years: '&#FF77FF[years] &fyıl '
+  oneYear: '&#FF77FF[years] &fyıl '
+  day: '&#FF77FF[days] &fgün '
+  oneDay: '&#FF77FF[days] &fgün '
+  hour: '&#FF77FF[hours] &fsaat '
+  oneHour: '&#FF77FF[hours] &fsaat '
+  min: '&#FF77FF[mins] &fdakika '
+  sec: '&#FF77FF[secs] &fsaniye '
+  time:
+    separator: '&8:'
+    short:
+      year: '&#FF77FF[years]&fy'
+      month: '&#FF77FF[months]&fay'
+      day: '&#FF77FF[days]&fg'
+      hour: '&#FF77FF[hours]&fsa'
+      min: '&#FF77FF[mins]&fdk'
+      sec: '&#FF77FF[secs]&fsn'
+  nextPageConsole: '&fSonraki sayfa için &7[command] &fyazın.'
+  prevPage: '&8----<< &fÖnceki '
+  prevCustomPage: '&8----<< &f[value] '
+  prevPageGui: '&fÖnceki Sayfa'
+  prevPageClean: '&fÖnceki '
+  prevPageOff: '&8----<< &7Önceki '
+  prevCustomPageOff: '&8----<< &7[value] '
+  prevPageHover: '&7<<<'
+  firstPageHover: '&7|<'
+  nextPage: '&f Sonraki &8>>----'
+  nextCustomPage: '&f [value] &8>>----'
+  nextPageGui: '&fSonraki Sayfa'
+  nextPageClean: '&f Sonraki'
+  nextPageOff: '&7 Sonraki &8>>----'
+  nextCustomPageOff: '&7 [value] &8>>----'
+  nextPageHover: '&7>>>'
+  lastPageHover: '&7>|'
+  pageCount: '&#FF77FF[current]&8/&#FF77FF[total]'
+  pageCountHover: '&fToplam &#FF77FF[totalEntries] &fkayıt.'
+  skullOwner: '!actionbar!&7Sahibi &8› &f[playerName]&f.'
+  mobHeadName: '&f[mobName] Kafası'
+  circle: '&fDaire'
+  square: '&fKare'
+  clear: '&7Temizle'
+  protectedArea: '&fBurası korumalı bir alan; bunu burada yapamazsınız. &8(&#FF5C5C✘&8)'
+  valueToLong: '&fDeğer çok yüksek; en fazla &#FF77FF[max] &folabilir. &8(&#FF5C5C✘&8)'
+  valueToShort: '&fDeğer çok düşük; en az &#FF77FF[min] &folmalıdır. &8(&#FF5C5C✘&8)'
+  pickIcon: '&8Simge Seçin'
+  reset: '&fSıfırlamak için &#FFD84DQ &ftuşuna basın.'
+  basicDirection: '&7Eğim &8› &#FF77FF[x] &7Sapma &8› &#FF77FF[y]&f.'
+  fullDirection: '&7Eğim &8› &#FF77FF[x] &7Sapma &8› &#FF77FF[y] &7Yuvarlanma &8›
+    &#FF77FF[z]&f.'
+  basicScale: '&7Genişlik &8› &#FF77FF[x] &7Yükseklik &8› &#FF77FF[y]&f.'
+  fullScale: '&7Genişlik &8› &#FF77FF[x] &7Yükseklik &8› &#FF77FF[y] &7Derinlik &8›
+    &#FF77FF[z]&f.'
+  basicVector: '&7X &8› &#FF77FF[x] &7Y &8› &#FF77FF[y]&f.'
+  fullVector: '&7X &8› &#FF77FF[x] &7Y &8› &#FF77FF[y] &7Z &8› &#FF77FF[z]&f.'
+  incorrectColor: '&fRenk hatalı tanımlanmış. &8(&#FF5C5C✘&8)'
+  updateSpeed: '&7Güncelleme Hızı &8› &#FF77FF[value]&f.'
+  serializeAndShow: '&fDönüştürüp göster'
+  amount: '&7Miktar &8› &#FF77FF[value]&f.'
+  speed: '&7Hız &8› &#FF77FF[value]&f.'
+  color: '&7Renk &8› [color]Örnek'
+  duration: '&7Süre &8› &#FF77FF[value]&f.'
+  size: '&7Boyut &8› &#FF77FF[value]&f.'
+  value: '&7Değer &8› &f[value]&f.'
+  Spawner: '&f[type] Çağırıcısı'
+  DamageCause:
+    block_explosion: Explosion
+    campfire: campfire
+    contact: Blok Hasarı
+    cramming: cramming
+    custom: Bilinmiyor
+    dragon_breath: Ejderha Nefesi
+    drowning: Drowning
+    dryout: Kuruma
+    entity_attack: Entity attack
+    entity_explosion: Explosion
+    entity_sweep_attack: entity sweep attack
+    fall: Düşme
+    falling_block: Falling block
+    fire: Fire
+    fire_tick: Fire
+    fly_into_wall: Fly into wall
+    freeze: Donma
+    hot_floor: Magma Bloğu
+    kill: kill
+    lava: Lav
+    lightning: Lightning
+    magic: Magic
+    melting: Melting
+    poison: Poison
+    projectile: Projectile
+    sonic_boom: sonic boom
+    starvation: Starvation
+    suffocation: Suffocation
+    suicide: Suicide
+    thorns: Dikenler
+    void: Void
+    wither: Wither
+    world_border: Dünya Sınırı
+  EntityType:
+    acacia_boat: Acacia boat
+    acacia_chest_boat: Acacia chest boat
+    allay: Huzurveren
+    area_effect_cloud: Etki Alanı Bulutu
+    armadillo: Armadillo
+    armor_stand: Zırh Askısı
+    arrow: Ok
+    axolotl: Aksolotl
+    bamboo_chest_raft: Sandıklı Bambu Sal
+    bamboo_raft: Bambu Sal
+    bat: Yarasa
+    bee: Arı
+    birch_boat: Birch boat
+    birch_chest_boat: Birch chest boat
+    blaze: Blaze
+    block_display: Block display
+    bogged: Batık
+    breeze: Esinti
+    breeze_wind_charge: Breeze wind charge
+    camel: Deve
+    camel_husk: Kalıntı Deve
+    cat: Kedi
+    cave_spider: Cave spider
+    cherry_boat: Kiraz Ağacı Tekne
+    cherry_chest_boat: Sandıklı Kiraz Ağacı Tekne
+    chest_minecart: Chest minecart
+    chicken: Chicken
+    cod: Morina
+    command_block_minecart: Command block minecart
+    copper_golem: Bakır Golem
+    cow: İnek
+    creaking: Creaking
+    creeper: Creeper
+    dark_oak_boat: Koyu Meşe Tekne
+    dark_oak_chest_boat: Sandıklı Koyu Meşe Tekne
+    dolphin: Dolphin
+    donkey: Eşek
+    dragon_fireball: Dragon fireball
+    drowned: Boğuk
+    egg: Fırlatılmış Yumurta
+    elder_guardian: Elder guardian
+    enderman: Enderman
+    endermite: Endermite
+    ender_dragon: Ender Ejderhası
+    ender_pearl: Fırlatılmış Ender İncisi
+    end_crystal: End Kristali
+    evoker: Uyandırıcı
+    evoker_fangs: Uyandırıcı Kapanı
+    experience_bottle: Experience bottle
+    experience_orb: Experience orb
+    eye_of_ender: Ender Gözü
+    falling_block: Falling block
+    fireball: Fireball
+    firework_rocket: Firework rocket
+    fishing_bobber: Fishing bobber
+    fox: Tilki
+    frog: Kurbağa
+    furnace_minecart: Furnace minecart
+    ghast: Ghast
+    giant: Giant
+    glow_item_frame: Glow item frame
+    glow_squid: Glow squid
+    goat: Keçi
+    guardian: Guardian
+    happy_ghast: Mutlu Ghast
+    hoglin: Hoglin
+    hopper_minecart: Hopper minecart
+    horse: At
+    husk: Kalıntı
+    illusioner: Illusioner
+    interaction: Interaction
+    iron_golem: Iron golem
+    item: Item
+    item_display: Item display
+    item_frame: Item frame
+    jungle_boat: Orman Ağacı Tekne
+    jungle_chest_boat: Sandıklı Orman Ağacı Tekne
+    leash_knot: Kayış Düğümü
+    lightning_bolt: Lightning bolt
+    lingering_potion: Lingering potion
+    llama: Lama
+    llama_spit: Llama spit
+    magma_cube: Magma Küpü
+    mangrove_boat: Mangrov Tekne
+    mangrove_chest_boat: Sandıklı Mangrov Tekne
+    mannequin: Mannequin
+    marker: İşaretleyici
+    minecart: Minecart
+    mooshroom: Mooshroom
+    mule: Katır
+    nautilus: Nautilus
+    oak_boat: Meşe Tekne
+    oak_chest_boat: Sandıklı Meşe Tekne
+    ocelot: Oselo
+    ominous_item_spawner: Ominous item spawner
+    painting: Painting
+    pale_oak_boat: Soluk Meşe Tekne
+    pale_oak_chest_boat: Sandıklı Soluk Meşe Tekne
+    panda: Panda
+    parched: Kavruk
+    parrot: Papağan
+    phantom: Kâbus
+    pig: Pig
+    piglin: Piglin
+    piglin_brute: Piglin brute
+    pillager: Pillager
+    player: Oyuncu
+    polar_bear: Kutup Ayısı
+    pufferfish: Pufferfish
+    rabbit: Rabbit
+    ravager: Yıkıcı
+    salmon: Somon
+    sheep: Koyun
+    shulker: Shulker
+    shulker_bullet: Skulker Mermisi
+    silverfish: Silverfish
+    skeleton: İskelet
+    skeleton_horse: İskelet At
+    slime: Slime
+    small_fireball: Small fireball
+    sniffer: Sniffer
+    snowball: Kar Topu
+    snow_golem: Kar Golemi
+    spawner_minecart: Spawner minecart
+    spectral_arrow: Spektral Ok
+    spider: Spider
+    splash_potion: Splash potion
+    spruce_boat: Ladin Tekne
+    spruce_chest_boat: Sandıklı Ladin Tekne
+    squid: Squid
+    stray: Serseri
+    strider: Strider
+    sulfur_cube: Sülfür Küpü
+    tadpole: İribaş
+    text_display: Text display
+    tnt: Ateşlenmiş TNT
+    tnt_minecart: Tnt minecart
+    trader_llama: Tüccar Laması
+    trident: Trident
+    tropical_fish: Tropical fish
+    turtle: Kaplumbağa
+    unknown: Bilinmiyor
+    vex: Sinirbozan
+    villager: Villager
+    vindicator: Vindicator
+    wandering_trader: Wandering trader
+    warden: Muhafız
+    wind_charge: Wind charge
+    witch: Witch
+    wither: Wither
+    wither_skeleton: Wither skeleton
+    wither_skull: Wither skull
+    wolf: Kurt
+    zoglin: Zoglin
+    zombie: Zombie
+    zombie_horse: Zombie horse
+    zombie_nautilus: Zombie nautilus
+    zombie_villager: Zombie villager
+    zombified_piglin: Zombified piglin
+  # Avoid adding color codes to the enchant name
+  EnchantNames:
+    darkness_arrows: Darkness_Arrows
+    withered_arrows: Withered_Arrows
+    electrified_arrows: Electrified_Arrows
+    auto_reel: Auto_Reel
+    haste: Haste
+    survivalist: Survivalist
+    seasoned_angler: Seasoned_Angler
+    frost_walker: Frost_Walker
+    village_defender: Village_Defender
+    curse_of_breaking: Curse_Of_Breaking
+    dragonfire_arrows: Dragonfire_Arrows
+    cure: Cure
+    looting: Looting
+    glassbreaker: Glassbreaker
+    efficiency: Efficiency
+    thorns: Thorns
+    depth_strider: DepthStrider
+    replanter: Replanter
+    restore: Restore
+    curse_of_drowned: Curse_Of_Drowned
+    nimble: Nimble
+    curse_of_fragility: Curse_Of_Fragility
+    blast_mining: Blast_Mining
+    breach: Breach
+    curse_of_death: Curse_Of_Death
+    quick_charge: QUICKCHARGE
+    luck_of_the_sea: Luck_Of_The_Sea
+    wind_burst: Wind_Burst
+    rocket: Rocket
+    jumping: Jumping
+    curse_of_misfortune: Curse_Of_Misfortune
+    ice_aspect: İce_Aspect
+    soulbound: Soulbound
+    sniper: Sniper
+    speed: Speed
+    fire_shield: Fire_Shield
+    curse_of_mediocrity: Curse_Of_Mediocrity
+    swiper: Swiper
+    fire_protection: Fire_Protection
+    bane_of_netherspawn: Bane_Of_Netherspawn
+    vanishing_curse: VanishingCurse
+    treefeller: Treefeller
+    mending: Mending
+    silk_touch: SilkTouch
+    silk_spawner: Silk_Spawner
+    flare: Flare
+    lightweight: Lightweight
+    poisoned_arrows: Poisoned_Arrows
+    night_vision: Night_Vision
+    double_catch: Double_Catch
+    unbreaking: Unbreaking
+    double_strike: Double_Strike
+    power: Power
+    sweeping_edge: SweepingEdge
+    impaling: Impaling
+    temper: Temper
+    fortune: Fortune
+    decapitator: Decapitator
+    exhaust: Exhaust
+    vampire: Vampire
+    elemental_protection: Elemental_Protection
+    multishot: Multishot
+    confusing_arrows: Confusing_Arrows
+    stopping_force: Stopping_Force
+    respiration: Respiration
+    fire_aspect: FireAspect
+    swift_sneak: Swift_Sneak
+    explosive_arrows: Explosive_Arrows
+    regrowth: Regrowth
+    bomber: Bomber
+    silk_chest: Silk_Chest
+    cold_steel: Cold_Steel
+    cutter: Cutter
+    lure: Lure
+    hover: Hover
+    piercing: Piercing
+    riptide: Riptide
+    feather_falling: Feather_Falling
+    projectile_protection: Projectile_Protection
+    saturation: Saturation
+    vampiric_arrows: Vampiric_Arrows
+    channeling: Channeling
+    infernus: İnfernus
+    lunge: Lunge
+    venom: Venom
+    ender_bow: Ender_Bow
+    aqua_affinity: Aqua_Affinity
+    paralyze: Paralyze
+    wither: Wither
+    rebound: Rebound
+    wisdom: Wisdom
+    density: Density
+    infinity: İnfinity
+    dragon_heart: Dragon_Heart
+    hardened: Hardened
+    water_breathing: Water_Breathing
+    ghast: Ghast
+    punch: Punch
+    blast_protection: Blast_Protection
+    ice_shield: İce_Shield
+    binding_curse: BindingCurse
+    protection: Protection
+    soul_speed: SOULSPEED
+    telekinesis: Telekinesis
+    loyalty: Loyalty
+    river_master: River_Master
+    lucky_miner: Lucky_Miner
+    darkness_cloak: Darkness_Cloak
+    flame_walker: Flame_Walker
+    sharpness: Sharpness
+    smite: Smite
+    veinminer: Veinminer
+    smelter: Smelter
+    knockback: Knockback
+    tunnel: Tunnel
+    bane_of_arthropods: Bane_Of_Arthropods
+    lingering: Lingering
+    confusion: Confusion
+    flame: Flame
+    blindness: Blindness
+    thrifty: Thrifty
+    kamikadze: Kamikadze
+    thunder: Thunder
+    rage: Rage
+  PotionEffectAliases:
+    poison:
+    - Poison
+    luck:
+    - Luck
+    saturation:
+    - Saturation
+    levitation:
+    - Levitation
+    regeneration:
+    - Regeneration
+    instanthealth:
+    - Instant health
+    waterbreathing:
+    - Water breathing
+    glowing:
+    - Glowing
+    unluck:
+    - Unluck
+    nightvision:
+    - Night vision
+    windcharged:
+    - Wind charged
+    speed:
+    - Speed
+    instantdamage:
+    - Instant damage
+    jumpboost:
+    - Jump boost
+    fireresistance:
+    - Fire resistance
+    haste:
+    - Haste
+    nausea:
+    - Nausea
+    miningfatigue:
+    - Mining fatigue
+    blindness:
+    - Blindness
+    wither:
+    - Wither
+    heroofthevillage:
+    - Hero of the village
+    hunger:
+    - Hunger
+    strength:
+    - Strength
+    weakness:
+    - Weakness
+    oozing:
+    - Oozing
+    raidomen:
+    - Raid omen
+    badomen:
+    - Bad omen
+    resistance:
+    - Resistance
+    trialomen:
+    - Trial omen
+    slowness:
+    - Slowness
+    darkness:
+    - Darkness
+    healthboost:
+    - Health boost
+    invisibility:
+    - Invisibility
+    weaving:
+    - Weaving
+    slowfalling:
+    - Slow falling
+    infested:
+    - Infested
+    dolphinsgrace:
+    - Dolphins grace
+    conduitpower:
+    - Conduit power
+    absorption:
+    - Absorption
+dialog:
+  signEditor: Tabela Düzenleyici
+  update: Güncelle
+  save: Kaydet
+  close: Kapat
+  line: Satır [line]
+direction:
+  n: Kuzey
+  ne: Kuzeydoğu
+  e: Doğu
+  se: Güneydoğu
+  s: Güney
+  sw: Güneybatı
+  w: Batı
+  nw: Kuzeybatı
+modify:
+  middlemouse: '&#5CFF8A➥ &fDüzenlemek için farenin orta tuşuna tıklayın.'
+  qButtonEdit: '&#5CFF8A➥ &fDüzenlemek için &#FFD84DQ &ftuşuna basın.'
+  newItem: '&7Yeni eşyayı buraya yerleştirin.'
+  newLine: '&#5CFF8A<Yeni Satır>'
+  newLineHover: '&fYeni satır ekleyin.'
+  newPage: '&#5CFF8A<Yeni Sayfa>'
+  newPageHover: '&fYeni sayfa oluşturun.'
+  removePage: '&#FF5C5C<Sayfayı Kaldır>'
+  removePageHover: '&fBu sayfayı kaldırın.'
+  deleteSymbol: ' &#FF5C5C[X]'
+  deleteSymbolHover: '&#5CFF8A➥ &#33EEBB[text] &föğesini silmek için tıklayın.'
+  extraEditSymbol: ' &#FFA94D!'
+  addSymbol: '&#5CFF8A[+]'
+  addSymbolHover: '&#5CFF8AYeni Ekle'
+  cancelSymbol: ' &7&l[X]'
+  cancelSymbolHover: '&7İptal'
+  acceptSymbol: ' &#5CFF8A&l[✔]'
+  acceptSymbolHover: '&#5CFF8AKabul Et'
+  denySymbol: ' &#FF5C5C&l[X]'
+  denySymbolHover: '&#FF5C5CReddet'
+  enabledSymbol: '&#5CFF8A[+]'
+  disabledSymbol: '&#FF5C5C[-]'
+  enabled: '&#5CFF8AEtkin'
+  disabled: '&#FF5C5CDevre dışı'
+  running: '&#5CFF8AÇalışıyor'
+  paused: '&#FF5C5CDuraklatıldı'
+  editSymbol: '&#FFD84D✎'
+  editSymbolHover: '&#5CFF8A➥ &#33EEBB[text] &föğesini düzenlemek için tıklayın.'
+  editLineColor: '&f'
+  listUpSymbol: '&#33EEBB⇑'
+  listUpSymbolHover: '&fYukarı Taşı'
+  listDownSymbol: '&#33EEBB⇓'
+  listDownSymbolHover: '&fAşağı Taşı'
+  listNumbering: '&#FF77FF[number]&8. '
+  listAlign: '&80'
+  ChangeHover: '&#5CFF8A➥ &fDeğiştirmek için tıklayın.'
+  ChangeCommands: '&fKomutlar'
+  enabledColor: '&#5CFF8A'
+  disabledColor: '&7'
+  commandTitle: ' &8--- &#33EEBB[name] &8---'
+  commandList: ' &f[command]  '
+  emptyLine: '&7[Boş satır]'
+  commandEdit: '&fListeyi düzenle'
+  nameAddInfo: '&fYeni adı girin; iptal etmek için &#FFD84Dcancel &fyazın.'
+  lineAddInfo: '&fYeni satırı girin; iptal etmek için &#FFD84Dcancel &fyazın.'
+  commandAddInfo: '&fYeni komutu girin; iptal etmek için &#FFD84Dcancel &fyazın.'
+  commandAddInformationHover: "&7[playerName] &foyuncu adını almak için kullanılabilir.\
+    \ \n&fKomutlara gecikme eklemek için: \n&7delay! 5 \n&fÖzel komutlar desteklenir.\
+    \ Ayrıntılar için: \n&7https://www.zrips.net/cmi/commands/specialized/"
+  commandEditInfo: '&fEski metni yapıştırmak için tıklayın; iptal etmek için &#FFD84Dcancel
+    &fyazın.'
+  listLimit: '&fListe en fazla &#FF77FF[amount] &fsatır olabilir. &8(&#FF5C5C✘&8)'
+  commandEditInfoHover: '&#5CFF8A➥ &fEski metni yapıştırmak için tıklayın.'
+teleportation:
+  relocation: '!actionbar!&fHedef kapalıydı; güvenli bir konuma ışınlandınız. &8(&#FFA94D⚠&8)'
+econ:
+  noMoney: '&fHiç paranız yok. &8(&#FF5C5C✘&8)'
+  charged: '!actionbar!&fHesabınızdan &#FF77FF[amount] &fdüşüldü. &8(&#5CFF8A✔&8)'
+  notEnoughMoney: '&fYeterli paranız yok; gereken tutar &#FF77FF[amount]&f. &8(&#FF5C5C✘&8)'
+  tooMuchMoney: '&fÜzerinizde çok fazla para var. &8(&#FF5C5C✘&8)'
+Selection:
+  SelectPoints: '&fSeçim aletiyle &8(&7[tool]&8) &fiki nokta seçin. &8(&#FFA94D⚠&8)'
+  PrimaryPoint: '&fBirinci seçim noktası &7[point] &fkonumuna yerleştirildi. &8(&#5CFF8A✔&8)'
+  SecondaryPoint: '&fİkinci seçim noktası &7[point] &fkonumuna yerleştirildi. &8(&#5CFF8A✔&8)'
+  CoordsTop: '&7X &8› &#FF77FF[x] &7Y &8› &#FF77FF[y] &7Z &8› &#FF77FF[z]&f.'
+  CoordsBottom: '&7X &8› &#FF77FF[x] &7Y &8› &#FF77FF[y] &7Z &8› &#FF77FF[z]&f.'
+  Area: '&7[world] &8(&#FF77FF[x1]:[y1]:[z1] &#FF77FF[x2]:[y2]:[z2]&8)'
+Location:
+  Title: '&8Oyuncu Konumu'
+  Killer: '&7Öldüren &8› &f[killer]&f.'
+  OneLiner: '&7Konum &8› &f[location]&f.'
+  DeathReason: '&7Ölüm Nedeni &8› &f[reason]&f.'
+  Full: '&7[world] &f[x]&8:&f[y]&8:&f[z]'
+  World: '&7Dünya &8› &f[world]&f.'
+  X: '&7X &8› &#FF77FF[x]&f.'
+  Y: '&7Y &8› &#FF77FF[y]&f.'
+  Z: '&7Z &8› &#FF77FF[z]&f.'
+  Pitch: '&7Eğim &8› &#FF77FF[pitch]&f.'
+  Yaw: '&7Sapma &8› &#FF77FF[yaw]&f.'
+  WorldNames:
+  - lobby-&#33EEBBLobi
+  - dungeon1-&#33EEBBZindan 1
+  - dungeon2-&#33EEBBZindan 2
+  - world-&#33EEBBAna Dünya
+  - world_nether-&#33EEBBNether
+  - world_the_end-&#33EEBBEnd
+Locations: '&7Konumlar &8› '
+command:
+  help:
+    output:
+      usage: '&7Kullanım &8› &f%usage%&f.'
+      cmdInfoFormat: '[command] &8- &f[description]'
+      cmdFormat: '&#33EEBB/[command]&f[arguments]'
+      helpPageDescription: '&8▸ &f[description]'
+      explanation: '&8 ▸ &7[explanation]'
+      title: '&8------ ======= &#33EEBBYardım &8======= ------'
+  nocmd:
+    help:
+      info: '&fKullanılabilir tüm komutları gösterir.'
+      args: ''
+  clearcache:
+    help:
+      info: '&fÖnbelleği temizler.'
+      args: ''
+  reload:
+    help:
+      info: '&fEklentinin yapılandırma ve dil dosyalarını yeniden yükler.'
+      args: ''
+    info:
+      feedback: '&fCMILib dosyaları &#FF77FF[ms] &fms içinde yeniden yüklendi. &8(&#5CFF8A✔&8)'
+      failedConfig: '&fYapılandırma dosyası yüklenemedi; yazımı kontrol edin. &8(&#FF5C5C✘&8)'
+      failedLocale: '&fDil dosyası yüklenemedi; yazımı kontrol edin. &8(&#FF5C5C✘&8)'

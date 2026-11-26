@@ -1,0 +1,13 @@
+{
+  "cpuName": "AMD Ryzen 5 3600 6-Core Processor              ",
+  "cpuMicroarchitecture": "Zen 2",
+  "cpuVendorFreq": 4200000000,
+  "logicalCores": 12,
+  "physicalCores": 6,
+  "totalMemory": 17101787136,
+  "pageSize": 4096,
+  "memoryType": "DDR4",
+  "diskCount": 1,
+  "partitionCount": 1,
+  "networkInterfaceCount": 5
+}

@@ -1,0 +1,353 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca ödeme/XP değerleri (income, points, experience,
+# *-progression-equation, max-level) yazıldı. Gelir = emek değeri × %40 payı, doygun seviye çarpanı (J6).
+Farmer:
+  fullname: Farmer
+  shortname: Fa
+  FullDescription:
+  - "Ekin yetiştirerek para kazanır."
+  ChatColour: BLUE
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: '60*joblevel+6*joblevel*joblevel+0.05*joblevel*joblevel*joblevel'
+  income-progression-equation: 'baseincome*(1+0.6*joblevel/(joblevel+40))*(1-0.1*(numjobs-1))'
+  points-progression-equation: 'basepoints*(1+0.6*joblevel/(joblevel+40))*(1-0.1*(numjobs-1))'
+  experience-progression-equation: 'baseexperience*(1-0.05*(numjobs-1))'
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Gui:
+    ItemStack: wooden_hoe
+  Tame:
+    Wolf:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+    Horse:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+    Parrot:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+    Ocelot:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+    Llama:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+  Breed:
+    Horse:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Sheep:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Cow:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    mushroom_cow:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Pig:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Chicken:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Wolf:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Ocelot:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Rabbit:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Llama:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Turtle:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+  Shear:
+    Red:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Orange:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Yellow:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Green:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Blue:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Light_Blue:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Magenta:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Pink:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    White:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Light_Gray:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Black:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Brown:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Purple:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Cyan:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Gray:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    Lime:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    mushroom_cow:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+  Milk:
+    Cow:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+  Break:
+    chorus_plant:
+      income: 0.56
+      points: 0.14
+      experience: 9.09
+    chorus_flower:
+      income: 0.56
+      points: 0.14
+      experience: 9.09
+    beetroots-3:
+      income: 0.3
+      points: 0.07
+      experience: 4.85
+    wheat-7:
+      income: 0.37
+      points: 0.09
+      experience: 6.06
+    carrots-7:
+      income: 0.22
+      points: 0.06
+      experience: 3.64
+    potatoes-7:
+      income: 0.22
+      points: 0.06
+      experience: 3.64
+    pumpkin:
+      income: 0.56
+      points: 0.14
+      experience: 9.09
+    melon:
+      income: 0.46
+      points: 0.12
+      experience: 7.58
+    sugar_cane:
+      income: 0.17
+      points: 0.04
+      experience: 2.73
+    cocoa-2:
+      income: 0.3
+      points: 0.07
+      experience: 4.85
+    oak_sapling:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    spruce_sapling:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    birch_sapling:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    jungle_sapling:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    acacia_sapling:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    dark_oak_sapling:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    lily_pad:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    dandelion:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    poppy:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    blue_orchid:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    allium:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    azure_bluet:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    red_tulip:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    orange_tulip:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    white_tulip:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    pink_tulip:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    oxeye_daisy:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    brown_mushroom:
+      income: 0.37
+      points: 0.09
+      experience: 6.06
+    red_mushroom:
+      income: 0.37
+      points: 0.09
+      experience: 6.06
+    vine:
+      income: 0.37
+      points: 0.09
+      experience: 6.06
+    cactus:
+      income: 0.22
+      points: 0.06
+      experience: 3.64
+    nether_wart-3:
+      income: 0.33
+      points: 0.08
+      experience: 5.46
+    sweet_berry_bush-3:
+      income: 0.19
+      points: 0.05
+      experience: 3.03
+    bamboo:
+      income: 0.06
+      points: 0.01
+      experience: 0.91
+  Place:
+    wheat:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    potatoes:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    carrots:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    beetroots:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    cocoa:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    sugar_cane:
+      income: -0.83
+      points: -0.21
+      experience: -13.64
+    pumpkin_stem:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+    melon_stem:
+      income: 0.0
+      points: 0.0
+      experience: 0.0
+  Collect:
+    sweet_berries-2:
+      income: 0.07
+      points: 0.02
+      experience: 1.21
+    sweet_berries-3:
+      income: 0.19
+      points: 0.05
+      experience: 3.03
+    glow_berries:
+      income: 0.19
+      points: 0.05
+      experience: 3.03
+    bonemeal:
+      income: 0.56
+      points: 0.14
+      experience: 9.09
+    honeybottle:
+      income: 0.93
+      points: 0.23
+      experience: 15.16
+    honeycomb:
+      income: 0.93
+      points: 0.23
+      experience: 15.16

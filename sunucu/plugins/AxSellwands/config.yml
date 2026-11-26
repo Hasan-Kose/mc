@@ -1,0 +1,108 @@
+# DOKÜMANTASYON: https://docs.artillex-studios.com/axsellwands.html
+
+prefix: '&f <dark_gray>› <gray>'
+
+# Birleştirme (stack) modları:
+# 0 - birleştirmeye izin verme
+# 1 - iki satış asasını birleştir (varsayılan olarak azami kullanım ve çarpan artmaz)
+# 2 - yok say (önerilmez)
+# Not: Birleştirme yaratıcı modda çalışmaz.
+stacking-mode: 0
+
+# true ise: iki satış asası birleştirilirken kullanım sınırı azami değeri aşabilir.
+allow-going-over-limit: false
+
+# what should sell wands do when using the left/right mouse buttons on a container
+# possible actions: sell (sell all items from container), inspect (display the worth of the items inside a container), none (disable action)
+actions:
+  left: inspect
+  right: sell
+
+# Eklenti hangi olay önceliğini (event priority) kullansın? Her şey çalışıyorsa dokunmanıza gerek yoktur.
+# Başka bir eklenti satış asalarını engelliyorsa bunu LOWEST olarak ayarlamayı deneyebilirsiniz.
+# Değerler: LOWEST, LOW, NORMAL, HIGH, HIGHEST, MONITOR
+# Değişiklik için sunucunun yeniden başlatılması gerekir.
+interact-listener-priority: NORMAL
+
+# Satış asaları hangi dayanıklılık değerinin altında kırılsın?
+# 0, Minecraft 1.13 sürümüne kadar varsayılan değerdi.
+minimum-durability: 1
+
+# should the plugin log sellwand sales?
+logging:
+  # create a folder into the plugin's directory and saves logs to .log files every day
+  file:
+    enabled: true
+    path: logs
+  # prints log messages into the console
+  console:
+    enabled: false
+
+number-formatting:
+  # Modlar:
+  # 0 - biçimlendirilmiş (özelleştirilebilir, aşağıdaki formatted satırına bakın)
+  # 1 - kısa (1K)
+  # 2 - ham (1000.4242421412)
+  mode: 0
+  # https://docs.oracle.com/javase/tutorial/i18n/format/decimalFormat.html
+  formatted: '#,###.##'
+  # Biçim: dil_ÜLKE (yalnızca kısa modda kullanılır)
+  short: en_US
+
+hologram:
+  enabled: true
+  # Hologram ne kadar süre görünsün?
+  # 20 tick = 1 saniye
+  stay-time-ticks: 60
+  # Görünmez yapmak için 00000000 yazın.
+  # Biçim (onaltılık): AARRGGBB
+  background-color: 00000000
+  # Liste: left, right, center
+  alignment: center
+  # Liste: fixed, vertical, horizontal, center
+  billboard: vertical
+  # Bloklar ve varlıklar ekranın arkasından görünsün mü?
+  see-through: false
+  # Metne gölge (dış çizgi) eklensin mi?
+  shadow: true
+
+# Yeni bir sürüm çıktığında eklenti sizi bilgilendirsin mi?
+update-notifier:
+  # Etkinse, mesaj konsolda görüntülenir.
+  enabled: true
+  # Etkinse, güncelleme mesajı eklenti adı + .update-notify yetkisine (örneğin axsellwands.update-notify) sahip tüm oyunculara gönderilir.
+  on-join: false
+
+# Bu değeri değiştirmeyiniz.
+version: '9'
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#db7fd9d1-a39f-4673-88f8-72b461a6f139
+#2TPzyD5Drh1tVAJdFd1hDwEaup5dyxMZw
+# bbb-%%__BUILTBYBIT__%%
+# poly-%%__POLYMART__%%

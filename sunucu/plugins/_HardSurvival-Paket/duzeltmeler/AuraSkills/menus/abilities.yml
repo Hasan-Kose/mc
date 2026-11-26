@@ -1,0 +1,129 @@
+title: '&f七七七七七七七七'
+size: 6
+fill:
+  enabled: false
+  material: black_stained_glass_pane
+items:
+  skull:
+    pos: 2,2
+    material: player_head
+    custom_model_data: 4
+    skull_meta:
+      placeholder_uuid: '{player}'
+    display_name: '<bold><#d4a177>%player_name%'
+    lore:
+    - '<gray>sᴇᴠɪʏᴇ ᴀᴛʟᴀᴅıᴋçᴀ'
+    - '<gray>ᴘᴀsɪғ ʙᴇᴄᴇʀɪʟᴇʀɪɴ'
+    - '<gray>ᴋɪʟɪᴅɪɴɪ ᴀçᴀʀsıɴıᴢ.'
+  back:
+    pos: 1,0
+    material: paper
+    custom_model_data: 100
+    display_name: '<#d4a177>ɢᴇʀɪ ᴅöɴ'
+templates:
+  locked_ability:
+    options:
+      slots:
+        - 1,5
+        - 1,6
+        - 1,7
+        - 2,5
+        - 2,6
+        - 2,7
+        - 3,5
+        - 3,6
+        - 3,7
+    material: paper
+    custom_model_data: 114
+    display_name: '<#fee1b8>{name}'
+    lore:
+      - text: '{desc}'
+        wrap: false
+        styles:
+          0: '<gray>'
+      - ' '
+      - text: '<dark_gray>▪ <gray>ᴀçıʟış sᴇᴠɪʏᴇsɪ: <#fee1b8>{skill} {level}'
+        styles:
+          1: '<#fee1b8>'
+          2: '<#fee1b8>'
+      - ' '
+      - '<#e5534d>ᴋɪʟɪᴛʟɪ.'
+  locked_mana_ability:
+    pos: 2,7
+    material: paper
+    custom_model_data: 114
+    display_name: '<#fee1b8>{name}'
+    lore:
+      - text: '{desc}'
+        wrap: false
+        styles:
+          0: '<gray>'
+      - ' '
+      - text: '<dark_gray>▪ <gray>ᴀçıʟış sᴇᴠɪʏᴇsɪ: <#fee1b8>{skill} {level}'
+        styles:
+          1: '<#fee1b8>'
+          2: '<#fee1b8>'
+      - ' '
+      - '<#e5534d>ᴋɪʟɪᴛʟɪ.'
+  unlocked_ability:
+    options:
+      slots:
+        - 1,5
+        - 1,6
+        - 1,7
+        - 2,5
+        - 2,6
+        - 2,7
+        - 3,5
+        - 3,6
+        - 3,7
+    material: paper
+    custom_model_data: 113
+    display_name: '<#aaede6>{name}'
+    lore:
+      - component: your_level
+      - component: your_level_maxed
+      - ' '
+      - component: unlocked_desc
+      - component: unlocked_desc_maxed
+      - ' '
+      - '<#88d34c>ᴋɪʟɪᴅɪ ᴀçıʟᴅı.'
+  unlocked_mana_ability:
+    pos: 2,7
+    material: paper
+    custom_model_data: 115
+    display_name: '<#e598e5>{name}'
+    lore:
+      - component: your_level
+      - component: your_level_maxed
+      - ' '
+      - component: unlocked_desc
+      - component: unlocked_desc_maxed
+      - ' '
+      - '<#88d34c>ᴋɪʟɪᴅɪ ᴀçıʟᴅı.'
+components:
+  your_level:
+    context: AbstractAbility
+    lore:
+      - '<dark_gray>▪ <gray>sᴇᴠɪʏᴇɴɪᴢ: <#aaede6>{level}.'
+  your_level_maxed:
+    context: AbstractAbility
+    lore:
+      - '<dark_gray>▪ <gray>sᴇᴠɪʏᴇɴɪᴢ: <#aaede6>{level} (ᴍᴀᴋsɪᴍᴜᴍ).'
+  unlocked_desc:
+    context: AbstractAbility
+    lore:
+      - text: '<dark_gray>▪ <gray>sᴏɴʀᴀᴋɪ ɢᴇʟɪşɪᴍ: <#aaede6>{skill} {level}'
+      - text: '{desc}'
+        wrap: false
+        styles:
+          0: '<#8b8b8b>'
+  unlocked_desc_maxed:
+    context: AbstractAbility
+    lore:
+      - text: '{desc}'
+        wrap: false
+        styles:
+          0: '<gray>'
+formats:
+  desc_upgrade_value: '{current}<dark_gray>→</dark_gray>{next}'

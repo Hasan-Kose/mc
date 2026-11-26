@@ -1,0 +1,101 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ BetterRTP config.yml YAMASI
+#  Çağ başına rastgele ışınlanma fiyatı (PermissionGroup).
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+#  Aşağıdaki 6 grubu canlı config.yml → PermissionGroup.Groups listesinin SONUNA ekleyin.
+#  Canlıdaki gruplar (guardian, champion) S43 dışında korunur. BetterRTP, oyuncunun izni olan gruplardan
+#  (dünya başına) Priority değeri en yüksek olanı seçer (HelperRTP); cag-N, cag-1..N izinlerini miras aldığı için
+#  kendi çağının grubu seçilir. İzinler: kurulum/luckperms_komutlari.txt
+#  Anahtarlar (Priority, Price) BetterRTP 3.6.13 WorldPermissionGroup'tan doğrulandı.
+#  S43: canlıdaki rütbe gruplarını (guardian, champion) aşağıdaki RÜTBE bölümündeki hâlleriyle DEĞİŞTİRİN:
+#  Priority çağ gruplarından büyük olduğu için rütbeli oyuncuda rütbe grubu seçilir ve bekleme süresi
+#  (Cooldown, canlıdan) korunur. Grup oyuncunun çağını bilemez: fiyat referans çağın (W(3)) fiyatıdır
+#  (economy.yml varsayılanıyla aynı). Geri almak: kararlar.S43_rtp_rutbe_oncelik: {}.
+#  Fiyatı olmayan canlı dünya girdileri olduğu gibi kaldı: guardian.world_the_nether, champion.world_the_nether.
+#  Liste sırası: önce 6 çağ grubu (sona EKLEYİN), sonra 2 rütbe grubu (canlıdakinin YERİNE).
+PermissionGroup:
+  Groups:
+  - cag1:
+    - world:
+        Priority: 1
+        Price: 230
+    - world_nether:
+        Priority: 1
+        Price: 450
+    - world_the_end:
+        Priority: 1
+        Price: 680
+  - cag2:
+    - world:
+        Priority: 2
+        Price: 350
+    - world_nether:
+        Priority: 2
+        Price: 700
+    - world_the_end:
+        Priority: 2
+        Price: 1050
+  - cag3:
+    - world:
+        Priority: 3
+        Price: 540
+    - world_nether:
+        Priority: 3
+        Price: 1100
+    - world_the_end:
+        Priority: 3
+        Price: 1600
+  - cag4:
+    - world:
+        Priority: 4
+        Price: 840
+    - world_nether:
+        Priority: 4
+        Price: 1700
+    - world_the_end:
+        Priority: 4
+        Price: 2500
+  - cag5:
+    - world:
+        Priority: 5
+        Price: 1300
+    - world_nether:
+        Priority: 5
+        Price: 2600
+    - world_the_end:
+        Priority: 5
+        Price: 3900
+  - cag6:
+    - world:
+        Priority: 6
+        Price: 2000
+    - world_nether:
+        Priority: 6
+        Price: 4050
+    - world_the_end:
+        Priority: 6
+        Price: 6050
+  - guardian:
+    - world:
+        Cooldown: 300
+        Priority: 7
+        Price: 540
+    - world_nether:
+        Cooldown: 300
+        Priority: 7
+        Price: 1100
+    - world_the_nether:
+        Cooldown: 300
+  - champion:
+    - world:
+        Cooldown: 60
+        Priority: 8
+        Price: 540
+    - world_nether:
+        Cooldown: 60
+        Priority: 8
+        Price: 1100
+    - world_the_nether:
+        Cooldown: 60

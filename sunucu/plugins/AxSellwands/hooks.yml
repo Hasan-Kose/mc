@@ -1,0 +1,44 @@
+# DOKÜMANTASYON: https://docs.artillex-studios.com/axsellwands.html
+
+# Hangi eklentiler kullanılsın?
+hooks:
+  # Desteklenen eklentiler: https://docs.artillex-studios.com/integrations.html#currency
+  # Birden fazla para birimi destekleyen bir eklenti seçerseniz, para birimini aşağıdaki hook-settings bölümünden seçmeyi unutmayın.
+  economy-plugin: Vault
+  # Desteklenen eklentiler: https://docs.artillex-studios.com/integrations.html#shop
+  # Eklentinin prices.yml dosyasını kullanması için "builtin" yazabilirsiniz.
+  price-plugin: builtin
+  # Başka oyuncuların depolarından eşya satılmasını engellemek için kullanılır.
+  # https://docs.artillex-studios.com/integrations.html#protection
+  protection-plugins:
+    SuperiorSkyBlock2: true
+    HuskTowns: true
+    Lands: true
+    Towny: true
+    HuskClaims: true
+    PlotSquared: true
+    BentoBox: true
+    ExcellentEconomy: true
+    GriefPrevention: true
+    KingdomsX: true
+    IridiumSkyblock: true
+    WorldGuard: true
+    SimpleClaimSystem: true
+  # Özel depolama bloklarından eşya almak için kullanılır.
+  # https://docs.artillex-studios.com/integrations.html#container
+  container-plugins: null
+
+hook-settings:
+  UltraEconomy:
+    currency-name: coins
+  CoinsEngine:
+    currency-name: coins
+  ExcellentEconomy:
+    currency-name: coins
+  EcoBits:
+    currency-name: coins
+  RoyaleEconomy:
+    currency-name: coins
+
+# Bu değeri değiştirmeyiniz.
+version: 4

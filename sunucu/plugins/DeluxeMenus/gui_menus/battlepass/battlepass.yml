@@ -1,0 +1,166 @@
+menu_title: '&f七七七七七七七七'
+open_command: battlepass
+register_command: true
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'your_pass_premium':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    priority: 1
+    slots:
+      - 10
+      - 11
+      - 12
+      - 19
+      - 20
+      - 21
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#f4a42b&lᴘᴀss''ɪɴɪᴢ &8(&#5CFF8A✔&8)'
+    lore:
+      - '@@ Görevleri tamamladıkça kademe atlar, her kademede hem Ücretsiz hem Premium ödülü açarsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇɴɪᴢ'
+      - '&r&8▸ &7Pass Türü &8› &f&8.'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier% &f/ &#FF77FF25 &fkademe.'
+      - '&r&8▸ &7Görevler &8› &#FF77FF25 &fgörev, iki sayfada sıralanır.'
+      - ' '
+      - '&r&8▸ &fSıradaki görev bir öncekini bitirince açılır. &8(&#5CC8FFℹ&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.premium
+
+  'your_pass_free':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    priority: 2
+    slots:
+      - 10
+      - 11
+      - 12
+      - 19
+      - 20
+      - 21
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#f4a42b&lᴘᴀss''ɪɴɪᴢ'
+    lore:
+      - '@@ Görevleri tamamladıkça kademe atlar, her kademede Ücretsiz sıradaki ödülün kilidini açarsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇɴɪᴢ'
+      - '&r&8▸ &7Pass Türü &8› &f&8.'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier% &f/ &#FF77FF25 &fkademe.'
+      - '&r&8▸ &7Görevler &8› &#FF77FF25 &fgörev, iki sayfada sıralanır.'
+      - ' '
+      - '&r&8▸ &fPremium Pass için sağ alttaki butona bakın. &8(&#5CC8FFℹ&8)'
+
+  'rewards':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 14
+      - 15
+      - 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - '@@ Görevleri tamamlayarak açtığınız kademelerin Ücretsiz ve Premium ödüllerini buradan alırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴀᴅᴇᴍᴇʟᴇʀ'
+      - '&r&8▸ &7Toplam &8› &#FF77FF25 &fkademe, üç sayfada listelenir.'
+      - '&r&8▸ &7Mevcut Kademe &8› &#FF77FF%rp_battlepass_tier%&f. kademedesiniz.'
+      - ' '
+      - '&r&#5CFF8A➥ &fÖdül listesini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] battlepass_rewards_1'
+
+  'quests':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 23
+      - 24
+      - 25
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - '@@ Her görev bir kademeyi açar; görevleri sırayla tamamlayıp ilerlemenizi buradan izlersiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Toplam &8› &#FF77FF25 &fgörev, iki sayfada listelenir.'
+      - '&r&8▸ &7İlerleme &8› &fHer görevin sayacı kartında görünür.'
+      - ' '
+      - '&r&#5CFF8A➥ &fGörev listesini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] battlepass_quests_1'
+
+  'premium_unlocked':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    priority: 1
+    slots:
+      - 32
+      - 33
+      - 34
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - '@@ Premium Pass hesabınızda açık; Premium sıradaki ödüller de kademe atladıkça açılır.'
+      - ' '
+      - '&r&8▸ &7Mevcut Durum &8› &fPremium Pass sizde açık. &8(&#5CFF8A✔&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.premium
+    click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_PLING'
+      - "[message] &f Zaten Premium Pass'e sahipsiniz. &8(&#5CC8FFℹ&8)"
+      - '[close]'
+
+  'premium':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    priority: 2
+    slots:
+      - 32
+      - 33
+      - 34
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&f'
+    lore:
+      - '@@ Premium Pass ile her kademedeki ikinci ödül sırasının kilidini açar, ek ödüller alırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙᴇᴅᴇʟ'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF250 &faltın, yalnızca bir kez ödenir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın bulunuyor.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın alma ekranını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] coinshop_battlepass'

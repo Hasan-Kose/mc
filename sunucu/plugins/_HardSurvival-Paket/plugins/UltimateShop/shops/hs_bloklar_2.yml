@@ -1,0 +1,61 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ DÜKKÂN · YAPI BLOKLARI
+#  Çürüyen satış + talep duyarlı alış fiyatları.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+settings:
+  menu: hs-sablon-hs_bloklar_2
+  buy-more: true
+  shop-name: '&8ʏᴀᴘı ʙʟᴏᴋʟᴀʀı &8· 2'
+  hide-message: false
+items:
+  A:
+    display-name: '&#33EEBB&lPişmiş Toprak'
+    price-mode: ANY
+    product-mode: CLASSIC_ALL
+    products:
+      1:
+        material: TERRACOTTA
+        amount: 1
+    buy-prices:
+      1:
+        economy-plugin: Vault
+        amount: '2.22 * (1 + 0.5 * {buy-times-server} / 23040)'
+        min-amount: 2.22
+        max-amount: 4.44
+        start-apply: 0
+        placeholder: '&#FFC94D{amount} ⛃ &fakçe'
+    buy-times-reset-mode: TIMED
+    buy-times-reset-time: '00:00:00'
+    buy-conditions:
+      1:
+        type: permission
+        permission: hs.cag.2
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@a&r&8▸ &7Alış Kilidi &8› &#E8834A◈ Bakır Çağı &file açılır. &8(&7⛓&8)'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'

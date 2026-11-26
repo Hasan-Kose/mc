@@ -1,0 +1,46 @@
+# ======================================================
+# Here you can create your own player quests interface.
+#
+# Never delete a %variable% unless you know what you're doing.
+# %achieved% is replaced by the number of completed quests.
+# %drawIn% is replaced by the time remaining before the next quests draw.
+# ======================================================
+player_interface:
+  size: 27
+  inventory_name: "&f七七七七七七七七"
+  # disable the status of the quest if you want to handle it manually by placeholders
+  disable_status: false
+  # the 3 following lines will not be used if disable_status is set to true
+  status: ""
+  progress: "&r&8▸ &7İlerleme &8› &#FFD84D%progress%&8/&#5CFF8A%required%&f. &8(&#FFD84D⌛&8)"
+  achieved: "&r&8▸ &7İlerleme &8› &fTamamlandı. &8(&#5CFF8A✔&8)"
+  # if you want to glow the item when the quest is achieved
+  glowing_if_achieved: false
+  complete_get_type: "&r&#5CFF8A➠ &fBu görevi tamamlamak için &#FFD84Dsol tıklayın&7."
+  player_head:
+    enabled: false
+    slot: 5
+    # material: "nexo:odailyquests_head" # if you want to use a custom head from an external plugin
+    # item_model: "odailyquests:player_head" # if you want to use a custom item model
+    item_name: '&#33EEBB❖ &#33EEBB&l%player_name% &#33EEBB❖'
+    item_description:
+      - '&r&8❖ &#5CC8FF&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Tamamlanan Görev &8› &#FF77FF%achieved%&8/&#5CFF8A9&f. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Toplam Tamamlanan &8› &#FF77FF%odailyquests_total% &fgörev.'
+      - '&r&8▸ &7Yeni Görevlere Kalan Süre &8› &#FFD84D%drawIn%&f. &8(&#FFD84D⌛&8)'
+
+  # ========================================================
+  # Available types : FILL, PLAYER_COMMAND, CONSOLE_COMMAND
+  # Placeholders : %player%
+  # More info on Wiki.
+  #
+  # SLOTS STARTS AT 1!
+
+  # Note: Items of type FILL will be displayed with an empty name and no lore, even if defined.
+  # If you want to display a name or lore, use PLAYER_COMMAND or CONSOLE_COMMAND types with an empty command list.
+  # ========================================================
+  quests:
+    1: 12
+    2: 14
+    3: 16
+  items: {}

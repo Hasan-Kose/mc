@@ -1,0 +1,1049 @@
+# ----------------------------------------------------------------
+# AuraSkills Türkçe mesaj dosyası
+# GRAINLORD / Hard Survival — v4.0 Master Standart
+# Kodlama: UTF-8 (BOM'suz) | Anahtarlar ASCII | Değişkenler korunmuştur
+# ----------------------------------------------------------------
+
+abilities:
+  bountiful_harvest:
+    name: "ᴠᴇʀɪᴍʟɪ ʜᴀsᴀᴛ"
+    desc: "<gray><white>+{value}</white> çɪғᴛçɪʟɪᴋ şᴀɴsı ɪʟᴇ ʜᴀsᴀᴛᴛᴀɴ\n<gray>ᴇᴋsᴛʀᴀ üʀüɴ ᴅüşüʀᴍᴇ şᴀɴsıɴıᴢ ᴀʀᴛᴀʀ."
+    info: "+{value} Çiftçilik Şansı"
+  farmer:
+    name: "çɪғᴛçɪ"
+    desc: "<gray>çɪғᴛçɪʟɪᴋ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  scythe_master:
+    name: "ᴛıʀᴘᴀɴ ᴜsᴛᴀsı"
+    desc: "<gray>çᴀᴘᴀʟᴀʀʟᴀ ᴠᴇʀᴅɪğɪɴɪᴢ ʜᴀsᴀʀ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} Çapa Hasarı"
+  geneticist:
+    name: "ɢᴇɴᴇᴛɪᴋçɪ"
+    desc: "<gray>ᴛüᴋᴇᴛᴛɪğɪɴɪᴢ ʙɪᴛᴋɪsᴇʟ ʏɪʏᴇᴄᴇᴋʟᴇʀᴅᴇɴ\n<gray><white>+{value}</white> ғᴀᴢʟᴀ ᴅᴏʏɢᴜɴʟᴜᴋ ᴋᴀᴢᴀɴıʀsıɴıᴢ."
+    info: "+{value} Doygunluk"
+  growth_aura:
+    name: "ʙüʏüᴍᴇ ᴀᴜʀᴀsı"
+    desc: "<gray><white>{radius}</white> ʙʟᴏᴋ çᴇᴠʀᴇɴɪᴢᴅᴇᴋɪ ʙüᴛüɴ ᴇᴋɪɴʟᴇʀ\n<gray>ɴᴏʀᴍᴀʟᴇ ɢöʀᴇ <#e5534d>%{value}</#e5534d> ᴅᴀʜᴀ ʜıᴢʟı ʙüʏüʀ."
+    info: "+%{value} Büyüme Hızı"
+  lumberjack:
+    name: "ᴏᴅᴜɴᴄᴜ"
+    desc: "<gray><white>+{value}</white> ᴏʀᴍᴀɴᴄıʟıᴋ şᴀɴsı ɪʟᴇ\n<gray>ᴀğᴀçʟᴀʀᴅᴀɴ ᴇᴋsᴛʀᴀ ᴏᴅᴜɴ\n<gray>ᴅüşüʀᴍᴇ şᴀɴsıɴıᴢ ᴀʀᴛᴀʀ."
+    info: "+{value} Ormancılık Şansı"
+  forager:
+    name: "ᴏʀᴍᴀɴᴄı"
+    desc: "<gray>ᴏʀᴍᴀɴᴄıʟıᴋ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  axe_master:
+    name: "ʙᴀʟᴛᴀ ᴜsᴛᴀsı"
+    desc: "<gray>ʙᴀʟᴛᴀʟᴀʀʟᴀ ᴠᴇʀᴅɪğɪɴɪᴢ ʜᴀsᴀʀ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} Balta Hasarı"
+  valor:
+    name: "ᴄᴇsᴀʀᴇᴛ"
+    desc: "<gray>ᴇʟɪɴɪᴢᴅᴇ ʙɪʀ ʙᴀʟᴛᴀ ᴛᴜᴛᴛᴜğᴜɴᴜᴢ\n<gray>süʀᴇᴄᴇ <white>+{value}</white> ᴋᴜᴠᴠᴇᴛ ᴋᴀᴢᴀɴıʀsıɴıᴢ."
+    info: "+{value} Kuvvet"
+  shredder:
+    name: "ᴘᴀʀçᴀʟᴀʏıᴄı"
+    desc: "<gray>ʙᴀʟᴛᴀʏʟᴀ ᴠᴜʀᴅᴜğᴜɴᴜᴢᴅᴀ <#e5534d>%{value}</#e5534d> şᴀɴsʟᴀ\n<gray>ʀᴀᴋɪʙɪɴɪᴢɪɴ ᴢıʀʜı üç ᴋᴀᴛ ғᴀᴢʟᴀ ᴀşıɴıʀ."
+    info: "%{value} Şansla 3 Kat Aşınma"
+  lucky_miner:
+    name: "şᴀɴsʟı ᴍᴀᴅᴇɴᴄɪ"
+    desc: "<gray><white>+{value}</white> ᴍᴀᴅᴇɴᴄɪʟɪᴋ şᴀɴsı ɪʟᴇ ᴋᴀᴢᴅığıɴıᴢ\n<gray>ᴍᴀᴅᴇɴʟᴇʀᴅᴇɴ ᴇᴋsᴛʀᴀ ᴄᴇᴠʜᴇʀ ᴅüşüʀᴍᴇ\n<gray>şᴀɴsıɴıᴢ ʙᴇʟɪʀɢɪɴ şᴇᴋɪʟᴅᴇ ᴀʀᴛᴀʀ."
+    info: "+{value} Madencilik Şansı"
+  miner:
+    name: "ᴜsᴛᴀ ᴍᴀᴅᴇɴᴄɪ"
+    desc: "<gray>ᴍᴀᴅᴇɴᴄɪʟɪᴋ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  pick_master:
+    name: "ᴋᴀᴢᴍᴀ ᴜsᴛᴀsı"
+    desc: "<gray>ᴋᴀᴢᴍᴀʟᴀʀʟᴀ ᴠᴇʀᴅɪğɪɴɪᴢ ʜᴀsᴀʀ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} Kazma Hasarı"
+  stamina:
+    name: "ᴅɪʀᴇɴç"
+    desc: "<gray>ᴇʟɪɴɪᴢᴅᴇ ʙɪʀ ᴋᴀᴢᴍᴀ ᴛᴜᴛᴀʀᴋᴇɴ\n<gray><white>+{value}</white> ᴅᴀʏᴀɴıᴋʟıʟıᴋ ᴋᴀᴢᴀɴıʀsıɴıᴢ."
+    info: "+{value} Dayanıklılık"
+  hardened_armor:
+    name: "sᴇʀᴛʟᴇşᴛɪʀɪʟᴍɪş ᴢıʀʜ"
+    desc: "<gray>ᴢıʀʜıɴıᴢ <#e5534d>%{value}</#e5534d> şᴀɴsʟᴀ ʜɪç ᴀşıɴᴍᴀᴢ."
+    info: "%{value} Aşınmazlık Şansı"
+  lucky_catch:
+    name: "şᴀɴsʟı ᴀᴠ"
+    desc: "<gray><white>+{value}</white> ʙᴀʟıᴋçıʟıᴋ şᴀɴsı ɪʟᴇ ᴏʟᴛᴀɴıᴢᴅᴀɴ\n<gray>ᴇᴋsᴛʀᴀ ᴀᴠ çıᴋᴀʀᴍᴀ şᴀɴsıɴıᴢ ᴀʀᴛᴀʀ."
+    info: "+{value} Balıkçılık Şansı"
+  fisher:
+    name: "ᴜsᴛᴀ ʙᴀʟıᴋçı"
+    desc: "<gray>ʙᴀʟıᴋçıʟıᴋ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  treasure_hunter:
+    name: "ʜᴀᴢɪɴᴇ ᴀᴠᴄısı"
+    desc: "<gray>ʙᴀʟıᴋ ᴛᴜᴛᴀʀᴋᴇɴ ɴᴀᴅɪʀ ɢᴀɴɪᴍᴇᴛ\n<gray>ʙᴜʟᴍᴀ şᴀɴsıɴıᴢ <#88d34c>%{value}</#88d34c> ᴀʀᴛᴀʀ."
+    info: "+%{value} Nadir Ganimet"
+  grappler:
+    name: "ᴋᴀɴᴄᴀᴄı"
+    desc: "<gray>ᴏʟᴛᴀɴıᴢᴀ ᴛᴀᴋıʟᴀɴ ᴠᴀʀʟıᴋʟᴀʀı\n<gray><#e5534d>%{value}</#e5534d> ᴅᴀʜᴀ ʜıᴢʟı çᴇᴋᴇʀsɪɴɪᴢ."
+    info: "+%{value} Çekme Hızı"
+  epic_catch:
+    name: "ᴅᴇsᴛᴀɴsı ᴀᴠ"
+    desc: "<gray>ʙᴀʟıᴋ ᴛᴜᴛᴀʀᴋᴇɴ ᴅᴇsᴛᴀɴsı ɢᴀɴɪᴍᴇᴛ\n<gray>ʙᴜʟᴍᴀ şᴀɴsıɴıᴢᴀ <#88d34c>%{value}</#88d34c> ᴇᴋʟᴇɴɪʀ."
+    info: "+%{value} Destansı Ganimet"
+  metal_detector:
+    name: "ᴍᴇᴛᴀʟ ᴅᴇᴅᴇᴋᴛöʀü"
+    desc: "<gray>ᴋᴀᴢı ʏᴀᴘᴀʀᴋᴇɴ ɴᴀᴅɪʀ ɢᴀɴɪᴍᴇᴛ ʙᴜʟᴍᴀ\n<gray>şᴀɴsıɴıᴢᴀ <#88d34c>%{value}</#88d34c> ᴏʀᴀɴıɴᴅᴀ ᴇᴋʟᴇɴɪʀ."
+    info: "+%{value} Nadir Ganimet"
+  excavator:
+    name: "ᴜsᴛᴀ ᴋᴀᴢıᴄı"
+    desc: "<gray>ᴋᴀᴢı xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  spade_master:
+    name: "ᴋüʀᴇᴋ ᴜsᴛᴀsı"
+    desc: "<gray>ᴋüʀᴇᴋʟᴇʀʟᴇ ᴠᴇʀᴅɪğɪɴɪᴢ ʜᴀsᴀʀ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} Kürek Hasarı"
+  bigger_scoop:
+    name: "ʙüʏüᴋ ᴋüʀᴇᴋ"
+    desc: "<gray><white>+{value}</white> ᴋᴀᴢı şᴀɴsı ɪʟᴇ ᴋᴀᴢı ʏᴀᴘᴀʀᴋᴇɴ\n<gray>ᴛᴏᴘʀᴀᴋᴛᴀɴ ᴇᴋsᴛʀᴀ ɢᴀɴɪᴍᴇᴛ ᴅüşüʀᴍᴇ\n<gray>şᴀɴsıɴıᴢ ʙᴇʟɪʀɢɪɴ şᴇᴋɪʟᴅᴇ ᴀʀᴛᴀʀ."
+    info: "+{value} Kazı Şansı"
+  lucky_spades:
+    name: "şᴀɴsʟı ᴋüʀᴇᴋ"
+    desc: "<gray>ᴋᴀᴢı ʏᴀᴘᴀʀᴋᴇɴ ᴅᴇsᴛᴀɴsı ɢᴀɴɪᴍᴇᴛ\n<gray>ʙᴜʟᴍᴀ şᴀɴsıɴıᴢᴀ <#88d34c>%{value}</#88d34c> ᴇᴋʟᴇɴɪʀ."
+    info: "+%{value} Destansı Ganimet"
+  retrieval:
+    name: "ᴏᴋ ᴛᴏᴘʟᴀʏıᴄı"
+    desc: "<gray>ısᴋᴀʟᴀᴅığıɴıᴢ ᴏᴋʟᴀʀ <white>{time}sɴ</white> sᴏɴʀᴀ, ᴇɴ çᴏᴋ\n<gray><white>{value}</white> ʙʟᴏᴋ ᴜᴢᴀᴋᴛᴀʏsᴀ sɪᴢᴇ ɢᴇʀɪ ᴅöɴᴇʀ."
+    info: "{value} Blok Mesafe"
+  archer:
+    name: "ᴜsᴛᴀ ᴏᴋçᴜ"
+    desc: "<gray>ᴏᴋçᴜʟᴜᴋ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  bow_master:
+    name: "ʏᴀʏ ᴜsᴛᴀsı"
+    desc: "<gray>ʏᴀʏʟᴀʀʟᴀ ᴠᴇʀᴅɪğɪɴɪᴢ ʜᴀsᴀʀ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} Yay Hasarı"
+  piercing:
+    name: "ᴅᴇʟɪᴄɪ ᴏᴋ"
+    desc: "<gray>ᴏᴋʟᴀʀıɴıᴢ <#e5534d>%{value}</#e5534d> şᴀɴsʟᴀ ʜᴇᴅᴇғɪ ᴅᴇʟᴇʀᴇᴋ\n<gray>ᴀʀᴋᴀsıɴᴅᴀᴋɪ ᴠᴀʀʟıᴋʟᴀʀᴀ ᴅᴀ ᴜʟᴀşıʀ."
+    info: "%{value} Delme Şansı"
+  stun:
+    name: "sᴇʀsᴇᴍʟᴇᴛᴍᴇ"
+    desc: "<gray><#f1d566>%{value}</#f1d566> şᴀɴsʟᴀ ᴠᴜʀᴅᴜğᴜɴᴜᴢ ᴅüşᴍᴀɴı 2\n<gray>sᴀɴɪʏᴇ ʙᴏʏᴜɴᴄᴀ ʏᴀᴠᴀşʟᴀᴛıʀsıɴıᴢ."
+    info: "%{value} Sersemletme Şansı"
+  shielding:
+    name: "sɪᴘᴇʀ"
+    desc: "<gray>ᴇğɪʟɪʀᴋᴇɴ ᴀʟᴅığıɴıᴢ ʜᴀsᴀʀ <#e5534d>%{value}</#e5534d> ᴀᴢᴀʟıʀ."
+    info: "-%{value} Eğilirken Alınan Hasar"
+  defender:
+    name: "ᴜsᴛᴀ sᴀᴠᴜɴᴍᴀᴄı"
+    desc: "<gray>sᴀᴠᴜɴᴍᴀ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  mob_master:
+    name: "ʏᴀʀᴀᴛıᴋ ᴀᴠᴄısı"
+    desc: "<gray>ʏᴀʀᴀᴛıᴋʟᴀʀᴅᴀɴ ᴀʟᴅığıɴıᴢ\n<gray>ʜᴀsᴀʀ <#e5534d>%{value}</#e5534d> ᴏʀᴀɴıɴᴅᴀ ᴀᴢᴀʟıʀ."
+    info: "-%{value} Yaratık Hasarı"
+  immunity:
+    name: "bağışıklık"
+    desc: "<gray><#88d34c>%{value}</#88d34c> şᴀɴsʟᴀ ɢᴇʟᴇɴ ʙɪʀ sᴀʟᴅıʀıʏı\n<gray>ᴛᴀᴍᴀᴍᴇɴ ᴇᴛᴋɪsɪᴢ ʜâʟᴇ ɢᴇᴛɪʀɪʀsɪɴɪᴢ."
+    info: "%{value} Bağışıklık Şansı"
+  no_debuff:
+    name: "ᴀʀıɴᴍışʟıᴋ"
+    desc: "<gray><#e5534d>%{value}</#e5534d> şᴀɴsʟᴀ sɪᴢᴇ ᴜʏɢᴜʟᴀɴᴀɴ\n<gray>ᴢᴀʀᴀʀʟı ɪᴋsɪʀ ᴇᴛᴋɪsɪ ɪşʟᴇᴍᴇᴢ."
+    info: "%{value} Olumsuz Etki Engeli"
+  parry:
+    name: "sᴀᴠᴜşᴛᴜʀᴍᴀ"
+    desc: "<gray>ᴅᴀʀʙᴇ ᴀʟᴍᴀᴅᴀɴ öɴᴄᴇᴋɪ <white>{time}sɴ</white> ɪçɪɴᴅᴇ\n<gray>ᴋıʟıᴄıɴıᴢı ʙᴏşᴀ sᴀʟʟᴀʀsᴀɴıᴢ ᴀʟᴅığıɴıᴢ\n<gray>ʜᴀsᴀʀ <#e5534d>%{value}</#e5534d> ᴀᴢᴀʟıʀ, ɢᴇʀɪ ᴛᴇᴘᴍᴇ ᴏʟᴍᴀᴢ."
+    info: "%{value} Hasar Azaltma"
+    parried: "<green>(🛡) <gray>Saldırı savuşturuldu."
+  fighter:
+    name: "ᴜsᴛᴀ ᴅöᴠüşçü"
+    desc: "<gray>ᴅöᴠüş xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  sword_master:
+    name: "ᴋıʟıç ᴜsᴛᴀsı"
+    desc: "<gray>ᴋıʟıçʟᴀʀʟᴀ ᴠᴇʀᴅɪğɪɴɪᴢ ʜᴀsᴀʀ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} Kılıç Hasarı"
+  first_strike:
+    name: "ɪʟᴋ ᴅᴀʀʙᴇ"
+    desc: "<gray>ʙɪʀ ᴅüşᴍᴀɴᴀ ɪɴᴅɪʀᴅɪğɪɴɪᴢ ɪʟᴋ ᴅᴀʀʙᴇ\n<gray><#e5534d>%{value}</#e5534d> ᴏʀᴀɴıɴᴅᴀ ғᴀᴢʟᴀ ʜᴀsᴀʀ ᴠᴇʀɪʀ."
+    info: "+%{value} İlk Vuruş Hasarı"
+    dealt: "<red>(⚔) <gray>İlk darbe vuruldu."
+  bleed:
+    name: "ᴋᴀɴᴀᴛᴍᴀ"
+    desc: "<gray><#e5534d>%{value}</#e5534d> şᴀɴsʟᴀ ᴅüşᴍᴀɴı <white>{base_ticks}</white> ᴋᴇᴢ ᴋᴀɴᴀᴛıʀsıɴıᴢ;\n<gray>ʜᴇʀ ᴋᴀɴᴀᴍᴀ <white>{value_2}</white> ʜᴀsᴀʀ ᴠᴇʀɪʀ ᴠᴇ ᴋᴀɴᴀʏᴀɴ\n<gray>ᴅüşᴍᴀɴᴀ ɪsᴇ <white>+{added_ticks}</white> ᴋᴀɴᴀᴍᴀ ᴅᴀʜᴀ ᴇᴋʟᴇɴɪʀ."
+    info: "%{value} Şans, {value_2} Hasar"
+    enemy_bleeding: "<red>(⚔) <gray>Düşman kanıyor."
+    self_bleeding: "<dark_red>(☠) <gray>Kanıyorsunuz."
+    stop: "<green>(✔) <gray>Kanamanız durdu."
+  anti_hunger:
+    name: "ᴛᴏᴋʟᴜᴋ"
+    desc: "<gray><#e5534d>%{value}</#e5534d> şᴀɴsʟᴀ ᴀçʟıᴋ ᴋᴀʏʙıɴı öɴʟᴇʀsɪɴɪᴢ."
+    info: "%{value} Açlık Koruması"
+  runner:
+    name: "ᴋᴏşᴜᴄᴜ"
+    desc: "<gray>ᴋᴏɴᴅɪsʏᴏɴ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  golden_heal:
+    name: "ᴀʟᴛıɴ şɪғᴀ"
+    desc: "<gray>ʏᴇɴɪʟᴇɴᴍᴇ ᴇᴛᴋɪsɪɴᴅᴇɴ ᴋᴀᴢᴀɴᴅığıɴıᴢ\n<gray>ᴄᴀɴ ᴍɪᴋᴛᴀʀı <#e5534d>%{value}</#e5534d> ᴏʀᴀɴıɴᴅᴀ ᴀʀᴛᴀʀ."
+    info: "+%{value} Yenilenme Etkisi"
+  recovery:
+    name: "ᴛᴏᴘᴀʀʟᴀɴᴍᴀ"
+    desc: "<gray>ᴄᴀɴıɴıᴢ ʏᴀʀıɴıɴ ᴀʟᴛıɴᴀ ᴅüşᴛüğüɴᴅᴇ\n<gray>ᴅᴏğᴀʟ ᴄᴀɴ ʏᴇɴɪʟᴇɴᴍᴇɴɪᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} Düşük Can Yenilenmesi"
+  meal_steal:
+    name: "ᴀçʟıᴋ çᴀʟᴍᴀ"
+    desc: "<gray>ᴏʏᴜɴᴄᴜʟᴀʀᴀ sᴀʟᴅıʀıʀᴋᴇɴ <#e5534d>%{value}</#e5534d> şᴀɴsʟᴀ\n<gray>ᴏɴʟᴀʀᴅᴀɴ 1 ᴀçʟıᴋ ᴘᴜᴀɴı çᴀʟᴀʀsıɴıᴢ."
+    info: "%{value} Açlık Çalma Şansı"
+  light_fall:
+    name: "ʜᴀғɪғ ᴅüşüş"
+    desc: "<gray>ᴀʟᴅığıɴıᴢ ᴅüşᴍᴇ ʜᴀsᴀʀı <#f1d566>%{value}</#f1d566> ᴀᴢᴀʟıʀ."
+    info: "-%{value} Düşme Hasarı"
+  jumper:
+    name: "ᴢıᴘʟᴀʏıᴄı"
+    desc: "<gray>çᴇᴠɪᴋʟɪᴋ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  sugar_rush:
+    name: "şᴇᴋᴇʀ ᴄᴏşᴋᴜsᴜ"
+    desc: "<gray>üᴢᴇʀɪɴɪᴢᴇ ɢᴇʟᴇɴ ʜıᴢ ᴠᴇ ᴢıᴘʟᴀᴍᴀ\n<gray>ɪᴋsɪʀʟᴇʀɪ <#e5534d>%{value}</#e5534d> ᴅᴀʜᴀ ᴜᴢᴜɴ süʀᴇʀ."
+    info: "+%{value} Hız Süresi"
+  fleeting:
+    name: "ᴀᴅʀᴇɴᴀʟɪɴ"
+    desc: "<gray>ᴄᴀɴıɴıᴢ %20 sᴇᴠɪʏᴇsɪɴɪɴ ᴀʟᴛıɴᴀ\n<gray>ɪɴᴅɪğɪ ᴀɴᴅᴀ sɪᴢᴇ <white>+{value}</white> ʜıᴢ ᴠᴇʀɪʟɪʀ."
+    info: "+%{value} Hız"
+    start: "<yellow>(⚡) <gray>Adrenalin hız takviyesi kazandınız. <dark_gray>(<white>+%{value} Hız<dark_gray>)"
+    end: "<gray>Adrenalin hız takviyesinin etkisi sona erdi."
+  thunder_fall:
+    name: "ɢöᴋ ɢüʀüʟᴛüsü ᴅüşüşü"
+    desc: "<gray>ᴅüşᴇʀᴋᴇɴ ᴇğɪʟɪʀsᴇɴɪᴢ <#e5534d>%{value}</#e5534d> ᴏʟᴀsıʟıᴋʟᴀ,\n<gray>ʙᴇᴋʟᴇɴᴇɴ ᴅüşᴍᴇ ʜᴀsᴀʀıɴıɴ <#e5534d>%{value_2}</#e5534d> ᴋᴀᴅᴀʀı\n<gray>3 ʙʟᴏᴋ çᴇᴠʀᴇᴅᴇᴋɪ ʏᴀʀᴀᴛıᴋʟᴀʀᴀ ɢᴇçᴇʀ."
+    info: "%{value} Şans, %{value_2} Hasar"
+  alchemist:
+    name: "sɪᴍʏᴀᴄı"
+    desc: "<gray>ᴅᴇᴍʟᴇᴅɪğɪɴɪᴢ ɪᴋsɪʀʟᴇʀ <#e5534d>%{value}</#e5534d> ᴜᴢᴜɴ süʀᴇʀ."
+    info: "+%{value} İksir Süresi"
+  brewer:
+    name: "ᴜsᴛᴀ ɪᴋsɪʀᴄɪ"
+    desc: "<gray>sɪᴍʏᴀ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  splasher:
+    name: "sıçʀᴀᴛıᴄı"
+    desc: "<gray>ғıʀʟᴀᴛᴛığıɴıᴢ ɪᴋsɪʀʟᴇʀ, ᴇᴛᴋɪʟᴇɴᴇɴ ʜᴇʀ\n<gray>ᴏʏᴜɴᴄᴜ ʙᴀşıɴᴀ <#88d34c>%{value}</#88d34c> ᴅᴀʜᴀ ᴜᴢᴜɴ süʀᴇʀ."
+    info: "+%{value} Süre / Oyuncu"
+  lingering:
+    name: "ᴋᴀʟıᴄıʟıᴋ"
+    desc: "<gray>ᴋᴀʟıᴄı ɪᴋsɪʀʟᴇʀɪɴɪᴢ <#e5534d>%{value}</#e5534d> ᴅᴀʜᴀ ʏᴀᴠᴀş\n<gray>söɴᴇʀ; ᴇᴛᴋɪʟᴇɴᴇɴ ʜᴇʀ ᴠᴀʀʟıᴋ ʙᴀşıɴᴀ\n<gray>söɴᴍᴇ ᴀʏʀıᴄᴀ <#e5534d>%{value_2}</#e5534d> ᴏʀᴀɴıɴᴅᴀ ᴀᴢᴀʟıʀ."
+    info: "-%{value} Doğal, -%{value_2} Varlık Sönümü"
+  wise_effect:
+    name: "ʙɪʟɢᴇ ᴇᴛᴋɪ"
+    desc: "<gray>üᴢᴇʀɪɴɪᴢᴅᴇᴋɪ ʜᴇʀ ғᴀʀᴋʟı ɪᴋsɪʀ ᴇᴛᴋɪsɪ\n<gray>ɪçɪɴ <white>{value}</white> ʙɪʟɢᴇʟɪᴋ ᴘᴜᴀɴı ᴋᴀᴢᴀɴıʀsıɴıᴢ."
+    info: "+{value} Bilgelik / Etki"
+  xp_convert:
+    name: "xp ᴅöɴüşᴛüʀüᴄü"
+    desc: "<gray>ʜᴇʀ <white>{value}</white> ʏᴇᴛᴇɴᴇᴋ xᴘ'sɪ sɪᴢᴇ ᴀʏʀıᴄᴀ\n<gray>1 ᴍɪɴᴇᴄʀᴀғᴛ ᴅᴇɴᴇʏɪᴍɪ ᴋᴀᴢᴀɴᴅıʀıʀ."
+    info: "1 Deneyim / {value} Yetenek XP"
+  enchanter:
+    name: "ᴜsᴛᴀ ᴇғsᴜɴᴄᴜ"
+    desc: "<gray>ᴇғsᴜɴᴄᴜʟᴜᴋ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  xp_warrior:
+    name: "ᴅᴇɴᴇʏɪᴍ sᴀᴠᴀşçısı"
+    desc: "<gray>öʟᴅüʀᴅüğüɴüᴢ ʏᴀʀᴀᴛıᴋʟᴀʀ <#e5534d>%{value}</#e5534d> şᴀɴsʟᴀ\n<gray>ʏᴇʀᴇ ɪᴋɪ ᴋᴀᴛ ᴅᴇɴᴇʏɪᴍ ᴋüʀᴇsɪ ᴅüşüʀüʀ."
+    info: "%{value} Şansla 2 Kat Deneyim"
+  enchanted_strength:
+    name: "ᴇғsᴜɴʟᴜ ᴋᴜᴠᴠᴇᴛ"
+    desc: "<gray>ᴇʟɪɴɪᴢᴅᴇᴋɪ ᴇşʏᴀᴅᴀ ʙᴜʟᴜɴᴀɴ ʜᴇʀ ғᴀʀᴋʟı\n<gray>ʙüʏü ʙᴀşıɴᴀ <white>{value}</white> ᴋᴜᴠᴠᴇᴛ ᴋᴀᴢᴀɴıʀsıɴıᴢ."
+    info: "+{value} Kuvvet / Büyü"
+  lucky_table:
+    name: "şᴀɴsʟı ᴍᴀsᴀ"
+    desc: "<gray>ʙüʏü ᴍᴀsᴀsıɴᴅᴀ ᴇғsᴜɴʟᴀᴅığıɴıᴢ ᴇşʏᴀɴıɴ\n<gray>ʙüʏüsü <#f1d566>%{value}</#f1d566> şᴀɴsʟᴀ 1 sᴇᴠɪʏᴇ ʏüᴋsᴇʟɪʀ."
+    info: "%{value} Büyü Yükseltme Şansı"
+  life_essence:
+    name: "ʏᴀşᴀᴍ öᴢü"
+    desc: "<gray>ᴀɴıɴᴅᴀ şɪғᴀ ɪᴋsɪʀʟᴇʀɪɴɪɴ sɪᴢɪ\n<gray>ɪʏɪʟᴇşᴛɪʀᴍᴇ ɢüᴄü <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} Anında Şifa"
+  healer:
+    name: "ᴜsᴛᴀ şɪғᴀᴄı"
+    desc: "<gray>şɪғᴀᴄıʟıᴋ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  life_steal:
+    name: "ᴄᴀɴ çᴀʟᴍᴀ"
+    desc: "<gray>öʟᴅüʀᴅüğüɴüᴢ ᴅüşᴍᴀɴʟᴀʀıɴ ᴀᴢᴀᴍɪ\n<gray>ᴄᴀɴıɴıɴ <#f1d566>%{value}</#f1d566> ᴋᴀᴅᴀʀıɴı ᴋᴀᴢᴀɴıʀsıɴıᴢ."
+    info: "%{value} Can Çalma"
+  golden_heart:
+    name: "ᴀʟᴛıɴ ᴋᴀʟᴘ"
+    desc: "<gray>ᴇᴍɪʟɪᴍ ᴋᴀʟᴘʟᴇʀɪɴɪᴢᴇ ɢᴇʟᴇɴ\n<gray>ʜᴀsᴀʀ <#e5534d>%{value}</#e5534d> ᴏʀᴀɴıɴᴅᴀ ᴀᴢᴀʟıʀ."
+    info: "-%{value} Emilim Hasarı"
+  revival:
+    name: "ᴅɪʀɪʟɪş"
+    desc: "<gray>ʏᴇɴɪᴅᴇɴ ᴅᴏğᴅᴜᴋᴛᴀɴ sᴏɴʀᴀ 30 sᴀɴɪʏᴇ\n<gray>ʙᴏʏᴜɴᴄᴀ <white>+{value}</white> sᴀğʟıᴋ ᴠᴇ <white>+{value_2}</white> ʏᴇɴɪʟᴇɴᴍᴇ\n<gray>ᴋᴀᴢᴀɴᴀʀᴀᴋ sᴀᴠᴀşᴀ ɢüçʟü ᴅöɴᴇʀsɪɴɪᴢ."
+    info: "+{value} Sağlık, +{value_2} Yenilenme"
+    message: "<green>(✔) <gray>30 saniyelik diriliş bonusu kazandınız. <dark_gray>(<red>+{value} Sağlık<dark_gray>, <gold>+{value_2} Yenilenme<dark_gray>)"
+  disenchanter:
+    name: "ʙüʏü söᴋüᴄü"
+    desc: "<gray>ʙɪʟᴇğɪ ᴛᴀşıʏʟᴀ ʙüʏü söᴋᴛüğüɴüᴢᴅᴇ\n<gray><#e5534d>%{value}</#e5534d> ᴅᴀʜᴀ ғᴀᴢʟᴀ ᴅᴇɴᴇʏɪᴍ ᴋᴀᴢᴀɴıʀsıɴıᴢ."
+    info: "+%{value} Bileği Taşı Deneyimi"
+  forger:
+    name: "ᴜsᴛᴀ ᴅᴇᴍɪʀᴄɪ"
+    desc: "<gray>ᴅᴇᴍɪʀᴄɪʟɪᴋ xᴘ ᴋᴀᴢᴀɴᴄıɴıᴢ <#e5534d>%{value}</#e5534d> ᴀʀᴛᴀʀ."
+    info: "+%{value} XP"
+  repairing:
+    name: "ᴏɴᴀʀıᴍ"
+    desc: "<gray>öʀsᴛᴇ ᴇşʏᴀʏı ᴋᴇɴᴅɪ ʜᴀᴍᴍᴀᴅᴅᴇsɪʏʟᴇ\n<gray>ᴏɴᴀʀᴍᴀᴋ <#e5534d>%{value}</#e5534d> ғᴀᴢʟᴀ ᴅᴀʏᴀɴıᴋʟıʟıᴋ ᴠᴇʀɪʀ."
+    info: "+%{value} Örs Onarımı"
+  anvil_master:
+    name: "öʀs ᴜsᴛᴀsı"
+    desc: "<gray>öʀsüɴ çᴏᴋ ᴘᴀʜᴀʟı ᴏɴᴀʀıᴍ sıɴıʀı\n<gray><white>{value}</white> ᴅᴇɴᴇʏɪᴍ sᴇᴠɪʏᴇsɪɴᴇ çıᴋᴀʀ."
+    info: "{value} Maksimum Maliyet"
+  skill_mender:
+    name: "ʏᴇᴛᴇɴᴇᴋ ᴛᴀᴍɪʀᴄɪsɪ"
+    desc: "<gray>ʏᴇᴛᴇɴᴇᴋ xᴘ'sɪ ᴋᴀᴢᴀɴıʀᴋᴇɴ <#f1d566>%{value}</#f1d566> şᴀɴsʟᴀ\n<gray>ᴛᴀᴍɪʀ ʙüʏüʟü ᴇşʏᴀɴıᴢ, ʜᴇʀ 2 xᴘ ɪçɪɴ\n<gray>1 ᴅᴀʏᴀɴıᴋʟıʟıᴋ ᴘᴜᴀɴıɴı ɢᴇʀɪ ᴋᴀᴢᴀɴıʀ."
+    info: "%{value} Onarım Şansı"
+acf:
+  core:
+    permission_denied: "<red>(✖) <gray>Bu komutu kullanmak için yetkiniz bulunmuyor."
+    permission_denied_parameter: "<red>(✖) <gray>Bu komutu kullanmak için yetkiniz bulunmuyor."
+    error_generic_logged: "<red>(✖) <gray>Bir hata oluştu ve kayıt altına alındı. Lütfen daha sonra tekrar deneyiniz."
+    unknown_command: "<red>(✖) <gray>Bilinmeyen komut. Lütfen <yellow>/skills help <gray>yazınız."
+    invalid_syntax: "<gold>(⚠) <gray>Kullanım <dark_gray>› <yellow>{command} <white>{syntax}"
+    error_prefix: "<red>(✖) <gray>Hata <dark_gray>› <white>{message}"
+    error_performing_command: "<red>(✖) <gray>Komut çalıştırılırken bir hata oluştu."
+    please_specify_one_of: "<red>(✖) <gray>Lütfen şunlardan birini belirtiniz <dark_gray>› <yellow>{valid}"
+    must_be_a_number: "<red>(✖) <yellow>{num} <gray>bir sayı olmalıdır."
+    must_be_min_length: "<red>(✖) <gray>En az <yellow>{min} <gray>karakter uzunluğunda olmalıdır."
+    must_be_max_length: "<red>(✖) <gray>En fazla <yellow>{max} <gray>karakter uzunluğunda olmalıdır."
+    please_specify_at_most: "<red>(✖) <gray>Lütfen en fazla <yellow>{max} <gray>değerinde bir sayı giriniz."
+    please_specify_at_least: "<red>(✖) <gray>Lütfen en az <yellow>{min} <gray>değerinde bir sayı giriniz."
+    not_allowed_on_console: "<red>(✖) <gray>Bu komut konsoldan kullanılamaz."
+    could_not_find_player: "<red>(✖) <yellow>{search} <gray>adlı bir oyuncu bulunamadı."
+    no_command_matched_search: "<red>(✖) <yellow>{search} <gray>ile eşleşen bir komut bulunamadı."
+    help_page_information: "<dark_gray>▸ <gray>Sayfa <dark_gray>› <white>{page}<dark_gray>/<white>{totalpages} <dark_gray>(<yellow>{results} Sonuç<dark_gray>)"
+    help_no_results: "<gold>(⚠) <gray>Gösterilecek başka sonuç bulunmuyor."
+    help_header: "<dark_gray>❖ <#FFAA00><bold>Yardım</bold> <dark_gray>› <yellow>{commandprefix}{command}"
+    help_detailed_header: "<dark_gray>❖ <#FFAA00><bold>Ayrıntılı Yardım</bold> <dark_gray>› <yellow>{commandprefix}{command}"
+    help_search_header: "<dark_gray>❖ <#FFAA00><bold>Arama Sonuçları</bold> <dark_gray>› <yellow>{commandprefix}{command} {search}"
+  minecraft:
+    invalid_world: "<red>(✖) <gray>Böyle bir dünya bulunmuyor."
+    you_must_be_holding_item: "<red>(✖) <gray>Ana elinizde bir eşya tutmanız gerekiyor."
+    player_is_vanished_confirm: "<gold>(⚠) <yellow>{vanished} <gray>şu anda görünmez durumda.\n<gray>İşlemi onaylamak için oyuncu adının sonuna <yellow>:confirm <gray>ekleyiniz.\n<gray>Örnek <dark_gray>› <yellow>{vanished}:confirm"
+    username_too_short: "<red>(✖) <gray>Kullanıcı adı çok kısa; en az üç karakter olmalıdır."
+    is_not_a_valid_name: "<red>(✖) <yellow>{name} <gray>geçerli bir kullanıcı adı değil."
+    multiple_players_match: "<red>(✖) <yellow>{search} <gray>ile birden fazla oyuncu eşleşti <dark_gray>(<white>{all}<dark_gray>)<gray>. Lütfen daha açık belirtiniz."
+    no_player_found_server: "<red>(✖) <yellow>{search} <gray>ile eşleşen çevrim içi bir oyuncu bulunamadı."
+    no_player_found_offline: "<red>(✖) <yellow>{search} <gray>ile eşleşen bir oyuncu bulunamadı."
+    no_player_found: "<red>(✖) <yellow>{search} <gray>ile eşleşen bir oyuncu bulunamadı."
+    location_please_specify_world: "<red>(✖) <gray>Lütfen dünya belirtiniz. Örnek <dark_gray>› <yellow>world:x,y,z"
+    location_please_specify_xyz: "<red>(✖) <gray>Lütfen x, y ve z koordinatlarını belirtiniz. Örnek <dark_gray>› <yellow>world:x,y,z"
+    location_console_not_relative: "<red>(✖) <gray>Konsol göreli koordinat kullanamaz."
+commands:
+  prefix: "<dark_gray>[<#FFAA00>Yetenek<dark_gray>]<reset> "
+  antiafk:
+    failed: "<gold>(⚠) <yellow>{player} <gray>AFK denetimini geçemedi <dark_gray>› <white>{check} <dark_gray>(<gray>Sayı <dark_gray>› <white>{count}<dark_gray>)"
+    logs:
+      header: "<dark_gray>❖ <#FFAA00><bold>AFK Kayıtları</bold> <dark_gray>› <yellow>{player} <dark_gray>(<white>{count} Kayıt<dark_gray>) <dark_gray>│ <gray>Sayfa <white>{page}<dark_gray>/<white>{total_pages}"
+      entry: "<dark_gray>▸ <gray>{timestamp} <dark_gray>› <white>{message}"
+      desc: "Belirtilen oyuncunun AFK denetim kayıtlarını gösterir."
+  armor:
+    modifier:
+      add:
+        added: "<green>(✔) <gray>Zırha nitelik değiştiricisi eklendi <dark_gray>› <white>{stat} <dark_gray>│ <gray>Değer <dark_gray>› <white>{value} <dark_gray>│ <gray>İşlem <dark_gray>› <white>{operation}"
+        already_exists: "<gold>(⚠) <gray>Zırhınızda zaten {color}{stat} <gray>değiştiricisi bulunuyor. Önce <yellow>/sk armor modifier remove <gray>ile kaldırınız."
+        desc: "Elinizdeki zırha nitelik değiştiricisi ve varsayılan olarak açıklamasını ekler."
+      remove:
+        does_not_exist: "<gold>(⚠) <gray>Eşyanızda {color}{stat} <gray>değiştiricisi bulunmuyor."
+        removed: "<green>(✔) {color}{stat} <gray>değiştiricisi eşyanızdan kaldırıldı."
+        desc: "Elinizdeki zırhtan nitelik değiştiricisini ve varsayılan olarak açıklamasını kaldırır."
+      list:
+        header: "<dark_gray>❖ <#FFAA00><bold>Zırh Değiştiricileri</bold>"
+        desc: "Elinizdeki zırhtaki tüm nitelik değiştiricilerini listeler."
+      removeall:
+        removed: "<green>(✔) <gray>Eşyanızdaki tüm zırh değiştiricileri kaldırıldı."
+        desc: "Elinizdeki zırhtaki tüm nitelik değiştiricilerini kaldırır."
+    trait:
+      add:
+        added: "<green>(✔) <gray>Zırha özellik değiştiricisi eklendi <dark_gray>› <white>{trait} <dark_gray>│ <gray>Değer <dark_gray>› <white>{value} <dark_gray>│ <gray>İşlem <dark_gray>› <white>{operation}"
+        already_exists: "<gold>(⚠) <gray>Eşyanızda zaten {trait} <gray>özellik değiştiricisi bulunuyor. Önce <yellow>/sk armor trait remove <gray>ile kaldırınız."
+        desc: "Elinizdeki zırha özellik değiştiricisi ve varsayılan olarak açıklamasını ekler."
+      remove:
+        desc: "Elinizdeki zırhtan özellik değiştiricisini kaldırır."
+      list:
+        desc: "Elinizdeki eşyadaki tüm özellik değiştiricilerini listeler."
+      removeall:
+        desc: "Elinizdeki zırhtaki tüm özellik değiştiricilerini kaldırır."
+    multiplier:
+      add:
+        added: "<green>(✔) <aqua>{target} <gray>çarpanı <aqua>{value} <gray>değeriyle eşyanıza eklendi."
+        already_exists: "<gold>(⚠) <gray>Zırhınızda zaten <aqua>{target} <gray>hedefli bir çarpan bulunuyor. Önce <yellow>/sk armor multiplier remove <gray>ile kaldırınız."
+        skill_lore: "<!i><dark_gray>▸ <gray>Giyildiğinde <dark_gray>› <aqua>+%{value} {skill} XP"
+        skill_lore_subtract: "<!i><dark_gray>▸ <gray>Giyildiğinde <dark_gray>› <aqua>-%{value} {skill} XP"
+        global_lore: "<!i><dark_gray>▸ <gray>Giyildiğinde <dark_gray>› <blue>+%{value} Yetenek XP"
+        global_lore_subtract: "<!i><dark_gray>▸ <gray>Giyildiğinde <dark_gray>› <blue>-%{value} Yetenek XP"
+        desc: "Elinizdeki zırha tüm yetenekler veya belirli bir yetenek için XP çarpanı ekler; değer, ek XP yüzdesidir."
+      remove:
+        does_not_exist: "<gold>(⚠) <gray>Eşyanızda <aqua>{target} <gray>zırh çarpanı bulunmuyor."
+        removed: "<green>(✔) <aqua>{target} <gray>zırh çarpanı eşyanızdan kaldırıldı."
+        desc: "Elinizdeki eşyadan belirtilen yeteneğin veya genel zırh çarpanını kaldırır."
+      list:
+        header: "<dark_gray>❖ <#FFAA00><bold>Zırh Çarpanları</bold>"
+        desc: "Elinizdeki eşyadaki tüm zırh çarpanlarını listeler."
+      removeall:
+        removed: "<green>(✔) <gray>Eşyanızdaki tüm zırh çarpanları kaldırıldı."
+        desc: "Elinizdeki eşyadaki tüm zırh çarpanlarını kaldırır."
+    requirement:
+      add:
+        added: "<green>(✔) <dark_aqua>{skill} <gray>zırh gereksinimi <aqua>{level} <gray>seviyesiyle eşyanıza eklendi."
+        already_exists: "<gold>(⚠) <gray>Eşyada zaten <dark_aqua>{skill} <gray>zırh gereksinimi bulunuyor. Önce <yellow>/sk armor requirement remove <gray>ile kaldırınız."
+        lore: "<!i><dark_gray>▸ <red>(🔒) <gray>Gereksinim <dark_gray>› <dark_aqua>{skill} {level}"
+        desc: "Elinizdeki zırha gereksinim ve varsayılan olarak açıklamasını ekler."
+      remove:
+        does_not_exist: "<gold>(⚠) <gray>Eşyanızda <dark_aqua>{skill} <gray>zırh gereksinimi bulunmuyor."
+        removed: "<green>(✔) <dark_aqua>{skill} <gray>zırh gereksinimi eşyanızdan kaldırıldı."
+        desc: "Elinizdeki zırhtan gereksinimi ve varsayılan olarak açıklamasını kaldırır."
+      list:
+        header: "<dark_gray>❖ <#FFAA00><bold>Zırh Gereksinimleri</bold>"
+        desc: "Elinizdeki zırhtaki gereksinimleri listeler."
+      removeall:
+        removed: "<green>(✔) <gray>Eşyanızdaki tüm zırh gereksinimleri kaldırıldı."
+        desc: "Elinizdeki zırhtaki tüm gereksinimleri kaldırır."
+      equip: "<red>(🔒) <gray>Bu eşyayı giymek için gerekli koşulları sağlamıyorsunuz <dark_gray>› {requirements}"
+  backup:
+    load:
+      confirm: "<dark_red>(☠) <red>Yedek yüklemek tüm oyuncuların yetenek verilerini geri alır. Bu işlem kalıcıdır ve geri alınamaz. Yüklemeden önce yeni bir yedek almanız önerilir. Onaylamak için komutu tekrar yazınız."
+      loading: "<yellow>(⟳) <gray>Yedek yükleniyor..."
+      loaded: "<green>(✔) <gray>Yedek başarıyla yüklendi."
+      error: "<red>(✖) <gray>Yedek yüklenirken hata oluştu <dark_gray>› <white>{error}"
+      must_be_yaml: "<gold>(⚠) <gray>Dosya <yellow>.yml <gray>uzantılı olmalıdır."
+      file_not_found: "<gold>(⚠) <gray>Yedekler klasöründe bu adla bir yedek bulunmuyor."
+      desc: "Belirtilen dosyadan yedek yükler."
+    save:
+      saving: "<yellow>(⟳) <gray>Yedek alınıyor..."
+      saved: "<green>(✔) <white>{type} <gray>verisi yedeklendi <dark_gray>› <white>{file}"
+      error: "<red>(✖) <white>{type} <gray>verisi yedeklenemedi. Ayrıntılar için konsolu kontrol ediniz."
+      desc: "Mevcut verilerin yedeğini yedekler klasörüne kaydeder."
+  claimitems:
+    desc: "Alınmamış eşyaları teslim almak için menüyü açar."
+    no_items: "<gold>(⚠) <gray>Teslim alınacak eşyanız bulunmuyor."
+  item:
+    give:
+      sender: "<green>(✔) <white>{player} <gray>adlı oyuncuya <aqua>{amount} Adet {key} <gray>verildi."
+      receiver: "<green>(✔) <aqua>{amount} Adet {key} <gray>aldınız."
+      desc: "Eşya kayıt defterindeki anahtara sahip bir eşyayı oyuncuya verir."
+    modifier:
+      add:
+        added: "<green>(✔) <gray>Eşyaya nitelik değiştiricisi eklendi <dark_gray>› <white>{stat} <dark_gray>│ <gray>Değer <dark_gray>› <white>{value} <dark_gray>│ <gray>İşlem <dark_gray>› <white>{operation}"
+        already_exists: "<gold>(⚠) <gray>Eşyanızda zaten {color}{stat} <gray>değiştiricisi bulunuyor. Önce <yellow>/sk item modifier remove <gray>ile kaldırınız."
+        desc: "Elinizdeki eşyaya nitelik değiştiricisi ve varsayılan olarak açıklamasını ekler."
+      remove:
+        does_not_exist: "<gold>(⚠) <gray>Eşyanızda {color}{stat} <gray>değiştiricisi bulunmuyor."
+        removed: "<green>(✔) {color}{stat} <gray>değiştiricisi eşyanızdan kaldırıldı."
+        desc: "Elinizdeki eşyadan nitelik değiştiricisini ve varsayılan olarak açıklamasını kaldırır."
+      list:
+        header: "<dark_gray>❖ <#FFAA00><bold>Eşya Değiştiricileri</bold>"
+        desc: "Elinizdeki eşyadaki tüm nitelik değiştiricilerini listeler."
+      removeall:
+        removed: "<green>(✔) <gray>Eşyanızdaki tüm değiştiriciler kaldırıldı."
+        desc: "Elinizdeki eşyadaki tüm nitelik değiştiricilerini kaldırır."
+    trait:
+      add:
+        added: "<green>(✔) <gray>Eşyaya özellik değiştiricisi eklendi <dark_gray>› <white>{trait} <dark_gray>│ <gray>Değer <dark_gray>› <white>{value} <dark_gray>│ <gray>İşlem <dark_gray>› <white>{operation}"
+        already_exists: "<gold>(⚠) <gray>Eşyanızda zaten {trait} <gray>özellik değiştiricisi bulunuyor. Önce <yellow>/sk item trait remove <gray>ile kaldırınız."
+        desc: "Elinizdeki eşyaya özellik değiştiricisi ve varsayılan olarak açıklamasını ekler."
+      remove:
+        desc: "Elinizdeki eşyadan özellik değiştiricisini kaldırır."
+      list:
+        desc: "Elinizdeki eşyadaki tüm özellik değiştiricilerini listeler."
+      removeall:
+        desc: "Elinizdeki eşyadaki tüm özellik değiştiricilerini kaldırır."
+    multiplier:
+      add:
+        added: "<green>(✔) <aqua>{target} <gray>çarpanı <aqua>{value} <gray>değeriyle eşyanıza eklendi."
+        already_exists: "<gold>(⚠) <gray>Eşyanızda zaten <aqua>{target} <gray>hedefli bir çarpan bulunuyor. Önce <yellow>/sk item multiplier remove <gray>ile kaldırınız."
+        skill_lore: "<!i><dark_gray>▸ <gray>Elde Tutulduğunda <dark_gray>› <aqua>+%{value} {skill} XP"
+        skill_lore_subtract: "<!i><dark_gray>▸ <gray>Elde Tutulduğunda <dark_gray>› <aqua>-%{value} {skill} XP"
+        global_lore: "<!i><dark_gray>▸ <gray>Elde Tutulduğunda <dark_gray>› <blue>+%{value} Yetenek XP"
+        global_lore_subtract: "<!i><dark_gray>▸ <gray>Elde Tutulduğunda <dark_gray>› <blue>-%{value} Yetenek XP"
+        desc: "Elinizdeki eşyaya tüm yetenekler veya belirli bir yetenek için XP çarpanı ekler; değer, ek XP yüzdesidir."
+      remove:
+        does_not_exist: "<gold>(⚠) <gray>Eşyanızda <aqua>{target} <gray>eşya çarpanı bulunmuyor."
+        removed: "<green>(✔) <aqua>{target} <gray>eşya çarpanı eşyanızdan kaldırıldı."
+        desc: "Elinizdeki eşyadan belirtilen yeteneğin veya genel eşya çarpanını kaldırır."
+      list:
+        header: "<dark_gray>❖ <#FFAA00><bold>Eşya Çarpanları</bold>"
+        desc: "Elinizdeki eşyadaki tüm eşya çarpanlarını listeler."
+      removeall:
+        removed: "<green>(✔) <gray>Eşyanızdaki tüm eşya çarpanları kaldırıldı."
+        desc: "Elinizdeki eşyadaki tüm eşya çarpanlarını kaldırır."
+    register:
+      registered: "<green>(✔) <gray>Elinizdeki eşya <white>{key} <gray>anahtarıyla kaydedildi."
+      already_registered: "<gold>(⚠) <white>{key} <gray>anahtarına kayıtlı bir eşya zaten bulunuyor. Önce <yellow>/skills item unregister <gray>ile kaydı siliniz."
+      no_spaces: "<red>(✖) <gray>Eşya anahtarı boşluk içeremez."
+      desc: "Elinizdeki eşyayı, eklenti yapılandırmalarında kullanılabilecek bir anahtarla eşya kayıt defterine ekler."
+    requirement:
+      add:
+        added: "<green>(✔) <dark_aqua>{skill} <gray>eşya gereksinimi <aqua>{level} <gray>seviyesiyle eşyanıza eklendi."
+        already_exists: "<gold>(⚠) <gray>Eşyada zaten <dark_aqua>{skill} <gray>eşya gereksinimi bulunuyor. Önce <yellow>/sk item requirement remove <gray>ile kaldırınız."
+        lore: "<!i><dark_gray>▸ <red>(🔒) <gray>Gereksinim <dark_gray>› <dark_aqua>{skill} {level}"
+        desc: "Elinizdeki eşyaya gereksinim ve varsayılan olarak açıklamasını ekler."
+      remove:
+        does_not_exist: "<gold>(⚠) <gray>Eşyanızda <dark_aqua>{skill} <gray>eşya gereksinimi bulunmuyor."
+        removed: "<green>(✔) <dark_aqua>{skill} <gray>eşya gereksinimi eşyanızdan kaldırıldı."
+        desc: "Elinizdeki eşyadan gereksinimi ve varsayılan olarak açıklamasını kaldırır."
+      list:
+        header: "<dark_gray>❖ <#FFAA00><bold>Eşya Gereksinimleri</bold>"
+        desc: "Elinizdeki eşyadaki gereksinimleri listeler."
+      removeall:
+        removed: "<green>(✔) <gray>Eşyanızdaki tüm eşya gereksinimleri kaldırıldı."
+        desc: "Elinizdeki eşyadaki tüm gereksinimleri kaldırır."
+      use: "<red>(🔒) <gray>Bu eşyayı kullanmak için gerekli koşulları sağlamıyorsunuz <dark_gray>› {requirements}"
+    unregister:
+      unregistered: "<green>(✔) <white>{key} <gray>anahtarlı eşyanın kaydı silindi."
+      not_registered: "<gold>(⚠) <white>{key} <gray>anahtarıyla kayıtlı bir eşya bulunmuyor."
+      desc: "Belirtilen anahtara sahip eşyayı eşya kayıt defterinden siler."
+    ignore:
+      add:
+        added: "<green>(✔) <gray>Eşyanız artık mana becerisi etkileşimlerinde yok sayılacak."
+        desc: "Elinizdeki eşyaya, mana becerisi etkileşimlerinde yok sayılmasını sağlayan etiketi ekler."
+      remove:
+        removed: "<green>(✔) <gray>Eşyanız artık mana becerisi etkileşimlerinde yok sayılmayacak."
+        desc: "Elinizdeki eşyadan, mana becerisi etkileşimlerinde yok sayılmasını sağlayan etiketi kaldırır."
+  jobs:
+    add:
+      added: "<green>(✔) <white>{job} <gray>mesleği <white>{player} <gray>adlı oyuncuya başarıyla eklendi."
+      limited: "<gold>(⚠) <white>{player} <gray>meslek sınırına ulaştığı için bu meslek eklenemiyor."
+      existing: "<gold>(⚠) <white>{player} <gray>zaten <white>{job} <gray>mesleğine sahip."
+      desc: "Kendinize veya belirtilen oyuncuya bir yeteneği meslek olarak ekler."
+    remove:
+      removed: "<green>(✔) <white>{job} <gray>mesleği <white>{player} <gray>adlı oyuncudan kaldırıldı."
+      unchanged: "<gold>(⚠) <white>{player} <white>{job} <gray>mesleğine sahip olmadığı için herhangi bir değişiklik yapılmadı."
+      desc: "Kendinizden veya belirtilen oyuncudan bir yetenek mesleğini kaldırır."
+    removeall:
+      removed: "<green>(✔) <white>{player} <gray>adlı oyuncunun tüm meslekleri kaldırıldı."
+      desc: "Kendinizin veya belirtilen oyuncunun katıldığı tüm meslekleri kaldırır."
+  lang:
+    set: "<green>(✔) <gray>Diliniz <aqua>{lang} <gray>olarak ayarlandı."
+    not_found: "<red>(✖) <gray>Dil bulunamadı."
+    desc: "Oyuncu dilinizi değiştirir."
+  mana:
+    display: "<dark_gray>▸ <gray>{mana_unit} <dark_gray>› <aqua>{current}<dark_gray>/<aqua>{max}"
+    display_other: "<dark_gray>▸ <white>{player} <gray>— {mana_unit} <dark_gray>› <aqua>{current}<dark_gray>/<aqua>{max}"
+    desc: "Sizin veya başka bir oyuncunun mevcut ve maksimum manasını gösterir."
+    add:
+      added: "<green>(✔) <gold>{player} <gray>adlı oyuncuya <aqua>{amount} {mana_unit} <gray>eklendi."
+      desc: "Bir oyuncuya mana ekler."
+    remove:
+      removed: "<green>(✔) <gold>{player} <gray>adlı oyuncudan <aqua>{amount} {mana_unit} <gray>düşüldü."
+      desc: "Bir oyuncudan mana düşer."
+    set:
+      set: "<green>(✔) <gold>{player} <gray>adlı oyuncunun manası <aqua>{amount} {mana_unit} <gray>olarak ayarlandı."
+      desc: "Bir oyuncunun manasını ayarlar."
+    at_least_zero: "<red>(✖) <gray>{mana_unit} en az sıfır olmalıdır."
+    console_specify_player: "<red>(✖) <gray>Konsoldan kullanırken oyuncu belirtmelisiniz."
+  modifier:
+    add:
+      added: "<green>(✔) {color}{stat} <gray>değiştiricisi <aqua>{value} <gray>seviyesiyle <white>{name} <gray>adıyla <gold>{player} <gray>adlı oyuncuya eklendi."
+      already_exists: "<gold>(⚠) <gold>{player} <gray>adlı oyuncuda zaten <white>{name} <gray>adlı bir değiştirici bulunuyor. <yellow>/sk modifier remove {player} {name} <gray>ile kaldırınız."
+      desc: "Bir oyuncuya nitelik değiştiricisi ekler."
+    addtemp:
+      added: "<green>(✔) <gray>Geçici nitelik değiştiricisi eklendi <dark_gray>› <white>{player} <dark_gray>│ <gray>Nitelik <dark_gray>› <white>{stat} <dark_gray>│ <gray>Ad <dark_gray>› <white>{name} <dark_gray>│ <gray>Değer <dark_gray>› <white>{value} <dark_gray>│ <gray>Süre <dark_gray>› <white>{duration} <dark_gray>│ <gray>İşlem <dark_gray>› <white>{operation}"
+      desc: "Bir oyuncuya geçici nitelik değiştiricisi ekler."
+    remove:
+      not_found: "<gold>(⚠) <gold>{player} <gray>adlı oyuncuda <white>{name} <gray>değiştiricisi bulunamadı."
+      removed: "<green>(✔) <white>{name} <gray>değiştiricisi <gold>{player} <gray>adlı oyuncudan kaldırıldı."
+      desc: "Bir oyuncudan belirli bir nitelik değiştiricisini kaldırır."
+    list:
+      all_stats_header: "<dark_gray>❖ <#FFAA00><bold>Nitelik Değiştiricileri</bold> <dark_gray>› <gold>{player}"
+      all_stats_entry: "<dark_gray>▸ <white>{name} <dark_gray>› {color}{stat} <dark_gray>│ <gray>Seviye <gold>{value}"
+      one_stat_header: "<dark_gray>❖ <#FFAA00><bold>Nitelik Değiştiricileri</bold> <dark_gray>(<reset>{color}{stat}<dark_gray>) <dark_gray>› <gold>{player}"
+      one_stat_entry: "<dark_gray>▸ <white>{name} <dark_gray>› {color}{stat} <dark_gray>│ <gray>Seviye <gold>{value}"
+      players_only: "<red>(✖) <gray>Yalnızca oyuncular kendi değiştiricilerini listeleyebilir. Lütfen bir oyuncu belirtiniz."
+      desc: "Bir oyuncunun tüm veya belirli bir niteliğe ait değiştiricilerini listeler."
+    removeall:
+      removed_all_stats: "<green>(✔) <gold>{player} <gray>adlı oyuncudan <aqua>{num} <gray>nitelik değiştiricisi kaldırıldı."
+      removed_one_stat: "<green>(✔) <gold>{player} <gray>adlı oyuncudan <aqua>{num} {color}{stat} <gray>değiştiricisi kaldırıldı."
+      players_only: "<red>(✖) <gray>Yalnızca oyuncular kendi değiştiricilerini kaldırabilir. Lütfen bir oyuncu belirtiniz."
+      desc: "Bir oyuncudaki tüm nitelik değiştiricilerini kaldırır."
+  trait:
+    add:
+      already_exists: "<gold>(⚠) <gold>{player} <gray>adlı oyuncuda zaten <white>{name} <gray>adlı bir değiştirici bulunuyor. <yellow>/sk trait remove {player} {name} <gray>ile kaldırınız."
+      desc: "Bir oyuncuya özellik değiştiricisi ekler."
+    addtemp:
+      added: "<green>(✔) <gray>Geçici özellik değiştiricisi eklendi <dark_gray>› <white>{player} <dark_gray>│ <gray>Özellik <dark_gray>› <white>{trait} <dark_gray>│ <gray>Ad <dark_gray>› <white>{name} <dark_gray>│ <gray>Değer <dark_gray>› <white>{value} <dark_gray>│ <gray>Süre <dark_gray>› <white>{duration}"
+      desc: "Bir oyuncuya geçici özellik değiştiricisi ekler."
+    remove:
+      desc: "Bir oyuncudan belirli bir özellik değiştiricisini kaldırır."
+    list:
+      all_traits_header: "<dark_gray>❖ <#FFAA00><bold>Özellik Değiştiricileri</bold> <dark_gray>› <gold>{player}"
+      one_trait_header: "<dark_gray>❖ <#FFAA00><bold>Özellik Değiştiricileri</bold> <dark_gray>(<reset>{color}{trait}<dark_gray>) <dark_gray>› <gold>{player}"
+      desc: "Bir oyuncunun tüm veya belirli bir özelliğe ait değiştiricilerini listeler."
+    removeall:
+      removed_all_traits: "<green>(✔) <gold>{player} <gray>adlı oyuncudan <aqua>{num} <gray>özellik değiştiricisi kaldırıldı."
+      desc: "Bir oyuncudaki tüm özellik değiştiricilerini kaldırır."
+  multiplier:
+    global: "Genel"
+    list: "<dark_gray>▸ <gray>Genel XP Çarpanı <dark_gray>(<gold>{player}<dark_gray>) <dark_gray>› <aqua>{multiplier}x <dark_gray>/ <aqua>+%{percent}"
+    skill_entry: "<dark_gray>▸ <gray>{skill} XP Çarpanı <dark_gray>› <aqua>{multiplier}x <dark_gray>/ <aqua>+%{percent}"
+    players_only: "<red>(✖) <gray>Yalnızca oyuncular kendi çarpanlarını listeleyebilir. Lütfen bir oyuncu belirtiniz."
+    desc: "Bir oyuncunun yetkilerine göre mevcut XP çarpanını gösterir."
+  openmenu:
+    desc: "Bir oyuncu için isteğe bağlı JSON özellikleri ve sayfa numarasıyla eklenti menüsü açar."
+  preset:
+    load:
+      confirm: "<dark_red>(☠) <red>Hazır ayar yüklemek yapılandırma dosyalarınızın üzerine yazar. Etkilenecek dosyalar <dark_gray>(<aqua>Eklenen<dark_gray>, <yellow>Birleştirilen<dark_gray>, <red>Değiştirilen<dark_gray>, <dark_red>Silinen<dark_gray>)<gray>: {entries} <red>Bu işlem geri alınamaz; gerekli dosyaları elle yedekleyiniz. Onaylamak için komutu tekrar yazınız."
+      loaded: "<green>(✔) <white>{name} <gray>hazır ayarı başarıyla yüklendi. Lütfen sunucuyu şimdi yeniden başlatınız."
+      created: "Oluşturulan Dosyalar"
+      modified: "Değiştirilen Dosyalar"
+      replaced: "Yerine Konan Dosyalar"
+      deleted: "Silinen Dosyalar"
+      skipped: "Atlanan Dosyalar"
+      desc: "Hazır ayarlar klasöründen bir yapılandırma hazır ayarı yükler."
+  profile:
+    skills:
+      header: "<dark_gray>❖ <#FFAA00><bold>Yetenek Profili</bold> <dark_gray>› <gold>{name}\n<dark_gray>▸ <gray>UUID <dark_gray>› <white>{uuid}\n<dark_gray>▸ <gray>Yetenekler <dark_gray>›{skill_entries}"
+      entry: "\n  <dark_gray>▸ <dark_aqua>{skill} <dark_gray>› <gray>Seviye <white>{level} <dark_gray>│ <gray>XP <white>{xp}"
+      desc: "Çevrim dışı olanlar dâhil herhangi bir oyuncunun yetenek seviyelerini ve XP'sini gösterir."
+    stats:
+      header: "<dark_gray>❖ <#FFAA00><bold>Nitelik Profili</bold> <dark_gray>› <gold>{name}\n<dark_gray>▸ <gray>UUID <dark_gray>› <white>{uuid}\n<dark_gray>▸ <gray>Nitelikler <dark_gray>›{stat_entries}"
+      entry: "\n  <dark_gray>▸ <dark_aqua>{stat} <dark_gray>› <gray>Toplam <white>{total_level} <dark_gray>│ <gray>Temel <white>{base_level} <dark_gray>│ <gray>Değiştirilmiş <white>{modified_level}"
+      desc: "Çevrim dışı olanlar dâhil herhangi bir oyuncunun nitelik seviyelerini gösterir."
+    # Eski sürüm anahtarları (eklentinin dosyayı yeniden yazmaması için korunur)
+    skill_entry: "\n  <dark_gray>▸ <dark_aqua>{skill} <dark_gray>› <gray>Seviye <white>{level} <dark_gray>│ <gray>XP <white>{xp}"
+    stat_entry: "\n  <dark_gray>▸ <dark_aqua>{stat} <dark_gray>› <gray>Toplam <white>{total_level} <dark_gray>│ <gray>Temel <white>{base_level} <dark_gray>│ <gray>Değiştirilmiş <white>{modified_level}"
+  rank:
+    header: "<dark_gray>❖ <#FFAA00><bold>Yetenek Sıralamalarınız</bold>"
+    power: "<dark_gray>▸ <yellow>Güç <gray>(Tüm Yetenekler) <dark_gray>› <white>#{rank} <dark_gray>/ <gray>{total}"
+    entry: "<dark_gray>▸ <aqua>{skill} <dark_gray>› <white>#{rank} <dark_gray>/ <gray>{total}"
+    desc: "Yetenek sıralamalarınızı gösterir."
+  reload:
+    reloaded: "<green>(✔) <gray>Yapılandırma yeniden yüklendi."
+    desc: "Yapılandırmayı, mesajları, menüleri, ganimet tablolarını, eylem çubuklarını, boss çubuklarını ve can ile şans niteliklerini yeniden yükler."
+  resethealth:
+    desc: "Kolay kaldırma için AuraSkills tarafından eklenen tüm özellik değiştiricilerini siler. Yalnızca çevrim dışı oyuncularda çalışır."
+  save:
+    already_saving: "<gold>(⚠) <gray>Veriler zaten kaydediliyor."
+    mysql_not_enabled: "<gold>(⚠) <gray>MySQL sunucu açılışında etkin değildi; veriler dosyaya kaydediliyor."
+    saved: "<green>(✔) <gray>Yetenek verileri kaydedildi."
+    desc: "Yetenek verilerini kaydeder."
+  skill:
+    addlevel:
+      desc: "Bir yeteneğe belirli sayıda seviye ekler."
+    setall:
+      set: "<green>(✔) <gold>{player} <gray>adlı oyuncunun tüm yetenekleri <aqua>{level} <gray>seviyesine ayarlandı."
+      desc: "Bir oyuncunun tüm yeteneklerini belirtilen seviyeye ayarlar."
+    setlevel:
+      set: "<green>(✔) <gold>{player} <gray>adlı oyuncunun <aqua>{skill} <gray>yeteneği <aqua>{level} <gray>seviyesine ayarlandı."
+      desc: "Bir oyuncunun belirli bir yeteneğini belirtilen seviyeye ayarlar."
+    reset:
+      desc: "Bir oyuncunun tüm yeteneklerini veya belirli bir yeteneğini başlangıç seviyesine sıfırlar."
+    at_least: "<red>(✖) <gray>Seviye en az <yellow>{level} <gray>olmalıdır."
+  skills:
+    desc: "Yetenekleri, ilerlemeyi ve becerileri inceleyebileceğiniz Yetenekler menüsünü açar."
+  stats:
+    desc: "Mevcut nitelik seviyelerini ve açıklamalarını görebileceğiniz Nitelikler menüsünü açar."
+  sources:
+    desc: "Bir yeteneğe ait tüm XP kaynaklarını gösteren menüyü açar."
+  toggle:
+    enabled: "<green>(✔) <gray>Yetenek eylem çubuğunuz etkinleştirildi."
+    disabled: "<red>(✖) <gray>Yetenek eylem çubuğunuz devre dışı bırakıldı."
+    not_enabled: "<gold>(⚠) <gray>Yetenek eylem çubuğu bu sunucuda etkin değil."
+    desc: "Kendi yetenek eylem çubuğunuzu açar veya kapatır."
+  top:
+    desc: "Bir yetenekteki en iyi oyuncuları gösterir."
+    power_header: "<dark_gray>❖ <#FFAA00><bold>Tüm Yetenekler Sıralaması</bold>"
+    power_header_page: "<dark_gray>❖ <#FFAA00><bold>Tüm Yetenekler Sıralaması</bold> <dark_gray>│ <gray>Sayfa <white>{page}"
+    skill_header: "<dark_gray>❖ <#FFAA00><bold>{skill} Sıralaması</bold>"
+    skill_header_page: "<dark_gray>❖ <#FFAA00><bold>{skill} Sıralaması</bold> <dark_gray>│ <gray>Sayfa <white>{page}"
+    average_header: "<dark_gray>❖ <#FFAA00><bold>Yetenek Ortalaması Sıralaması</bold>"
+    average_header_page: "<dark_gray>❖ <#FFAA00><bold>Yetenek Ortalaması Sıralaması</bold> <dark_gray>│ <gray>Sayfa <white>{page}"
+    usage: "<gold>(⚠) <gray>Kullanım <dark_gray>› <yellow>/sk top <white><sayfa> <gray>veya <yellow>/sk top <white>[yetenek] <sayfa>"
+  transfer:
+    success: "<green>(✔) <gray>Oyuncu verileri <white>{from} <gray>kaynağından <white>{to} <gray>hedefine başarıyla aktarıldı."
+    error: "<red>(✖) <gray>Oyuncu verileri aktarılırken bir hata oluştu. Lütfen konsolu kontrol ediniz."
+    desc: "UUID'leri verilen bir kullanıcıdan diğerine veri aktarır."
+  updateleaderboards:
+    already_updating: "<gold>(⚠) <gray>Sıralama tablosu zaten güncelleniyor."
+    updated: "<green>(✔) <gray>Sıralama tablosu güncellendi."
+    desc: "Sıralama tablolarını günceller ve sıralar."
+  version:
+    version: "<dark_gray>▸ <gray>Kurulu Sürüm <dark_gray>› <aqua>{current_version} <dark_gray>│ <gray>Güncel Sürüm <dark_gray>› <aqua>{latest_version}"
+    new_update: "{prefix}<yellow>(!) <gray>Yeni bir güncelleme mevcut. Kurulu sürüm <aqua>{current_version}<gray>, güncel sürüm <aqua>{latest_version}<gray>.\n{prefix}<gray>Modrinth üzerinden indiriniz <dark_gray>› <yellow><underlined>{link}"
+    desc: "Eklentinin kurulu ve en güncel sürümünü gösterir."
+  xp:
+    add:
+      added: "<green>(✔) <gold>{player} <gray>adlı oyuncuya <aqua>{amount} {skill} <gray>XP eklendi."
+      desc: "Bir oyuncuya belirli bir yetenek için XP ekler."
+    set:
+      set: "<green>(✔) <gold>{player} <gray>adlı oyuncunun <aqua>{skill} <gray>XP'si <aqua>{amount} <gray>olarak ayarlandı."
+      desc: "Bir oyuncunun belirli bir yetenekteki XP'sini belirtilen miktara ayarlar."
+    remove:
+      removed: "<green>(✔) <gold>{player} <gray>adlı oyuncudan <aqua>{amount} {skill} <gray>XP düşüldü."
+      desc: "Bir oyuncudan belirli bir yetenekteki XP'yi düşer."
+  manaability:
+    resetcooldown:
+      cooldown_reset: "<green>(✔) <gold>{player} <gray>adlı oyuncunun <aqua>{ability} <gray>bekleme süresi sıfırlandı."
+      desc: "Bir oyuncunun belirli bir mana becerisinin bekleme süresini sıfırlar; isteğe bağlı olarak manasını doldurur."
+    # Eski sürüm anahtarı (eklentinin dosyayı yeniden yazmaması için korunur)
+    cooldown_reset: "<green>(✔) <gold>{player} <gray>adlı oyuncunun <aqua>{ability} <gray>bekleme süresi sıfırlandı."
+  unknown_skill: "<red>(✖) <gray>Bilinmeyen yetenek."
+  unknown_mana_ability: "<red>(✖) <gray>Bilinmeyen mana becerisi."
+  unknown_stat: "<red>(✖) <gray>Bilinmeyen nitelik."
+  unknown_trait: "<red>(✖) <gray>Bilinmeyen özellik."
+  no_profile: "<gold>(⚠) <gray>Oyuncunun yetenek profili bulunmuyor. Lütfen oyuna yeniden girmeyi veya sunucuyu yeniden başlatmayı deneyiniz."
+leveler:
+  level_up: "{skill} Seviyesi Yükseldi"
+  skill_level_up: "Yetenek Seviyesi Yükseldi"
+  rewards: "Ödüller"
+  ability_unlock: "Beceri Açıldı"
+  ability_level_up: "Beceri Gelişti"
+  mana_ability_unlock: "Mana Becerisi Açıldı"
+  mana_ability_level_up: "Mana Becerisi Gelişti"
+  unclaimed_item: "<gold>(⚠) <gray>Envanteriniz dolu olduğu için teslim alınmamış eşyalarınız var. Almak için <yellow>/skills claimitems <gray>yazınız."
+menus:
+  common:
+    close: "Menüyü Kapat"
+    level: "Seviye"
+    progress_to_level: "Hedef Seviye"
+    max_level: "Maksimum Seviye"
+    ability_levels: "Alt Beceri Seviyeleri"
+    stats_leveled: "Gelişen Nitelikler"
+    mana_ability: "Mana Becerisi"
+    duration: "Süre"
+    mana_cost: "Mana Bedeli"
+    cooldown: "Bekleme Süresi"
+    damage: "Hasar"
+    max_mana_cost: "Maksimum Mana Bedeli"
+    attack_speed: "Saldırı Hızı"
+    back: "Geri Dön"
+    back_click: "{menu_name} menüsüne dönün."
+    unlocked: "Kilidi Açıldı"
+    in_progress: "Devam Ediyor"
+    locked: "Kilitli"
+    your_level: "Seviyeniz"
+    next_page: "Sonraki Sayfa"
+    next_page_click: "Sonraki sayfaya geçin."
+    previous_page: "Önceki Sayfa"
+    previous_page_click: "Önceki sayfaya geçin."
+    trait: "Özellik"
+    trait_gain: "<1>Her {color}1 {stat_name} <1>nitelik seviyesi başına {color}{level_modifier} {trait_name} <1>özellik seviyesi kazanırsınız."
+    trait_level: "Özellik Seviyesi"
+    base: "Temel"
+    modifiers_additive: "Ek Değiştiriciler"
+    modifiers_multiplicative: "Çarpan Değiştiriciler"
+  skills:
+    skills_title: "Yetenekler"
+    your_skills: "Yetenekleriniz"
+    your_skills_desc: "Dünyadaki <white>eylemlerinizle</white> deneyim kazanın; <gold>yeteneklerinizi</gold> geliştirerek kalıcı <yellow>nitelik artışlarının</yellow> ve özel <white>becerilerin</white> kilidini açın."
+    your_skills_hover: "Ayrıntılar için bir yeteneğin üzerine gelin."
+    your_skills_click: "Seviye ilerlemesi için bir yeteneğe tıklayın."
+    skill_click: "Seviye ilerlemesini görüntüleyin."
+    stats: "Nitelikler"
+    stats_desc: "Yeteneklerinizi geliştirerek kalıcı nitelik güçlendirmeleri kazanın."
+    stats_click: "Niteliklerinizi görüntüleyin."
+    active_job: "Aktif Meslek"
+  level_progression:
+    level_progression_title: "{skill} Seviyeleri │ Sayfa {page}"
+    your_ranking: "Sıralamanız"
+    rank_out_of: "<1>Sıralama <3>› </3><2>#{rank}</2> <3>/</3> {total} Oyuncu</1>"
+    rank_percent: "<1>Üst Dilim <3>› </3><2>%{percent}</2></1>"
+    rewards: "Seviye Ödülleri"
+    ability_unlock: "Yeni Beceri"
+    mana_ability_unlock: "Yeni Mana Becerisi"
+    progress: "İlerleme"
+    leaderboard_click: "{skill} sıralamasını görüntüleyin."
+    sources: "XP Kaynakları"
+    sources_desc: "Bu yetenekte <white>XP</white> kazandıran tüm yolları ve <yellow>verdikleri miktarları</yellow> görün."
+    sources_click: "{skill} XP kaynaklarını görüntüleyin."
+    abilities: "Beceriler"
+    abilities_desc: "<2>Beceriler</2> <1>yetenek seviyeniz arttıkça açılan ve gelişen pasif avantajlardır.</1>"
+    mana_abilities_desc: "<3>Mana becerileri</3> <1>ise etkinleştirilerek mana harcayan özel güçlerdir.</1>"
+    abilities_click: "{skill} becerilerini görüntüleyin."
+    job: "Meslek"
+    job_desc: "<yellow>{skill}</yellow> yeteneğini meslek olarak seçerek XP kazanırken <green>para</green> da kazanın."
+    job_select: "{skill} yeteneğini mesleğiniz olarak seçin."
+    job_active: "Bu meslekte aktif olarak çalışıyorsunuz"
+    job_quit: "Bu meslekten ayrılın."
+    job_limit: "Meslek sınırınıza ulaştınız. Bu mesleği seçmek için önce aktif bir meslekten ayrılın."
+    job_cooldown: "Meslek seçimi bekleme süresinde; <white>{time}</white> sonra tekrar seçebilirsiniz."
+  stats:
+    stats_title: "Nitelikleriniz"
+    skills: "Gelişen Yetenekler"
+    added_drop: "+{value} Ganimet"
+    added_drops: "+{value} Ganimet"
+    chance_drop: "%{chance} Şansla +{value} Ganimet"
+    chance_drops: "%{chance} Şansla +{value} Ganimet"
+    stat_info_click: "Nitelik ayrıntılarını görüntüleyin."
+  unclaimed_items:
+    unclaimed_items_title: "Eşya Teslim Al"
+    inventory_full: "Bu eşyayı almak için envanterinizde yeterli alan bulunmuyor."
+    click_to_claim: "Eşyayı teslim alın."
+  leaderboard:
+    leaderboard_title: "{skill} Sıralaması"
+  sources:
+    sources_title: "{skill} XP Kaynakları"
+    sorter: "Sıralama Türü"
+    descending: "En Yüksekten En Düşüğe"
+    ascending: "En Düşükten En Yükseğe"
+    alphabetical: "Ada Göre (A-Z)"
+    reverse_alphabetical: "Ada Göre (Z-A)"
+    sort_click: "Sıralama türünü değiştirin."
+    multiplied_xp: "Çarpanlı {xp_unit}"
+    multiplied_desc: "Mevcut <yellow>XP çarpanlarınıza</yellow> göre gerçekte kazanacağınız <white>miktardır</white>."
+  abilities:
+    abilities_title: "{skill} Becerileri"
+    description: "Açıklama"
+    unlocked_at: "<1>Açılış Seviyesi <3>› </3><2>{skill} {level}</2></1>"
+    next_upgrade_at: "<1>Sonraki Gelişim <3>› </3><2>{skill} {level}</2></1>"
+  stat_info:
+    stat_details: "{stat_name} Niteliği"
+    stat: "Nitelik"
+    stat_level: "Nitelik Seviyesi"
+    traits_leveled: "Geliştirdiği Özellikler"
+    stat_modifiers: "Nitelik Değiştiricileri"
+    stat_reward_desc: "<yellow>{skill}</yellow> yetenek seviyenizden kazanılır."
+    stat_modifiers_click: "Nitelik değiştiricilerini görüntüleyin."
+    trait_modifiers_click: "Özellik değiştiricilerini görüntüleyin."
+    showing_stat_modifiers: "Gösterilen Nitelik Değiştiricileri"
+    showing_trait_modifiers: "Gösterilen Özellik Değiştiricileri"
+    base_level: "Temel Seviye"
+    base_level_desc: "<white>Minecraft</white> kaynaklı temel seviyedir."
+    linked_stat_desc: "<yellow>{stat}</yellow> nitelik seviyenizden kazanılır."
+    ability_modifier_name: "{name} Becerisi"
+    ability_modifier_desc: "<yellow>{ability}</yellow> becerisinden kazanılır."
+    custom_modifier_desc: "<white>Özel bir değiştiriciden</white> kazanılır."
+    item_hand_desc: "<white>Ana elinizdeki</white> eşyadan kazanılır."
+    item_off_hand_desc: "<white>İkincil elinizdeki</white> eşyadan kazanılır."
+    helmet_desc: "<white>Miğferinizden</white> kazanılır."
+    chestplate_desc: "<white>Göğüs zırhınızdan</white> kazanılır."
+    leggings_desc: "<white>Dizliğinizden</white> kazanılır."
+    boots_desc: "<white>Botlarınızdan</white> kazanılır."
+    effective_trait: "Etkin {trait_name}"
+mana_abilities:
+  replenish:
+    name: "ʏᴇɴɪᴅᴇɴ ᴇᴋɪᴍ"
+    desc: "<gray><white>{value}</white> sᴀɴɪʏᴇ ʙᴏʏᴜɴᴄᴀ ᴋıʀᴅığıɴıᴢ ᴏʟɢᴜɴ\n<gray>ᴇᴋɪɴʟᴇʀ ᴋᴇɴᴅɪʟɪğɪɴᴅᴇɴ ʏᴇɴɪᴅᴇɴ ᴇᴋɪʟɪʀ.\n<dark_gray>[çᴀᴘᴀʏᴀ sᴀğ ᴛıᴋʟᴀʏıᴘ ʙɪʀ ᴇᴋɪɴ ᴋıʀıɴ.]"
+    raise: "<gray>Çapanızı kaldırdınız."
+    lower: "<gray>Çapanızı indirdiniz."
+    start: "<yellow>(⚡) <gold>Yeniden Ekim etkinleştirildi. <dark_gray>(<aqua>-{mana} {mana_unit}<dark_gray>)"
+    end: "<gray>Yeniden Ekim etkisi sona erdi."
+  treecapitator:
+    name: "ağaç ᴅᴇᴠɪʀɪᴄɪ"
+    desc: "<gray><white>{value}</white> sᴀɴɪʏᴇ ʙᴏʏᴜɴᴄᴀ ᴋᴇsᴛɪğɪɴɪᴢ\n<gray>ᴀğᴀçʟᴀʀ ᴛᴇᴋ ᴅᴀʀʙᴇᴅᴇ ᴅᴇᴠʀɪʟɪʀ.\n<dark_gray>[ʙᴀʟᴛᴀʏᴀ sᴀğ ᴛıᴋʟᴀʏıᴘ ᴋüᴛüᴋ ᴋıʀıɴ.]"
+    raise: "<gray>Baltanızı kaldırdınız."
+    lower: "<gray>Baltanızı indirdiniz."
+    start: "<yellow>(⚡) <gold>Ağaç Devirici etkinleştirildi. <dark_gray>(<aqua>-{mana} {mana_unit}<dark_gray>)"
+    end: "<gray>Ağaç Devirici etkisi sona erdi."
+  speed_mine:
+    name: "ʜıᴢʟı ᴋᴀᴢıᴍ"
+    desc: "<gray><white>{value}</white> sᴀɴɪʏᴇ ʙᴏʏᴜɴᴄᴀ ᴀᴄᴇʟᴇ <white>{haste_level}</white> ᴇᴛᴋɪsɪ\n<gray>ᴋᴀᴢᴀɴᴀʀᴀᴋ çᴏᴋ ᴅᴀʜᴀ ʜıᴢʟı ᴋᴀᴢᴀʀsıɴıᴢ.\n<dark_gray>[ᴋᴀᴢᴍᴀʏᴀ sᴀğ ᴛıᴋʟᴀʏıᴘ ʙʟᴏᴋ ᴋᴀᴢıɴ.]"
+    raise: "<gray>Kazmanızı kaldırdınız."
+    lower: "<gray>Kazmanızı indirdiniz."
+    start: "<yellow>(⚡) <gold>Hızlı Kazım etkinleştirildi. <dark_gray>(<aqua>-{mana} {mana_unit}<dark_gray>)"
+    end: "<gray>Hızlı Kazım etkisi sona erdi."
+  absorption:
+    name: "ᴇᴍɪʟɪᴍ"
+    desc: "<gray><white>{value}</white> sᴀɴɪʏᴇ ʙᴏʏᴜɴᴄᴀ ᴀʟᴅığıɴıᴢ ʜᴀsᴀʀ\n<gray>ᴄᴀɴıɴıᴢ ʏᴇʀɪɴᴇ ᴍᴀɴᴀɴıᴢᴅᴀɴ ɪᴋɪ ᴋᴀᴛ\n<gray>ᴅüşᴇʀ; ʙᴜ süʀᴇᴅᴇ ᴍᴀɴᴀ ʏᴇɴɪʟᴇɴᴍᴇᴢ.\n<dark_gray>[ᴋᴀʟᴋᴀɴᴀ sᴏʟ ᴛıᴋʟᴀʏıᴘ ʜᴀsᴀʀ ᴀʟıɴ.]"
+    raise: "<gray>Kalkanınızı kaldırdınız."
+    lower: "<gray>Kalkanınızı indirdiniz."
+    start: "<yellow>(⚡) <gold>Emilim etkinleştirildi. <dark_gray>(<aqua>-{mana} {mana_unit}<dark_gray>)"
+    end: "<gray>Emilim etkisi sona erdi."
+  terraform:
+    name: "ᴛᴏᴘʀᴀᴋ şᴇᴋɪʟʟᴇɴᴅɪʀᴍᴇ"
+    desc: "<gray><white>{value}</white> sᴀɴɪʏᴇ ʙᴏʏᴜɴᴄᴀ ᴋᴀᴢᴅığıɴıᴢ ʙʟᴏğᴀ\n<gray>ʙᴀğʟı <white>{radius}</white> ʙʟᴏᴋ çᴇᴠʀᴇᴅᴇᴋɪ ʙʟᴏᴋʟᴀʀı\n<gray>ᴅᴀ ᴛᴇᴋ sᴇғᴇʀᴅᴇ, ᴀɴıɴᴅᴀ ᴋᴀᴢᴀʀsıɴıᴢ.\n<dark_gray>[ᴋüʀᴇğᴇ sᴀğ ᴛıᴋʟᴀʏıᴘ ʙʟᴏᴋ ᴋᴀᴢıɴ.]"
+    raise: "<gray>Küreğinizi kaldırdınız."
+    lower: "<gray>Küreğinizi indirdiniz."
+    start: "<yellow>(⚡) <gold>Toprak Şekillendirme etkinleştirildi. <dark_gray>(<aqua>-{mana} {mana_unit}<dark_gray>)"
+    end: "<gray>Toprak Şekillendirme etkisi sona erdi."
+  sharp_hook:
+    name: "ᴋᴇsᴋɪɴ ᴋᴀɴᴄᴀ"
+    desc: "<gray>ᴏʟᴛᴀɴıᴢıɴ ᴜᴄᴜɴᴀ ᴛᴀᴋıʟᴀɴ\n<gray>ʙɪʀ ᴠᴀʀʟığᴀ sᴏʟ ᴛıᴋʟᴀʏᴀʀᴀᴋ\n<gray>ᴏɴᴀ <white>{value}</white> ʜᴀsᴀʀ ᴠᴇʀɪʀsɪɴɪᴢ."
+    use: "<yellow>(⚡) <gold>Keskin Kanca kullanıldı. <dark_gray>(<aqua>-{mana} {mana_unit}<dark_gray>)"
+  charged_shot:
+    name: "ʏüᴋʟü ᴀᴛış"
+    desc: "<gray>ʏᴀʏı ɢᴇʀᴅɪᴋçᴇ ᴍᴀɴᴀ ʜᴀʀᴄᴀʏᴀʀᴀᴋ ᴅᴀʜᴀ\n<gray>ɢüçʟü ᴏᴋ ᴀᴛᴀʀsıɴıᴢ; ʜᴀʀᴄᴀɴᴀɴ ʜᴇʀ\n<gray>ᴍᴀɴᴀ ᴏᴋᴜɴᴜᴢᴀ <#88d34c>%{value}</#88d34c> ᴇᴋ ʜᴀsᴀʀ ᴋᴀᴛᴀʀ.\n<dark_gray>[ᴍᴏᴅᴜ ᴀçᴍᴀᴋ ɪçɪɴ ʏᴀʏᴀ sᴏʟ ᴛıᴋʟᴀʏıɴ.]"
+    enable: "<green>(✔) <gray>Yüklü atış modu etkinleştirildi."
+    disable: "<red>(✖) <gray>Yüklü atış modu devre dışı bırakıldı."
+    shoot: "<yellow>(⚡) <gold>Yüklü Atış kullanıldı. <light_purple>+%{percent} Hasar <dark_gray>(<aqua>-{mana} {mana_unit}<dark_gray>)"
+  lightning_blade:
+    name: "şɪᴍşᴇᴋ ᴋıʟıç"
+    desc: "<gray><white>{duration}</white> sᴀɴɪʏᴇ ʙᴏʏᴜɴᴄᴀ ᴋıʟıçʟᴀ\n<gray>ʏᴀᴘᴛığıɴıᴢ sᴀʟᴅıʀıʟᴀʀıɴ\n<gray>ʜıᴢı <#e5534d>%{value}</#e5534d> ᴏʀᴀɴıɴᴅᴀ ᴀʀᴛᴀʀ.\n<dark_gray>[ᴋıʟıᴄᴀ sᴀğ ᴛıᴋʟᴀʏıᴘ sᴀʟᴅıʀıɴ.]"
+    raise: "<gray>Kılıcınızı hazırladınız."
+    lower: "<gray>Kılıcınızı indirdiniz."
+    start: "<yellow>(⚡) <gold>Şimşek Kılıç etkinleştirildi. <dark_gray>(<aqua>-{mana} {mana_unit}<dark_gray>)"
+    end: "<gray>Şimşek Kılıç etkisi sona erdi."
+  not_ready: "<yellow>(⌛) <gray>Beceri henüz hazır değil. <dark_gray>(<yellow>{cooldown}sn<dark_gray>)"
+  not_enough_mana: "<gold>(⚠) <gray>Yeterli manaya sahip değilsiniz. <dark_gray>(<aqua>{mana} {mana_unit} <gray>gerekli<dark_gray>)"
+skills:
+  farming:
+    name: "çɪғᴛçɪʟɪᴋ"
+    desc: "<white>Hasat ederek</white> <yellow>Çiftçilik {xp_unit}</yellow> kazanın."
+  foraging:
+    name: "ᴏʀᴍᴀɴᴄıʟıᴋ"
+    desc: "<white>Ağaç keserek</white> <yellow>Ormancılık {xp_unit}</yellow> kazanın."
+  mining:
+    name: "ᴍᴀᴅᴇɴᴄɪʟɪᴋ"
+    desc: "<white>Maden kazarak</white> <yellow>Madencilik {xp_unit}</yellow> kazanın."
+  fishing:
+    name: "ʙᴀʟıᴋçıʟıᴋ"
+    desc: "<white>Balık tutarak</white> <yellow>Balıkçılık {xp_unit}</yellow> kazanın."
+  excavation:
+    name: "ᴋᴀᴢı"
+    desc: "<white>Kürekle kazarak</white> <yellow>Kazı {xp_unit}</yellow> kazanın."
+  archery:
+    name: "ᴏᴋçᴜʟᴜᴋ"
+    desc: "<white>Hedef vurarak</white> <yellow>Okçuluk {xp_unit}</yellow> kazanın."
+  defense:
+    name: "sᴀᴠᴜɴᴍᴀ"
+    desc: "<white>Hasar alarak</white> <yellow>Savunma {xp_unit}</yellow> kazanın."
+  fighting:
+    name: "ᴅöᴠüş"
+    desc: "<white>Yaratık yenerek</white> <yellow>Dövüş {xp_unit}</yellow> kazanın."
+  endurance:
+    name: "ᴋᴏɴᴅɪsʏᴏɴ"
+    desc: "<white>Yürüyüp koşarak</white> <yellow>Kondisyon {xp_unit}</yellow> kazanın."
+  agility:
+    name: "çᴇᴠɪᴋʟɪᴋ"
+    desc: "<white>Hareket ederek</white> <yellow>Çeviklik {xp_unit}</yellow> kazanın."
+  alchemy:
+    name: "sɪᴍʏᴀ"
+    desc: "<white>İksir demleyerek</white> <yellow>Simya {xp_unit}</yellow> kazanın."
+  enchanting:
+    name: "ᴇғsᴜɴᴄᴜʟᴜᴋ"
+    desc: "<white>Efsunlayarak</white> <yellow>Efsunculuk {xp_unit}</yellow> kazanın."
+  sorcery:
+    name: "ʙüʏüᴄüʟüᴋ"
+    desc: "<white>Mana harcayarak</white> <yellow>Büyücülük {xp_unit}</yellow> kazanın."
+  healing:
+    name: "şɪғᴀᴄıʟıᴋ"
+    desc: "<white>İksir içerek</white> <yellow>Şifacılık {xp_unit}</yellow> kazanın."
+  forging:
+    name: "ᴅᴇᴍɪʀᴄɪʟɪᴋ"
+    desc: "<white>Örs kullanarak</white> <yellow>Demircilik {xp_unit}</yellow> kazanın."
+sources:
+  fishing:
+    cod: "Morina"
+    salmon: "Somon"
+    tropical_fish: "Tropikal Balık"
+    pufferfish: "Balon Balığı"
+    treasure: "Hazine Eşyaları"
+    junk: "Çöp Eşyalar"
+    rare: "Nadir Ganimet"
+    epic: "Destansı Ganimet"
+  damage:
+    mob_damage: "Yaratıklardan Hasar Almak"
+    player_damage: "Oyunculardan Hasar Almak"
+    fall_damage: "Düşme Hasarı Almak"
+  statistic:
+    walk_per_meter: "Yürümek"
+    sprint_per_meter: "Koşmak"
+    swim_per_meter: "Yüzmek"
+  jumping:
+    jump_per_100: "Zıplamak"
+  brewing:
+    awkward: "Garip İksir Demlemek"
+    regular: "Normal İksir Demlemek"
+    extended: "Uzatılmış İksir Demlemek"
+    upgraded: "Güçlendirilmiş İksir Demlemek"
+    splash: "Fırlatılabilir İksir Demlemek"
+    lingering: "Kalıcı İksir Demlemek"
+  enchanting:
+    weapon_per_level: "Silah Efsunlamak"
+    armor_per_level: "Zırh Efsunlamak"
+    tool_per_level: "Alet Efsunlamak"
+    book_per_level: "Kitap Efsunlamak"
+  mana_ability_use:
+    mana_ability_use: "Mana Becerisi Kullanmak"
+  item_consume:
+    drink_regular: "Normal İksir İçmek"
+    drink_extended: "Uzatılmış İksir İçmek"
+    drink_upgraded: "Güçlendirilmiş İksir İçmek"
+    golden_apple: "Altın Elma Yemek"
+    enchanted_golden_apple: "Büyülü Altın Elma Yemek"
+  potion_splash:
+    splash_regular: "Normal İksir Fırlatmak"
+    splash_extended: "Uzatılmış İksir Fırlatmak"
+    splash_upgraded: "Güçlendirilmiş İksir Fırlatmak"
+    lingering_regular: "Normal Kalıcı İksir Kullanmak"
+    lingering_extended: "Uzatılmış Kalıcı İksir Kullanmak"
+    lingering_upgraded: "Güçlendirilmiş Kalıcı İksir Kullanmak"
+  anvil:
+    combine_books_per_level: "Büyülü Kitap Birleştirmek"
+    combine_weapon_per_level: "Silahı Kitapla Birleştirmek"
+    combine_armor_per_level: "Zırhı Kitapla Birleştirmek"
+    combine_tool_per_level: "Aleti Kitapla Birleştirmek"
+  grindstone:
+    grindstone_per_level: "Bileği Taşıyla Büyü Sökmek"
+  units:
+    damage: "Hasar"
+    meter: "Metre"
+    100_jumps: "100 Zıplama"
+    mana: "Harcanan Mana"
+    combine_level: "Örs Maliyeti"
+    grindstone_level: "Eşyadaki Büyü Seviyesi"
+    enchant_level: "Alınan Büyü Seviyesi"
+stats:
+  strength:
+    name: "ᴋᴜᴠᴠᴇᴛ"
+    desc: "<white>Saldırı hasarınızı</white> artırır."
+  health:
+    name: "sağlık"
+    desc: "Toplam <white>{hp_unit}</white> miktarınızı artırır; dövüşlerde <white>daha uzun</white> dayanırsınız."
+  regeneration:
+    name: "ʏᴇɴɪʟᴇɴᴍᴇ"
+    desc: "<white>Can</white> ve <aqua>mana</aqua> yenilenmesini hızlandırır."
+  luck:
+    name: "şᴀɴs"
+    desc: "<white>Ekstra ganimet</white> şansınızı artırır."
+  wisdom:
+    name: "ʙɪʟɢᴇʟɪᴋ"
+    desc: "<aqua>Mananızı</aqua> ve <white>deneyim kazancınızı</white> artırır, örs maliyetini de düşürür."
+  toughness:
+    name: "ᴅᴀʏᴀɴıᴋʟıʟıᴋ"
+    desc: "<white>Aldığınız hasarı</white> azaltır."
+  crit_chance:
+    name: "ᴋʀɪᴛɪᴋ şᴀɴsı"
+    desc: "<white>Kritik vuruş</white> olasılığınızdır."
+  crit_damage:
+    name: "ᴋʀɪᴛɪᴋ ʜᴀsᴀʀı"
+    desc: "<white>Kritik vuruş</white> ek hasarınızdır."
+  speed:
+    name: "ʜıᴢ"
+    desc: "<white>Yürüme ve koşma</white> hızınızı artırır."
+traits:
+  attack_damage:
+    name: "sᴀʟᴅıʀı ʜᴀsᴀʀı"
+  hp:
+    name: "ᴄᴀɴ"
+  saturation_regen:
+    name: "ᴅᴏʏɢᴜɴʟᴜᴋ ʏᴇɴɪʟᴇɴᴍᴇsɪ"
+  hunger_regen:
+    name: "ᴀçʟıᴋ ʏᴇɴɪʟᴇɴᴍᴇsɪ"
+  mana_regen:
+    name: "ᴍᴀɴᴀ ʏᴇɴɪʟᴇɴᴍᴇsɪ"
+  luck:
+    name: "şᴀɴs değeri"
+  double_drop:
+    name: "çɪғᴛ ɢᴀɴɪᴍᴇᴛ"
+  experience_bonus:
+    name: "ᴅᴇɴᴇʏɪᴍ ʙᴏɴᴜsᴜ"
+  anvil_discount:
+    name: "öʀs ɪɴᴅɪʀɪᴍɪ"
+  max_mana:
+    name: "ᴍᴀᴋsɪᴍᴜᴍ ᴍᴀɴᴀ"
+  damage_reduction:
+    name: "ʜᴀsᴀʀ ᴀᴢᴀʟᴛᴍᴀ"
+  crit_chance:
+    name: "ᴋʀɪᴛɪᴋ şᴀɴsı"
+  crit_damage:
+    name: "ᴋʀɪᴛɪᴋ ʜᴀsᴀʀı"
+  movement_speed:
+    name: "ʜᴀʀᴇᴋᴇᴛ ʜıᴢı"
+  farming_luck:
+    name: "çɪғᴛçɪʟɪᴋ şᴀɴsı"
+  foraging_luck:
+    name: "ᴏʀᴍᴀɴᴄıʟıᴋ şᴀɴsı"
+  mining_luck:
+    name: "ᴍᴀᴅᴇɴᴄɪʟɪᴋ şᴀɴsı"
+  excavation_luck:
+    name: "ᴋᴀᴢı şᴀɴsı"
+  fishing_luck:
+    name: "ʙᴀʟıᴋçıʟıᴋ şᴀɴsı"
+ui:
+  maxed: "Maksimum"
+units:
+  mana: "Mana"
+  hp: "Can"
+  xp: "XP"
+file_version: 32

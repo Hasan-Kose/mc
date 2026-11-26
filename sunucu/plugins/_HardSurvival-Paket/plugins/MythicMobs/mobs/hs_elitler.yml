@@ -1,0 +1,168 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ ELİT YARATIKLAR
+#  Seviye = spawn'a uzaklık / 400 (config-mobs.yml). Ödül = taban + seviye ✧; Ruh ve Parça devredilemez.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+hs_gece_avcisi:
+  Type: ZOMBIE
+  Display: '&#FF6B6B☠ Gece Avcısı &7[<caster.level>]'
+  Health: 60
+  Damage: 8
+  Armor: 6
+  Faction: hs_gece
+  Options:
+    MovementSpeed: 0.27
+    FollowRange: 32
+    KnockbackResistance: 0.4
+    PreventSunburn: false
+    PreventOtherDrops: true
+    PreventItemPickup: true
+    Despawn: true
+  Equipment:
+  - IRON_HELMET HEAD
+  - IRON_SWORD HAND
+  Skills:
+  - 'skill{s=hs_avci_sicrama} @target ~onTimer:80'
+  - 'potion{type=SLOWNESS;duration=40;level=0} @target ~onAttack 0.3'
+  - 'skill{s=hs_olum_efekt} @self ~onDeath'
+  - 'command{c="souls give <trigger.name> <caster.level>"} @trigger ~onDeath'
+  Drops:
+  - 'cmd{cmd="souls give <trigger.name> 3"} 1'
+  - 'cmd{cmd="parca give <trigger.name> 1"} 0.03'
+  - ROTTEN_FLESH 1-2 0.6
+hs_kemik_okcu:
+  Type: SKELETON
+  Display: '&#FF6B6B➶ Kemik Okçu &7[<caster.level>]'
+  Health: 45
+  Damage: 6
+  Armor: 4
+  Faction: hs_gece
+  Options:
+    MovementSpeed: 0.26
+    FollowRange: 28
+    PreventOtherDrops: true
+    PreventItemPickup: true
+  Equipment:
+  - BOW HAND
+  - CHAINMAIL_HELMET HEAD
+  Skills:
+  - 'skill{s=hs_okcu_yagmur} @target ~onTimer:160'
+  - 'skill{s=hs_olum_efekt} @self ~onDeath'
+  - 'command{c="souls give <trigger.name> <caster.level>"} @trigger ~onDeath'
+  Drops:
+  - 'cmd{cmd="souls give <trigger.name> 3"} 1'
+  - 'cmd{cmd="parca give <trigger.name> 1"} 0.03'
+  - ARROW 2-5 0.8
+  - BONE 1-2 0.6
+hs_magara_dokumacisi:
+  Type: SPIDER
+  Display: '&#FF6B6B✺ Mağara Dokumacısı &7[<caster.level>]'
+  Health: 50
+  Damage: 7
+  Faction: hs_gece
+  Options:
+    MovementSpeed: 0.32
+    FollowRange: 24
+    PreventOtherDrops: true
+  Skills:
+  - 'potion{type=POISON;duration=60;level=0} @target ~onAttack 0.35'
+  - 'skill{s=hs_dokumaci_ag} @target ~onTimer:120'
+  - 'skill{s=hs_olum_efekt} @self ~onDeath'
+  - 'command{c="souls give <trigger.name> <caster.level>"} @trigger ~onDeath'
+  Drops:
+  - 'cmd{cmd="souls give <trigger.name> 2"} 1'
+  - 'cmd{cmd="parca give <trigger.name> 1"} 0.025'
+  - STRING 1-3 0.8
+  - SPIDER_EYE 1 0.3
+hs_kul_muhafiz:
+  Type: WITHER_SKELETON
+  Display: '&#FF6B6B♨ Kül Muhafız &7[<caster.level>]'
+  Health: 120
+  Damage: 14
+  Armor: 8
+  Faction: hs_gece
+  Options:
+    MovementSpeed: 0.28
+    FollowRange: 32
+    KnockbackResistance: 0.6
+    PreventOtherDrops: true
+  Equipment:
+  - STONE_SWORD HAND
+  - NETHERITE_HELMET HEAD
+  DamageModifiers:
+  - FIRE 0
+  - FIRE_TICK 0
+  - LAVA 0
+  Skills:
+  - 'skill{s=hs_kul_aura} @self ~onTimer:60'
+  - 'potion{type=WITHER;duration=60;level=0} @target ~onAttack 0.4'
+  - 'skill{s=hs_olum_efekt} @self ~onDeath'
+  - 'command{c="souls give <trigger.name> <caster.level>"} @trigger ~onDeath'
+  Drops:
+  - 'cmd{cmd="souls give <trigger.name> 6"} 1'
+  - 'cmd{cmd="parca give <trigger.name> 1"} 0.06'
+  - COAL 1-2 0.5
+hs_hiclik_gezgini:
+  Type: ENDERMAN
+  Display: '&#FF6B6B◎ Hiçlik Gezgini &7[<caster.level>]'
+  Health: 140
+  Damage: 16
+  Faction: hs_gece
+  Options:
+    MovementSpeed: 0.32
+    FollowRange: 40
+    PreventOtherDrops: true
+    PreventTeleport: true
+  Skills:
+  - 'skill{s=hs_hiclik_arkadan} @target ~onTimer:140'
+  - 'skill{s=hs_olum_efekt} @self ~onDeath'
+  - 'command{c="souls give <trigger.name> <caster.level>"} @trigger ~onDeath'
+  Drops:
+  - 'cmd{cmd="souls give <trigger.name> 8"} 1'
+  - 'cmd{cmd="parca give <trigger.name> 1"} 0.08'
+  - ENDER_PEARL 1 0.4
+hs_curuk_lord:
+  Type: HUSK
+  Display: '&#FF6B6B♛ Çürük Lord &7[<caster.level>]'
+  Health: 900
+  Damage: 18
+  Armor: 12
+  Faction: hs_gece
+  Modules:
+    ThreatTables: true
+  BossBar:
+    Enabled: true
+    Title: '&#FF6B6B♛ Çürük Lord'
+    Range: 48
+    Color: RED
+    Style: SEGMENTED_10
+    CreateFog: true
+    DarkenSky: true
+  Options:
+    MovementSpeed: 0.25
+    FollowRange: 48
+    KnockbackResistance: 0.9
+    PreventOtherDrops: true
+    Despawn: false
+    Persistent: true
+  Equipment:
+  - NETHERITE_AXE HAND
+  - IRON_CHESTPLATE CHEST
+  Skills:
+  - 'message{m="&r            &8&m                                                     "} @PlayersInRadius{r=60} ~onSpawn'
+  - 'message{m="&r                             &#FF6B6B&lçüʀüᴋ ʟᴏʀᴅ"} @PlayersInRadius{r=60} ~onSpawn'
+  - 'message{m="&r               &7Gecenin içinden Çürük Lord yükseldi."} @PlayersInRadius{r=60} ~onSpawn'
+  - 'message{m="&r              &7Eşyalarınızı toplayıp savaşa hazırlanın."} @PlayersInRadius{r=60} ~onSpawn'
+  - 'message{m="&r            &8&m                                                     "} @PlayersInRadius{r=60} ~onSpawn'
+  - 'skill{s=hs_lord_dalga} @self ~onTimer:200'
+  - 'skill{s=hs_lord_cagri} @self ~onDamaged 0.08'
+  - 'skill{s=hs_avci_sicrama} @target ~onTimer:100'
+  - 'skill{s=hs_olum_efekt} @self ~onDeath'
+  - 'command{c="souls give <trigger.name> <caster.level>"} @trigger ~onDeath'
+  - 'message{m="&r&8▸ &f<trigger.name> Çürük Lord''u alt etti. &8(&#5CFF8A✔&8)"} @PlayersInRadius{r=80} ~onDeath'
+  Drops:
+  - 'cmd{cmd="souls give <trigger.name> 120"} 1'
+  - 'cmd{cmd="parca give <trigger.name> 2"} 1'
+  - 'cmd{cmd="parca give <trigger.name> 1"} 0.5'
+  - DIAMOND 1-2 0.35

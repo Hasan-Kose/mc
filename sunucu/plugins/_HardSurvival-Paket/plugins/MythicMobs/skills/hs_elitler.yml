@@ -1,0 +1,69 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ ELİT YETENEKLERİ
+#  Her yetenek: uyarı (ses/partikül) + kısa gecikme + etki.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+hs_avci_sicrama:
+  Cooldown: 4
+  Conditions:
+  - 'targetwithin{d=12} true'
+  - 'targetwithin{d=3} false'
+  Skills:
+  - 'sound{s=entity.zombie.ambient;p=0.6;v=1} @self'
+  - 'particles{p=smoke;a=12;hs=0.3;vs=0.2;speed=0.02} @self'
+  - delay 10
+  - 'leap{velocity=110;noise=0} @target'
+hs_okcu_yagmur:
+  Cooldown: 8
+  Conditions:
+  - 'targetwithin{d=24} true'
+  Skills:
+  - 'sound{s=entity.skeleton.ambient;p=0.7;v=1} @self'
+  - 'particles{p=crit;a=20;hs=0.4;vs=0.4;speed=0.1} @self'
+  - delay 15
+  - 'arrowvolley{amount=6;spread=18;velocity=12;fireTicks=0;removeDelay=100} @target'
+hs_dokumaci_ag:
+  Cooldown: 6
+  Conditions:
+  - 'targetwithin{d=10} true'
+  Skills:
+  - 'sound{s=entity.spider.ambient;p=0.5;v=1} @self'
+  - delay 8
+  - 'particles{p=item;material=COBWEB;a=25;hs=0.6;vs=0.3} @target'
+  - 'potion{type=SLOWNESS;duration=50;level=2} @target'
+hs_kul_aura:
+  Skills:
+  - 'particles{p=flame;a=18;hs=1.6;vs=0.2;speed=0.01} @self'
+  - 'ignite{ticks=40} @PlayersInRadius{r=2.5}'
+hs_hiclik_arkadan:
+  Cooldown: 7
+  Conditions:
+  - 'targetwithin{d=24} true'
+  Skills:
+  - 'sound{s=entity.enderman.stare;p=1.2;v=0.8} @target'
+  - 'particles{p=portal;a=40;hs=0.5;vs=1} @self'
+  - delay 20
+  - 'teleport{spreadh=2;spreadv=0} @target'
+  - 'potion{type=BLINDNESS;duration=30;level=0} @target'
+  - 'damage{amount=6} @target'
+hs_lord_dalga:
+  Cooldown: 10
+  Skills:
+  - 'sound{s=entity.ravager.roar;p=0.6;v=1.2} @self'
+  - 'particles{p=campfire_cosy_smoke;a=40;hs=3;vs=0.1;speed=0.02} @self'
+  - delay 25
+  - 'damage{amount=10} @PlayersInRadius{r=6}'
+  - 'throw{velocity=8;velocityY=4} @PlayersInRadius{r=6}'
+  - 'particles{p=explosion;a=4;hs=2;vs=0.2} @self'
+hs_lord_cagri:
+  Cooldown: 25
+  Conditions:
+  - 'healthpercent{p=<50%} true'
+  Skills:
+  - 'message{m="&r&8▸ &#FF6B6B♛ &fÇürük Lord hizmetkârlarını çağırıyor! &8(&#FFA94D⚠&8)"} @PlayersInRadius{r=40}'
+  - 'summon{type=hs_gece_avcisi;amount=2;radius=4} @self'
+hs_olum_efekt:
+  Skills:
+  - 'particles{p=soul;a=20;hs=0.4;vs=0.6;speed=0.04} @self'
+  - 'sound{s=particle.soul_escape;p=1;v=1} @self'

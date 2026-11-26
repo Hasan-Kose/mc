@@ -1,0 +1,59 @@
+menu_title: '&f七七七七七七七七七七七七七'
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'baits':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 10
+      - 11
+      - 12
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#5ec946&lʏᴇᴍ ᴅüᴋᴋᴀɴı'
+    lore:
+      - '@@ Oltanıza uyguladığınız yemler daha nadir balıkları yakalama şansınızı artırır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴅüᴋᴋᴀɴ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Çeşit &8› &#FF77FF5 &ffarklı yem satılır.'
+      - '&r&8▸ &7Örnek &8› &fAbyssal Shard, Gilded Scale.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fYem dükkânını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] fishing_baits'
+
+  'fishes':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 14
+      - 15
+      - 16
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#5CC8FF&lʙᴀʟıᴋ ᴅüᴋᴋᴀɴı'
+    lore:
+      - '@@ Yakaladığınız özel balıkları burada satar, karşılığında hesabınıza akçe eklenir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴅüᴋᴋᴀɴ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Satış &8› &fBalıkları dükkân ekranına bırakın.'
+      - '&r&8▸ &7Ödeme &8› &fTutar anında akçe olarak yatırılır.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fBalık dükkânını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[player] emf shop'

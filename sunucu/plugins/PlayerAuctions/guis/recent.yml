@@ -1,0 +1,189 @@
+# PlayerAuctions by Olzie-12
+# https://www.spigotmc.org/resources/83073
+# We also have a discord server for help: https://olziedev.com/discord or check docs https://docs.olziedev.com/projects/playerauctions
+# Also if you find any bugs be happy to report them I will fix them :)
+# Made with love
+
+recent:
+  # Should you enable a recent gui?
+  enabled: false
+  # What is the name of the gui?
+  name: "recent"
+  # The title of the gui (Can use color codes)
+  title: "&8&lSon İşlemler &8› &8[type] &8(&8[page]/[pages]&8)"
+  # What is the size of this GUI? (multiples of 9 can only go up to 54)
+  size: 54
+  # What are the actions when this menu is opened up?
+  open-actions: []
+  # What are the actions when this menu is closed?
+  close-actions: []
+  # What are the max auctions that are shown in the GUI? (If it reaches the max it will delete the first one every time)
+  # Set to -1 to disable.
+  max-auctions: 45
+  # What are the names of the recent types?
+  types-name:
+    BOUGHT: "Satın Alınan" # Successfully bought
+    SOLD: "Satılan" # Successfully sold
+    AUCTIONED: "İlana Çıkarılan" # Just auctioned to the auction house.
+  # Should the page items be removed if there is page for that button. E.g. you're on page 0, it won't show the previous item.
+  # You can also put an item where this page item is, and it'll only show if the page item isn't there.
+  show-needed-page-items: false
+  # Should the GUI cycle through pages even if there isn't a page in that direction? E.g. if you're on the last page, and you click next, it will go to the first page.
+  cycle-through-pages: false
+  # What are the blacklisted slots that auctions will not appear in the GUI?
+  # This is useful if you want to add empty slots in the middle of the GUI instead of having an item there instead.
+  blacklisted-slots: ["48", "50"]
+  # Should admins with pa.admin.collectrecent be able to collect the item from the recent guis by holding shift and right-clicking the item?
+  # This is recommended to keep disabled as it can encourage duping and does not remove the item from the recent auctions, so if you collect it, it will still be in the recent auctions and can be collected again.
+  # But you may enable this temporary if you need to collect an item for a player that has been lost due to a bug or something.
+  # If you enable this, Olzie, the plugin author, will not be responsible for any duping that may occur from this, so be careful.
+  admin-collect-dupe: false
+
+  # Searching for auctions through the GUI
+  search:
+    # Should the feature be enabled?
+    # You will need ProtocolLib for this to work.
+    enabled: true
+    # What is the title for the inventory?
+    title: "&8&lArama &8› &8[search] &8(&8[page]/[pages]&8)"
+    # What are the premade lines in the sign? %search% is the variable they have to enter the auction in.
+    lines:
+      - "%search%"
+      - "----------------"
+      - "Aranacak metni"
+      - "giriniz."
+    # This is the sign material that will be used for the search. This is only allowed to be a sign.
+    material: OAK_SIGN
+
+    dialog:
+      title: "Arama"
+      message: "Lütfen eşya adı, satıcı adı veya ilan numarasıyla arama yapınız."
+      input-title: "Metin giriniz"
+      confirm-button: "Ara"
+      cancel-button: "İptal"
+
+      item:
+        material: OAK_SIGN
+        data: 0
+        name: "{#33EEBB}&lɪʟᴀɴ ᴀʀᴀ"
+        lore:
+          - "&r&8· &7Pazardaki ilanlar arasında satıcı adı, eşya"
+          - "&r&8· &7adı veya ilan numarasıyla arama yaparsınız."
+          - " "
+          - "&r&8❖ {#33EEBB}&lᴀʀᴀᴍᴀ öʟçüᴛʟᴇʀɪ"
+          - "&r&8▸ &fSatıcının tam oyuncu adıyla arayabilirsiniz."
+          - "&r&8▸ &fEşyanın adı veya türüyle arayabilirsiniz."
+          - "&r&8▸ &fİlan numarasıyla doğrudan ulaşabilirsiniz."
+          - " "
+          - "&r{#5CFF8A}➥ &fArama yapmak için {#FFD84D}sol tıklayın&7."
+        slot: 45
+        amount: 1
+        glowing: false
+
+  icon:
+    price-per-item: "&r&8▸ &7Birim Fiyat &8› {#FFC94D}[price_item] ⛃ &fakçe tanesi için ödenir."
+    none-price-per-item: ""
+    enchants-entry: "&r&8▸ {#33EEBB}[enchant] &f[level]\n"
+    no-enchants-entry: "&r&8▸ &fBüyü bulunmaz."
+
+    item-flags:
+      - "HIDE_ATTRIBUTES"
+    lore-bought:
+      - "[lore]"
+      - " "
+      - "&r&8▸ &7İlan No &8› {#FF77FF}#[id] &fnumaralı kayıt."
+      - "&r&8▸ &7Satıcı &8› &f[seller] adlı oyuncu."
+      - "&r&8▸ &7Miktar &8› {#FF77FF}[amount] &fadet eşya."
+      - "&r&8▸ &7Fiyat &8› {#FFC94D}[price] ⛃ &fakçe."
+      - "[price_item]"
+      - "&r&8▸ &7Alış &8› &f[date] tarihinde gerçekleşti."
+      - " "
+      - "&r{#33EEBB}➥ &fKayıttan kaldırmak için {#FFD84D}sol tıklayın&7."
+      - "[preview]"
+
+    lore-sold:
+      - "[lore]"
+      - " "
+      - "&r&8▸ &7İlan No &8› {#FF77FF}#[id] &fnumaralı kayıt."
+      - "&r&8▸ &7Alıcı &8› &f[seller] adlı oyuncu."
+      - "&r&8▸ &7Miktar &8› {#FF77FF}[amount] &fadet eşya."
+      - "&r&8▸ &7Fiyat &8› {#FFC94D}[price] ⛃ &fakçe."
+      - "[price_item]"
+      - "&r&8▸ &7Satış &8› &f[date] tarihinde gerçekleşti."
+      - " "
+      - "&r{#33EEBB}➥ &fKayıttan kaldırmak için {#FFD84D}sol tıklayın&7."
+      - "[preview]"
+
+    lore-auctioned:
+      - "[lore]"
+      - " "
+      - "&r&8▸ &7İlan No &8› {#FF77FF}#[id] &fnumaralı kayıt."
+      - "&r&8▸ &7Satıcı &8› &f[seller] adlı oyuncu."
+      - "&r&8▸ &7Miktar &8› {#FF77FF}[amount] &fadet eşya."
+      - "&r&8▸ &7Fiyat &8› {#FFC94D}[price] ⛃ &fakçe."
+      - "[price_item]"
+      - "&r&8▸ &7İlan &8› &f[date] tarihinde gerçekleşti."
+      - " "
+      - "&r{#33EEBB}➥ &fKayıttan kaldırmak için {#FFD84D}sol tıklayın&7."
+      - "[preview]"
+    # What are the commands that are ran when a player clicks on an auction?
+    commands: []
+
+  clickable-items:
+    next-page:
+      name: "{#33EEBB}&lsᴏɴʀᴀᴋɪ sᴀʏғᴀ →"
+      material: ARROW
+      data: 0
+      lore:
+        - "&r&8· &7Bir sonraki ilan sayfasına geçersiniz."
+      slot: 50
+      amount: 1
+      glowing: false
+    previous-page:
+      name: "{#33EEBB}&l← öɴᴄᴇᴋɪ sᴀʏғᴀ"
+      material: BARRIER
+      data: 0
+      lore:
+        - "&r&8· &7Bir önceki ilan sayfasına dönersiniz."
+      slot: 48
+      amount: 1
+      glowing: false
+    menu:
+      name: "{#33EEBB}&lɢᴇʀɪ ᴅöɴ"
+      material: BOOK
+      data: 0
+      lore:
+        - "&r&8· &7Pazarın ana menüsüne geri dönersiniz."
+      slot: 49
+      amount: 1
+      glowing: false
+
+  items:
+    1:
+      # This is the name of the item.
+      name: " "
+      # This is the item material. To disable set this to AIR
+      material: LIGHT_BLUE_STAINED_GLASS_PANE
+      # This is the data item
+      data: 3
+      # You can add lores!
+      # lore:
+      #   - "&bThis is a pane."
+      slot: [45, 47, 51, 53]
+      # What is the stack amount?
+      amount: 1
+      # commands that will be executed on click.
+      # [server] means the command is executed as the console
+      # [player] means the command is executed as the player
+      # commands:
+      #   - "[server] msg %player% you clicked this item!"
+      glowing: false
+      # These only work if the skull is a PLAYER_HEAD and the data is 3!
+      #texture: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTZmOGFmYjI3YmFmYzc3YzJiODI1OTljMmY3YjhmMWY2ODMxMGU2YWE5MDRmMDUxYjA3YWIxYzJiNmIifX19 - Skull texture
+      #owner: Glass - Skull owner
+    2:
+      name: " "
+      material: YELLOW_STAINED_GLASS_PANE
+      data: 4
+      slot: [46, 52]
+      amount: 1

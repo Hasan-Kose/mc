@@ -1,0 +1,27 @@
+# Configuration for the Main Menu GUI, shown when /emf applybaits is used.
+
+title: <bold><dark_blue>Yem Tak
+layout:
+- bbbbbbbbb
+- bbbbbbbbb
+- bbbbbbbbb
+- '    x   '
+filler: gray_stained_glass_pane
+# The character to use for the bait slots.
+bait-character: b
+
+exit:
+  item:
+    material: pufferfish
+    displayname: <red>Çıkış
+    lore:
+    - <yellow>Menüyü kapatmak için tıklayın.
+  glowing: true
+  character: x
+  click-action: full-exit
+  lore:
+  - <yellow>Menüyü kapatmak için tıklayın.
+
+# ATTENTION ATTENTION ATTENTION
+# DO NOT EDIT THIS VALUE OR THINGS WILL BREAK!!!
+version: 1

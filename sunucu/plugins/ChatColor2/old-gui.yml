@@ -1,0 +1,323 @@
+# Menü Yapılandırma Rehberi
+#
+# NOT: Tüm materyaller 1.16 materyali olmalıdır. Diğer sürümlerin
+#      materyallerine otomatik olarak dönüştürülür.
+#
+#      1.16 materyalleri için:
+#       https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+#
+# NOT: COLOR öğeleri bir rengi, MODIFIER öğeleri bir biçimi temsil eder,
+#      INVENTORY öğeleri ise başka bir envantere bağlanır.
+#
+# NOT: Envanterle ilgili tüm mesajlar yer tutucu olarak kullanılabilir,
+#      örneğin %gui-available%.
+#
+# NOT: color-unavailable, modifier-unavailable, modifier-inactive ve modifier-active
+#      gerekmiyorsa tamamen çıkarılabilir.
+#
+# NOT: Menü oluşturmak için gereken her şey bu biçimde yer alır, lütfen dikkatle okuyun.
+#
+# <envanter adı>:
+#   title: [envanter başlığı (renk desteklenir), başlıklar benzersiz OLMALIDIR]
+#   size: [9'un katı olmalıdır]
+#
+#   color-unavailable: <- Oyuncunun bir renk için yetkisi yoksa gösterilen eşya.
+#     lore: [eşya açıklaması]
+#     material: [eşya materyali]
+#
+#   modifier-unavailable: <- Oyuncunun bir biçim için yetkisi yoksa gösterilen eşya.
+#     lore: [eşya açıklaması]
+#     material: [eşya materyali]
+#
+#   color-active: <- Renk seçiliyse renk eşyasına eklenen açıklama.
+#     lore: [eşya açıklaması]
+#
+#   color-inactive: <- Renk seçili değilse renk eşyasına eklenen açıklama.
+#     lore: [eşya açıklaması]
+#
+#   modifier-inactive: <- Biçim kullanımda değilse gösterilen eşya.
+#     lore: [eşya açıklaması]
+#     material: [eşya materyali]
+#
+#   modifier-active: <- Biçim kullanımdaysa gösterilen eşya.
+#     lore: [eşya açıklaması]
+#     material: [eşya materyali]
+#
+#   items:
+#     <yuva numarası>:
+#       type: [COLOR / MODIFIER / INVENTORY]
+#       data: [renk karakteri / biçim karakteri / envanter adı]
+#       name: [eşya adı (renk desteklenir)]
+#       material: [eşya materyali (1.16 materyali OLMALI!) yalnızca renk ve envanter öğeleri için]
+#
+#     <yuva numarası>: ...
+#
+# <envanter adı>: ...
+#
+
+# "main" adında bir envanter OLMALIDIR. Eklenti ilk olarak bunu açar.
+main:
+  title: '&9ʀᴇɴᴋ ꜱᴇçɪᴄɪ'
+  size: 36
+  
+  color-unavailable:
+    lore:
+    - '&cᴋᴜʟʟᴀɴıʟᴀᴍᴀᴢ'
+    material: BARRIER
+  
+  modifier-unavailable:
+    lore:
+    - '&cᴋᴜʟʟᴀɴıʟᴀᴍᴀᴢ'
+    material: RED_DYE
+  
+  color-active:
+    lore:
+    - '&aꜱᴇçɪʟɪ'
+  
+  color-inactive:
+    lore:
+    - '&eꜱᴇçᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ'
+  
+  modifier-inactive:
+    lore:
+    - '&7ᴅᴇᴠʀᴇ ᴅışı'
+    - '&eᴅᴇğɪşᴛɪʀᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ'
+    material: GRAY_DYE
+  
+  modifier-active:
+    lore:
+    - '&aᴇᴛᴋɪɴ'
+    material: LIME_DYE
+  
+  hex-colors-not-supported:
+    lore:
+    - '&cʜᴇx ʀᴇɴᴋʟᴇʀ ʏᴀʟɴıᴢᴄᴀ 1.16+ ꜱüʀüᴍʟᴇʀᴅᴇ ᴅᴇꜱᴛᴇᴋʟᴇɴɪʀ.'
+    material: BARRIER
+  
+  items:
+    '0':
+      type: COLOR
+      data: 0
+      name: '&0ꜱɪʏᴀʜ'
+      material: BLACK_STAINED_GLASS_PANE
+    
+    '1':
+      type: COLOR
+      data: 1
+      name: '&1ᴋᴏʏᴜ ᴍᴀᴠɪ'
+      material: BLUE_STAINED_GLASS_PANE
+    
+    '2':
+      type: COLOR
+      data: 2
+      name: '&2ᴋᴏʏᴜ ʏᴇşɪʟ'
+      material: GREEN_STAINED_GLASS_PANE
+    
+    '3':
+      type: COLOR
+      data: 3
+      name: '&3ᴋᴏʏᴜ ᴛᴜʀᴋᴜᴀᴢ'
+      material: CYAN_STAINED_GLASS_PANE
+    
+    '4':
+      type: COLOR
+      data: 4
+      name: '&4ᴋᴏʏᴜ ᴋıʀᴍıᴢı'
+      material: RED_STAINED_GLASS_PANE
+    
+    '5':
+      type: COLOR
+      data: 5
+      name: '&5ᴋᴏʏᴜ ᴍᴏʀ'
+      material: PURPLE_STAINED_GLASS_PANE
+    
+    '6':
+      type: COLOR
+      data: 6
+      name: '&6ᴀʟᴛıɴ'
+      material: ORANGE_STAINED_GLASS_PANE
+    
+    '7':
+      type: COLOR
+      data: 7
+      name: '&7ɢʀɪ'
+      material: LIGHT_GRAY_STAINED_GLASS_PANE
+    
+    '8':
+      type: COLOR
+      data: 8
+      name: '&8ᴋᴏʏᴜ ɢʀɪ'
+      material: GRAY_STAINED_GLASS_PANE
+    
+    '10':
+      type: COLOR
+      data: 9
+      name: '&9ᴍᴀᴠɪ'
+      material: BLUE_STAINED_GLASS_PANE
+    
+    '11':
+      type: COLOR
+      data: a
+      name: '&aʏᴇşɪʟ'
+      material: LIME_STAINED_GLASS_PANE
+    
+    '12':
+      type: COLOR
+      data: b
+      name: '&bᴛᴜʀᴋᴜᴀᴢ'
+      material: LIGHT_BLUE_STAINED_GLASS_PANE
+    
+    '13':
+      type: COLOR
+      data: c
+      name: '&cᴋıʀᴍıᴢı'
+      material: PINK_STAINED_GLASS_PANE
+    
+    '14':
+      type: COLOR
+      data: d
+      name: '&dᴀçıᴋ ᴍᴏʀ'
+      material: MAGENTA_STAINED_GLASS_PANE
+    
+    '15':
+      type: COLOR
+      data: e
+      name: '&eꜱᴀʀı'
+      material: YELLOW_STAINED_GLASS_PANE
+    
+    '16':
+      type: COLOR
+      data: f
+      name: '&fʙᴇʏᴀᴢ'
+      material: WHITE_STAINED_GLASS_PANE
+    
+    '27':
+      type: INVENTORY
+      data: custom
+      name: '&6öᴢᴇʟ ʀᴇɴᴋʟᴇʀɪ ɢöꜱᴛᴇʀ'
+      material: GOLD_BLOCK
+    
+    '29':
+      type: MODIFIER
+      data: k
+      name: '&e&kM&eᴋᴀʀışıᴋ&e&kM'
+    
+    '30':
+      type: MODIFIER
+      data: l
+      name: '&e&lᴋᴀʟıɴ'
+    
+    '31':
+      type: MODIFIER
+      data: m
+      name: '&e&müꜱᴛü çɪᴢɪʟɪ'
+    
+    '32':
+      type: MODIFIER
+      data: n
+      name: '&e&nᴀʟᴛı çɪᴢɪʟɪ'
+    
+    '33':
+      type: MODIFIER
+      data: o
+      name: '&e&oᴇğɪᴋ'
+    
+    '35':
+      type: INVENTORY
+      data: hex
+      name: '&bʜᴇx ʀᴇɴᴋʟᴇʀɪ ɢöꜱᴛᴇʀ'
+      material: DIAMOND_BLOCK
+
+hex:
+  title: '&9ʜᴇx ʀᴇɴᴋʟᴇʀ'
+  size: 36
+  
+  items:
+    '10':
+      type: COLOR
+      data: '#FFFFFF'
+      name: '&#FFFFFFʙᴇʏᴀᴢ'
+      material: WHITE_STAINED_GLASS_PANE
+    
+    '11':
+      type: COLOR
+      data: '#F2F2F2'
+      name: '&#F2F2F2ᴀçıᴋ ɢʀɪ 1'
+      material: LIGHT_GRAY_STAINED_GLASS_PANE
+    
+    '12':
+      type: COLOR
+      data: '#E6E6E6'
+      name: '&#E6E6E6ᴀçıᴋ ɢʀɪ 2'
+      material: LIGHT_GRAY_STAINED_GLASS_PANE
+    
+    '13':
+      type: COLOR
+      data: '#D9D9D9'
+      name: '&#D9D9D9ᴀçıᴋ ɢʀɪ 3'
+      material: LIGHT_GRAY_STAINED_GLASS_PANE
+    
+    '14':
+      type: COLOR
+      data: '#BFBFBF'
+      name: '&#BFBFBFɢʀɪ 1'
+      material: GRAY_STAINED_GLASS_PANE
+    
+    '15':
+      type: COLOR
+      data: '#A6A6A6'
+      name: '&#A6A6A6ɢʀɪ 2'
+      material: GRAY_STAINED_GLASS_PANE
+    
+    '16':
+      type: COLOR
+      data: '#8C8C8C'
+      name: '&#8C8C8Cɢʀɪ 3'
+      material: GRAY_STAINED_GLASS_PANE
+    
+    '21':
+      type: COLOR
+      data: '#666666'
+      name: '&#666666ᴋᴏʏᴜ ɢʀɪ 1'
+      material: BLACK_STAINED_GLASS_PANE
+    
+    '22':
+      type: COLOR
+      data: '#4D4D4D'
+      name: '&#4D4D4Dᴋᴏʏᴜ ɢʀɪ 2'
+      material: BLACK_STAINED_GLASS_PANE
+    
+    '23':
+      type: COLOR
+      data: '#333333'
+      name: '&#333333ᴋᴏʏᴜ ɢʀɪ 3'
+      material: BLACK_STAINED_GLASS_PANE
+    
+    '35':
+      type: INVENTORY
+      data: main
+      name: '&bɴᴏʀᴍᴀʟ ʀᴇɴᴋʟᴇʀɪ ɢöꜱᴛᴇʀ'
+      material: GOLD_BLOCK
+
+custom:
+  title: '&9öᴢᴇʟ ʀᴇɴᴋʟᴇʀ'
+  size: 36
+  
+  items:
+    '12':
+      type: COLOR
+      data: '%bright-rainbow'
+      name: '&aᴘ&bᴀ&cʀ&dʟ&eᴀ&aᴋ &bɢ&cö&dᴋ&eᴋ&aᴜ&bş&cᴀ&dğ&eı'
+      material: GLASS
+    
+    '14':
+      type: COLOR
+      data: '%blue-rainbow'
+      name: '&#0000ffᴍ&#0066ffᴀ&#3399ffᴠ&#66ccffɪ &#0000ffɢ&#0066ffö&#3399ffᴋ&#66ccffᴋ&#0000ffᴜ&#0066ffş&#3399ffᴀ&#66ccffğ&#0000ffı'
+      material: BLUE_STAINED_GLASS
+    
+    '35':
+      type: INVENTORY
+      data: main
+      name: '&bɴᴏʀᴍᴀʟ ʀᴇɴᴋʟᴇʀɪ ɢöꜱᴛᴇʀ'
+      material: DIAMOND_BLOCK

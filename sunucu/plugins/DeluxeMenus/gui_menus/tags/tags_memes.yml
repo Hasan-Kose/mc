@@ -1,0 +1,1064 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'tags_1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fYazı etiketlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] tags_texts_1"
+
+  'tags_2':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fBayrak etiketlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] tags_flags_1"
+
+  'tags_3':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fMim etiketlerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+
+
+#Tags
+  'tags_toggle_1':
+    material: PAPER
+    model_data: 220
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʙᴇʟᴜɢᴀ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF12.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.beluga
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set beluga"
+      - "[close]"
+  'tags_purchase_1':
+    material: PAPER
+    model_data: 220
+    amount: 1
+    slot: 19
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʙᴇʟᴜɢᴀ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF12.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 12000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.beluga true"
+      - "[console] eco take %player_name% 12000"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_2':
+    material: PAPER
+    model_data: 221
+    amount: 1
+    slot: 20
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʙʀᴜʜ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF8.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.bruh
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set bruh"
+      - "[close]"
+  'tags_purchase_2':
+    material: PAPER
+    model_data: 221
+    amount: 1
+    slot: 20
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lʙʀᴜʜ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF8.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 8000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.bruh true"
+      - "[console] eco take %player_name% 8000"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_3':
+    material: PAPER
+    model_data: 222
+    amount: 1
+    slot: 21
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴄᴀᴛ ᴏᴋᴀʏ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.cat_ok
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set cat_ok"
+      - "[close]"
+  'tags_purchase_3':
+    material: PAPER
+    model_data: 222
+    amount: 1
+    slot: 21
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴄᴀᴛ ᴏᴋᴀʏ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF15.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 15000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.cat_ok true"
+      - "[console] eco take %player_name% 15000"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_4':
+    material: PAPER
+    model_data: 223
+    amount: 1
+    slot: 22
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&l[ғ]'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF8.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.f
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set f"
+      - "[close]"
+  'tags_purchase_4':
+    material: PAPER
+    model_data: 223
+    amount: 1
+    slot: 22
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&l[ғ]'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF8.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 8500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.f true"
+      - "[console] eco take %player_name% 8500"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_5':
+    material: PAPER
+    model_data: 224
+    amount: 1
+    slot: 23
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴀᴅ ʜᴀᴍsᴛᴇʀ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF14.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.hamster
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set hamster"
+      - "[close]"
+  'tags_purchase_5':
+    material: PAPER
+    model_data: 224
+    amount: 1
+    slot: 23
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴀᴅ ʜᴀᴍsᴛᴇʀ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF14.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 14000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.hamster true"
+      - "[console] eco take %player_name% 14000"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_6':
+    material: PAPER
+    model_data: 225
+    amount: 1
+    slot: 24
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lKekw'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF150 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.kekw
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set kekw"
+      - "[close]"
+  'tags_purchase_6':
+    material: PAPER
+    model_data: 225
+    amount: 1
+    slot: 24
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lKekw'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF150 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 150'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.kekw true"
+      - "[console] coins take %player_name% 150"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_7':
+    material: PAPER
+    model_data: 226
+    amount: 1
+    slot: 25
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɴᴇʀᴅ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF10.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.nerd
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set nerd"
+      - "[close]"
+  'tags_purchase_7':
+    material: PAPER
+    model_data: 226
+    amount: 1
+    slot: 25
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɴᴇʀᴅ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF10.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 10000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.nerd true"
+      - "[console] eco take %player_name% 10000"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_8':
+    material: PAPER
+    model_data: 227
+    amount: 1
+    slot: 28
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴜs ᴇʏᴇs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF12.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.sus_eyes
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set sus_eyes"
+      - "[close]"
+  'tags_purchase_8':
+    material: PAPER
+    model_data: 227
+    amount: 1
+    slot: 28
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴜs ᴇʏᴇs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF12.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 12500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.sus_eyes true"
+      - "[console] eco take %player_name% 12500"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_9':
+    material: PAPER
+    model_data: 228
+    amount: 1
+    slot: 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɴɪᴄᴇ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF11.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.nice
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set nice"
+      - "[close]"
+  'tags_purchase_9':
+    material: PAPER
+    model_data: 228
+    amount: 1
+    slot: 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lɴɪᴄᴇ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF11.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 11000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.nice true"
+      - "[console] eco take %player_name% 11000"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_10':
+    material: PAPER
+    model_data: 229
+    amount: 1
+    slot: 30
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴄʀʏɪɴɢ ᴘᴇᴘᴇ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF13.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.pepe_cry
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set pepe_cry"
+      - "[close]"
+  'tags_purchase_10':
+    material: PAPER
+    model_data: 229
+    amount: 1
+    slot: 30
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴄʀʏɪɴɢ ᴘᴇᴘᴇ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF13.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 13000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.pepe_cry true"
+      - "[console] eco take %player_name% 13000"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_11':
+    material: PAPER
+    model_data: 234
+    amount: 1
+    slot: 31
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴜs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF200 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.sus
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set sus"
+      - "[close]"
+  'tags_purchase_11':
+    material: PAPER
+    model_data: 234
+    amount: 1
+    slot: 31
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴜs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF200 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.sus true"
+      - "[console] coins take %player_name% 200"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_12':
+    material: PAPER
+    model_data: 233
+    amount: 1
+    slot: 32
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsʜᴀᴋɪɴɢ ᴇʏᴇs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF19.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.shaking_eyes
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set shaking_eyes"
+      - "[close]"
+  'tags_purchase_12':
+    material: PAPER
+    model_data: 233
+    amount: 1
+    slot: 32
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsʜᴀᴋɪɴɢ ᴇʏᴇs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF19.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 19000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.shaking_eyes true"
+      - "[console] eco take %player_name% 19000"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_13':
+    material: PAPER
+    model_data: 232
+    amount: 1
+    slot: 33
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴀᴅ ʙʟᴏʙ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF9.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.sad_blob
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set sad_blob"
+      - "[close]"
+  'tags_purchase_13':
+    material: PAPER
+    model_data: 232
+    amount: 1
+    slot: 33
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lsᴀᴅ ʙʟᴏʙ'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF9.500 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 9500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.sad_blob true"
+      - "[console] eco take %player_name% 9500"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_14':
+    material: PAPER
+    model_data: 231
+    amount: 1
+    slot: 34
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴏɢɢᴇʀs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF20.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.poggers
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set poggers"
+      - "[close]"
+  'tags_purchase_14':
+    material: PAPER
+    model_data: 231
+    amount: 1
+    slot: 34
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴘᴏɢɢᴇʀs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF20.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 20000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.poggers true"
+      - "[console] eco take %player_name% 20000"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+  'tags_toggle_15':
+    material: PAPER
+    model_data: 230
+    amount: 1
+    slot: 37
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴏɴᴋᴀs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF18.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAçıp kapatmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: eternaltags.tag.pepe_nervous
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags set pepe_nervous"
+      - "[close]"
+  'tags_purchase_15':
+    material: PAPER
+    model_data: 230
+    amount: 1
+    slot: 37
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴍᴏɴᴋᴀs'
+    lore:
+      - '&r&8· &7Bu etiketi sohbette adınızın yanında'
+      - '&r&8· &7taşıyarak diğer oyunculardan ayrılırsınız.'
+      - ' '
+      - '&r&8▸ &7Ön izleme &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF18.000 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 18000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set eternaltags.tag.pepe_nervous true"
+      - "[console] eco take %player_name% 18000"
+      - "[message] &f Oyuncu etiketi satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+
+
+
+
+
+
+
+
+
+
+
+
+  'remove_button':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 52
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lᴇᴛɪᴋᴇᴛɪ ᴋᴀʟᴅıʀ'
+    lore:
+      - '&r&#5CFF8A➥ &fEtiketinizi kaldırmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] eternaltags clear"
+      - "[close]"

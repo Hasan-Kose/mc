@@ -1,0 +1,11 @@
+display-item:
+  material: STICK
+  name: '&#33EEBB&lDestansı Satış Asası &8(&#FF77FFsınırsız &7kullanım&8)'
+  lore:
+    - '&r&#5CFF8A➥ &fSandıktakileri satmak için &#FF5C5Csağ tıklayın&7.'
+    - ''
+    - '&r&8▸ &7Kalan Kullanım &8› &#FF77FF{times}&7.'
+
+usage-times: -1
+
+multiplier: 1.5

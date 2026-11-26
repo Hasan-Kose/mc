@@ -1,0 +1,436 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'sunshine_1':
+    material: PAPER
+    model_data: 138
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &#ffbe00Sunshine Anahtarı'
+    lore:
+      - '&r&8· &7Sunshine kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 50'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% sunshine 1"
+      - "[console] coins take %player_name% 50"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'sunshine_2':
+    material: PAPER
+    model_data: 138
+    amount: 5
+    slot: 20
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &#ffbe00Sunshine Anahtarı'
+    lore:
+      - '&r&8· &7Sunshine kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF5&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF250 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 250'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% sunshine 5"
+      - "[console] coins take %player_name% 250"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'sunshine_3':
+    material: PAPER
+    model_data: 138
+    amount: 10
+    slot: 29
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &#ffbe00Sunshine Anahtarı'
+    lore:
+      - '&r&8· &7Sunshine kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF10&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.480 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 480'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% sunshine 10"
+      - "[console] coins take %player_name% 480"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+
+  'blaze_1':
+    material: PAPER
+    model_data: 139
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &#ff6f21Blaze Anahtarı'
+    lore:
+      - '&r&8· &7Blaze kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF100 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 100'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% blaze 1"
+      - "[console] coins take %player_name% 100"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'blaze_2':
+    material: PAPER
+    model_data: 139
+    amount: 5
+    slot: 21
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &#ff6f21Blaze Anahtarı'
+    lore:
+      - '&r&8· &7Blaze kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF5&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF500 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 500'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% blaze 5"
+      - "[console] coins take %player_name% 500"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'blaze_3':
+    material: PAPER
+    model_data: 139
+    amount: 10
+    slot: 30
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &#ff6f21Blaze Anahtarı'
+    lore:
+      - '&r&8· &7Blaze kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF10&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF950 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 950'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% blaze 10"
+      - "[console] coins take %player_name% 950"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+
+  'oceanic_1':
+    material: PAPER
+    model_data: 140
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &bOceanic Anahtarı'
+    lore:
+      - '&r&8· &7Oceanic kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF200 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% oceanic 1"
+      - "[console] coins take %player_name% 200"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'oceanic_2':
+    material: PAPER
+    model_data: 140
+    amount: 5
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &bOceanic Anahtarı'
+    lore:
+      - '&r&8· &7Oceanic kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF5&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF1.000 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 1000'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% oceanic 5"
+      - "[console] coins take %player_name% 1000"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'oceanic_3':
+    material: PAPER
+    model_data: 140
+    amount: 10
+    slot: 31
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &bOceanic Anahtarı'
+    lore:
+      - '&r&8· &7Oceanic kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF10&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF1.800 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 1800'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% oceanic 10"
+      - "[console] coins take %player_name% 1800"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+
+  'amethyst_1':
+    material: PAPER
+    model_data: 141
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &#b00eebAmethyst Anahtarı'
+    lore:
+      - '&r&8· &7Amethyst kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF450 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 450'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% amethyst 1"
+      - "[console] coins take %player_name% 450"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'amethyst_2':
+    material: PAPER
+    model_data: 141
+    amount: 5
+    slot: 24
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &#b00eebAmethyst Anahtarı'
+    lore:
+      - '&r&8· &7Amethyst kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF5&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.250 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 2250'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% amethyst 5"
+      - "[console] coins take %player_name% 2250"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+  'amethyst_3':
+    material: PAPER
+    model_data: 141
+    amount: 10
+    slot: 33
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f &#b00eebAmethyst Anahtarı'
+    lore:
+      - '&r&8· &7Amethyst kasasını açar.'
+      - ' '
+      - '&r&8▸ &7Adet &8› &#FF77FF10&7.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF4.200 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 4200'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] excellentcrates key give %player_name% amethyst 10"
+      - "[console] coins take %player_name% 4200"
+      - "[message] &f Anahtar satın alındı. &8(&#5CFF8A✔&8)"
+      - "[refresh]"
+
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 40
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] coinshop"

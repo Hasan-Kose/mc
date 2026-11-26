@@ -1,0 +1,229 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca ödeme/XP değerleri (income, points, experience,
+# *-progression-equation, max-level) yazıldı. Gelir = emek değeri × %40 payı, doygun seviye çarpanı (J6).
+Miner:
+  fullname: Miner
+  shortname: M
+  FullDescription:
+  - "Maden ve cevher kazarak para kazanır."
+  ChatColour: DARK_GRAY
+  chat-display: full
+  max-level: 100
+  leveling-progression-equation: '60*joblevel+6*joblevel*joblevel+0.05*joblevel*joblevel*joblevel'
+  income-progression-equation: 'baseincome*(1+0.6*joblevel/(joblevel+40))*(1-0.1*(numjobs-1))'
+  points-progression-equation: 'basepoints*(1+0.6*joblevel/(joblevel+40))*(1-0.1*(numjobs-1))'
+  experience-progression-equation: 'baseexperience*(1-0.05*(numjobs-1))'
+  rejoinCooldown: 10
+  maxDailyQuests: 1
+  Gui:
+    ItemStack: wooden_pickaxe
+  TNTBreak:
+    stone:
+      income: 0.04
+      points: 0.01
+      experience: 0.68
+    granite:
+      income: 0.04
+      points: 0.01
+      experience: 0.68
+    diorite:
+      income: 0.04
+      points: 0.01
+      experience: 0.68
+    andesite:
+      income: 0.04
+      points: 0.01
+      experience: 0.68
+  Break:
+    andesite:
+      income: 0.17
+      points: 0.04
+      experience: 2.73
+    stone:
+      income: 0.17
+      points: 0.04
+      experience: 2.73
+    deepslate:
+      income: 0.2
+      points: 0.05
+      experience: 3.33
+    granite:
+      income: 0.17
+      points: 0.04
+      experience: 2.73
+    diorite:
+      income: 0.17
+      points: 0.04
+      experience: 2.73
+    sandstone:
+      income: 0.06
+      points: 0.01
+      experience: 0.91
+    chiseled_sandstone:
+      income: 0.06
+      points: 0.01
+      experience: 0.91
+    cut_sandstone:
+      income: 0.06
+      points: 0.01
+      experience: 0.91
+    coal_ore:
+      income: 1.11
+      points: 0.28
+      experience: 18.19
+    deepslate_coal_ore:
+      income: 1.3
+      points: 0.32
+      experience: 21.22
+    redstone_ore:
+      income: 1.48
+      points: 0.37
+      experience: 24.25
+    deepslate_redstone_ore:
+      income: 1.67
+      points: 0.42
+      experience: 27.28
+    copper_ore:
+      income: 1.11
+      points: 0.28
+      experience: 18.19
+    deepslate_copper_ore:
+      income: 1.3
+      points: 0.32
+      experience: 21.22
+    iron_ore:
+      income: 1.67
+      points: 0.42
+      experience: 27.28
+    deepslate_iron_ore:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+    gold_ore:
+      income: 4.07
+      points: 1.02
+      experience: 66.69
+    deepslate_gold_ore:
+      income: 4.44
+      points: 1.11
+      experience: 72.75
+    lapis_ore:
+      income: 2.59
+      points: 0.65
+      experience: 42.44
+    deepslate_lapis_ore:
+      income: 2.78
+      points: 0.69
+      experience: 45.47
+    diamond_ore:
+      income: 20.37
+      points: 5.09
+      experience: 333.46
+    deepslate_diamond_ore:
+      income: 22.22
+      points: 5.56
+      experience: 363.77
+    emerald_ore:
+      income: 25.93
+      points: 6.48
+      experience: 424.4
+    deepslate_emerald_ore:
+      income: 27.78
+      points: 6.94
+      experience: 454.72
+    nether_quartz_ore:
+      income: 0.93
+      points: 0.23
+      experience: 15.16
+    obsidian:
+      income: 1.85
+      points: 0.46
+      experience: 30.31
+    cobblestone_wall:
+      income: 0.93
+      points: 0.23
+      experience: 15.16
+    mossy_cobblestone_wall:
+      income: 0.93
+      points: 0.23
+      experience: 15.16
+    nether_bricks:
+      income: 0.37
+      points: 0.09
+      experience: 6.06
+    nether_brick_stairs:
+      income: 1.11
+      points: 0.28
+      experience: 18.19
+    nether_brick_fence:
+      income: 0.37
+      points: 0.09
+      experience: 6.06
+    netherrack:
+      income: 0.06
+      points: 0.01
+      experience: 0.91
+    prismarine:
+      income: 0.93
+      points: 0.23
+      experience: 15.16
+    prismarine_bricks:
+      income: 0.93
+      points: 0.23
+      experience: 15.16
+    dark_prismarine:
+      income: 0.93
+      points: 0.23
+      experience: 15.16
+    tuff:
+      income: 0.19
+      points: 0.05
+      experience: 3.03
+    nether_gold_ore:
+      income: 1.11
+      points: 0.28
+      experience: 18.19
+    ancient_debris:
+      income: 166.67
+      points: 41.67
+      experience: 2728.3
+    amethyst_cluster:
+      income: 1.11
+      points: 0.28
+      experience: 18.19
+  Place:
+    rail:
+      income: 0.74
+      points: 0.19
+      experience: 12.13
+    iron_ore:
+      income: -2.38
+      points: -0.6
+      experience: -38.98
+    deepslate_iron_ore:
+      income: -2.06
+      points: -0.51
+      experience: -33.68
+    gold_ore:
+      income: -4.89
+      points: -1.22
+      experience: -80.03
+    deepslate_gold_ore:
+      income: -4.44
+      points: -1.11
+      experience: -72.75
+    diamond_ore:
+      income: -20.37
+      points: -5.09
+      experience: -333.46
+    deepslate_diamond_ore:
+      income: -22.22
+      points: -5.56
+      experience: -363.77
+    emerald_ore:
+      income: -25.93
+      points: -6.48
+      experience: -424.4
+    deepslate_emerald_ore:
+      income: -27.78
+      points: -6.94
+      experience: -454.72

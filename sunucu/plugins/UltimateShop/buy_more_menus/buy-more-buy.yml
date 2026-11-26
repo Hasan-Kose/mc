@@ -1,0 +1,92 @@
+title: '&f七七七七七七七七'
+size: 45
+
+dialog:
+  enabled: false
+  content: ''
+  button-width: 150
+  columns: 2
+
+layout:
+  - '000000000'
+  - '0456B1230'
+  - '000000000'
+  - '0DDDFEEE0'
+  - '000000000'
+
+amount-items:
+  1:
+    display-item:
+      material: PAPER
+      custom-model-data: 100009
+      name: '&#5CFF8A&l+1'
+      lore:
+        - '&r&#5CFF8A➥ &fMiktara &#FF77FF1 &fadet eklemek için &#FFD84Dtıklayın&7.'
+    add-amount: 1
+  2:
+    display-item:
+      material: PAPER
+      custom-model-data: 100009
+      name: '&#5CFF8A&l+10'
+      lore:
+        - '&r&#5CFF8A➥ &fMiktara &#FF77FF10 &fadet eklemek için &#FFD84Dtıklayın&7.'
+    add-amount: 10
+  3:
+    display-item:
+      material: PAPER
+      custom-model-data: 100009
+      name: '&#5CFF8A&l+64'
+      lore:
+        - '&r&#5CFF8A➥ &fMiktara &#FF77FF64 &fadet eklemek için &#FFD84Dtıklayın&7.'
+    add-amount: 64
+  4:
+    display-item:
+      material: PAPER
+      custom-model-data: 100009
+      name: '&#FF5C5C&l-1'
+      lore:
+        - '&r&#33EEBB➥ &fMiktardan &#FF77FF1 &fadet düşmek için &#FFD84Dtıklayın&7.'
+    add-amount: -1
+  5:
+    display-item:
+      material: PAPER
+      custom-model-data: 100009
+      name: '&#FF5C5C&l-10'
+      lore:
+        - '&r&#33EEBB➥ &fMiktardan &#FF77FF10 &fadet düşmek için &#FFD84Dtıklayın&7.'
+    add-amount: -10
+  6:
+    display-item:
+      material: PAPER
+      custom-model-data: 100009
+      name: '&#FF5C5C&l-64'
+      lore:
+        - '&r&#33EEBB➥ &fMiktardan &#FF77FF64 &fadet düşmek için &#FFD84Dtıklayın&7.'
+    add-amount: -64
+
+display-item: B
+
+confirm-items:
+  D:
+    display-item:
+      material: PAPER
+      custom-model-data: 100009
+      name: '&#5CFF8A&lᴏɴᴀʏʟᴀ &#FF77FF&lx{amount}'
+      lore:
+        - '&r&8· &7Seçtiğiniz miktar satın alınır.'
+        - '&r&#5CFF8A➥ &fOnaylamak için &#FFD84Dtıklayın&7.'
+    click-action: buy
+
+buttons:
+  E:
+    display-item:
+      material: PAPER
+      custom-model-data: 100009
+      name: '&#FF5C5C&lɪᴘᴛᴀʟ'
+      lore:
+        - '&r&8· &7Satın alma işlemi iptal edilir.'
+        - '&r&#33EEBB➥ &fİptal etmek için &#FFD84Dtıklayın&7.'
+    actions:
+      1:
+        type: shop_menu
+        shop: '{shop}'

@@ -1,0 +1,31 @@
+tasks:
+  craft:
+    type: "crafting"
+    amount: 8
+    item: GLISTERING_MELON_SLICE
+display:
+  name: "&#33EEBB&lGörev 9"
+  lore-normal:
+    - "&r&8· &7Görevleri sırayla bitirerek Battlepass"
+    - "&r&8· &7kademelerinin kilidini teker teker açın."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF8 &fParıldayan Karpuz Dilimi üretin."
+    - "&r&8▸ &7Ödül &8› &fBattlepass &#FF77FF9&f. kademesi."
+    - "&r&8▸ &7Sonraki &8› &fGörev &#FF77FF10 &fkilidi açılır."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:bp9_task:craft_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:bp9_task:craft_goal}_fullbar:&f% &#FF77FF{craft:progress}&7/&#FF77FF8 &füretildi."
+  type: "BOOK"
+rewards:
+  - "lp user {player} permission set battlepass.quest.9 false"
+  - "lp user {player} permission set battlepass.tier.9 true"
+  - "lp user {player} permission set battlepass.quest.10 true"
+progress-placeholders:
+  '*': "&#FF77FF{craft:progress}&7/&#FF77FF8 &füretildi"
+options:
+  category: "battlepass"
+  requires:
+    - "bp8"
+  repeatable: false

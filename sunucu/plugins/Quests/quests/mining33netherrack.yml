@@ -1,0 +1,34 @@
+tasks:
+  mine:
+    type: "blockbreak"
+    amount: 3000
+    block: NETHERRACK
+    reverse-if-placed: true
+display:
+  name: "&#33EEBB&lMadencilik ▪ Netherrack III"
+  lore-normal:
+    - "&r&8· &7Kazmanızla kırdığınız her uygun blok"
+    - "&r&8· &7sayılır; koyduğunuz bloklar sayılmaz."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF3.000 &fNetherrack kazın."
+    - "&r&8▸ &7Kademe &8› &#FF77FF3&7/&#FF77FF3&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF1.000 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:mining33netherrack_task:mine_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:mining33netherrack_task:mine_goal}_fullbar:&f% &#FF77FF{mine:progress}&7/&#FF77FF3.000 &fkazıldı."
+  type: "NETHERRACK"
+rewards:
+  - "eco give {player} 1000"
+progress-placeholders:
+  '*': "&#FF77FF{mine:progress}&7/&#FF77FF3.000 &fkazıldı"
+options:
+  category: "mining"
+  requires:
+    - "mining32netherrack"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 33

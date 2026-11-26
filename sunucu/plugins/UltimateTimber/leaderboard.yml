@@ -1,0 +1,63 @@
+# ═══════════════════════════════════════════════════════════
+#  UltimateTimber — Sıralama hologramları (GRAINLORD)
+#  Kurmak: /ut leaderboard spawn <tür>   Kaldırmak: /ut leaderboard remove <tür>
+#  Türler: blocks (toplam blok), trees (ağaç), logs (kütük), leaves (yaprak)
+#  Değişkenler: <position>, <player>, <value>. Her satır bir sırayı gösterir; satır eklemeyiniz.
+# ═══════════════════════════════════════════════════════════
+
+Types:
+  blocks:
+    Title: "<#E58D14>✦</#E58D14> <b><gradient:#E58D14:#EEB842>ᴇɴ çᴏᴋ ʙʟᴏᴋ ᴋɪʀᴀɴʟᴀʀ</gradient></b> <#E58D14>✦</#E58D14>"
+    Lines:
+      - "<#FFD24A><b>1.</b></#FFD24A> <white><player></white> <dark_gray>»</dark_gray> <#FFD24A><value> blok</#FFD24A>"
+      - "<#D7DCE2><b>2.</b></#D7DCE2> <white><player></white> <dark_gray>»</dark_gray> <#D7DCE2><value> blok</#D7DCE2>"
+      - "<#CD7F32><b>3.</b></#CD7F32> <white><player></white> <dark_gray>»</dark_gray> <#CD7F32><value> blok</#CD7F32>"
+      - "<gray>4.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>blok</gray>"
+      - "<gray>5.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>blok</gray>"
+      - "<gray>6.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>blok</gray>"
+      - "<gray>7.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>blok</gray>"
+      - "<gray>8.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>blok</gray>"
+      - "<gray>9.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>blok</gray>"
+      - "<gray>10.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>blok</gray>"
+  trees:
+    Title: "<#E58D14>✦</#E58D14> <b><gradient:#E58D14:#EEB842>ᴇɴ çᴏᴋ ᴀɢᴀç ᴅᴇᴠɪʀᴇɴʟᴇʀ</gradient></b> <#E58D14>✦</#E58D14>"
+    Lines:
+      - "<#FFD24A><b>1.</b></#FFD24A> <white><player></white> <dark_gray>»</dark_gray> <#FFD24A><value> ağaç</#FFD24A>"
+      - "<#D7DCE2><b>2.</b></#D7DCE2> <white><player></white> <dark_gray>»</dark_gray> <#D7DCE2><value> ağaç</#D7DCE2>"
+      - "<#CD7F32><b>3.</b></#CD7F32> <white><player></white> <dark_gray>»</dark_gray> <#CD7F32><value> ağaç</#CD7F32>"
+      - "<gray>4.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>ağaç</gray>"
+      - "<gray>5.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>ağaç</gray>"
+      - "<gray>6.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>ağaç</gray>"
+      - "<gray>7.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>ağaç</gray>"
+      - "<gray>8.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>ağaç</gray>"
+      - "<gray>9.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>ağaç</gray>"
+      - "<gray>10.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>ağaç</gray>"
+  logs:
+    Title: "<#E58D14>✦</#E58D14> <b><gradient:#E58D14:#EEB842>ᴇɴ çᴏᴋ ᴋüᴛüᴋ ᴋᴇꜱᴇɴʟᴇʀ</gradient></b> <#E58D14>✦</#E58D14>"
+    Lines:
+      - "<#FFD24A><b>1.</b></#FFD24A> <white><player></white> <dark_gray>»</dark_gray> <#FFD24A><value> kütük</#FFD24A>"
+      - "<#D7DCE2><b>2.</b></#D7DCE2> <white><player></white> <dark_gray>»</dark_gray> <#D7DCE2><value> kütük</#D7DCE2>"
+      - "<#CD7F32><b>3.</b></#CD7F32> <white><player></white> <dark_gray>»</dark_gray> <#CD7F32><value> kütük</#CD7F32>"
+      - "<gray>4.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>kütük</gray>"
+      - "<gray>5.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>kütük</gray>"
+      - "<gray>6.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>kütük</gray>"
+      - "<gray>7.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>kütük</gray>"
+      - "<gray>8.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>kütük</gray>"
+      - "<gray>9.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>kütük</gray>"
+      - "<gray>10.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>kütük</gray>"
+  leaves:
+    Title: "<#E58D14>✦</#E58D14> <b><gradient:#E58D14:#EEB842>ᴇɴ çᴏᴋ ʏᴀᴘʀᴀᴋ ᴛᴇᴍɪᴢʟᴇʏᴇɴʟᴇʀ</gradient></b> <#E58D14>✦</#E58D14>"
+    Lines:
+      - "<#FFD24A><b>1.</b></#FFD24A> <white><player></white> <dark_gray>»</dark_gray> <#FFD24A><value> yaprak</#FFD24A>"
+      - "<#D7DCE2><b>2.</b></#D7DCE2> <white><player></white> <dark_gray>»</dark_gray> <#D7DCE2><value> yaprak</#D7DCE2>"
+      - "<#CD7F32><b>3.</b></#CD7F32> <white><player></white> <dark_gray>»</dark_gray> <#CD7F32><value> yaprak</#CD7F32>"
+      - "<gray>4.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>yaprak</gray>"
+      - "<gray>5.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>yaprak</gray>"
+      - "<gray>6.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>yaprak</gray>"
+      - "<gray>7.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>yaprak</gray>"
+      - "<gray>8.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>yaprak</gray>"
+      - "<gray>9.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>yaprak</gray>"
+      - "<gray>10.</gray> <white><player></white> <dark_gray>»</dark_gray> <#EEB842><value></#EEB842> <gray>yaprak</gray>"
+
+# Kurulu hologramların konumları eklenti tarafından tutulur; elle düzenlemeyiniz.
+Placed: { }

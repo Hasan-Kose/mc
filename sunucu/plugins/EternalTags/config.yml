@@ -1,0 +1,158 @@
+# ___________ __                             ._____________
+# \_   _____//  |_  ___________  ____ _____  |  \__    ___/____     ____  ______
+#  |    __)_\   __\/ __ \_  __ \/    \\__  \ |  | |    |  \__  \   / ___\/  ___/
+#  |        \|  | \  ___/|  | \/   |  \/ __ \|  |_|    |   / __ \_/ /_/  >___ \ 
+# /_______  /|__|  \___  >__|  |___|  (____  /____/____|  (____  /\___  /____  >
+#         \/           \/           \/     \/                  \//_____/     \/ 
+
+# The locale to use in the /locale folder
+# Default: en_US
+locale: en_US
+
+# The tag that will show when player does not have an active tag.
+# Set to 'none' to disable.
+# Set to 'random' to apply a random tag
+# Default: none
+default-tag: none
+
+# The groups that will be applied to the player when they join the server.
+# Set to 'none' to disable.
+# Set to 'random' to apply a random tag
+# This requires vault and a vault supported permission plugin.
+default-tag-groups:
+
+  # Default: none
+  default: none
+
+# Should a tag be automatically removed if the player doesn't have permission to use it?
+# Default: false
+remove-inaccessible-tags: false
+
+# Should the plugin change the Chat Format to allow PlaceholderAPI placeholders to be used?
+# It is recommended to enable this if you are using EssentialsXChat or a chat plugin that does not support PlaceholderAPI.
+# It's not recommended for you to enable this if your chat plugin already supports PlaceholderAPI (Most do).
+# Default: false
+chat-placeholders: false
+
+# The placeholder that will show when the player has no active tag.
+# Default: None
+formatted-placeholder: None
+
+# The format that will show when the player has the tag unlocked.
+# Default: &a&lUnlocked
+tag-unlocked-format: '&a&lAçık'
+
+# The format that will show when the player has the tag locked.
+# Default: &c&lLocked
+tag-locked-format: '&c&lKilitli'
+
+# The prefix that will be added in front of the tag in the placeholder
+# Default: ''
+tag-prefix: ' '
+
+# The suffix that will be added after the tag in the placeholder
+# Default: ''
+tag-suffix: ''
+
+# The delimiter that will be used for %eternaltags_tag_description%
+# Default: \n
+description-delimiter: |2+
+
+# Should the player's tag be cleared when they re-equip the same tag?
+# Default: false
+reequip-clear: false
+
+# Should the tag items be cached? (Keeps the items in memory instead of creating them every time the GUI is opened)
+# This will reduce the amount of lag when opening the GUI, but will use more memory.
+# This will also make tags with placeholders not update until the plugin is reloaded.
+# Default: true
+cache-gui-tags: false
+
+# Should the category GUI be opened first when a player types /tags?
+# Default: false
+open-category-gui-first: false
+
+# Should the category items be cached? (Keeps the items in memory instead of creating them every time the GUI is opened)
+# This will reduce the amount of lag when opening the GUI, but will use more memory.
+# This will also make categories with placeholders not update until the plugin is reloaded.
+# Default: false
+cache-gui-categories: false
+
+# Should the tag data be stored in a MySQL/SQLite database? (Tags that would be saved in tags.yml)
+# Default: false
+save-tagdata-sql: false
+
+# Should the plugin use plugin messaging to communicate between servers? (Requires BungeeCord)
+plugin-messaging:
+
+  # Should /tags reload run on all servers? (Requires BungeeCord)
+  # Default: false
+  reload: false
+
+# Settings for if you want to use MySQL for data management
+mysql-settings:
+
+  # Enable MySQL
+  # If false, SQLite will be used instead
+  # Default: false
+  enabled: false
+
+  # MySQL Database Hostname
+  # Default: 127.0.0.1
+  hostname: 127.0.0.1
+
+  # MySQL Database Port
+  # Default: 3306
+  port: 3306
+
+  # MySQL Database Name
+  # Default: ''
+  database-name: ''
+
+  # MySQL Database User Name
+  # Default: ''
+  user-name: ''
+
+  # MySQL Database User Password
+  # Default: ''
+  user-password: ''
+
+  # If the database connection should use SSL
+  # You should enable this if your database supports SSL
+  # Default: false
+  use-ssl: false
+
+  # The number of connections to make to the database
+  # Default: 3
+  connection-pool-size: 3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#db7fd9d1-a39f-4673-88f8-72b461a6f139
+#2W3OpKJueCqVyO5xHkpk1BXd2SnB5o1gY
+# bbb-%%__BUILTBYBIT__%%
+# poly-%%__POLYMART__%%

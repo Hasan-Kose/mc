@@ -1,0 +1,29 @@
+# Güncelleme denetleyicisinin çalışmasını istemiyorsan bu seçeneği false yap.
+# Varsayılan: true
+update-checker: true
+
+# Sorun yaşıyorsan ve konsolda daha fazla çıktı görmek istiyorsan bunu true yap.
+# Varsayılan: false
+debug-mode: false
+
+# Komut kayıtçısını etkinleştirmek için bunu true yap.
+# Varsayılan: false
+command-logger: false
+
+# Bir oyuncu katıldığında dilini önbelleğe almak için bunu true yap.
+# false olduğunda eklenti, oyuncuya çevrilmiş ilk mesaj gönderilene kadar bekler.
+# Varsayılan: true
+cache-language-on-join: true
+
+# Sunucudan ayrılmış oyuncuların önbelleğe alınmış dilini korumak için bunu 'false' yap.
+# Bu durum, dillerini sıfırlamak için çıkış yapıp tekrar giren oyuncuların kafasını karıştırabilir.
+cache-language-remove-on-quit: true
+
+# Oyuncuların istemci tarafında yaptığı dil değişikliklerini yok saymak için bunu 'false' yap.
+# Bu durum, gerçekten farklı bir dil isteyen oyuncuların kafasını karıştırabilir.
+cache-language-update-on-change: true
+
+#db7fd9d1-a39f-4673-88f8-72b461a6f139
+#2UwA1IKRZID58ZOxH5Qeq4N1ylpBfCfS8
+# bbb-%%__BUILTBYBIT__%%
+# poly-%%__POLYMART__%%

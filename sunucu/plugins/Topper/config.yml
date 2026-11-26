@@ -1,0 +1,92 @@
+# The type of storage the plugin will use to store the value
+# Available: FLAT, YAML, JSON, SQLITE, NEW-SQLITE, MYSQL
+storage-type: flat
+# Should the plugin load all offline players when the server starts
+load-all-offline-players: false
+task:
+  save:
+    # How many entries should be saved per tick
+    entry-per-tick: 10
+    # How many ticks should the plugin wait before saving the leaderboard
+    delay: 0
+  update:
+    # How many entries should be updated per tick
+    entry-per-tick: 10
+    # How many ticks should the plugin wait before updating the leaderboard
+    delay: 0
+    # How many times should the plugin skip updating the value for the entry if it fails to update
+    # This is useful to let the plugin prioritize other active entries
+    max-skips: 1
+    # How many ticks should the plugin wait before applying the updated value to the entry
+    # Since the holder is updated partially, this is useful to prevent the plugin from applying the value too early
+    # and to allow the plugin to apply the value in larger batches, creating the illusion of a single update
+    set-delay: 0
+# The settings for the Top Holders
+# Check the wiki for more information on how to setup Top Holder using Value Provider
+# https://topper-mc.github.io/Wiki/topper/provider/
+holders:
+  playerkills:
+    type: placeholder
+    placeholder: '%statistic_player_kills%'
+    online: true
+  vaultecobalance:
+    type: placeholder
+    placeholder: '%vault_eco_balance%'
+    online: true
+  statistictimeplayed:
+    type: placeholder
+    placeholder: '%statistic_time_played%'
+    online: true
+  auraskillsrank:
+    type: placeholder
+    placeholder: '%auraskills_rank%'
+    online: true
+  auraskillsrankagility:
+    type: placeholder
+    placeholder: '%auraskills_rank_agility%'
+    online: true
+  auraskillsrankalchemy:
+    type: placeholder
+    placeholder: '%auraskills_rank_alchemy%'
+    online: true
+  auraskillsrankarchery:
+    type: placeholder
+    placeholder: '%auraskills_rank_archery%'
+    online: true
+  auraskillsrankdefense:
+    type: placeholder
+    placeholder: '%auraskills_rank_defense%'
+    online: true
+  auraskillsrankenchanting:
+    type: placeholder
+    placeholder: '%auraskills_rank_enchanting%'
+    online: true
+  auraskillsrankexcavation:
+    type: placeholder
+    placeholder: '%auraskills_rank_excavation%'
+    online: true
+  auraskillsrankfarming:
+    type: placeholder
+    placeholder: '%auraskills_rank_farming%'
+    online: true
+  auraskillsrankfighting:
+    type: placeholder
+    placeholder: '%auraskills_rank_fighting%'
+    online: true
+  auraskillsrankfishing:
+    type: placeholder
+    placeholder: '%auraskills_rank_fishing%'
+    online: true
+  auraskillsrankforaging:
+    type: placeholder
+    placeholder: '%auraskills_rank_foraging%'
+    online: true
+  auraskillsrankmining:
+    type: placeholder
+    placeholder: '%auraskills_rank_mining%'
+    online: true
+  excellenteconomybalancerawcoins:
+    type: placeholder
+    placeholder: '%excellenteconomy_balance_raw_coins%'
+    online: true
+

@@ -1,0 +1,79 @@
+# true ise UC ana menüyü bu dosyaya göre oluşturur.
+# Aksi hâlde UC ana menüyü her zamanki gibi kendisi oluşturur.
+Enabled: false
+
+# Menüdeki yuva sayısı. 9'a bölünebilmeli ve 9-54 arasında olmalıdır (dâhil)
+Size: 54
+# Kullanılabilir düğme türleri:
+# Command, ClearCosmetic, Keys, OpenChest, OpenCosmeticMenu, RenamePet, ToggleGadgets, ToggleMorphSelfView
+# Type dışında ek bilgi gerektiren düğmeler yalnızca Command ve OpenCosmeticMenu'dür.
+# OpenCosmeticMenu, açılacak menü kategorisini belirten bir Menu anahtarı gerektirir.
+# Command, tıklandığında konsol olarak bir komut çalıştırır ve şöyle tanımlanır:
+# (Type ve Material dışındaki tüm seçenekler atlanabilir)
+# '0':
+#   Type: Command
+#   Material: BEDROCK
+#   Amount: 1
+#   Name: '&bHavalı ana kaya'
+#   Lore:
+#   - "Açıklama satırı 1"
+#   - "Açıklama satırı 2 (ve devamı)"
+#   CustomModelData: 50
+#   CloseAfterClick: true
+#   Command: "sudo %player% c:Hello world!"
+#
+# Yuvalar 0'dan başlayarak numaralandırılır:
+#  0  1  2  3  4  5  6  7  8
+#  9 10 11 12 13 14 15 16 17
+#  ...
+Slots:
+  '0':
+    Type: Command
+    Material: BEDROCK
+    Amount: 1
+    Name: '&b&lʜᴀᴠᴀʟı ᴀɴᴀ ᴋᴀʏᴀ'
+    Lore:
+      - ""
+      - "&7sᴏʜʙᴇᴛᴇ ʜᴇʀᴋᴇsᴇ ᴜʟᴀşᴀɴ"
+      - "&7ᴋıʀᴀ ʙɪʀ ᴍᴇʀʜᴀʙᴀ ʙıʀᴀᴋ."
+      - ""
+      - "&8» &aᴛıᴋʟᴀ ᴠᴇ sᴇʟᴀᴍ ᴠᴇʀ"
+    CustomModelData: 50
+    CloseAfterClick: true
+    Command: "sudo %player% c:Merhaba dünya!"
+  '3':
+    Type: OpenChest
+  '5':
+    Type: Keys
+  '18':
+    Type: OpenCosmeticMenu
+    Menu: PETS
+  '20':
+    Type: OpenCosmeticMenu
+    Menu: GADGETS
+  '22':
+    Type: OpenCosmeticMenu
+    Menu: EFFECTS
+  '24':
+    Type: OpenCosmeticMenu
+    Menu: MOUNTS
+  '26':
+    Type: OpenCosmeticMenu
+    Menu: MORPHS
+  '36':
+    Type: OpenCosmeticMenu
+    Menu: HATS
+  '38':
+    Type: OpenCosmeticMenu
+    Menu: SUITS
+  '40':
+    Type: OpenCosmeticMenu
+    Menu: EMOTES
+  '42':
+    Type: OpenCosmeticMenu
+    Menu: PROJECTILE_EFFECTS
+  '44':
+    Type: OpenCosmeticMenu
+    Menu: DEATH_EFFECTS
+  '49':
+    Type: ClearCosmetic

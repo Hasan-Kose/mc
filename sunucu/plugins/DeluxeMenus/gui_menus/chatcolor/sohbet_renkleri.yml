@@ -1,0 +1,1003 @@
+menu_title: '&f七七七七七七七七'
+open_command: renkler
+register_command: true
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'tab_hats':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fŞapkalar sekmesini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_hats_1"
+
+  'tab_projectile':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fOk efektleri sekmesini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_projectile_1"
+
+  'tab_balloons':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fBalonlar sekmesini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_balloons"
+
+  'tab_emotes':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fEmojiler sekmesini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_emotes"
+
+  'tab_particles':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fParçacık efektleri sekmesini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_particle_1"
+
+  'tab_glows':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fParlamalar sekmesini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_glows"
+
+  'tab_chatcolors':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8▸ &7Açık sekme &8› &fSohbet renkleri&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'color_red':
+    material: PAPER
+    model_data: 42
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &cKırmızı&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.red
+        letter:
+          type: has permission
+          permission: chatcolor.color.c
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor red"
+      - "[close]"
+
+  'color_red_locked':
+    material: PAPER
+    model_data: 42
+    amount: 1
+    slot: 19
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &cKırmızı&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_dark_red':
+    material: PAPER
+    model_data: 34
+    amount: 1
+    slot: 20
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&4&lᴋᴏʏᴜ ᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &4Koyu kırmızı&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.dark.red
+        letter:
+          type: has permission
+          permission: chatcolor.color.4
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor dark.red"
+      - "[close]"
+
+  'color_dark_red_locked':
+    material: PAPER
+    model_data: 34
+    amount: 1
+    slot: 20
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&4&lᴋᴏʏᴜ ᴋıʀᴍıᴢı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &4Koyu kırmızı&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_yellow':
+    material: PAPER
+    model_data: 47
+    amount: 1
+    slot: 21
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lsᴀʀı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &eSarı&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.yellow
+        letter:
+          type: has permission
+          permission: chatcolor.color.e
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor yellow"
+      - "[close]"
+
+  'color_yellow_locked':
+    material: PAPER
+    model_data: 47
+    amount: 1
+    slot: 21
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lsᴀʀı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &eSarı&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_gold':
+    material: PAPER
+    model_data: 35
+    amount: 1
+    slot: 22
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&6&lᴀʟᴛıɴ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &6Altın&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.gold
+        letter:
+          type: has permission
+          permission: chatcolor.color.6
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor gold"
+      - "[close]"
+
+  'color_gold_locked':
+    material: PAPER
+    model_data: 35
+    amount: 1
+    slot: 22
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&6&lᴀʟᴛıɴ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &6Altın&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_green':
+    material: PAPER
+    model_data: 37
+    amount: 1
+    slot: 23
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &aYeşil&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.green
+        letter:
+          type: has permission
+          permission: chatcolor.color.a
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor green"
+      - "[close]"
+
+  'color_green_locked':
+    material: PAPER
+    model_data: 37
+    amount: 1
+    slot: 23
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &aYeşil&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_dark_green':
+    material: PAPER
+    model_data: 33
+    amount: 1
+    slot: 24
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&2&lᴋᴏʏᴜ ʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &2Koyu yeşil&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.dark.green
+        letter:
+          type: has permission
+          permission: chatcolor.color.2
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor dark.green"
+      - "[close]"
+
+  'color_dark_green_locked':
+    material: PAPER
+    model_data: 33
+    amount: 1
+    slot: 24
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&2&lᴋᴏʏᴜ ʏᴇşɪʟ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &2Koyu yeşil&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_aqua':
+    material: PAPER
+    model_data: 27
+    amount: 1
+    slot: 25
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &bTurkuaz&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.aqua
+        letter:
+          type: has permission
+          permission: chatcolor.color.b
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor aqua"
+      - "[close]"
+
+  'color_aqua_locked':
+    material: PAPER
+    model_data: 27
+    amount: 1
+    slot: 25
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &bTurkuaz&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_dark_aqua':
+    material: PAPER
+    model_data: 31
+    amount: 1
+    slot: 28
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&3&lᴋᴏʏᴜ ᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &3Koyu turkuaz&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.dark.aqua
+        letter:
+          type: has permission
+          permission: chatcolor.color.3
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor dark.aqua"
+      - "[close]"
+
+  'color_dark_aqua_locked':
+    material: PAPER
+    model_data: 31
+    amount: 1
+    slot: 28
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&3&lᴋᴏʏᴜ ᴛᴜʀᴋᴜᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &3Koyu turkuaz&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_blue':
+    material: PAPER
+    model_data: 29
+    amount: 1
+    slot: 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&9&lᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &9Mavi&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.blue
+        letter:
+          type: has permission
+          permission: chatcolor.color.9
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor blue"
+      - "[close]"
+
+  'color_blue_locked':
+    material: PAPER
+    model_data: 29
+    amount: 1
+    slot: 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&9&lᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &9Mavi&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_dark_blue':
+    material: PAPER
+    model_data: 32
+    amount: 1
+    slot: 30
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&1&lᴋᴏʏᴜ ᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &1Koyu mavi&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.dark.blue
+        letter:
+          type: has permission
+          permission: chatcolor.color.1
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor dark.blue"
+      - "[close]"
+
+  'color_dark_blue_locked':
+    material: PAPER
+    model_data: 32
+    amount: 1
+    slot: 30
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&1&lᴋᴏʏᴜ ᴍᴀᴠɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &1Koyu mavi&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_pink':
+    material: PAPER
+    model_data: 39
+    amount: 1
+    slot: 31
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&d&lᴘᴇᴍʙᴇ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &dPembe&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.light.purple
+        letter:
+          type: has permission
+          permission: chatcolor.color.d
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor light.purple"
+      - "[close]"
+
+  'color_pink_locked':
+    material: PAPER
+    model_data: 39
+    amount: 1
+    slot: 31
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&d&lᴘᴇᴍʙᴇ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &dPembe&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_purple':
+    material: PAPER
+    model_data: 40
+    amount: 1
+    slot: 32
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&5&lᴍᴏʀ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &5Mor&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.dark.purple
+        letter:
+          type: has permission
+          permission: chatcolor.color.5
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor dark.purple"
+      - "[close]"
+
+  'color_purple_locked':
+    material: PAPER
+    model_data: 40
+    amount: 1
+    slot: 32
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&5&lᴍᴏʀ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &5Mor&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_white':
+    material: PAPER
+    model_data: 46
+    amount: 1
+    slot: 33
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f&lʙᴇʏᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &fBeyaz&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.white
+        letter:
+          type: has permission
+          permission: chatcolor.color.f
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor white"
+      - "[close]"
+
+  'color_white_locked':
+    material: PAPER
+    model_data: 46
+    amount: 1
+    slot: 33
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f&lʙᴇʏᴀᴢ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &fBeyaz&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_dark_gray':
+    material: PAPER
+    model_data: 36
+    amount: 1
+    slot: 34
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&8&lᴋᴏʏᴜ ɢʀɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &8Koyu gri&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.dark.gray
+        letter:
+          type: has permission
+          permission: chatcolor.color.8
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor dark.gray"
+      - "[close]"
+
+  'color_dark_gray_locked':
+    material: PAPER
+    model_data: 36
+    amount: 1
+    slot: 34
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&8&lᴋᴏʏᴜ ɢʀɪ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &8Koyu gri&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_black':
+    material: PAPER
+    model_data: 28
+    amount: 1
+    slot: 37
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#242323&lsɪʏᴀʜ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &#242323Siyah&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.color.black
+        letter:
+          type: has permission
+          permission: chatcolor.color.0
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor black"
+      - "[close]"
+
+  'color_black_locked':
+    material: PAPER
+    model_data: 28
+    amount: 1
+    slot: 37
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#242323&lsɪʏᴀʜ'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız bu renkte görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &#242323Siyah&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'color_rainbow':
+    material: PAPER
+    model_data: 41
+    amount: 1
+    slot: 38
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lɢ&d&lö&c&lᴋ&b&lᴋ&a&lᴜ&9&lş&6&lᴀ&e&lɢ&d&lı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız renk renk görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &eÖzel&8.'
+      - '&r&8▸ &7Durum &8› &fKullanılabilir. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeçmek için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      minimum_requirements: 1
+      requirements:
+        verbose:
+          type: has permission
+          permission: chatcolor.custom.bright-rainbow
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor %bright-rainbow"
+      - "[close]"
+
+  'color_rainbow_locked':
+    material: PAPER
+    model_data: 41
+    amount: 1
+    slot: 38
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lɢ&d&lö&c&lᴋ&b&lᴋ&a&lᴜ&9&lş&6&lᴀ&e&lɢ&d&lı'
+    lore:
+      - '&r&8· &7Sohbet yazılarınız renk renk görünür.'
+      - ' '
+      - '&r&8▸ &7Renk &8› &eÖzel&8.'
+      - '&r&8▸ &7Durum &8› &fKilitli. &8(&7⛓&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fRenk mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] cosmetics_chatcolors"
+
+  'reset_color':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 52
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lʀᴇɴɢɪ ᴋᴀʟᴅıʀ'
+    lore:
+      - '&r&8· &7Sohbet renginizi varsayılan renge döndürür.'
+      - ' '
+      - '&r&8▸ &7Mevcut renk &8› &f%cc_colored_color_name%&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKaldırmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] chatcolor default"
+      - "[close]"

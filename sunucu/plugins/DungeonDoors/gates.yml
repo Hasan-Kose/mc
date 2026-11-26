@@ -1,0 +1,114 @@
+overgrown1:
+  direction: EAST
+  region: dungeon1
+  restrictions:
+    region:
+    - door1
+    mob-kills:
+      region: room1
+      amount: 25
+      message: '&8▸ &#FF5555⚔ &71. Aşama &8› &#FF77FF%kills%&8/&#FF77FF%required% &7(%remaining% kaldı).'
+      message-type: CHAT
+      message-interval: 5
+  title:
+    title: '&8❖ &#33EEBB&lɢᴇçɪş ᴋɪʟɪᴛʟɪ &8❖'
+    subtitle: '&fGeçiş için &#FF77FF25 &fyaratık öldürün. &8(&#FFA94D⚠&8)'
+    fade-in: 10
+    stay: 40
+    fade-out: 10
+
+overgrown2:
+  direction: EAST
+  region: dungeon1
+  restrictions:
+    region:
+    - door2
+    mob-kills:
+      region: room2
+      amount: 30
+      message: '&8▸ &#FF5555⚔ &72. Aşama &8› &#FF77FF%kills%&8/&#FF77FF%required% &7(%remaining% kaldı).'
+      message-type: CHAT
+      message-interval: 5
+  title:
+    title: '&8❖ &#33EEBB&lɢᴇçɪş ᴋɪʟɪᴛʟɪ &8❖'
+    subtitle: '&fGeçiş için &#FF77FF30 &fyaratık öldürün. &8(&#FFA94D⚠&8)'
+    fade-in: 10
+    stay: 40
+    fade-out: 10
+
+overgrown3:
+  direction: EAST
+  region: dungeon1
+  restrictions:
+    region:
+    - door3
+    mob-kills:
+      region: room3
+      amount: 35
+      message: '&8▸ &#FF5555⚔ &73. Aşama &8› &#FF77FF%kills%&8/&#FF77FF%required% &7(%remaining% kaldı).'
+      message-type: CHAT
+      message-interval: 5
+  title:
+    title: '&8❖ &#33EEBB&lɢᴇçɪş ᴋɪʟɪᴛʟɪ &8❖'
+    subtitle: '&fGeçiş için &#FF77FF35 &fyaratık öldürün. &8(&#FFA94D⚠&8)'
+    fade-in: 10
+    stay: 40
+    fade-out: 10
+
+voidspire1:
+  direction: WEST
+  region: dungeon2
+  restrictions:
+    region:
+    - door1
+    mob-kills:
+      region: room1
+      amount: 25
+      message: '&8▸ &#FF5555⚔ &71. Aşama &8› &#FF77FF%kills%&8/&#FF77FF%required% &7(%remaining% kaldı).'
+      message-type: CHAT
+      message-interval: 5
+  title:
+    title: '&8❖ &#33EEBB&lɢᴇçɪş ᴋɪʟɪᴛʟɪ &8❖'
+    subtitle: '&fGeçiş için &#FF77FF25 &fyaratık öldürün. &8(&#FFA94D⚠&8)'
+    fade-in: 10
+    stay: 40
+    fade-out: 15
+
+voidspire2:
+  direction: SOUTH
+  region: dungeon2
+  restrictions:
+    region:
+    - door2
+    mob-kills:
+      region: room2
+      amount: 30
+      message: '&8▸ &#FF5555⚔ &72. Aşama &8› &#FF77FF%kills%&8/&#FF77FF%required% &7(%remaining% kaldı).'
+      message-type: CHAT
+      message-interval: 5
+  title:
+    title: '&8❖ &#33EEBB&lɢᴇçɪş ᴋɪʟɪᴛʟɪ &8❖'
+    subtitle: '&fGeçiş için &#FF77FF30 &fyaratık öldürün. &8(&#FFA94D⚠&8)'
+    fade-in: 10
+    stay: 40
+    fade-out: 10
+
+voidspire3:
+  direction: SOUTH
+  region: dungeon2
+  restrictions:
+    region:
+    - door3
+    mob-kills:
+      region: room3
+      amount: 40
+      message: '&8▸ &#FF5555⚔ &73. Aşama &8› &#FF77FF%kills%&8/&#FF77FF%required% &7(%remaining% kaldı).'
+      message-type: CHAT
+      message-interval: 5
+  title:
+    title: '&8❖ &#33EEBB&lɢᴇçɪş ᴋɪʟɪᴛʟɪ &8❖'
+    subtitle: '&fGeçiş için &#FF77FF40 &fyaratık öldürün. &8(&#FFA94D⚠&8)'
+    fade-in: 10
+    stay: 40
+    fade-out: 10
+config-version: 2

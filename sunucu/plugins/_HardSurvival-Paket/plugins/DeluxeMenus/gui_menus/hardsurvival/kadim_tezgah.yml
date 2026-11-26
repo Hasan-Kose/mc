@@ -1,0 +1,393 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ KADİM TEZGÂH
+#  Yalnızca ⚜ Kadim Çağ (hs.cag.6). Para + Ruh + Parça yakılır. Komut: /kadimtezgah
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+menu_title: '&8ᴋᴀᴅɪᴍ ᴛᴇᴢɢâʜ'
+open_command:
+- kadimtezgah
+size: 45
+update_interval: 2
+open_commands:
+- '[sound] BLOCK_ENDER_CHEST_OPEN'
+open_requirement:
+  requirements:
+    cag:
+      type: has permission
+      permission: hs.cag.6
+  deny_commands:
+  - '[sound] ENTITY_VILLAGER_NO'
+  - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fKadim Tezgâh, &#E8C46A⚜ Kadim Çağ &file açılır. &8(&7⛓&8)'
+items:
+  cerceve:
+    material: GRAY_STAINED_GLASS_PANE
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 17
+    - 18
+    - 26
+    - 27
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 41
+    - 42
+    - 43
+    - 44
+    priority: 100
+    display_name: ' '
+  zemin:
+    material: BLACK_STAINED_GLASS_PANE
+    slots:
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    priority: 100
+    display_name: ' '
+  bilgi:
+    material: BOOK
+    slot: 4
+    priority: 1
+    display_name: '&#33EEBB&lKadim Tezgâh'
+    lore:
+    - '&r&8· &7Kadim Çağ''a özel teçhizat burada dövülür;'
+    - '&r&8· &7bedeli akçe, Ruh ve Parça olarak yakılır.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lɴᴀsıʟ ᴏᴋᴜɴᴜʀ'
+    - '&r&8▸ &fBedeller her eşyanın açıklamasında yazar.'
+    - '&r&8▸ &fKaynaklar yeterliyse eşyaya sol tıklarsınız.'
+  kilic_hazir:
+    material: NETHERITE_SWORD
+    slot: 20
+    update: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    priority: 1
+    view_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 60000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '2500'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '12'
+    display_name: '&#E8C46A&l⚜ Kadim Kılıç &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ mensuplarına özel netherit bir'
+    - '&r&8· &7kılıçtır; yalnızca Kadim Tezgâh''ta dövülür.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɪçᴇʀɪᴋ'
+    - '&r&8▸ &7Büyü &8› &fKeskinlik V, Dayanıklılık IV, Yağmalama III.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılır: &#FFC94D60.000 ⛃&f, &#7FDBFF2.500 ✧&f ve &#E8C46A12 ⚜&f.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken kaynakların hepsi yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&#5CFF8A➥ &fKadim teçhizatı dövmek için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 60000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '2500'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '12'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fDövmek için kaynaklarınız yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+    - '[takemoney] 60000'
+    - '[console] souls take %player_name% 2500'
+    - '[console] parca take %player_name% 12'
+    - '[console] mm items give %player_name% KadimKilic 1'
+    - '[message] &8[&#5CFF8A&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fKadim Kılıç dövüldü. &8(&#5CFF8A✔&8)'
+  kilic_yetersiz:
+    material: NETHERITE_SWORD
+    slot: 20
+    update: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    priority: 2
+    display_name: '&#E8C46A&l⚜ Kadim Kılıç &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ mensuplarına özel netherit bir'
+    - '&r&8· &7kılıçtır; yalnızca Kadim Tezgâh''ta dövülür.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɪçᴇʀɪᴋ'
+    - '&r&8▸ &7Büyü &8› &fKeskinlik V, Dayanıklılık IV, Yağmalama III.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılır: &#FFC94D60.000 ⛃&f, &#7FDBFF2.500 ✧&f ve &#E8C46A12 ⚜&f.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken kaynaklarınız yetersiz. &8(&#FF5C5C✘&8)'
+  kazma_hazir:
+    material: NETHERITE_PICKAXE
+    slot: 21
+    update: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    priority: 1
+    view_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 60000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '2500'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '12'
+    display_name: '&#E8C46A&l⚜ Kadim Kazma &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ mensuplarına özel netherit bir'
+    - '&r&8· &7kazmadır; yalnızca bu tezgâhta dövülebilir.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɪçᴇʀɪᴋ'
+    - '&r&8▸ &7Büyü &8› &fVerimlilik VI, Dayanıklılık IV, Servet III.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılır: &#FFC94D60.000 ⛃&f, &#7FDBFF2.500 ✧&f ve &#E8C46A12 ⚜&f.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken kaynakların hepsi yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&#5CFF8A➥ &fKadim teçhizatı dövmek için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 60000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '2500'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '12'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fDövmek için kaynaklarınız yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+    - '[takemoney] 60000'
+    - '[console] souls take %player_name% 2500'
+    - '[console] parca take %player_name% 12'
+    - '[console] mm items give %player_name% KadimKazma 1'
+    - '[message] &8[&#5CFF8A&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fKadim Kazma dövüldü. &8(&#5CFF8A✔&8)'
+  kazma_yetersiz:
+    material: NETHERITE_PICKAXE
+    slot: 21
+    update: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    priority: 2
+    display_name: '&#E8C46A&l⚜ Kadim Kazma &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ mensuplarına özel netherit bir'
+    - '&r&8· &7kazmadır; yalnızca bu tezgâhta dövülebilir.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɪçᴇʀɪᴋ'
+    - '&r&8▸ &7Büyü &8› &fVerimlilik VI, Dayanıklılık IV, Servet III.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılır: &#FFC94D60.000 ⛃&f, &#7FDBFF2.500 ✧&f ve &#E8C46A12 ⚜&f.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken kaynaklarınız yetersiz. &8(&#FF5C5C✘&8)'
+  gogusluk_hazir:
+    material: NETHERITE_CHESTPLATE
+    slot: 23
+    update: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    priority: 1
+    view_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 80000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '3500'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '16'
+    display_name: '&#E8C46A&l⚜ Kadim Göğüslük &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ mensuplarına özel netherit bir'
+    - '&r&8· &7göğüslüktür; yalnızca bu tezgâhta üretilir.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɪçᴇʀɪᴋ'
+    - '&r&8▸ &7Büyü &8› &fKoruma V ve Dayanıklılık IV büyüleri.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılır: &#FFC94D80.000 ⛃&f, &#7FDBFF3.500 ✧&f ve &#E8C46A16 ⚜&f.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken kaynakların hepsi yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&#5CFF8A➥ &fKadim teçhizatı dövmek için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 80000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '3500'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '16'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fDövmek için kaynaklarınız yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+    - '[takemoney] 80000'
+    - '[console] souls take %player_name% 3500'
+    - '[console] parca take %player_name% 16'
+    - '[console] mm items give %player_name% KadimGogusluk 1'
+    - '[message] &8[&#5CFF8A&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fKadim Göğüslük dövüldü. &8(&#5CFF8A✔&8)'
+  gogusluk_yetersiz:
+    material: NETHERITE_CHESTPLATE
+    slot: 23
+    update: true
+    item_flags:
+    - HIDE_ATTRIBUTES
+    priority: 2
+    display_name: '&#E8C46A&l⚜ Kadim Göğüslük &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ mensuplarına özel netherit bir'
+    - '&r&8· &7göğüslüktür; yalnızca bu tezgâhta üretilir.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɪçᴇʀɪᴋ'
+    - '&r&8▸ &7Büyü &8› &fKoruma V ve Dayanıklılık IV büyüleri.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılır: &#FFC94D80.000 ⛃&f, &#7FDBFF3.500 ✧&f ve &#E8C46A16 ⚜&f.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken kaynaklarınız yetersiz. &8(&#FF5C5C✘&8)'
+  tilsim_hazir:
+    material: TOTEM_OF_UNDYING
+    slot: 24
+    update: true
+    priority: 1
+    view_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 15000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '800'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '4'
+    display_name: '&#E8C46A&l⚜ Kadim Tılsım &8(&#5CFF8A✔&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ mensuplarına özel bir ölümsüzlük'
+    - '&r&8· &7tılsımıdır; yalnızca Kadim Tezgâh''ta dövülür.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɪçᴇʀɪᴋ'
+    - '&r&8▸ &7Etki &8› &fÖlümcül darbede sizi bir kez kurtarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılacak: &#FFC94D15.000 ⛃&f, &#7FDBFF800 ✧&f ve &#E8C46A4 ⚜&f.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken kaynakların hepsi yeterli. &8(&#5CFF8A✔&8)'
+    - '&r&#5CFF8A➥ &fKadim teçhizatı dövmek için &#FFD84Dsol tıklayın&7.'
+    left_click_requirement:
+      requirements:
+        para:
+          type: has money
+          amount: 15000
+        ruh:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_souls%'
+          output: '800'
+        parca:
+          type: '>='
+          input: '%excellenteconomy_balance_raw_parca%'
+          output: '4'
+      deny_commands:
+      - '[sound] ENTITY_VILLAGER_NO'
+      - '[message] &8[&#FF5C5C&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fDövmek için kaynaklarınız yetersiz. &8(&#FF5C5C✘&8)'
+    left_click_commands:
+    - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+    - '[takemoney] 15000'
+    - '[console] souls take %player_name% 800'
+    - '[console] parca take %player_name% 4'
+    - '[console] mm items give %player_name% KadimTilsim 1'
+    - '[message] &8[&#5CFF8A&lᴇᴋᴏɴᴏᴍɪ&8] &8› &fKadim Tılsım dövüldü. &8(&#5CFF8A✔&8)'
+  tilsim_yetersiz:
+    material: TOTEM_OF_UNDYING
+    slot: 24
+    update: true
+    priority: 2
+    display_name: '&#E8C46A&l⚜ Kadim Tılsım &8(&#FF5C5C✘&8)'
+    lore:
+    - '&r&8· &7Kadim Çağ mensuplarına özel bir ölümsüzlük'
+    - '&r&8· &7tılsımıdır; yalnızca Kadim Tezgâh''ta dövülür.'
+    - ' '
+    - '&r&8❖ &#FFAA00&lɪçᴇʀɪᴋ'
+    - '&r&8▸ &7Etki &8› &fÖlümcül darbede sizi bir kez kurtarır.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Bedel &8› &fYakılacak: &#FFC94D15.000 ⛃&f, &#7FDBFF800 ✧&f ve &#E8C46A4 ⚜&f.'
+    - ' '
+    - '&r&8▸ &7Durum &8› &fGereken kaynaklarınız yetersiz. &8(&#FF5C5C✘&8)'
+  kapat:
+    material: BARRIER
+    slot: 40
+    priority: 1
+    display_name: '&#FF5C5C&lKapat'
+    lore:
+    - '&r&8· &7Menüyü kapatırsınız.'
+    left_click_commands:
+    - '[sound] UI_BUTTON_CLICK'
+    - '[close]'

@@ -1,0 +1,31 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (250 → 20 ⛃, çağ 1) değişti.
+tasks:
+  milk:
+    type: "milking"
+    amount: 10
+display:
+  name: "&#33EEBB&lÇeşitli ▪ İnek Sağ I"
+  lore-normal:
+    - "&r&8· &7Kovayla sağdığınız her bir inek, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF10 &finek sağın."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF2&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF20 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:misc15milkcows_task:milk_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:misc15milkcows_task:milk_goal}_fullbar:&f% &#FF77FF{milk:progress}&7/&#FF77FF10 &fsağıldı."
+  type: "MILK_BUCKET"
+rewards:
+  - "eco give {player} 20"
+progress-placeholders:
+  '*': "&#FF77FF{milk:progress}&7/&#FF77FF10 &fsağıldı"
+options:
+  category: "misc"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 15

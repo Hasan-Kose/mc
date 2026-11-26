@@ -1,0 +1,86 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; %math% ödeme ifadeleri yeni meslek denklemine ve
+# taban değerlerine çevrildi (J6); tasarımla eklenen girdiler (J7 yaratıkları, yeni bloklar,
+# elitler) canlı satırların yanına eklendi, öğe anahtarları ve yuvalar yeniden sıralandı.
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'info1':
+    material: OAK_LOG
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋᴇsᴍᴇ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Meşe kütüğü &8› &#FF77FF%math_2_0.44*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_7.28*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Ladin kütüğü &8› &#FF77FF%math_2_0.44*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_7.28*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Huş kütüğü &8› &#FF77FF%math_2_0.44*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_7.28*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Orman ağacı kütüğü &8› &#FF77FF%math_2_0.48*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.12*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_7.88*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Akasya kütüğü &8› &#FF77FF%math_2_0.48*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.12*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_7.88*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Koyu meşe kütüğü &8› &#FF77FF%math_2_0.44*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_7.28*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Mangrov kütüğü &8› &#FF77FF%math_2_0.52*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.13*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_8.49*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kiraz kütüğü &8› &#FF77FF%math_2_0.52*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.13*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_8.49*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Soluk meşe kütüğü &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kızıl gövde &8› &#FF77FF%math_2_0.59*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.15*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.7*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info2':
+    material: OAK_LOG
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋᴇsᴍᴇ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Çarpık gövde &8› &#FF77FF%math_2_0.59*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.15*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.7*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info3':
+    material: STRIPPED_OAK_LOG
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋᴇsᴍᴇ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Soyulmuş meşe kütüğü &8› &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.07*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_4.55*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Soyulmuş ladin kütüğü &8› &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.07*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_4.55*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Soyulmuş huş kütüğü &8› &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.07*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_4.55*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Soyulmuş orman ağacı kütüğü &8› &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.07*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_4.55*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Soyulmuş akasya kütüğü &8› &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.07*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_4.55*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Soyulmuş koyu meşe kütüğü &8› &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.07*(1+0.6*{jobsr_user_jlevel_lumberjack}/({jobsr_user_jlevel_lumberjack}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_4.55*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+
+  'back':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 40
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] lumberjack_job"

@@ -1,0 +1,31 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (500 → 85 ⛃, çağ 3) değişti.
+tasks:
+  barter:
+    type: "bartering"
+    amount: 10
+display:
+  name: "&#33EEBB&lÇeşitli ▪ Piglinlerle Takas I"
+  lore-normal:
+    - "&r&8· &7Piglinlere altın vererek yaptığınız her"
+    - "&r&8· &7takas ilerlemenize anında eklenip sayılır."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &fPiglinlerle &#FF77FF10 &fkez takas yapın."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF3&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF85 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:misc24barter_task:barter_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:misc24barter_task:barter_goal}_fullbar:&f% &#FF77FF{barter:progress}&7/&#FF77FF10 &ftakas yapıldı."
+  type: "GOLD_INGOT"
+rewards:
+  - "eco give {player} 85"
+progress-placeholders:
+  '*': "&#FF77FF{barter:progress}&7/&#FF77FF10 &ftakas yapıldı"
+options:
+  category: "misc"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 24

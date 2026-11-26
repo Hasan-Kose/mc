@@ -1,0 +1,406 @@
+menu_title: '&f七七七七七七七七'
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'guardian_kit_cooldown':
+    material: PAPER
+    model_data: 4
+    amount: 1
+    slot: 11
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Guardian rütbesine özel bu haftalık paket,'
+      - '&r&8· &7ilk elmas teçhizatınızı tek seferde verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma I-II büyülü elmas zırh seti.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik I, Kırılmazlık II elmas kılıç.'
+      - '&r&8▸ &#CC66FF➶ Menzil &8› &fGüç I yay, &#FF77FF8 &fok ve &#FF77FF8 &fEnder incisi.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF4 &faltın elma ve &#FF77FF16 &fpişmiş biftek.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Sonraki &8› &fChampion, Koruma III ekler.'
+      - '&r&8▸ &7Kalan Süre &8› &f%essentials_kit_time_until_available_guardian% &fsonra hazır olur.'
+      - ' '
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_guardian%"
+          output: "no"
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_guardian% &fbekleyin. &8(&#FFD84D⌛&8)'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] guardian_kit_preview'
+
+  'guardian_kit_available':
+    material: PAPER
+    model_data: 4
+    amount: 1
+    slot: 11
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Guardian rütbesine özel bu haftalık paket,'
+      - '&r&8· &7ilk elmas teçhizatınızı tek seferde verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma I-II büyülü elmas zırh seti.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik I, Kırılmazlık II elmas kılıç.'
+      - '&r&8▸ &#CC66FF➶ Menzil &8› &fGüç I yay, &#FF77FF8 &fok ve &#FF77FF8 &fEnder incisi.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF4 &faltın elma ve &#FF77FF16 &fpişmiş biftek.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Sonraki &8› &fChampion, Koruma III ekler.'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] essentials:kit guardian'
+      - '[message] &f Guardian kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - '[close]'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] guardian_kit_preview'
+
+  'champion_kit_cooldown':
+    material: PAPER
+    model_data: 5
+    amount: 1
+    slot: 12
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Champion rütbesine özel bu paket, Onarım'
+      - '&r&8· &7büyülü elmas zırh ve güçlü aletler verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma II ve III, Onarım büyülü set.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik II elmas kılıç ve Güç II yay.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fVerimlilik III, Servet I elmas kazma.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF11 &faltın elma ve &#FF77FF12 &fEnder incisi.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Sonraki &8› &fWarlord, Ganimet II kılıç ekler.'
+      - '&r&8▸ &7Kalan Süre &8› &f%essentials_kit_time_until_available_champion% &fsonra hazır olur.'
+      - ' '
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_champion%"
+          output: "no"
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_champion% &fbekleyin. &8(&#FFD84D⌛&8)'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] champion_kit_preview'
+
+  'champion_kit_available':
+    material: PAPER
+    model_data: 5
+    amount: 1
+    slot: 12
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Champion rütbesine özel bu paket, Onarım'
+      - '&r&8· &7büyülü elmas zırh ve güçlü aletler verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma II ve III, Onarım büyülü set.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik II elmas kılıç ve Güç II yay.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fVerimlilik III, Servet I elmas kazma.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF11 &faltın elma ve &#FF77FF12 &fEnder incisi.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Sonraki &8› &fWarlord, Ganimet II kılıç ekler.'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] essentials:kit champion'
+      - '[message] &f Champion kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - '[close]'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] champion_kit_preview'
+
+  'warlord_kit_cooldown':
+    material: PAPER
+    model_data: 6
+    amount: 1
+    slot: 13
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Warlord rütbesine özel bu haftalık paket,'
+      - '&r&8· &7savaşa hazır güçlü bir elmas set verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma III büyülü dört parça elmas.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik III, Ganimet II elmas kılıç.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fVerimlilik IV, Servet II elmas kazma.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF17 &faltın elma ve &#FF77FF16 &fEnder incisi.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Sonraki &8› &fTitan, netherit parça ekler.'
+      - '&r&8▸ &7Kalan Süre &8› &f%essentials_kit_time_until_available_warlord% &fsonra hazır olur.'
+      - ' '
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_warlord%"
+          output: "no"
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_warlord% &fbekleyin. &8(&#FFD84D⌛&8)'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] warlord_kit_preview'
+
+  'warlord_kit_available':
+    material: PAPER
+    model_data: 6
+    amount: 1
+    slot: 13
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Warlord rütbesine özel bu haftalık paket,'
+      - '&r&8· &7savaşa hazır güçlü bir elmas set verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma III büyülü dört parça elmas.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik III, Ganimet II elmas kılıç.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fVerimlilik IV, Servet II elmas kazma.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF17 &faltın elma ve &#FF77FF16 &fEnder incisi.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Sonraki &8› &fTitan, netherit parça ekler.'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] essentials:kit warlord'
+      - '[message] &f Warlord kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - '[close]'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] warlord_kit_preview'
+
+  'titan_kit_cooldown':
+    material: PAPER
+    model_data: 7
+    amount: 1
+    slot: 14
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Titan rütbesine özel bu haftalık paket size'
+      - '&r&8· &7netherit parçalı güçlü bir elmas set verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma IV, netherit kask ve çizme.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik V, Ganimet III elmas kılıç.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fServet III ve İpeksi büyülü kazmalar.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF32 &faltın elma ve &#FF77FF24 &fEnder incisi.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Sonraki &8› &fKing, Ölümsüzlük totemi ekler.'
+      - '&r&8▸ &7Kalan Süre &8› &f%essentials_kit_time_until_available_titan% &fsonra hazır olur.'
+      - ' '
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_titan%"
+          output: "no"
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_titan% &fbekleyin. &8(&#FFD84D⌛&8)'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] titan_kit_preview'
+
+  'titan_kit_available':
+    material: PAPER
+    model_data: 7
+    amount: 1
+    slot: 14
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Titan rütbesine özel bu haftalık paket size'
+      - '&r&8· &7netherit parçalı güçlü bir elmas set verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma IV, netherit kask ve çizme.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik V, Ganimet III elmas kılıç.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fServet III ve İpeksi büyülü kazmalar.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF32 &faltın elma ve &#FF77FF24 &fEnder incisi.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Sonraki &8› &fKing, Ölümsüzlük totemi ekler.'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] essentials:kit titan'
+      - '[message] &f Titan kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - '[close]'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] titan_kit_preview'
+
+  'king_kit_cooldown':
+    material: PAPER
+    model_data: 8
+    amount: 1
+    slot: 15
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7King rütbesine özel bu paket, sunucunun en'
+      - '&r&8· &7güçlü netherit teçhizatını tek seferde verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma IV büyülü tam netherit set.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik V, Ganimet III netherit kılıç.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fServet III, İpeksi netherit kazmalar.'
+      - '&r&8▸ &#FFAA00✶ Özel &8› &fÖlümsüzlük totemi ve &#FF77FF54 &faltın elma.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &f%essentials_kit_time_until_available_king% &fsonra hazır olur.'
+      - ' '
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_king%"
+          output: "no"
+    left_click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_BASS'
+      - '[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_king% &fbekleyin. &8(&#FFD84D⌛&8)'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] king_kit_preview'
+
+  'king_kit_available':
+    material: PAPER
+    model_data: 8
+    amount: 1
+    slot: 15
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7King rütbesine özel bu paket, sunucunun en'
+      - '&r&8· &7güçlü netherit teçhizatını tek seferde verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma IV büyülü tam netherit set.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik V, Ganimet III netherit kılıç.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fServet III, İpeksi netherit kazmalar.'
+      - '&r&8▸ &#FFAA00✶ Özel &8› &fÖlümsüzlük totemi ve &#FF77FF54 &faltın elma.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴇsʟɪᴍᴀᴛ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Mevcut Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti hemen teslim almak için &#FFD84Dsol tıklayın&7.'
+      - '&r&#33EEBB➥ &fKit içeriğini önizlemek için &#FF5C5Csağ tıklayın&7.'
+    left_click_commands:
+      - '[sound] ENTITY_PLAYER_LEVELUP'
+      - '[player] essentials:kit king'
+      - '[message] &f King kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - '[close]'
+    right_click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] king_kit_preview'
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Kit türlerinin listelendiği menüye dönersiniz.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] kits'

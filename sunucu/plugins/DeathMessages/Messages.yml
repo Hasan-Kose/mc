@@ -1,0 +1,234 @@
+# DeathMessages by Dreeam__ (Original by MrShawn/Joshb_/CosmoConsole[DeathMessagesPrime Author])
+#
+Prefix: '&#eb3b5a☠&7 '
+Console:
+  # Send death messages to console
+  Enabled: false
+  Message: '%message% (Ek: Dünya: %world%, X: %x%, Y: %y%, Z: %z%)'
+Bungee:
+  # Configure how bungee messages look from other servers.
+  # Only available placeholder is %server_name%
+  Message: '&a%server_name%&7> '
+Commands:
+  DeathMessages:
+    Player-Only-Command: '&fBu komutu yalnızca oyuncular kullanabilir. &8(&#FF5C5C✘&8)'
+    No-Permission: '%prefix%&fBu komutu kullanma yetkiniz yok. &8(&#FF5C5C✘&8)'
+    Help:
+    - '%prefix%&#33EEBBDeathMessages Komut Yardımı:'
+    - ''
+    - '&8▸ &#33EEBB/deathmessages backup &8› &7Eklenti yapılandırmalarını yedekler.'
+    - '&8▸ &#33EEBB/deathmessages blacklist <oyuncu> &8› &7Oyuncunun kendi ölüm mesajlarını
+      gizler.'
+    - '&8▸ &#33EEBB/deathmessages discordlog &8› &7DiscordSRV yapılandırma çıktısını
+      gösterir.'
+    - '&8▸ &#33EEBB/deathmessages edit <hedef> <yaratık> <mod> <hasar> <işlem> &8›
+      &7Ölüm mesajlarını düzenler.'
+    - '&8▸ &#33EEBB/deathmessages reload &8› &7Eklenti yapılandırmalarını yeniden
+      yükler.'
+    - '&8▸ &#33EEBB/deathmessages restore &8› &7Yapılandırmaları yedekten geri yükler.'
+    - '&8▸ &#33EEBB/deathmessages toggle &8› &7Ölüm mesajlarını açar veya kapatır.'
+    - '&8▸ &#33EEBB/deathmessages version &8› &7Eklenti sürümünü ve güncellemeleri
+      denetler.'
+    Sub-Commands:
+      Reload:
+        Reloaded: '%prefix%&fTüm eklenti yapılandırmaları yeniden yüklendi. &8(&#5CFF8A✔&8)'
+      Toggle:
+        Toggle-On: '%prefix%&fÖlüm mesajlarınız açıldı. &8(&#5CFF8A✔&8)'
+        Toggle-Off: '%prefix%&fÖlüm mesajlarınız kapatıldı. &8(&#FF5C5C✘&8)'
+      Blacklist:
+        Help: '%prefix%&7Kullanım: &#33EEBB/dm blacklist <oyuncu> &8› &fOyuncunun
+          kendi ölüm mesajlarını gizler. &8(&#5CC8FFℹ&8)'
+        Username-None-Existent: '%prefix%&#33EEBB%player% &fadlı oyuncu bulunamadı.
+          &8(&#FF5C5C✘&8)'
+        Blacklist-Add: '%prefix%&#33EEBB%player% &fadlı oyuncu kara listeye alındı.
+          &8(&#5CFF8A✔&8)'
+        Blacklist-Remove: '%prefix%&#33EEBB%player% &fadlı oyuncu kara listeden çıkarıldı.
+          &8(&#5CFF8A✔&8)'
+      Version: '%prefix%&fDeathMessages &#FF77FF%version% &fsürümü aktif. &7Geliştirici:
+        &f%authors%. &8(&#5CC8FFℹ&8)'
+      Edit:
+        Usage: '%prefix%&7Kullanım: &#33EEBB/dm edit <hedef> <yaratık> <mod> <hasar>
+          <işlem> &8› &fMesajları düzenler. &8(&#5CC8FFℹ&8)'
+        Invalid-Mob-Type: '%prefix%&fBelirttiğiniz yaratık adı mevcut değil. &8(&#FF5C5C✘&8)'
+        Invalid-Damage-Type: '%prefix%&fBelirttiğiniz hasar türü mevcut değil; Tab
+          tuşuyla tamamlayarak bir tür seçin. &8(&#FF5C5C✘&8)'
+        Invalid-Arguments: '%prefix%&fGeçersiz parametre girdiniz; kullanım için &#33EEBB/dm
+          edit &fkomutunu kullanın. &8(&#FF5C5C✘&8)'
+        Invalid-Placeholder: '%prefix%&fSıra numarası bir sayı olmalıdır. &8(&#FF5C5C✘&8)'
+        Removed-Message: '%prefix%&fMesaj kaldırıldı: &7''&r%message%&7''&f. &8(&#5CFF8A✔&8)'
+        Invalid-Selection: '%prefix%&fBu sıra numarasına sahip bir mesaj bulunamadı.
+          &8(&#FF5C5C✘&8)'
+        Adding-Start: '%prefix%&fMesaj ekleme modundasınız. Yeni mesajı sohbete yazın.
+          &8(&#5CC8FFℹ&8)'
+        Added-Message: '%prefix%&fMesaj eklendi: &7''&r%message%&7'' &8› &#33EEBB%mob_name%
+          &8› &7%mode% &8› &7%damage_type%&f. &8(&#5CFF8A✔&8)'
+      Backup:
+        Usage: '%prefix%&7Kullanım: &#33EEBB/dm backup <true, false> &8› &fAyarları
+          yedekler (&#FF77FFfalse &foyuncu verisini de alır). &8(&#5CC8FFℹ&8)'
+        Backed-Up: '%prefix%&fYedek kaydedildi: &#FF77FF#%backup-code%&f. &8(&#5CFF8A✔&8)'
+      Restore:
+        Usage: '%prefix%&7Kullanım: &#33EEBB/dm restore <kod> <true, false> &8› &fYedekten
+          geri yükler. &8(&#5CC8FFℹ&8)'
+        Restored: '%prefix%&fEklenti dosyaları yedekten geri yüklendi: &#FF77FF#%backup-code%&f.
+          &8(&#5CFF8A✔&8)'
+        Backup-Not-Found: '%prefix%&fBu koda sahip bir yedek bulunamadı. &8(&#FF5C5C✘&8)'
+      DiscordLog:
+      - '%prefix%&#33EEBBDestek için Discord durum kaydı:'
+      - '&7Discord sorunlarıyla ilgili destek talebi açtıysanız bu çıktının ekran
+        görüntüsünü paylaşın:'
+      - '&8▸ &7Discord-API-JAR &8› &f%discordJar%'
+      - '&8▸ &7Token (gizlendi) &8› &f%discordToken%'
+      - '&8▸ &7Yapılandırma çıktısı:'
+      - '%discordConfig%'
+Discord:
+  # %player% - returns the player name
+  # %player_display% - returns the custom display name of the player
+  # %killer% - returns the entity's name. If there is no name set, it will be the entity type.
+  # %killer_display% - if the killer is a player, returns the display name of the player
+  # %killer_type% - returns the entity type from Mobs.<Mob> in Messages.yml
+  # %biome% - returns the biome the player was in
+  # %world% - returns the world name
+  # %world_environment% - returns the environment of the world (normal, nether, the_end) (These are configurable in Messages.yml (Environment))
+  # %x% - returns the x position the player died at.
+  # %y% - returns the y position the player died at.
+  # %z% - returns the z position the player died at.
+  # Placeholders from placeholderapi works here too
+  DeathMessage:
+    Remove-Plugin-Prefix: false
+    # Besides the color, you can leave all this blank if you want.
+    Color: BLUE
+    # NEW: this was how the old DMP had messages formatted (Playerhead - IconURL, Name - the death message)
+    Author:
+      # The message of the author
+      Name: '%message%'
+      # The clickable link
+      URL: ''
+      # The head picture of the dead player
+      # If you are an offline server, you should use %username% instead of %uuid%
+      # Placeholders: %uuid%, %username%
+      Icon-URL: https://cravatar.eu/helmavatar/%username%
+    Title: Ölüm Mesajı
+    Description: '%message%'
+    Image: https://cravatar.eu/helmavatar/%username%
+    # Block title|Block value|inline boolean
+    # To have no content, set content to 'Content: []'
+    Content:
+    - 'Konum:|Dünya: %world%, X: %x%, Y: %y%, Z: %z%|false'
+    Footer:
+    # Defining the message below will ignore all above embed values and just return regular text.
+    # Meaning if you change Text: "" to anything else, the plugin will send regular text.
+    # You may use \n to make another line.
+    # Example: Text: "%message%\nX:%x%\nY:%y%\nZ:%z%"
+      Text: GRAINLORD
+      Icon-URL: https://cravatar.eu/helmavatar/%username%
+    Timestamp: true
+    # Defining the message below will ignore all above embed values and just return regular text.
+    # Meaning if you change Text: "" to anything else, the plugin will send regular text.
+    # You may use \n to make another line.
+    # Example: Text: "%message%\nX:%x%\nY:%y%\nZ:%z%"
+    Text: ''
+
+#Translations
+# Mobs: these translations will affect the %killer_type% placeholder
+Mobs:
+  elderguardian: Yaşlı Gardiyan
+  witherskeleton: Wither İskeleti
+  stray: Serseri
+  husk: Zombi Kurusu
+  zombievillager: Zombi Köylü
+  skeletonhorse: İskelet At
+  zombiehorse: Zombi At
+  armorstand: Zırh Askısı
+  donkey: Eşek
+  mule: Katır
+  evoker: Uyandırıcı
+  vex: Sinirbozan
+  vindicator: İntikamcı
+  illusioner: Hokkabaz
+  creeper: Creeper
+  skeleton: İskelet
+  spider: Örümcek
+  giant: Dev
+  zombie: Zombi
+  slime: Balçık
+  ghast: Ghast
+  pigzombie: Zombileşmiş Piglin
+  enderman: Enderman
+  cavespider: Mağara Örümceği
+  silverfish: Gümüşçün
+  blaze: Blaze
+  magmacube: Magma Küpü
+  enderdragon: Ender Ejderhası
+  wither: Wither
+  bat: Yarasa
+  witch: Cadı
+  endermite: Endermite
+  guardian: Gardiyan
+  shulker: Shulker
+  pig: Domuz
+  sheep: Koyun
+  cow: İnek
+  chicken: Tavuk
+  squid: Mürekkep Balığı
+  wolf: Kurt
+  mushroomcow: Mooshroom
+  snowman: Kar Golemi
+  ocelot: Oselo
+  irongolem: Demir Golem
+  horse: At
+  rabbit: Tavşan
+  polarbear: Kutup Ayısı
+  llama: Lama
+  parrot: Papağan
+  villager: Köylü
+  turtle: Kaplumbağa
+  phantom: Kâbus
+  cod: Morina
+  salmon: Somon
+  pufferfish: Kirpi Balığı
+  tropicalfish: Tropikal Balık
+  drowned: Boğuk
+  dolphin: Yunus
+  cat: Kedi
+  panda: Panda
+  pillager: Yağmacı
+  ravager: Yıkıcı
+  traderllama: Tüccar Laması
+  wanderingtrader: Seyyar Tüccar
+  fox: Tilki
+  bee: Arı
+  hoglin: Hoglin
+  piglin: Piglin
+  strider: Lavgezer
+  zoglin: Zoglin
+  piglinbrute: Zalim Piglin
+  goat: Keçi
+  glow_squid: Parlayan Mürekkep Balığı
+  axolotl: Aksolotl
+  allay: Huzurveren
+  frog: Kurbağa
+  tadpole: İribaş
+  warden: Muhafız
+  camel: Deve
+  sniffer: Koklayıcı
+  armadillo: Armadillo
+  bogged: Batık
+  breeze: Esinti
+  creaking: Gıcırdayan
+  nautilus: Nautilus
+  zombienautilus: Zombi Nautilus
+  parched: Parched
+Blocks:
+  ladder: Merdiven
+  anvil: Örs
+  vine: Sarmaşık
+  twisted_vines_plant: Bükük Sarmaşık
+  weeping_vines_plant: Ağlayan Sarmaşık
+  cave_vines_plant: Mağara Sarmaşığı
+  scaffolding: İskele
+  chain: Zincir
+Environment:
+  normal: Üst Dünya
+  nether: Nether
+  the_end: End
+  unknown: Bilinmeyen

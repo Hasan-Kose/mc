@@ -1,0 +1,155 @@
+# ChatGames — Türkçe sohbet tasarımı
+# Bu dosya eski messages.yml yapılandırma şemasını kullanır.
+unknown_command: "%prefix%&r &8│ &c✖ &7Komut bulunamadı. &e/chatgames &7ile yardımı aç.&r"
+config_reloaded: "%prefix%&r &8│ &a✔ &7Yapılandırma dosyaları yeniden yüklendi.&r"
+not_enough_permissions: "%prefix%&r &8│ &c✖ &7Bu komutu kullanma yetkin yok.&r"
+player_only_command: "%prefix%&r &8│ &c✖ &7Bu komutu oyun içinden kullanmalısın.&r"
+cannot_start_from_disabled: "%prefix%&r &8│ &c✖ &7Bu dünyada sohbet oyunu başlatılamaz.&r"
+toggle_game: "%prefix%&r &8│ &8▪ &7Sohbet oyunları: &a%state%&r"
+game_started: "%prefix%&r &8│ &a✔ &f%game% &7sohbet oyunu başlatıldı.&r"
+top:
+  header: "&8│ #FF8EFF&lSohbet Sıralaması&r"
+  format: "&8▪ &7%spot%. &f%player% &8│ &7Puan: &e%points%&r"
+  player-stat-format: "&8▪ &7Kazandığın oyun: &e%player_points%&r"
+  footer: ""
+  no_data_message: "%prefix%&r &8│ &8▪ &7Henüz sıralama verisi yok. İlk puanını bir sohbet oyunu kazanarak al.&r"
+help_command:
+  - "&8│ #FF8EFF&lChatGames Yardım&r"
+  - ""
+  - "&8» &e/chatgames (type) &8│ &7Oyunu hemen başlatır.&r"
+  - "&8» &e/chatgames top &8│ &7En yüksek puanlı 10 oyuncuyu gösterir.&r"
+  - "&8» &e/chatgames toggle &8│ &7Sohbet oyunlarını açar veya kapatır.&r"
+  - "&8» &e/chatgames reload &8│ &7Yapılandırmayı yeniden yükler.&r"
+  - ""
+  - "&8▪ &7Oyun türleri: &eunscramble, unreverse, reaction,&r"
+  - "&erandom, math, trivia&r"
+unscramble:
+  gameStartAnnouncement:
+    - "&8│ %prefix%&r &8» #FF8EFFKarışık Kelime&r"
+    - "&7Harfleri düzenle; ilk doğru yanıt kazanır.&r"
+    - "&8▪ &7Süre: &8(&e⌛ %timeToGuess%s&8)&r"
+    - ""
+    - "&8▪ &7Kelime: #FF8EFF%word%&r"
+    - "&8» &7Bulduğun kelimeyi sohbete yaz.&r"
+  correct_message:
+    - "&8│ %prefix%&r &8» #FF8EFFKarışık Kelime&r"
+    - "&a✔ &f%player% &7turu kazandı. &8(&e⌛ %time%s&8)&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+    - "&8▪ &7Ödül: &a1 Common anahtarı&r"
+  time_expired_message:
+    - "&8│ %prefix%&r &8» #FF8EFFKarışık Kelime&r"
+    - "&c✖ &7Süre doldu; bu turda kazanan yok.&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+unreverse:
+  gameStartAnnouncement:
+    - "&8│ %prefix%&r &8» #FF8EFFTers Kelime&r"
+    - "&7Tersten yazılan kelimeyi doğru sıraya getir.&r"
+    - "&8▪ &7Süre: &8(&e⌛ %timeToGuess%s&8)&r"
+    - ""
+    - "&8▪ &7Kelime: #FF8EFF%word%&r"
+    - "&8» &7Düzelttiğin kelimeyi sohbete yaz.&r"
+  correct_message:
+    - "&8│ %prefix%&r &8» #FF8EFFTers Kelime&r"
+    - "&a✔ &f%player% &7turu kazandı. &8(&e⌛ %time%s&8)&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+    - "&8▪ &7Ödül: &a1 Common anahtarı&r"
+  time_expired_message:
+    - "&8│ %prefix%&r &8» #FF8EFFTers Kelime&r"
+    - "&c✖ &7Süre doldu; bu turda kazanan yok.&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+reaction:
+  gameStartAnnouncement:
+    - "&8│ %prefix%&r &8» #FF8EFFHız Yarışı&r"
+    - "&7Gösterilen kelimeyi ilk yazan kazanır.&r"
+    - "&8▪ &7Süre: &8(&e⌛ %timeToGuess%s&8)&r"
+    - ""
+    - "&8▪ &7Kelime: #FF8EFF%word%&r"
+    - "&8» &7Kelimeyi aynen sohbete yaz.&r"
+  correct_message:
+    - "&8│ %prefix%&r &8» #FF8EFFHız Yarışı&r"
+    - "&a✔ &f%player% &7turu kazandı. &8(&e⌛ %time%s&8)&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+    - "&8▪ &7Ödül: &a1 Common anahtarı&r"
+  time_expired_message:
+    - "&8│ %prefix%&r &8» #FF8EFFHız Yarışı&r"
+    - "&c✖ &7Süre doldu; bu turda kazanan yok.&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+fillout:
+  gameStartAnnouncement:
+    - "&8│ %prefix%&r &8» #FF8EFFEksik Harfler&r"
+    - "&7Eksik harfleri tamamla; kelimeyi bul.&r"
+    - "&8▪ &7Süre: &8(&e⌛ %timeToGuess%s&8)&r"
+    - ""
+    - "&8▪ &7Kelime: #FF8EFF%word%&r"
+    - "&8» &7Tamamladığın kelimeyi sohbete yaz.&r"
+  correct_message:
+    - "&8│ %prefix%&r &8» #FF8EFFEksik Harfler&r"
+    - "&a✔ &f%player% &7turu kazandı. &8(&e⌛ %time%s&8)&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+    - "&8▪ &7Ödül: &a1 Common anahtarı&r"
+  time_expired_message:
+    - "&8│ %prefix%&r &8» #FF8EFFEksik Harfler&r"
+    - "&c✖ &7Süre doldu; bu turda kazanan yok.&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+random:
+  gameStartAnnouncement:
+    - "&8│ %prefix%&r &8» #FF8EFFKarakter Yarışı&r"
+    - "&7Karakter dizisini hatasız yaz; ilk yanıt kazanır.&r"
+    - "&8▪ &7Süre: &8(&e⌛ %timeToGuess%s&8)&r"
+    - ""
+    - "&8▪ &7Kod: #FF8EFF%random%&r"
+    - "&8» &7Kodu aynen sohbete yaz.&r"
+  correct_message:
+    - "&8│ %prefix%&r &8» #FF8EFFKarakter Yarışı&r"
+    - "&a✔ &f%player% &7turu kazandı. &8(&e⌛ %time%s&8)&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+    - "&8▪ &7Ödül: &a1 Common anahtarı&r"
+  time_expired_message:
+    - "&8│ %prefix%&r &8» #FF8EFFKarakter Yarışı&r"
+    - "&c✖ &7Süre doldu; bu turda kazanan yok.&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+math:
+  gameStartAnnouncement:
+    - "&8│ %prefix%&r &8» #FF8EFFMatematik&r"
+    - "&7İşlemi çöz; ilk doğru sonuç kazanır.&r"
+    - "&8▪ &7Süre: &8(&e⌛ %timeToGuess%s&8)&r"
+    - ""
+    - "&8▪ &7İşlem: #FF8EFF%equation%&r"
+    - "&8» &7Yalnızca sonucu sohbete yaz.&r"
+  correct_message:
+    - "&8│ %prefix%&r &8» #FF8EFFMatematik&r"
+    - "&a✔ &f%player% &7turu kazandı. &8(&e⌛ %time%s&8)&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+    - "&8▪ &7Ödül: &a1 Common anahtarı&r"
+  time_expired_message:
+    - "&8│ %prefix%&r &8» #FF8EFFMatematik&r"
+    - "&c✖ &7Süre doldu; bu turda kazanan yok.&r"
+    - ""
+    - "&8▪ &7Doğru yanıt: #FF8EFF%correct_answer%&r"
+variable:
+  line1and2-format: "&c%symbol%&f + &c%symbol%&f + &c%symbol%&f = &e"
+  line3-format: "&c%symbol_1%&f + &c%symbol_2%&f + &b%toGet% &f= &e%result%"
+  gameStartAnnouncement:
+    - "&8&o▪ [Devre Dışı]&r"
+  correct_message:
+    - "&8&o▪ [Devre Dışı]&r"
+  time_expired_message:
+    - "&8&o▪ [Devre Dışı]&r"
+trivia:
+  gameStartAnnouncement:
+    - "&8&o▪ [Devre Dışı]&r"
+  correct_message:
+    - "&8&o▪ [Devre Dışı]&r"
+  time_expired_message:
+    - "&8&o▪ [Devre Dışı]&r"

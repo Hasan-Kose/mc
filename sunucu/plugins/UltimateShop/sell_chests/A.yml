@@ -1,0 +1,26 @@
+display-item:
+  material: CHEST
+  name: '&#33EEBB&lSatış Sandığı &8(&#FF77FF500 &7kullanım&8)'
+  lore:
+    - '&r&8· &7Sandığa koyulan eşyalar otomatik satılır.'
+    - ''
+    - '&r&8▸ &7Kalan Kullanım &8› &#FF77FF{times}&7.'
+
+usage-times: 500
+
+multiplier: 1.2
+
+y-offset: 2.25
+holograms:
+  - '&#33EEBB&lSatış Sandığı'
+  - '&8▸ &7Kimlik &8› &f{id}&7.'
+  - '&8▸ &7Kalan Kullanım &8› &#FF77FF{usage}&7.'
+  - '&8▸ &7Çarpan &8› &#FF77FFx{multiplier}&7.'
+  - '&8▸ &7Son Kazanç &8› &f{price}&7.'
+
+actions:
+  1:
+    type: sound
+    sound: 'block.note_block.pling'
+
+conditions: []

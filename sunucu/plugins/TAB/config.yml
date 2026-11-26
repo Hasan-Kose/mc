@@ -1,0 +1,219 @@
+header-footer:
+  enabled: true
+  designs:
+    default:
+      header:
+      - '                                                          '
+      - ''
+      - ''
+      - '&f'
+      - ''
+      - '&#b9ebf4&l%rp_serverip%'
+      - ''
+      - '&f &#7996fb%online% &7ᴀᴋᴛɪғ ᴏʏᴜɴᴄᴜ'
+      - ''
+      footer:
+      - ''
+      - '&#33EEBB&lᴅɪsᴄᴏʀᴅ &8› &7ᴛᴏᴘʟᴜʟᴜɢᴜᴍᴜᴢᴀ ᴋᴀᴛɪʟɪɴ &8· &#FFC94Ddiscord.gg/sunucunuz'
+      - ''
+tablist-name-formatting:
+  enabled: true
+  disable-condition: '%world%=disabledworld'
+scoreboard-teams:
+  enabled: true
+  enable-collision: true
+  invisible-nametags: false
+  sorting-types:
+  - GROUPS:owner,manager,sradmin,admin,dev,srmod,mod,builder,helper,yt,tiktok,twitch,king,titan,warlord,champion,guardian,default
+  - PLACEHOLDER_A_TO_Z:%player%
+  case-sensitive-sorting: true
+  can-see-friendly-invisibles: false
+  disable-condition: '%world%=disabledworld'
+playerlist-objective:
+  enabled: false
+  value: '%ping%'
+  fancy-value: '&7Ping: %ping%'
+  title: TAB
+  render-type: INTEGER
+  disable-condition: '%world%=disabledworld'
+belowname-objective:
+  enabled: false
+  value: '%health%'
+  fancy-value: '&c%health%'
+  fancy-value-default: NPC
+  title: '&cCan'
+  disable-condition: '%world%=disabledworld'
+  view-distance: 10
+prevent-spectator-effect:
+  enabled: false
+bossbar:
+  enabled: true
+  toggle-command: /bossbar
+  remember-toggle-choice: false
+  hidden-by-default: false
+  bars:
+    ServerInfo:
+      style: PROGRESS
+      color: YELLOW
+      progress: '100'
+      text: '&f'
+scoreboard:
+  enabled: true
+  toggle-command: /sb
+  remember-toggle-choice: false
+  hidden-by-default: false
+  delay-on-join-milliseconds: 0
+  scoreboards:
+    scoreboard:
+      title: '&f'
+      lines:
+      - ''
+      - '&f &#31d8d7ɪsɪᴍ &8› &f%player%'
+      - '&f &#31d8d7ʀᴜᴛʙᴇ &8› &#31d8d7%vault_prefix%'
+      - '&f &#31d8d7ᴘᴀʀᴀ &8› &2$&a%vault_eco_balance_formatted%'
+      - '&f &#31d8d7ᴀʟᴛıɴ &8› &6%excellenteconomy_balance_coins%'
+      - '&f &#31d8d7ʀᴜʜ &8› &b%excellenteconomy_balance_souls%'
+      - '&f &#31d8d7ᴋᴀʟᴀɴ ᴄʟᴀɪᴍ ɢüᴄü &8› &e%ultimateclaims_remainingpower%'
+      - ''
+      - '&fSunucu:'
+      - '&f &#31d8d7ᴏʏᴜɴᴄᴜ &8› &#7996fb%server_online%'
+      - '&f &#31d8d7ᴘɪɴɢ &8› &#f35f67%ping%ms'
+      - ''
+      - '   &#b9ebf4%rp_serverip%'
+layout:
+  enabled: true
+  direction: COLUMNS
+  default-skin: mineskin:37e93c8e12cd426cb28fce31969e0674
+  enable-remaining-players-text: true
+  remaining-players-text: '... ve %s kişi daha'
+  empty-slot-ping-value: 1000
+  layouts:
+    default:
+      slot-count: 80
+      fixed-slots:
+      - '1|&#33EEBB&lʙɪʟɢɪʟᴇʀɪɴ'
+      - '2| '
+      - '3|&f &7ɪsɪᴍ &8› &f%player%'
+      - '4|&f &7ʀüᴛʙᴇ &8› %vault_prefix%'
+      - '5|&f &7ᴘᴀʀᴀ &8› &2$&a%vault_eco_balance_formatted%'
+      - '6|&f &7ᴀʟᴛɪɴ &8› &6%excellenteconomy_balance_coins%'
+      - '7|&f &7ʀᴜʜ &8› &b%excellenteconomy_balance_souls%'
+      - '8|&f &7ᴄʟᴀɪᴍ ɢüᴄü &8› &e%ultimateclaims_remainingpower%'
+      - '9|&f &7ᴘɪɴɢ &8› &#f35f67%ping%ms'
+      - '10| '
+      - '11|&#FFC94D&lᴅɪsᴄᴏʀᴅ öᴅüʟü'
+      - '12|&7ᴅɪsᴄᴏʀᴅᴀ ᴋᴀᴛɪʟᴀʀᴀᴋ'
+      - '13|&#FFD84D&l1x ᴇғsᴀɴᴇᴠɪ ᴀɴᴀʜᴛᴀʀ'
+      - '14|&7üᴄʀᴇᴛsɪᴢ ᴋᴀᴢᴀɴɪɴ'
+      - '15|&7ᴋᴏᴍᴜᴛ &8› &#33EEBB/discord'
+      - '21|&#33EEBB&lᴏʏᴜɴᴄᴜʟᴀʀ'
+      - '61|&#33EEBB&lᴅᴜʏᴜʀᴜʟᴀʀ'
+      - '62| '
+      - '63|&#FFAA00✶ &fʜᴀғᴛᴀ sᴏɴᴜ ʏᴇɴɪ ᴇᴛᴋɪɴʟɪᴋ!'
+      - '64|&#FFAA00✶ &fᴍᴀɢᴀᴢᴀᴅᴀ %30 ɪɴᴅɪʀɪᴍ'
+      - '65|&#FFAA00✶ &fᴅɪsᴄᴏʀᴅᴀ ᴋᴀᴛɪʟ, öᴅüʟ ᴀʟ'
+      - '66| '
+      - '67| '
+      - '68|&#33EEBB&lғᴀʏᴅᴀʟɪ ᴋᴏᴍᴜᴛʟᴀʀ'
+      - '69|&#33EEBB➠ &f/spawn'
+      - '70|&#33EEBB➠ &f/market'
+      - '71|&#33EEBB➠ &f/warp'
+      - '72|&#33EEBB➠ &f/vote'
+      - '73|&#33EEBB➠ &f/discord'
+      groups:
+        players:
+          slots:
+          - 22-40
+          - 42-60
+ping-spoof:
+  enabled: false
+  value: 0
+global-playerlist:
+  enabled: false
+  display-others-as-spectators: false
+  display-vanished-players-as-spectators: true
+  isolate-unlisted-servers: false
+  update-latency: false
+  spy-servers:
+  - spyserver1
+  - spyserver2
+  server-groups:
+    lobbies:
+    - lobby1
+    - lobby2
+    group2:
+    - server1
+    - server2
+placeholders:
+  date-format: dd.MM.yyyy
+  time-format: '[HH:mm:ss / h:mm a]'
+  time-offset: 0
+  register-tab-expansion: true
+  locale: en-US
+placeholder-output-replacements:
+  '%essentials_vanished%':
+    'yes': '&7| Gizli'
+    'no': ''
+conditions:
+  nick:
+    conditions:
+    - '%player%=%essentials_nickname%'
+    true: '%player%'
+    false: ~%essentials_nickname%
+placeholder-refresh-intervals:
+  default-refresh-interval: 500
+  '%server_uptime%': 1000
+  '%server_tps_1_colored%': 1000
+  '%server_unique_joins%': 5000
+  '%player_health%': 200
+  '%player_ping%': 1000
+  '%vault_prefix%': 1000
+  '%rel_factionsuuid_relation_color%': 1000
+assign-groups-by-permissions: false
+primary-group-finding-list:
+- Owner
+- Admin
+- Mod
+- Helper
+- default
+permission-refresh-interval: 1000
+debug: false
+mysql:
+  enabled: false
+  host: 127.0.0.1
+  port: 3306
+  database: tab
+  username: user
+  password: "DEGISTIR"
+  useSSL: true
+proxy-support:
+  enabled: true
+  channel-name-suffix: custom
+  type: PLUGIN
+  plugin:
+    name: RedisBungee
+  redis:
+    url: redis://:password@localhost:6379/0
+  rabbitmq:
+    exchange: plugin
+    url: amqp://guest:guest@localhost:5672/%2F
+components:
+  minimessage-support: true
+  disable-shadow-for-heads: true
+config-version: 7
+per-world-playerlist:
+  enabled: false
+  allow-bypass-permission: false
+  ignore-effect-in-worlds:
+  - ignoredworld
+  - build
+  shared-playerlist-world-groups:
+    lobby:
+    - lobby1
+    - lobby2
+    minigames:
+    - paintball
+    - bedwars
+compensate-for-packetevents-bug: false
+use-bukkit-permissions-manager: false
+use-online-uuid-in-tablist: true

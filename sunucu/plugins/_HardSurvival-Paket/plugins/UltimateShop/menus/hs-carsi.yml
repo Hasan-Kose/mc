@@ -1,0 +1,155 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ ÇARŞI
+#  Dükkân kategorileri ana menüsü. Komut: /shop menu hs-carsi
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+title: '&8çᴀʀşı'
+size: 54
+open-actions:
+  1:
+    type: sound
+    sound: block.ender_chest.open
+layout:
+- '111121111'
+- '100000001'
+- '10abcde01'
+- '100000001'
+- '100000001'
+- '311161111'
+buttons:
+  '1':
+    display-item:
+      material: GRAY_STAINED_GLASS_PANE
+      name: ' '
+  '0':
+    display-item:
+      material: BLACK_STAINED_GLASS_PANE
+      name: ' '
+  '2':
+    display-item:
+      material: BOOK
+      name: '&#33EEBB&lÇarşı'
+      lore:
+      - '&r&8· &7Sunucu dükkânlarının tamamı bu menüdedir; bir'
+      - '&r&8· &7kategori seçerek alışverişe başlayabilirsiniz.'
+  '3':
+    display-item:
+      material: ARROW
+      name: '&#33EEBB&lGeri Dön'
+      lore:
+      - '&r&8· &7Çağ menüsüne dönersiniz.'
+    actions:
+      1:
+        type: sound
+        sound: ui.button.click
+      2:
+        type: player_command
+        command: cag
+  '6':
+    display-item:
+      material: BARRIER
+      name: '&#FF5C5C&lKapat'
+      lore:
+      - '&r&8· &7Menüyü kapatırsınız.'
+    actions:
+      1:
+        type: sound
+        sound: ui.button.click
+      2:
+        type: close
+  a:
+    display-item:
+      material: IRON_PICKAXE
+      name: '&#33EEBB&lMadenler'
+      lore:
+      - '&r&8· &7Külçeler, cevherler ve değerli taşlar burada'
+      - '&r&8· &7alınır ve satılır; fiyatlar gün boyunca değişir.'
+      - ' '
+      - '&r&8❖ &#FFAA00&lüʀüɴʟᴇʀ'
+      - '&r&8▸ &7Çeşit &8› &fBu kategoride &#FF77FF15&f çeşit ürün bulunur.'
+      - ' '
+      - '&r&#5CFF8A➥ &fMadenler dükkânını açmak için &#FFD84Dsol tıklayın&7.'
+    actions:
+      1:
+        type: sound
+        sound: ui.button.click
+      2:
+        type: shop_menu
+        shop: hs_madenler
+  b:
+    display-item:
+      material: WHEAT
+      name: '&#33EEBB&lÇiftlik'
+      lore:
+      - '&r&8· &7Ekinler, tohumlar ve hayvan ürünleri burada'
+      - '&r&8· &7alınır ve satılır; fiyatlar gün içinde değişir.'
+      - ' '
+      - '&r&8❖ &#FFAA00&lüʀüɴʟᴇʀ'
+      - '&r&8▸ &7Çeşit &8› &fBu kategoride &#FF77FF22&f çeşit ürün bulunur.'
+      - ' '
+      - '&r&#5CFF8A➥ &fÇiftlik dükkânını açmak için &#FFD84Dsol tıklayın&7.'
+    actions:
+      1:
+        type: sound
+        sound: ui.button.click
+      2:
+        type: shop_menu
+        shop: hs_ciftlik
+  c:
+    display-item:
+      material: OAK_LOG
+      name: '&#33EEBB&lOrmancılık'
+      lore:
+      - '&r&8· &7Kütükler, kök kütükleri ve fidan burada'
+      - '&r&8· &7alınıp satılır; fiyatlar gün içinde değişir.'
+      - ' '
+      - '&r&8❖ &#FFAA00&lüʀüɴʟᴇʀ'
+      - '&r&8▸ &7Çeşit &8› &fBu kategoride &#FF77FF12&f çeşit ürün bulunur.'
+      - ' '
+      - '&r&#5CFF8A➥ &fOrmancılık dükkânını açmak için &#FFD84Dsol tıklayın&7.'
+    actions:
+      1:
+        type: sound
+        sound: ui.button.click
+      2:
+        type: shop_menu
+        shop: hs_odun
+  d:
+    display-item:
+      material: BONE
+      name: '&#33EEBB&lGanimetler'
+      lore:
+      - '&r&8· &7Yaratıklardan düşen ganimetler burada'
+      - '&r&8· &7alınıp satılır; fiyatlar gün içinde değişir.'
+      - ' '
+      - '&r&8❖ &#FFAA00&lüʀüɴʟᴇʀ'
+      - '&r&8▸ &7Çeşit &8› &fBu kategoride &#FF77FF26&f çeşit ürün bulunur.'
+      - ' '
+      - '&r&#5CFF8A➥ &fGanimetler dükkânını açmak için &#FFD84Dsol tıklayın&7.'
+    actions:
+      1:
+        type: sound
+        sound: ui.button.click
+      2:
+        type: shop_menu
+        shop: hs_ganimet
+  e:
+    display-item:
+      material: STONE_BRICKS
+      name: '&#33EEBB&lYapı Blokları'
+      lore:
+      - '&r&8· &7Taş, toprak ve diğer yapı blokları burada'
+      - '&r&8· &7alınıp satılır; fiyatlar gün içinde değişir.'
+      - ' '
+      - '&r&8❖ &#FFAA00&lüʀüɴʟᴇʀ'
+      - '&r&8▸ &7Çeşit &8› &fBu kategoride &#FF77FF29&f çeşit ürün bulunur.'
+      - ' '
+      - '&r&#5CFF8A➥ &fYapı Blokları dükkânını açmak için &#FFD84Dsol tıklayın&7.'
+    actions:
+      1:
+        type: sound
+        sound: ui.button.click
+      2:
+        type: shop_menu
+        shop: hs_bloklar

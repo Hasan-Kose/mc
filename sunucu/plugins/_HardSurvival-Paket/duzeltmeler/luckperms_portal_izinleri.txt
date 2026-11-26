@@ -1,0 +1,32 @@
+# HARD SURVIVAL ◆ Portal kilidi yedeği: Multiverse-Core 5.8.1 dünya erişim izinleri
+# Konsola sırayla yapıştırın. ÖNCE bu izinleri verin, SONRA Multiverse config'inde enforce-access: true yapıp /mv reload çalıştırın
+# (aksi halde enforce-access açılınca izinsiz oyuncular lobby/world dahil hiçbir dünyaya giremez).
+#
+# Jar kanıtı (multiverse-core-5.8.1.jar, CorePermissions + CorePermissionsChecker.hasWorldAccessPermission):
+#   izin adı = multiverse.access.<dünya adı>   (config yorumundaki 'mv.access.' YANLIŞ/eski; kodda multiverse.access)
+#   <dünya adı> = worlds.yml'deki read-only.legacy-world-name (world, world_nether, world_the_end, lobby, dungeon1, dungeon2)
+#   Varsayılanı OP: enforce-access true iken OP olmayan herkes her dünya için bu izne ihtiyaç duyar.
+#
+# Çağ grupları kalıtımla sıralı (cag-2 -> cag-1, cag-3 -> cag-2 ... cag-6 -> cag-5; luckperms_komutlari.txt),
+# bu yüzden her izin yalnızca ilgili ilk gruba verilir; üst çağlar kalıtımla alır.
+
+# 1) Herkes (default grubu, tüm oyuncular örtük miras alır): ana dünya ve lobi serbest
+lp group default permission set multiverse.access.world true
+lp group default permission set multiverse.access.lobby true
+
+# 2) Nether = Demir Çağı (cag-3 ve üstü)
+lp group cag-3 permission set multiverse.access.world_nether true
+
+# 3) End = Netherit Çağı (cag-5 ve üstü)
+lp group cag-5 permission set multiverse.access.world_the_end true
+
+# 4) Zindanlar (ConditionalEvents hs_kapi_zindan1/2 ile aynı çağ eşiği): Zindan I = Elmas Çağı (cag-4), Zindan II = Netherit Çağı (cag-5)
+lp group cag-4 permission set multiverse.access.dungeon1 true
+lp group cag-5 permission set multiverse.access.dungeon2 true
+
+# 5) OP olmayan yetkili/yönetici grubu varsa (grup adını kendinize göre değiştirin) tüm dünyalara erişim:
+# lp group <yonetici-grubu> permission set multiverse.access.* true
+
+# Doğrulama (oyuncu adıyla):
+# lp user <oyuncu> permission check multiverse.access.world_nether
+# Not: config'te debug-permissions: true; Core, izin denetimini 'Checking sender [..] has permission [..] : YES/NO' diye FINER düzeyinde günlüğe yazar (görmek için global-debug artırılmalı; doğrulanmadı).

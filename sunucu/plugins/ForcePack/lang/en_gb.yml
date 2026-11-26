@@ -1,0 +1,8 @@
+# ForcePack, Languagy kütüphanesini kullanır. Dil dosyaları otomatik olarak güncellenir. Daha fazla bilgi için: https://fortitude.islandearth.net/forcepack/language-files
+declined: "<#FF5C5C>Sunucumuzda oynayabilmek için kaynak paketini kabul etmelisiniz. <dark_gray>(<#FF5C5C>✘<dark_gray>)<newline><newline><gray>Kaynak paketini etkinleştirmek için:<newline><dark_gray>▸ <#FFD84D>1. <white>Çok oyunculu listesinden sunucumuzu seçin.<newline><dark_gray>▸ <#FFD84D>2. <white>Alt kısımdaki <#FFD84D>Düzenle <white>düğmesine tıklayın.<newline><dark_gray>▸ <#FFD84D>3. <white>Sunucu Kaynak Paketleri ayarını <#5CFF8A>Etkin <white>yapın."
+accepted: "<white> <#5CFF8A>ᴋᴀʏɴᴀᴋ ᴘᴀᴋᴇᴛɪ ʙᴀşᴀʀıʏʟᴀ ʏüᴋʟᴇɴᴅɪ. <dark_gray>(<#5CFF8A>✔<dark_gray>)"
+download_start_title: "<#FFD84D>Kaynak Paketi İndiriliyor..."
+download_start_subtitle: "<gray>Lütfen bekleyin, bu işlem birkaç saniye sürebilir."
+download_failed: "<#FF5C5C>Kaynak paketi indirilemedi, yeniden bağlanıp tekrar deneyin. <dark_gray>(<#FF5C5C>✘<dark_gray>)"
+prompt_text: "<gray>Özel menüleri ve görünümleri görmek için kaynak paketini onaylayın." # Yalnızca 1.18+ sürümlerinde geçerlidir (1.17 sürümünde bu API bulunmaz).
+reloading: "<#5CC8FF>Güncelleme nedeniyle kaynak paketiniz yeniden uygulanıyor. <dark_gray>(<#FFD84D>⌛<dark_gray>)"

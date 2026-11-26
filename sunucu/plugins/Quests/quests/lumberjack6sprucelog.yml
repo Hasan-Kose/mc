@@ -1,0 +1,34 @@
+tasks:
+  chop:
+    type: "blockbreak"
+    amount: 500
+    block: SPRUCE_LOG
+    reverse-if-placed: true
+display:
+  name: "&#33EEBB&lOduncu ▪ Ladin Kütüğü III"
+  lore-normal:
+    - "&r&8· &7Baltanızla kırdığınız her uygun blok"
+    - "&r&8· &7sayılır; koyduğunuz bloklar sayılmaz."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF500 &fLadin Kütüğü kesin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF3&7/&#FF77FF3&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF1.000 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:lumberjack6sprucelog_task:chop_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:lumberjack6sprucelog_task:chop_goal}_fullbar:&f% &#FF77FF{chop:progress}&7/&#FF77FF500 &fkesildi."
+  type: "SPRUCE_LOG"
+rewards:
+  - "eco give {player} 1000"
+progress-placeholders:
+  '*': "&#FF77FF{chop:progress}&7/&#FF77FF500 &fkesildi"
+options:
+  category: "lumberjack"
+  requires:
+    - "lumberjack5sprucelog"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 6

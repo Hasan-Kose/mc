@@ -1,0 +1,31 @@
+tasks:
+  kill:
+    type: "mobkilling"
+    amount: 1
+    mob: "RAVAGER"
+display:
+  name: "&#33EEBB&lGörev 18"
+  lore-normal:
+    - "&r&8· &7Görevleri sırayla bitirerek Battlepass"
+    - "&r&8· &7kademelerinin kilidini teker teker açın."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF1 &fYıkıcı öldürün."
+    - "&r&8▸ &7Ödül &8› &fBattlepass &#FF77FF18&f. kademesi."
+    - "&r&8▸ &7Sonraki &8› &fGörev &#FF77FF19 &fkilidi açılır."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:bp18_task:kill_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:bp18_task:kill_goal}_fullbar:&f% &#FF77FF{kill:progress}&7/&#FF77FF1 &földürüldü."
+  type: "BOOK"
+rewards:
+  - "lp user {player} permission set battlepass.quest.18 false"
+  - "lp user {player} permission set battlepass.tier.18 true"
+  - "lp user {player} permission set battlepass.quest.19 true"
+progress-placeholders:
+  '*': "&#FF77FF{kill:progress}&7/&#FF77FF1 &földürüldü"
+options:
+  category: "battlepass"
+  requires:
+    - "bp17"
+  repeatable: false

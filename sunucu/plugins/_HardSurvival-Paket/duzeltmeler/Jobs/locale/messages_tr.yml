@@ -1,0 +1,794 @@
+limitedItem:
+  error:
+    levelup: '&cBu eşyayı kullanmak için [jobname] mesleğinde seviye atlamalısınız!'
+command:
+  help:
+    output:
+      cmdUsage: '&2Kullanım: &7[command]'
+      label: Meslekler
+      cmdInfoFormat: '[command] &f- &2[description]'
+      cmdFormat: '&7/[command] &f[arguments]'
+      helpPageDescription: '&2* [description]'
+      title: '&e-------&e ======= &6Meslekler &e======= &e-------'
+  boost:
+    help:
+      info: Tüm oyuncuların meslek kazançlarını artırır.
+      args: exp/money/points [jobname]/all/reset [rate] [time]
+    output:
+      allreset: '&aTüm takviyeler kapatıldı.'
+      alltypereset: '&aTüm &e%type% &atakviyeleri kapatıldı.'
+      jobsboostreset: '&e%jobname% &amesleğine &e%boost% &atakviyesi eklendi!'
+      jobstypeboostreset: '&e%jobname% &amesleğine &e%boost% &atakviyesi eklendi!'
+      nothingtoreset: Sıfırlanacak bir şey yok.
+      boostadded: '&e%jobname% &amesleğine &e%boost% &atakviyesi eklendi!'
+      infostats: '&c-----> &a%type% oranı x%boost% etkin&c <-------'
+      boostStats: '&6%payments% &e%jobname%'
+  schedule:
+    help:
+      info: Belirtilen zamanlayıcıyı etkinleştirir.
+      args: enable [scheduleName] [untilTime]
+    output:
+      noScheduleFound: '&cBu adla bir zamanlama bulunamadı.'
+      alreadyEnabled: '&cBu zamanlama zaten etkin.'
+      enabled: '&eZamanlama&a %from%&e ile&a %until% &earasında etkinleştirildi.'
+  itembonus:
+    help:
+      info: Eşya bonusunu gösterir.
+      args: ''
+    output:
+      list: '&e[jobname]: %money% %points% %exp%'
+      notAplyingList: '&7[jobname]: %money% %points% %exp%'
+      hover: '&7%itemtype%'
+      hoverLevelLimits: "&7Başlangıç seviyesi: %from% \n&7Bitiş seviyesi: %until%"
+  edititembonus:
+    help:
+      info: Eşya takviye bonusunu düzenler.
+      args: list/add/remove [jobname] [itemBoostName]
+  bonus:
+    help:
+      info: Meslek bonuslarını gösterir.
+      args: '[jobname]'
+    output:
+      topline: '&7**************** &2[money] &6[points] &e[exp] &7****************'
+      permission: ' &eYetki bonusu: &2%money% &6%points% &e%exp%'
+      item: ' &eEşya bonusu: &2%money% &6%points% &e%exp%'
+      global: ' &eGenel bonus: &2%money% &6%points% &e%exp%'
+      dynamic: ' &eDinamik bonus: &2%money% &6%points% &e%exp%'
+      nearspawner: ' &eÇağırıcı bonusu: &2%money% &6%points% &e%exp%'
+      petpay: ' &ePetPay bonusu: &2%money% &6%points% &e%exp%'
+      area: ' &eBölge bonusu: &2%money% &6%points% &e%exp%'
+      mcmmo: ' &eMcMMO bonusu: &2%money% &6%points% &e%exp%'
+      final: ' &eToplam bonus: &2%money% &6%points% &e%exp%'
+      specialPrefix: '&6*'
+      finalExplanation: ' &ePetPay ve çağırıcı yakınlığı bonusunu/cezasını içermez.'
+  convert:
+    help:
+      info: Veritabanı sistemini bir sistemden diğerine dönüştürür. Şu anda SQLite
+        kullanıyorsan MySQL'e, MySQL kullanıyorsan SQLite'a dönüştürür.
+      args: ''
+  points:
+    help:
+      info: Bir oyuncunun kaç puanı olduğunu gösterir.
+      args: '[playername]'
+    currentpoints: ' &eMevcut puan: &6%currentpoints%'
+    totalpoints: ' &eŞimdiye kadar toplanan toplam puan: &6%totalpoints%'
+  editpoints:
+    help:
+      info: Oyuncunun puanlarını düzenler.
+      args: set/add/take [playername] [amount]
+    output:
+      set: '&eOyuncunun (&6%playerdisplayname%&e) puanı &6%amount% &eolarak ayarlandı.'
+      add: '&eOyuncu (&6%playerdisplayname%&e) &6%amount% &epuan kazandı. Bakiye:
+        &6%total%'
+      take: '&eOyuncu (&6%playerdisplayname%&e) &6%amount% &epuan kaybetti. Bakiye:
+        &6%total%'
+  editjobs:
+    help:
+      info: Mevcut meslekleri düzenler.
+      args: ''
+      list:
+        job: '&eMeslekler:'
+        jobs: '  -> [&e%jobname%&r]'
+        actions: '    -> [&e%actionname%&r]'
+        material: '      -> [&e%materialname%&r]      '
+        materialRemove: '&c[X]'
+        materialAdd: '      -> &e[&2+&e]'
+        money: '        -> &ePara: &6%amount%'
+        exp: '        -> &eXP: &6%amount%'
+        points: '        -> &ePuan: &6%amount%'
+      modify:
+        newValue: '&eYeni değeri girin'
+        enter: '&eYeni adı girin veya şuna basın: '
+        hand: '&6ELDEKİ '
+        handHover: '&6Elindeki eşyanın bilgisini almak için basın.'
+        or: '&eveya '
+        look: '&6BAKILAN'
+        lookHover: '&6Baktığınız bloğun bilgisini almak için basın.'
+  editquests:
+    help:
+      info: Meslek görevlerini düzenler.
+      args: (page)
+      output:
+        list: '&6[questName] &7- &f[jobName]'
+        name: '&eAd: &f'
+        job: ' &eMeslek: &f'
+        chance: ' &eŞans: &f'
+        enabled: ' &eEtkin: &f'
+        from: '&eBaşlangıç seviyesi: &f'
+        to: ' &ebitiş: &f'
+        objectives: Hedefler
+        rewards: Ödül komutları
+        rewardAmount: ' &eMiktar: &f'
+        description: '&eAçıklama'
+        areas: '&eKısıtlı bölgeler'
+  blockinfo:
+    help:
+      info: Baktığınız bloğun bilgilerini gösterir.
+      args: ''
+    output:
+      material: ' &eBlok adı: &6%blockname%'
+      id: ' &eBlok kimliği: &6%blockid%'
+      state: ' &eBlok durumu: &6%blockdata%'
+      deprecated: ' &eKullanım: &6%first% &eveya &6%second%'
+      use: ' &eYapılandırma dosyasında kullanım: &6%usage%'
+  iteminfo:
+    help:
+      info: Elinizde tuttuğunuz eşyanın bilgilerini gösterir.
+      args: ''
+    output:
+      material: ' &eEşya adı: &6%itemname%'
+      id: ' &eEşya kimliği: &6%itemid%'
+      data: ' &eEşya verisi: &6%itemdata%'
+      deprecated: ' &eKullanım: &6%first% &eveya &6%second%'
+      use: ' &eYapılandırma dosyasında kullanım: &6%usage%'
+  placeholders:
+    help:
+      info: Tüm yer tutucuları listeler.
+      args: (parse) (placeholder)
+    output:
+      list: '&e[place]. &7[placeholder]'
+      outputResult: ' &esonuç: &7[result]'
+      parse: '&6[placeholder] &7([source]) &6sonuç &8|&f[result]&8|'
+  entitylist:
+    help:
+      info: Eklentiyle kullanılabilen tüm varlıkları gösterir.
+      args: ''
+  recalculatepermissions:
+    help:
+      info: Oyuncunun yetki önbelleğini sıfırlar.
+      args: (playername)
+    output:
+      reset: '&eYetkileri sıfırlanan oyuncu: &6[playername]'
+  stats:
+    help:
+      info: Üyesi olduğunuz her meslekteki seviyenizi gösterir.
+      args: '[playername]'
+    error:
+      nojob: Lütfen önce bir mesleğe katılın.
+    output:
+      Level: '&f%jobname% &7mesleğinde &f%joblevel%&7. seviye: &f%jobxp%&7/&f%jobmaxxp%&7xp'
+      maxLevel: '    &f%jobname% &7mesleğinde &2azami &7seviye: &f%joblevel%'
+    bossBarOutput: 'Sv. %joblevel% %jobname%: %jobxp%/%jobmaxxp% xp%gain% $%money%'
+    bossBarGain: ' &7(&f%gain%&7)'
+    barEmpty: '&7▏'
+    barFull: '&2▏'
+  shop:
+    help:
+      info: Özel meslek dükkânını açar.
+      args: ''
+    info:
+      title: '&e------- &8Meslek dükkânı &e-------'
+      haveColor: '&2'
+      pointsPrice: '&ePuan bedeli: &c%currentpoints%&e/&6%price%'
+      moneyPrice: '&ePara bedeli: &c%currentbalance%&e/&6%price%'
+      reqJobs: '&eGereken meslekler:'
+      reqJobsList: '  &6%jobsname%&e: &e%level%. seviye'
+      reqTotalLevel: '&6Gereken toplam seviye: &e%totalLevel%'
+      reqJobsColor: '&4'
+      reqJobsLevelColor: '&4'
+      reqTotalLevelColor: '&4'
+      cantOpen: '&cBu sayfa açılamıyor.'
+      NoPermForItem: '&cBu eşya için gereken yetkiniz yok!'
+      NoPermToBuy: '&cBu eşyayı satın alma yetkiniz yok.'
+      NoJobReqForitem: '&cGereken mesleğe (&6%jobname%&c) gereken seviyede (&6%joblevel%&c)
+        sahip değilsiniz.'
+      NoPoints: '&cYeterli puanınız yok.'
+      NoMoney: '&cYeterli paranız yok.'
+      NoTotalLevel: '&cToplam meslek seviyeniz çok düşük (%totalLevel%).'
+      Paid: '&eBu eşya için &6%amount% &eödediniz.'
+  archive:
+    help:
+      info: Kullanıcının arşive kaydedilmiş tüm mesleklerini gösterir.
+      args: '[playername]'
+    error:
+      nojob: Kaydedilmiş meslek yok.
+  give:
+    help:
+      info: Meslek adına ve eşya kategorisi adına göre eşya verir. Oyuncu adı isteğe
+        bağlıdır.
+      args: '[playername] [jobname] [items/limiteditems] [jobitemname]'
+    output:
+      notonline: '&4Bu adla çevrimiçi bir oyuncu yok!'
+      noitem: '&4Bu adla bir eşya bulunamadı!'
+  info:
+    help:
+      title: '&2*** &eMeslekler&2 ***'
+      info: Her mesleğiniz neyin karşılığında ne kadar kazandırdığını gösterir.
+      penalty: '&eBu meslekte çok fazla oyuncu çalıştığı için &c%[penalty] &eceza
+        uygulanıyor.'
+      bonus: '&eBu meslekte yeterince oyuncu çalışmadığı için &2%[bonus] &ebonus uygulanıyor.'
+      args: '[jobname] [action]'
+      actions: '&eGeçerli eylemler: &f%actions%'
+      max: ' - &eazami seviye:&f '
+      newMax: ' &eAzami seviye: &f[max]'
+      jobName: '&7%jobdisplayname%'
+      material: '&7%material%'
+      levelRange: ' &a(&e%levelFrom% &a- &e%levelUntil% &aseviyeler)'
+      levelFrom: ' &a(&e%levelFrom%&a. seviyeden itibaren)'
+      levelUntil: ' &a(&e%levelUntil%&a. seviyeye kadar)'
+      money: ' &2%money%$'
+      points: ' &6%points% puan'
+      exp: ' &e%exp%xp'
+    gui:
+      pickjob: '&eMesleğinizi seçin!'
+      jobinfo: '&e[jobname] bilgileri'
+      actions: '&eGeçerli eylemler:'
+      leftClick: '&eDaha fazla bilgi için sol tıklayın.'
+      middleClick: '&eBu meslekten ayrılmak için orta tıklayın.'
+      qClick: '&eBu meslekten ayrılmak için Q tuşuna basın.'
+      rightClick: '&eMesleğe katılmak için sağ tıklayın.'
+      leftSlots: '&eKalan yer:&f '
+      working: '&2&nZaten çalışıyorsunuz'
+      cantJoin: '&cSeçilen mesleğe katılamazsınız.'
+      max: '&eAzami seviye:&f '
+      infoLore:
+      - '&7Kapat'
+    output:
+      break:
+        info: '&eKırma'
+        none: '%jobname% mesleği (Kırma) eylemi için para kazandırmaz.'
+      striplogs:
+        info: '&eKütük Soyma'
+        none: '%jobname% mesleği (Kütük Soyma) eylemi için para kazandırmaz.'
+      tntbreak:
+        info: '&eTNT ile Kırma'
+        none: '%jobname% mesleği (TNT ile Kırma) eylemi için para kazandırmaz.'
+      place:
+        info: '&eYerleştirme'
+        none: '%jobname% mesleği (Yerleştirme) eylemi için para kazandırmaz.'
+      kill:
+        info: '&eÖldürme'
+        none: '%jobname% mesleği (Öldürme) eylemi için para kazandırmaz.'
+      mmkill:
+        info: '&eMythicMobs Öldürme'
+        none: '%jobname% mesleği (MythicMobs Öldürme) eylemi için para kazandırmaz.'
+      forcekill:
+        info: '&eForceKill'
+        none: '%jobname% mesleği (ForceKill) eylemi için para kazandırmaz.'
+      fish:
+        info: '&eBalık Tutma'
+        none: '%jobname% mesleği (Balık Tutma) eylemi için para kazandırmaz.'
+      pyrofishingpro:
+        info: '&ePyroFishingPro'
+        none: '%jobname% mesleği (PyroFishingPro) eylemi için para kazandırmaz.'
+      customfishing:
+        info: '&eCustomFishing'
+        none: '%jobname% mesleği (CustomFishing) eylemi için para kazandırmaz.'
+      craft:
+        info: '&eÜretim'
+        none: '%jobname% mesleği (Üretim) eylemi için para kazandırmaz.'
+      vtrade:
+        info: '&eKöylü Ticareti'
+        none: '%jobname% mesleği (Köylü Ticareti) eylemi için para kazandırmaz.'
+      smelt:
+        info: '&eEritme'
+        none: '%jobname% mesleği (Eritme) eylemi için para kazandırmaz.'
+      brew:
+        info: '&eİksir Yapımı'
+        none: '%jobname% mesleği (İksir Yapımı) eylemi için para kazandırmaz.'
+      enchant:
+        info: '&eBüyüleme'
+        none: '%jobname% mesleği (Büyüleme) eylemi için para kazandırmaz.'
+      repair:
+        info: '&eTamir'
+        none: '%jobname% mesleği (Tamir) eylemi için para kazandırmaz.'
+      breed:
+        info: '&eÇiftleştirme'
+        none: '%jobname% mesleği (Çiftleştirme) eylemi için para kazandırmaz.'
+      tame:
+        info: '&eEvcilleştirme'
+        none: '%jobname% mesleği (Evcilleştirme) eylemi için para kazandırmaz.'
+      dye:
+        info: '&eBoyama'
+        none: '%jobname% mesleği (Boyama) eylemi için para kazandırmaz.'
+      shear:
+        info: '&eKırkma'
+        none: '%jobname% mesleği (Kırkma) eylemi için para kazandırmaz.'
+      milk:
+        info: '&eSüt Sağma'
+        none: '%jobname% mesleği (Süt Sağma) eylemi için para kazandırmaz.'
+      explore:
+        info: '&eKeşif'
+        none: '%jobname% mesleği (Keşif) eylemi için para kazandırmaz.'
+      eat:
+        info: '&eYeme'
+        none: '%jobname% mesleği (Yeme) eylemi için para kazandırmaz.'
+      customkill:
+        info: '&eÖzel Öldürme'
+        none: '%jobname% mesleği (Özel Öldürme) eylemi için para kazandırmaz.'
+      collect:
+        info: '&eToplama'
+        none: '%jobname% mesleği (Toplama) eylemi için para kazandırmaz.'
+      bake:
+        info: '&ePişirme'
+        none: '%jobname% mesleği (Pişirme) eylemi için para kazandırmaz.'
+      bucket:
+        info: '&eKova'
+        none: '%jobname% mesleği (Kova) eylemi için para kazandırmaz.'
+      brush:
+        info: '&eFırçalama'
+        none: '%jobname% mesleği (Fırçalama) eylemi için para kazandırmaz.'
+      wax:
+        info: '&eCilalama'
+        none: '%jobname% mesleği (Cilalama) eylemi için para kazandırmaz.'
+      scrape:
+        info: '&eKazıma'
+        none: '%jobname% mesleği (Kazıma) eylemi için para kazandırmaz.'
+      evenmorefish:
+        info: '&eEvenMoreFish'
+        none: '%jobname% mesleği (EvenMoreFish) eylemi için para kazandırmaz.'
+  playerinfo:
+    help:
+      info: Başka bir oyuncu için her mesleğin neyin karşılığında ne kadar kazandırdığını
+        gösterir.
+      args: '[playername] [jobname] [action]'
+  join:
+    help:
+      info: Seçilen mesleğe katılır.
+      args: '[jobfullname]'
+    error:
+      alreadyin: Zaten %jobname% mesleğindesiniz.
+      fullslots: '%jobname% mesleğine katılamazsınız, boş yer yok.'
+      maxjobs: '&f &cEn fazla 3 mesleğe katılabilirsiniz.'
+      rejoin: '&f &cBu mesleğe şu an yeniden katılamazsınız. Beklemeniz gereken süre: [time]'
+    rejoin: '&aBu mesleğe yeniden katılmak için tıklayın: '
+    success: '&f {#badc58}%jobname%&a mesleğine ᴋᴀᴛıʟᴅıɴıᴢ!'
+    confirm: '&7[jobname] &2mesleğine katılmayı onaylamak için tıklayın.'
+  leave:
+    help:
+      info: Seçilen meslekten ayrılır.
+      args: '[oldplayerjob]'
+    success: '&f {#5BB8ED}[jobname] {#648DC1}mesleğinden ᴀʏʀıʟᴅıɴıᴢ!'
+    confirmationNeed: '&e[jobname]&c mesleğinden ayrılmak istediğinizden emin misiniz? Onaylamak
+      için komutu&6 [time] saniye &ciçinde yeniden yazın!'
+  leaveall:
+    help:
+      info: Tüm mesleklerinden ayrılır.
+    error:
+      nojobs: Ayrılacak bir mesleğiniz yok!
+    success: Tüm mesleklerinden ayrıldınız.
+    confirmationNeed: '&cTüm mesleklerinden ayrılmak istediğinizden emin misiniz? Onaylamak
+      için komutu&6 [time] saniye &ciçinde yeniden yazın!'
+  explored:
+    help:
+      info: Bu chunk'ı kimlerin ziyaret ettiğini gösterir.
+    error:
+      noexplore: Bu chunk'ı kimse ziyaret etmemiş.
+    fullExplore: '&aBu chunk tamamen keşfedildi.'
+    list: '&e%place%. %playername%'
+  browse:
+    help:
+      info: Katılabileceğiniz meslekleri listeler.
+    error:
+      nojobs: Katılabileceğiniz bir meslek yok.
+    output:
+      header: 'Şu mesleklere katılabilirsiniz:'
+      footer: Daha fazla bilgi için /jobs info [JobName] yazın.
+      totalWorkers: ' &7Çalışan: &e[amount]'
+      penalty: ' &4Ceza: &c%[amount]'
+      bonus: ' &2Bonus: &a%[amount]'
+      newHeader: '&2========== [amount] Meslek Mevcut ========='
+      description: '[description]'
+      list: '    &8[place]. &7[jobname]'
+      console:
+        newHeader: '&2========== [amount] Meslek Mevcut ========='
+        description: '[description]'
+        totalWorkers: ' &7Çalışan: &e[amount]'
+        penalty: ' &4Ceza: &c%[amount]'
+        bonus: ' &2Bonus: &a%[amount]'
+        list: ' &6[jobname]'
+        newMax: ' &eAzami seviye: &f[max]'
+      click: '&bHakkında daha fazla bilgi görmek için mesleğe tıklayın!'
+      detailed: '&bMeslek eylemlerinin ayrıntılı listesini görmek için tıklayın.'
+      jobHeader: '&2========== [jobname] ========='
+      chooseJob: '&7&n&oBu mesleği seçin'
+      chooseJobHover: '&7Bu mesleğe katılmak için buraya tıklayın.'
+  ownedblocks:
+    help:
+      info: Blok sahipliğini gösterir.
+      args: '[playername]'
+    output:
+      list: '&6[place]. &e[type] -> [location]'
+      listHover: '&6Kaldırmak için tıklayın: [location]'
+      disabled: '&6(devre dışı)'
+      disabledHover: '&6Bu blok huni işlemleri nedeniyle devre dışı bırakıldı.'
+  clearownership:
+    help:
+      info: Blok sahipliğini temizler.
+      args: '[playername]'
+    output:
+      cleared: '&2Kaldırılanlar: &7[furnaces] &2fırın, &7[brewing] &2iksir standı,
+        &7[smoker]&2 tütsüleyici, &7[blast]&2 yüksek fırın'
+      lost: '&7[type] &csahipliği kaybedildi: [location]'
+  quests:
+    help:
+      info: Mevcut görevleri listeler.
+      args: '[playername]'
+    error:
+      noquests: '&cHiç görev yok.'
+    toplineseparator: '&7*********************** &6[playerName] &2(&f[questsDone]&2)
+      &7***********************'
+    status:
+      changed: '&2Görev durumu değiştirildi:&r %status%'
+      started: '&aBaşlatıldı'
+      stopped: '&cDurduruldu'
+    output:
+      completed: '&2      !Tamamlandı!&r      '
+      questLine: '[progress] &7[questName] &f[done]&7/&8[required]'
+      skip: '&7Bu görevi atlamak için tıklayın.'
+      skips: '&7Kalan atlama hakkı: &f[skips]'
+      hover: "&f[jobName] \n[desc] \n&7Yeni göreve kalan süre: [time]"
+  fire:
+    help:
+      info: Oyuncuyu meslekten çıkarır.
+      args: '[playername] [jobname]'
+    error:
+      nojob: Oyuncu %jobname% mesleğinde değil.
+    output:
+      target: '%jobname% mesleğinden çıkarıldınız.'
+  fireall:
+    help:
+      info: Oyuncuyu tüm mesleklerinden çıkarır.
+      args: '[playername]/all'
+    error:
+      nojobs: Oyuncunun çıkarılacağı bir mesleği yok!
+    output:
+      target: Tüm mesleklerinden çıkarıldınız.
+  employ:
+    help:
+      info: Oyuncuyu mesleğe alır.
+      args: '[playername] [jobname]'
+    error:
+      alreadyin: Oyuncu zaten %jobname% mesleğinde.
+      fullslots: '%jobname% mesleğine katılamazsınız, boş yer yok.'
+    output:
+      target: '%jobname% mesleğine alındınız.'
+  top:
+    help:
+      info: Meslek adına göre en iyi oyuncuları gösterir.
+      args: '[jobname]/clear pageNumber'
+    error:
+      nojob: Bu adla bir meslek bulunamadı.
+    output:
+      topline: '&e%jobname% &amesleğinde ilk&e %amount% &aoyuncu'
+      list: '&e%number%&a. &e%playerdisplayname% &asv. &e%level%&a,&e %exp% &axp'
+  gtop:
+    help:
+      info: Genel meslek seviyesine göre en iyi oyuncuları gösterir.
+      args: clear/pageNumber
+    output:
+      topline: '&aGenel meslek seviyesinde ilk&e %amount% &aoyuncu'
+      list: '&e%number%&a. &e%playerdisplayname% &asv. &e%level%&a,&e %exp% &axp'
+  gqtop:
+    help:
+      info: Tamamlanan görevlere göre en iyi oyuncuları gösterir.
+      args: clear/pageNumber
+    output:
+      topline: '&aTamamlanan görevlerde ilk&e %amount% &aoyuncu'
+      list: '&e%number%&a. &e%playerdisplayname% &asv. &e%level%&a,&e %exp% &axp'
+  area:
+    help:
+      info: Kısıtlı bölgeleri düzenler.
+      args: add/remove/info/list
+      addUsage: '&eKullanım: &6/Jobs area add [areaName/wg:worldGuardAreaName] [bonus]'
+      removeUsage: '&eKullanım: &6/Jobs area remove [areaName]'
+    output:
+      addedNew: '&6%bonus% &ebonuslu yeni bir kısıtlı bölge eklendi.'
+      removed: '&eKısıtlı bölge kaldırıldı: &6%name%'
+      lists: '&7%number%&f. &7%areaname% &f%worldname% &7(&a%x1%:%y1%:%z1%&7/&e%x2%:%y2%:%z2%&7)
+        &2%money% &6%points% &e%exp%'
+      wgLists: '&7%number%&f. WorldGuard: &7%areaname% &2%money% &6%points% &e%exp%'
+      noAreas: '&eKayıtlı kısıtlı bölge yok.'
+      noAreasByLoc: '&eBu konumda kısıtlı bölge yok.'
+      areaList: '&eBulunduğunuz konumdaki kısıtlı bölgeler: &6%list%'
+      selected1: '&eBirinci nokta seçildi: &6%x%:%y%:%z%'
+      selected2: '&eİkinci nokta seçildi: &6%x%:%y%:%z%'
+      select: '&eSeçim aracıyla (%tool%) 2 nokta seçin.'
+      exist: '&eBu adla bir kısıtlı bölge zaten var.'
+      dontExist: '&eBu adla bir kısıtlı bölge yok.'
+      wgDontExist: '&eBu adla bir WorldGuard bölgesi yok.'
+  log:
+    help:
+      info: İstatistikleri gösterir.
+      args: '[playername]'
+    output:
+      topline: '&7************************* &6%playerdisplayname% &7*************************'
+      ls: '&7* &6%number%. &3%action%: &6%item% &eadet: %qty% %money%%exp%%points%'
+      money: '&6para: %amount% '
+      exp: '&exp: %amount% '
+      points: '&6puan: %amount%'
+      totalIncomes: '    &6Toplam para:&2 %money%&6, Toplam XP:&2 %exp%&6, Toplam
+        puan:&2 %points%'
+      bottomline: '&7***********************************************************'
+      prev: '&e<<<<< Önceki sayfa &2|'
+      next: '&2|&e Sonraki sayfa >>>>'
+      nodata: '&cVeri bulunamadı.'
+  glog:
+    help:
+      info: Genel istatistikleri gösterir.
+      args: ''
+    output:
+      topline: '&7*********************** &6Genel istatistikler &7***********************'
+      ls: '&7* &6%number%. &3%action%: &6%item% &eadet: %qty% %money%%exp%%points%'
+      money: '&6para: %amount% '
+      exp: '&exp: %amount% '
+      points: '&6puan: %amount%'
+      totalIncomes: '    &6Toplam para:&2 %money%&6, Toplam XP:&2 %exp%&6, Toplam
+        puan:&2 %points%'
+      bottomline: '&7**************************************************************'
+      nodata: '&cVeri bulunamadı.'
+  transfer:
+    help:
+      info: Oyuncuyu eski mesleğinden yeni bir mesleğe aktarır.
+      args: '[playername] [oldjob] [newjob]'
+    output:
+      target: '&f%oldjobname% &fmesleğinden %newjobname% &fmesleğine aktarıldınız.'
+  promote:
+    help:
+      info: Oyuncuyu bir meslekte X seviye yükseltir.
+      args: '[playername] [jobname] [levels] (-cmd)'
+    output:
+      target: '%jobname% mesleğinde %levelsgained% seviye yükseltildiniz.'
+  exp:
+    help:
+      info: Oyuncunun meslekteki XP'sini değiştirir.
+      args: '[playername] [jobname] set/add/take [amount](rand_[min]-[max]) (-s) (-sa)'
+    error:
+      nojob: '&cBu oyuncu önce bir mesleğe katılmalı.'
+    output:
+      target: '&e%jobname% &emesleğindeki XP''niz değiştirildi. Şu an &6%level%. seviyedesiniz
+        &eve &6%exp% XP''niz var.'
+  level:
+    help:
+      info: Oyuncunun meslekteki seviyesini değiştirir.
+      args: '[playername] [jobname] set/add/take [amount]'
+    error:
+      nojob: '&cBu oyuncu önce bir mesleğe katılmalı.'
+    output:
+      target: '&e%jobname% &emesleğindeki seviyeniz değiştirildi. Şu an &6%level%. seviyedesiniz
+        &eve &6%exp% XP''niz var.'
+  demote:
+    help:
+      info: Oyuncuyu bir meslekte X seviye düşürür.
+      args: '[playername] [jobname] [levels]'
+    output:
+      target: '%jobname% mesleğinde %levelslost% seviye düşürüldünüz.'
+  deluser:
+    help:
+      info: Oyuncuyu meslek veritabanından siler.
+      args: '[playername]'
+    output:
+      target: Meslek veritabanından silindiniz.
+    confirmationNeed: '&e[playername]&c adlı oyuncuyu veritabanından silmek istediğinizden
+      emin misiniz? Bu işlem geri alınamaz! Onaylamak için komutu&6 [time] saniye &ciçinde
+      yeniden yazın!'
+  grantxp:
+    help:
+      info: Oyuncuya bir meslekte X deneyim verir.
+      args: '[playername] [jobname] [xp]'
+    output:
+      target: '%jobname% mesleğinde %xpgained% deneyim kazandınız.'
+  removexp:
+    help:
+      info: Oyuncudan bir meslekte X deneyim alır.
+      args: '[playername] [jobname] [xp]'
+    output:
+      target: '%jobname% mesleğinde %xplost% deneyim kaybettiniz.'
+  signupdate:
+    help:
+      info: Bir tabelayı adına göre elle günceller.
+      args: '[jobname]'
+  bp:
+    help:
+      info: Çevrenizdeki 10 blok yarıçapındaki blok korumalarını gösterir.
+      args: ''
+    output:
+      found: '&eÇevrenizde &6%amount% &ekorumalı blok bulundu.'
+      notFound: '&eÇevrenizde korumalı blok bulunamadı.'
+  reload:
+    help:
+      info: Yapılandırmaları yeniden yükler.
+  toggle:
+    help:
+      info: Ödeme bildirimini eylem çubuğunda veya boss bar'da açıp kapatır.
+      args: actionbar/bossbar
+    output:
+      turnedoff: '&4Bu özellik kapalı!'
+      paid:
+        main: '&aKazandınız:'
+        money: '&e[amount] para'
+        exp: '&7[exp] xp'
+        points: '&6[points] puan'
+        ACmoney: '&e+[amount]$ '
+        ACexp: '&7+[exp]XP '
+        ACpoints: '&6+[points] puan '
+      Rapid: '&f {#648DC1}ʙɪʟᴅɪʀɪᴍ çubuğu {#5BB8ED}ᴀɴʟıᴋ {#648DC1}ᴏʟᴀʀᴀᴋ ᴀʏᴀʀʟᴀɴᴅı.'
+      Batched: '&f {#648DC1}ʙɪʟᴅɪʀɪᴍ çubuğu {#5BB8ED}ᴛᴏᴘʟᴜ {#648DC1}ᴏʟᴀʀᴀᴋ ᴀʏᴀʀʟᴀɴᴅı.'
+      'Off': '&f {#648DC1}ʙɪʟᴅɪʀɪᴍ çubuğu ᴋᴀᴘᴀᴛıʟᴅı.'
+  howmuch:
+    help:
+      info: Hedefteki varlık veya blok için olası ödemeyi gösterir.
+      args: ''
+  version:
+    output:
+      payment: '&e[job] &f[action] &7[target] [exp] [money] [points]'
+      nopayment: '&7Herhangi bir ödeme bulunamadı ([target]).'
+      jobsVersion: '&eJobs: &6[version]'
+      jobsVersionNew: '&e-> [newVersion]'
+      dbType: ' &7[db]'
+      newServer: '&eSunucu: &6[version]'
+      Economy: '&eEkonomi: &6[provider] '
+      newVault: '&eVault: &6[version] '
+      CMILib: '&eCMILib: &6[version] '
+      cmilVersionNew: '&e-> [newVersion]'
+    help:
+      info: Eklenti sürüm bilgilerini gösterir.
+      args: ''
+  limit:
+    help:
+      info: Mesleklerin ödeme sınırlarını gösterir.
+      args: '[playername]'
+    output:
+      moneytime: '{gcp}Para sınırının sıfırlanmasına kalan süre: {gcs}[time]'
+      moneyLimit: '{gcp}Para sınırı: {gcs}[current]{gcp}/{gcs}[total]'
+      exptime: '{gcp}XP sınırının sıfırlanmasına kalan süre: {gcs}[time]'
+      expLimit: '{gcp}XP sınırı: {gcs}[current]{gcp}/{gcs}[total]'
+      pointstime: '{gcp}Puan sınırının sıfırlanmasına kalan süre: {gcs}[time]'
+      pointsLimit: '{gcp}Puan sınırı: {gcs}[current]{gcp}/{gcs}[total]'
+      reachedmoneylimit: '{gcw}Bu süre için para sınırına ulaştınız!'
+      reachedmoneylimit2: '{gcp}Sınırınızı {gcs}/jobs limit {gcp}komutuyla görebilirsiniz.'
+      reachedmoneylimit3: '{gcp}Kazandığınız para artık katlanarak azalıyor... Ama yine
+        de biraz kazanıyorsunuz!'
+      reachedexplimit: '{gcw}Bu süre için XP sınırına ulaştınız!'
+      reachedexplimit2: '{gcp}Sınırınızı {gcs}/jobs limit {gcp}komutuyla görebilirsiniz.'
+      reachedpointslimit: '{gcw}Bu süre için puan sınırına ulaştınız!'
+      reachedpointslimit2: '{gcp}Sınırınızı {gcs}/jobs limit {gcp}komutuyla görebilirsiniz.'
+      notenabled: '{gcp}Para sınırı etkin değil.'
+  resetexploreregion:
+    help:
+      info: Keşif bölge verilerini sıfırlar.
+      args: world [worldname]
+    output:
+      notenabled: '{gcp}Etkin değil.'
+      invalidname: '{gcp}Geçersiz dünya adı.'
+      reseted: '{gcp}Keşif bölge verileri sıfırlandı: {gcs}[worldname]'
+  resetlimit:
+    help:
+      info: Oyuncunun ödeme sınırlarını sıfırlar.
+      args: '[playername]'
+    output:
+      reseted: '{gcp}Ödeme sınırları sıfırlandı: {gcs}[playerdisplayname]'
+  resetquest:
+    help:
+      info: Oyuncunun görevini sıfırlar.
+      args: '[playername] [jobname]'
+    output:
+      reseted: '{gcp}Görev sıfırlandı: {gcs}[playerdisplayname]'
+      noQuests: '{gcp}Hiç görev bulunamadı.'
+  resetquesttotal:
+    help:
+      info: Oyuncunun tamamlanan görev sayacını sıfırlar.
+      args: '[playername]/all'
+    output:
+      reseted: '{gcp}Tamamlanan görevler sıfırlandı: {gcs}[playerdisplayname]'
+  skipquest:
+    help:
+      info: Belirtilen görevi atlar ve yenisini verir.
+      args: '[jobname] [questname] (playerName)'
+    confirmationNeed: '{gcs}[questName] {gcw}görevini atlamak istediğinizden emin misiniz?
+      Onaylamak için komutu {gcs}[time] saniye {gcw}içinde yeniden yazın!'
+    output:
+      questSkipForCost: '{gcp}Görevi atladınız ve şu bedeli ödediniz: {gcs}[amount]'
+signs:
+  List: '&0[number].&8[player]&7:&4[level]'
+  questList: '&0[number].&8[player]&7:&4[quests]'
+  SpecialList:
+    p1: '&b** &8Birinci &b**'
+    p2: '&b** &8İkinci &b**'
+    p3: '&b** &8Üçüncü &b**'
+    p4: '&b** &8Dördüncü &b**'
+    p5: '&b** &8Beşinci &b**'
+    p6: '&b** &8Altıncı &b**'
+    p7: '&b** &8Yedinci &b**'
+    p8: '&b** &8Sekizinci &b**'
+    p9: '&b** &8Dokuzuncu &b**'
+    p10: '&b** &8Onuncu &b**'
+    name: '&9[player]'
+    level: '&8[level]. seviye'
+    quests: '&8[quests] görev'
+    bottom: '&b************'
+  cantcreate: '&4Bu tabelayı oluşturamazsınız!'
+  cantdestroy: '&4Bu tabelayı yok edemezsiniz!'
+  topline: '&0[Jobs]'
+  secondline:
+    join: '&0Katıl'
+    leave: '&0Ayrıl'
+    toggle: '&0Aç/Kapat'
+    top: '&0Sıralama'
+    browse: '&0Göz At'
+    stats: '&0İstatistik'
+    limit: '&0Sınır'
+    info: '&0Bilgi'
+    archive: '&0Arşiv'
+scoreboard:
+  topline: '&2En İyi &e%jobname%'
+  gtopline: '&2Genel sıralama'
+  line: '&2%number%. &e%playerdisplayname% &e(&6%level%&e)'
+general:
+  info:
+    paymentType:
+      MONEY: Para
+      EXP: XP
+      POINTS: Puan
+    paymentTypeValued:
+      MONEY: '&2Para: [amount]'
+      EXP: '&eXP: [amount]'
+      POINTS: '&6Puan: [amount]'
+    toplineseparator: '{gcp}*********************** {gcs}[playerdisplayname] {gcp}***********************'
+    separator: '{gcp}*******************************************************'
+    invalidPage: '{gcw}Geçersiz sayfa.'
+    join: '{gcp}Mesleğe katılmak için tıklayın.'
+    leave: '{gcw}Meslekten ayrılmak için tıklayın.'
+    blocks:
+      furnace: Fırın
+      smoker: Tütsüleyici
+      blastfurnace: Yüksek fırın
+      brewingstand: İksir standı
+  admin:
+    error: '{gcw}Komutta bir hata oluştu.'
+    success: '{gcp}Komutunuz uygulandı.'
+  error:
+    # Only [playername] can be used here
+    noinfoByPlayer: '{gcs}[playername] {gcw}adlı oyuncu için bilgi bulunamadı!'
+    noHelpPage: '{gcw}Bu numarada bir yardım sayfası yok!'
+    job: '{gcw}Seçtiğiniz meslek mevcut değil!'
+    jobname: '{gcw}Bu adla bir meslek bulunamadı!'
+    worldisdisabled: '{gcw}Bu dünyada komut kullanamazsınız!'
+    newRegistration: '{gcn}[block] {gcp}için yeni sahiplik kaydedildi: {gcs}[current]{gcp}/{gcs}[max]'
+    reenabledBlock: '{gcp}Sahiplik yeniden etkinleştirildi.'
+    noRegistration: '{gcw}Azami [block] sayısına ulaştınız!'
+    blockDisabled: '{gcs}[type] {gcp}ödemeleri devre dışı bırakıldı. {gcn}[location]'
+quest:
+  notFound: '{gcp}Bu adla bir görev bulunamadı ({gcs}[name]{gcp}).'
+  completed: '{gcp}Bu görev zaten tamamlandı.'
+  reachedSkipLimit: '{gcp}{gcs}[amount] {gcp}defadan fazla atlayamazsınız.'
+message:
+  skillup:
+    broadcast: '[playerdisplayname], [titlename] [jobname] unvanına yükseldi.'
+    nobroadcast: Tebrikler, [titlename] [jobname] unvanına yükseldiniz.
+  levelup:
+    broadcast: '[playerdisplayname] artık [joblevel]. seviye [jobname].'
+    nobroadcast: '&f &#a8ca58%jobname% mesleğinde %joblevel%. sᴇᴠɪʏᴇʏᴇ ᴜʟᴀşᴛıɴıᴢ!'
+  leveldown:
+    message: '{gcs}[jobname]{gcw} mesleğinde{gcs} [lostLevel]{gcw} seviye kaybettiniz!
+      Seviye: {gcs}[joblevel]'
+  cowtimer: '{gcp}Bu işten ödeme almak için {gcs}[time] {gcp}saniye daha beklemelisiniz.'
+  blocktimer: '{gcp}Bunun için ödeme almak üzere {gcs}[time] {gcp}saniye daha beklemelisiniz!'
+  taxes: '{gcp}Bu hesaba {gcs}[amount] {gcp}sunucu vergisi aktarıldı.'
+  boostStarted: '{gcp}Meslek takviye süresi başladı!'
+  boostStoped: '{gcp}Meslek takviye süresi sona erdi!'
+  crafting:
+    fullinventory: '{gcw}Envanteriniz dolu!'
+economy:
+  error:
+    nomoney: '{gcw}Üzgünüz, ulusal bankada para kalmadı!'

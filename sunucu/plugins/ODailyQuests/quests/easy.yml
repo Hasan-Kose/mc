@@ -1,0 +1,276 @@
+# ==============================================================
+#                        EASY QUESTS FILE
+# ==============================================================
+# Quests must be numbered and increment from 1 to 1.
+# Please be attentive to the indentation and respect the scheme.
+# This could cause several bugs.
+# ==============================================================
+# AVAILABLE QUESTS TYPES :
+# https://ordwenplugins.gitbook.io/odailyquests/quests/quests-types
+# ==============================================================
+# AVAILABLE REWARDS TYPES :
+# https://ordwenplugins.gitbook.io/odailyquests/quests/rewards-types
+# ==============================================================
+# AVAILABLE ENTITY TYPES :
+# https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/Entity.html
+# ==============================================================
+# AVAILABLE ITEM TYPES :
+# https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+# ==============================================================
+# AVAILABLE PLUGIN PLACEHOLDERS FOR QUESTS DESCRIPTIONS :
+# %progress% is replaced by the progression of the quest.
+# %required% is replaced by the required amount to complete the quest.
+# ==============================================================
+# More tips available on Wiki :
+# https://ordwenplugins.gitbook.io/odailyquests/
+# Need help ? https://discord.com/invite/NPAUE7kTgJ
+# For more affected objects or types, please make suggestion.
+# ==============================================================
+quests:
+  1:
+    name: "&f"
+    menu_item: "custommodeldata:paper:9"
+    description:
+      - "      &r&8· &#5CFF8A&lʙᴀʟɪᴋ ᴜsᴛᴀsɪ &8› &7Kolay Görev &8·"
+      - " "
+      - "&r&8· &7Sakin sularda oltanızı atıp taze balık avlayın."
+      - "&r&8· &7Günlük av sonunda akçe ödülü kazanırsınız."
+      - " "
+      - "&r&8&m           &r &8· &#33EEBB❖ &lɢöʀᴇᴠ ʜᴇᴅᴇғɪ &r&#33EEBB❖ &8· &8&m           "
+      - "&r&8▸ &#FFD27A⚗ &7Hedef &8› &fOltayla &#FF77FF10 &fadet balık tutun."
+      - "&r&8▸ &7İlerleme &8› &#FF77FF%progress% &8/ &#FF77FF%required% &ftamamlandı. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&8&m           &r &8· &#FFC94D❖ &löᴅüʟ ᴠᴇ ᴅᴜʀᴜᴍ &r&#FFC94D❖ &8· &8&m           "
+      - "&r&8▸ &7Ödül &8› &#FFC94D150 ⛃ &fakçe hesabınıza aktarılır. &8(&#5CFF8A✔&8)"
+      - "&r&8▸ &7Yenilenme &8› &fGörevler her gün yenilenir. &8(&#FFD84D⌛&8)"
+      - " "
+      - '&r&7&o"Sabırlı balıkçı sepetini doldurur."'
+    quest_type: FISH
+    required_amount: 10
+    reward:
+      reward_type: MONEY
+      amount: 150
+
+  2:
+    name: "&f"
+    menu_item: "custommodeldata:paper:9"
+    description:
+      - "      &r&8· &#5CFF8A&lʜᴀʏᴠᴀɴ ᴅᴏsᴛᴜ &8› &7Kolay Görev &8·"
+      - " "
+      - "&r&8· &7Çiftlik hayvanlarını besleyip sürüyü büyütün."
+      - "&r&8· &7Düzenli bakım ile her gün akçe kazanırsınız."
+      - " "
+      - "&r&8&m           &r &8· &#33EEBB❖ &lɢöʀᴇᴠ ʜᴇᴅᴇғɪ &r&#33EEBB❖ &8· &8&m           "
+      - "&r&8▸ &#FFD27A⚗ &7Hedef &8› &fToplam &#FF77FF5 &fçift hayvan çiftleştirin."
+      - "&r&8▸ &7İlerleme &8› &#FF77FF%progress% &8/ &#FF77FF%required% &ftamamlandı. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&8&m           &r &8· &#FFC94D❖ &löᴅüʟ ᴠᴇ ᴅᴜʀᴜᴍ &r&#FFC94D❖ &8· &8&m           "
+      - "&r&8▸ &7Ödül &8› &#FFC94D80 ⛃ &fakçe hesabınıza aktarılır. &8(&#5CFF8A✔&8)"
+      - "&r&8▸ &7Yenilenme &8› &fGörevler her gün yenilenir. &8(&#FFD84D⌛&8)"
+      - " "
+      - '&r&7&o"Bereketli çiftlik özenle yeşerir."'
+    quest_type: BREED
+    required_amount: 5
+    reward:
+      reward_type: MONEY
+      amount: 80
+
+  3:
+    name: "&f"
+    menu_item: "custommodeldata:paper:9"
+    description:
+      - "    &r&8· &#5CFF8A&lᴄᴀɴᴀᴠᴀʀ ᴀᴠᴄɪsɪ &8› &7Kolay Görev &8·"
+      - " "
+      - "&r&8· &7Gece ortaya çıkan iskeletleri temizleyin."
+      - "&r&8· &7Cesur bir avla günlük akçe kazanırsınız."
+      - " "
+      - "&r&8&m           &r &8· &#33EEBB❖ &lɢöʀᴇᴠ ʜᴇᴅᴇғɪ &r&#33EEBB❖ &8· &8&m           "
+      - "&r&8▸ &#FF5555⚔ &7Hedef &8› &fToplam &#FF77FF5 &fadet iskelet avlayın."
+      - "&r&8▸ &7İlerleme &8› &#FF77FF%progress% &8/ &#FF77FF%required% &ftamamlandı. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&8&m           &r &8· &#FFC94D❖ &löᴅüʟ ᴠᴇ ᴅᴜʀᴜᴍ &r&#FFC94D❖ &8· &8&m           "
+      - "&r&8▸ &7Ödül &8› &#FFC94D150 ⛃ &fakçe hesabınıza aktarılır. &8(&#5CFF8A✔&8)"
+      - "&r&8▸ &7Yenilenme &8› &fGörevler her gün yenilenir. &8(&#FFD84D⌛&8)"
+      - " "
+      - '&r&7&o"Parlayan kılıç tehlikeyi uzak tutar."'
+    quest_type: KILL
+    required_entity: SKELETON
+    required_amount: 5
+    reward:
+      reward_type: MONEY
+      amount: 150
+
+  4:
+    name: "&f"
+    menu_item: "custommodeldata:paper:9"
+    description:
+      - "   &r&8· &#5CFF8A&lʙüʏü ᴢᴀɴᴀᴀᴛᴋᴀʀɪ &8› &7Kolay Görev &8·"
+      - " "
+      - "&r&8· &7Büyü masasında ekipmanlarınıza güç katın."
+      - "&r&8· &7Güçlenen aletlerle keşfe hazır olursunuz."
+      - " "
+      - "&r&8&m           &r &8· &#33EEBB❖ &lɢöʀᴇᴠ ʜᴇᴅᴇғɪ &r&#33EEBB❖ &8· &8&m           "
+      - "&r&8▸ &#FFAA00✶ &7Hedef &8› &fMasada &#FF77FF3 &fadet eşya büyüleyin."
+      - "&r&8▸ &7İlerleme &8› &#FF77FF%progress% &8/ &#FF77FF%required% &ftamamlandı. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&8&m           &r &8· &#FFC94D❖ &löᴅüʟ ᴠᴇ ᴅᴜʀᴜᴍ &r&#FFC94D❖ &8· &8&m           "
+      - "&r&8▸ &7Ödül &8› &#FFC94D300 ⛃ &fakçe hesabınıza aktarılır. &8(&#5CFF8A✔&8)"
+      - "&r&8▸ &7Yenilenme &8› &fGörevler her gün yenilenir. &8(&#FFD84D⌛&8)"
+      - " "
+      - '&r&7&o"Kadim rünler ustasının elinde ışıldar."'
+    quest_type: ENCHANT
+    required_amount: 3
+    reward:
+      reward_type: MONEY
+      amount: 300
+
+  5:
+    name: "&f"
+    menu_item: "custommodeldata:paper:9"
+    description:
+      - "        &r&8· &#5CFF8A&lçɪʀᴀᴋ ᴀşçɪ &8› &7Kolay Görev &8·"
+      - " "
+      - "&r&8· &7Ocak başında taze et pişirip erzak yapın."
+      - "&r&8· &7Sıcak yemekler yolculukta direnç sağlar."
+      - " "
+      - "&r&8&m           &r &8· &#33EEBB❖ &lɢöʀᴇᴠ ʜᴇᴅᴇғɪ &r&#33EEBB❖ &8· &8&m           "
+      - "&r&8▸ &#FFD27A⚗ &7Hedef &8› &fFırında &#FF77FF10 &fadet biftek pişirin."
+      - "&r&8▸ &7İlerleme &8› &#FF77FF%progress% &8/ &#FF77FF%required% &ftamamlandı. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&8&m           &r &8· &#FFC94D❖ &löᴅüʟ ᴠᴇ ᴅᴜʀᴜᴍ &r&#FFC94D❖ &8· &8&m           "
+      - "&r&8▸ &7Ödül &8› &#FFC94D50 ⛃ &fakçe hesabınıza aktarılır. &8(&#5CFF8A✔&8)"
+      - "&r&8▸ &7Yenilenme &8› &fGörevler her gün yenilenir. &8(&#FFD84D⌛&8)"
+      - " "
+      - '&r&7&o"İyi macera doyurucu sofrayla başlar."'
+    quest_type: COOK
+    required_item: COOKED_BEEF
+    required_amount: 10
+    reward:
+      reward_type: MONEY
+      amount: 50
+
+  6:
+    name: "&f"
+    menu_item: "custommodeldata:paper:9"
+    description:
+      - "     &r&8· &#5CFF8A&lsüᴛ ᴛɪʀʏᴀᴋɪsɪ &8› &7Kolay Görev &8·"
+      - " "
+      - "&r&8· &7Taze süt içerek tüm etkilerden arının."
+      - "&r&8· &7Kolay görevi bitirip akçe kazanırsınız."
+      - " "
+      - "&r&8&m           &r &8· &#33EEBB❖ &lɢöʀᴇᴠ ʜᴇᴅᴇғɪ &r&#33EEBB❖ &8· &8&m           "
+      - "&r&8▸ &#FFD27A⚗ &7Hedef &8› &fToplam &#FF77FF5 &fkova taze süt için."
+      - "&r&8▸ &7İlerleme &8› &#FF77FF%progress% &8/ &#FF77FF%required% &ftamamlandı. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&8&m           &r &8· &#FFC94D❖ &löᴅüʟ ᴠᴇ ᴅᴜʀᴜᴍ &r&#FFC94D❖ &8· &8&m           "
+      - "&r&8▸ &7Ödül &8› &#FFC94D100 ⛃ &fakçe hesabınıza aktarılır. &8(&#5CFF8A✔&8)"
+      - "&r&8▸ &7Yenilenme &8› &fGörevler her gün yenilenir. &8(&#FFD84D⌛&8)"
+      - " "
+      - '&r&7&o"Taze süt en inatçı büyüyü bile siler."'
+    quest_type: CONSUME
+    required_item: MILK_BUCKET
+    required_amount: 5
+    reward:
+      reward_type: MONEY
+      amount: 100
+
+  7:
+    name: "&f"
+    menu_item: "custommodeldata:paper:9"
+    description:
+      - "    &r&8· &#5CFF8A&lᴋᴇsᴋɪɴ ɴɪşᴀɴᴄɪ &8› &7Kolay Görev &8·"
+      - " "
+      - "&r&8· &7Yayınızı gerip art arda ok atışları yapın."
+      - "&r&8· &7Uzak mesafe pratiği çatışmada güç katar."
+      - " "
+      - "&r&8&m           &r &8· &#33EEBB❖ &lɢöʀᴇᴠ ʜᴇᴅᴇғɪ &r&#33EEBB❖ &8· &8&m           "
+      - "&r&8▸ &#CC66FF➶ &7Hedef &8› &fYayınızla &#FF77FF15 &fadet ok fırlatın."
+      - "&r&8▸ &7İlerleme &8› &#FF77FF%progress% &8/ &#FF77FF%required% &ftamamlandı. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&8&m           &r &8· &#FFC94D❖ &löᴅüʟ ᴠᴇ ᴅᴜʀᴜᴍ &r&#FFC94D❖ &8· &8&m           "
+      - "&r&8▸ &7Ödül &8› &#FFC94D180 ⛃ &fakçe hesabınıza aktarılır. &8(&#5CFF8A✔&8)"
+      - "&r&8▸ &7Yenilenme &8› &fGörevler her gün yenilenir. &8(&#FFD84D⌛&8)"
+      - " "
+      - '&r&7&o"Rüzgârı dinleyen okçu hedefini vurur."'
+    quest_type: LAUNCH
+    required_item: ARROW
+    required_amount: 15
+    reward:
+      reward_type: MONEY
+      amount: 180
+
+  8:
+    name: "&f"
+    menu_item: "custommodeldata:paper:9"
+    description:
+      - "        &r&8· &#5CFF8A&lçɪғᴛçɪ ᴇʟɪ &8› &7Kolay Görev &8·"
+      - " "
+      - "&r&8· &7Olgunlaşmış altın başakları eksiksiz biçin."
+      - "&r&8· &7Tarladaki emeğiniz kısa sürede akçe olur."
+      - " "
+      - "&r&8&m           &r &8· &#33EEBB❖ &lɢöʀᴇᴠ ʜᴇᴅᴇғɪ &r&#33EEBB❖ &8· &8&m           "
+      - "&r&8▸ &#FFD27A⚗ &7Hedef &8› &fTarladan &#FF77FF20 &fadet buğday biçin."
+      - "&r&8▸ &7İlerleme &8› &#FF77FF%progress% &8/ &#FF77FF%required% &ftamamlandı. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&8&m           &r &8· &#FFC94D❖ &löᴅüʟ ᴠᴇ ᴅᴜʀᴜᴍ &r&#FFC94D❖ &8· &8&m           "
+      - "&r&8▸ &7Ödül &8› &#FFC94D300 ⛃ &fakçe hesabınıza aktarılır. &8(&#5CFF8A✔&8)"
+      - "&r&8▸ &7Yenilenme &8› &fGörevler her gün yenilenir. &8(&#FFD84D⌛&8)"
+      - " "
+      - '&r&7&o"Toprağa emek veren hasatta kazanır."'
+    quest_type: FARMING
+    required_item: WHEAT
+    required_amount: 20
+    reward:
+      reward_type: MONEY
+      amount: 300
+
+  9:
+    name: "&f"
+    menu_item: "custommodeldata:paper:9"
+    description:
+      - "    &r&8· &#5CFF8A&lᴜᴢᴍᴀɴ ᴍᴀᴅᴇɴᴄɪ &8› &7Kolay Görev &8·"
+      - " "
+      - "&r&8· &7Derin katmanlara inip elmas damarı arayın."
+      - "&r&8· &7Çıkardığınız cevherler görevinizi tamamlar."
+      - " "
+      - "&r&8&m           &r &8· &#33EEBB❖ &lɢöʀᴇᴠ ʜᴇᴅᴇғɪ &r&#33EEBB❖ &8· &8&m           "
+      - "&r&8▸ &#FF5555⛏ &7Hedef &8› &fDerinde &#FF77FF10 &felmas cevheri kazın."
+      - "&r&8▸ &7İlerleme &8› &#FF77FF%progress% &8/ &#FF77FF%required% &ftamamlandı. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&8&m           &r &8· &#FFC94D❖ &löᴅüʟ ᴠᴇ ᴅᴜʀᴜᴍ &r&#FFC94D❖ &8· &8&m           "
+      - "&r&8▸ &7Ödül &8› &#FFC94D600 ⛃ &fakçe hesabınıza aktarılır. &8(&#5CFF8A✔&8)"
+      - "&r&8▸ &7Yenilenme &8› &fGörevler her gün yenilenir. &8(&#FFD84D⌛&8)"
+      - " "
+      - '&r&7&o"En parlak taşlar derinlerde gizlenir."'
+    quest_type: BREAK
+    required:
+      - DIAMOND_ORE
+      - DEEPSLATE_DIAMOND_ORE
+    required_amount: 10
+    reward:
+      reward_type: MONEY
+      amount: 600
+
+  10:
+    name: "&f"
+    menu_item: "custommodeldata:paper:9"
+    description:
+      - "        &r&8· &#5CFF8A&lɢᴇɴç süᴛçü &8› &7Kolay Görev &8·"
+      - " "
+      - "&r&8· &7Boş kovalarla ineklerden taze süt sağın."
+      - "&r&8· &7Kısa sürede tamamlanıp ek gelir sağlar."
+      - " "
+      - "&r&8&m           &r &8· &#33EEBB❖ &lɢöʀᴇᴠ ʜᴇᴅᴇғɪ &r&#33EEBB❖ &8· &8&m           "
+      - "&r&8▸ &#FFD27A⚗ &7Hedef &8› &fAhırda toplam &#FF77FF3 &fkez inek sağın."
+      - "&r&8▸ &7İlerleme &8› &#FF77FF%progress% &8/ &#FF77FF%required% &ftamamlandı. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&8&m           &r &8· &#FFC94D❖ &löᴅüʟ ᴠᴇ ᴅᴜʀᴜᴍ &r&#FFC94D❖ &8· &8&m           "
+      - "&r&8▸ &7Ödül &8› &#FFC94D70 ⛃ &fakçe hesabınıza aktarılır. &8(&#5CFF8A✔&8)"
+      - "&r&8▸ &7Yenilenme &8› &fGörevler her gün yenilenir. &8(&#FFD84D⌛&8)"
+      - " "
+      - '&r&7&o"İlk ışıkta dolan kova bereket getirir."'
+    quest_type: MILKING
+    required_amount: 3
+    reward:
+      reward_type: MONEY
+      amount: 70

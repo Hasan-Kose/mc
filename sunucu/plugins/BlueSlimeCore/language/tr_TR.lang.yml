@@ -1,0 +1,87 @@
+## Ek Bilgiler:
+## Bu, BlueSlimeCore için Türkçe dil dosyasıdır.
+## Dil kodu "tr_tr" olup Türkçe (Türkiye) anlamına gelir.
+## Çevirmenler için bağlam, dizelerin üstüne YAML yorumları olarak eklenecektir.
+
+## Renk düzeni: gövde metni gri, değişkenler turkuaz (#33EEBB), başlıklar turkuaz gradyandır.
+## Durum simgesi mesajın sonunda yer alır: ✔ başarı (yeşil), ✖ hata (kırmızı), ⚿ izin (kırmızı), ⚠ uyarı (altın), ! bilgi (sarı).
+## Başlıklar ❖ ile, liste satırları ▸ ile başlar. Metinler küçük harf (small caps) biçimindedir.
+
+## Mesajlar, katı olmayan modda MiniMessage biçimini kullanır.
+## MiniMessage hakkında daha fazla bilgiye buradan ulaşabilirsin:
+## https://docs.adventure.kyori.net/minimessage/format.html
+
+---
+language-name: "tr_TR"
+decimal-format: "0.00"
+
+language-test:
+  invalid-language: "<gray>ʜᴇᴅᴇꜰɪɴ ɢᴇçᴇʀʟɪ ʙɪʀ ᴅɪʟɪ ʏᴏᴋ.</gray> <red>(✖)</red>"
+  language-code: "<dark_gray>▸</dark_gray> <gray>ᴅɪʟ ᴋᴏᴅᴜ</gray> <dark_gray>›</dark_gray> <#33EEBB>{language_code}</#33EEBB>"
+  java-locale: "<dark_gray>▸</dark_gray> <gray>ᴊᴀᴠᴀ ʏᴇʀᴇʟ ᴀʏᴀʀı</gray> <dark_gray>›</dark_gray> <#33EEBB>{java_locale}</#33EEBB>"
+  message: "<gray>ᴍᴇꜱᴀᴊ ᴛᴇꜱᴛɪ</gray> <green>(✔)</green>"
+  broadcast: "<bold><gray>ᴅᴜʏᴜʀᴜ ᴛᴇꜱᴛɪ</gray></bold> <green>(✔)</green>"
+  action-bar: "<gray>ᴀᴄᴛɪᴏɴ ʙᴀʀ ᴛᴇꜱᴛɪ</gray> <green>(✔)</green>"
+  sound:
+    sound: "minecraft:block.beacon.activate"
+    category: "master"
+    volume: 1.0
+    pitch: 1.0
+  title:
+    title: "<gradient:#33EEBB:#00AA88><bold>ʙᴀşʟıᴋ ᴛᴇꜱᴛɪ</bold></gradient>"
+    subtitle: "<gray>ᴀʟᴛ ʙᴀşʟıᴋ ᴛᴇꜱᴛɪ</gray> <green>(✔)</green>"
+    fade-in: 20
+    stay: 20
+    fade-out: 20
+  complete: "<gray>ᴅɪʟ ᴛᴇꜱᴛɪ ᴛᴀᴍᴀᴍʟᴀɴᴅı.</gray> <green>(✔)</green>"
+
+error:
+  player-only: "<gray>ʙᴜ ᴋᴏᴍᴜᴛᴜ ʏᴀʟɴıᴢᴄᴀ ᴏʏᴜɴᴄᴜʟᴀʀ ᴋᴜʟʟᴀɴᴀʙɪʟɪʀ.</gray> <red>(✖)</red>"
+  console-only: "<gray>ʙᴜ ᴋᴏᴍᴜᴛᴜ ʏᴀʟɴıᴢᴄᴀ ᴋᴏɴꜱᴏʟ ᴋᴜʟʟᴀɴᴀʙɪʟɪʀ.</gray> <red>(✖)</red>"
+  invalid-held-item: "<gray>ʙᴜ ᴋᴏᴍᴜᴛ ɪçɪɴ ᴇʟɪɴɪᴢᴅᴇ ɢᴇçᴇʀʟɪ ʙɪʀ ᴇşʏᴀ ᴏʟᴍᴀʟı.</gray> <red>(✖)</red>"
+  invalid-world: "<gray>ʙᴜ ᴋᴏᴍᴜᴛ ɪçɪɴ ɢᴇçᴇʀʟɪ ʙɪʀ ᴅüɴʏᴀᴅᴀ ᴏʟᴍᴀʟıꜱıɴıᴢ.</gray> <red>(✖)</red>"
+  world-required: "<gray>ʙᴜ ᴋᴏᴍᴜᴛ ɪçɪɴ ꜱᴜɴᴜᴄᴜᴅᴀ ᴇɴ ᴀᴢ ʙɪʀ ᴅüɴʏᴀ ᴏʟᴍᴀʟı.</gray> <red>(✖)</red>"
+  no-permission: "<gray>ᴇᴋꜱɪᴋ ɪᴢɪɴ</gray> <dark_gray>›</dark_gray> <#33EEBB>{permission}</#33EEBB> <red>(⚿)</red>"
+  invalid-target: "<#33EEBB>{target}</#33EEBB><gray> çᴇᴠʀɪᴍ ɪçɪ ᴅᴇğɪʟ ᴠᴇʏᴀ ʙᴜʟᴜɴᴀᴍᴀᴅı.</gray> <red>(✖)</red>"
+
+command:
+  global-gamerule:
+    unknown-gamerule: "<gray>ʙɪʟɪɴᴍᴇʏᴇɴ ᴏʏᴜɴ ᴋᴜʀᴀʟı ᴛüʀü: </gray><#33EEBB>{value}</#33EEBB> <red>(✖)</red>"
+    list-title: "<dark_gray>❖</dark_gray> <gradient:#33EEBB:#00AA88><bold>ᴏʏᴜɴ ᴋᴜʀᴀʟı ᴅᴇğᴇʀʟᴇʀɪ</bold></gradient> <dark_gray>›</dark_gray> <#33EEBB>{rule}</#33EEBB>"
+    list-line-format: "<dark_gray>▸</dark_gray> <gray>{world}</gray> <dark_gray>›</dark_gray> <#33EEBB>{value}</#33EEBB>"
+    success-count: "<#33EEBB>{count}</#33EEBB><gray> ᴅüɴʏᴀᴅᴀ </gray><#33EEBB>{rule}</#33EEBB><gray> ᴋᴜʀᴀʟı </gray><#33EEBB>{value}</#33EEBB><gray> ʏᴀᴘıʟᴅı.</gray> <green>(✔)</green>"
+    failure-count: "<#33EEBB>{count}</#33EEBB><gray> ᴅüɴʏᴀᴅᴀ </gray><#33EEBB>{rule}</#33EEBB><gray> ᴋᴜʀᴀʟı ᴅᴇğɪşᴛɪʀɪʟᴇᴍᴇᴅɪ.</gray> <red>(✖)</red>"
+
+  debug-event:
+    invalid-priority: "<gray>ʙɪʟɪɴᴍᴇʏᴇɴ ᴇᴠᴇɴᴛᴘʀɪᴏʀɪᴛʏ ᴛüʀü: </gray><#33EEBB>{value}</#33EEBB> <red>(✖)</red>"
+    invalid-event-class: "<gray>ɢᴇçᴇʀꜱɪᴢ ᴏʟᴀʏ ꜱıɴıꜰı: </gray><#33EEBB>{value}</#33EEBB> <red>(✖)</red>"
+    reflection-error: "<gray>ʜᴀᴛᴀ ᴀʏıᴋʟᴀᴍᴀ ʙᴀşᴀʀıꜱıᴢ, ᴋᴏɴꜱᴏʟᴀ ʙᴀᴋıɴ.</gray> <red>(✖)</red>"
+    results-title: "<dark_gray>❖</dark_gray> <gradient:#33EEBB:#00AA88><bold>ʜᴀᴛᴀ ᴀʏıᴋʟᴀᴍᴀ</bold></gradient> <dark_gray>›</dark_gray> <#33EEBB>{event}</#33EEBB> <dark_gray>•</dark_gray> <#33EEBB>{priority}</#33EEBB>"
+    results-none: "<#33EEBB>{event}</#33EEBB><gray> ɪçɪɴ </gray><#33EEBB>{priority}</#33EEBB><gray> ᴅɪɴʟᴇʏɪᴄɪ ʏᴏᴋ.</gray> <yellow>(!)</yellow>"
+
+  blueslimecore:
+    help:
+      title: "<dark_gray>❖</dark_gray> <gradient:#33EEBB:#00AA88><bold>ʙʟᴜᴇꜱʟɪᴍᴇᴄᴏʀᴇ ᴋᴏᴍᴜᴛʟᴀʀı</bold></gradient>"
+      command-list:
+        - "<dark_gray>▸</dark_gray> <white>/bscore help</white> <dark_gray>›</dark_gray> <gray>ʙᴜ ʟɪꜱᴛᴇʏɪ ɢöꜱᴛᴇʀɪʀ.</gray>"
+        - "<dark_gray>▸</dark_gray> <white>/bscore reload</white> <dark_gray>›</dark_gray> <gray>ʏᴀᴘıʟᴀɴᴅıʀᴍᴀʏı ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇʀ.</gray>"
+        - "<dark_gray>▸</dark_gray> <white>/bscore language-test [player]</white> <dark_gray>›</dark_gray> <gray>ᴅɪʟ ᴛᴇꜱᴛɪ ʏᴀᴘᴀʀ.</gray>"
+        - "<dark_gray>▸</dark_gray> <white>/debug-event</white> <dark_gray>›</dark_gray> <gray>ᴅɪɴʟᴇʏɪᴄɪʟᴇʀɪ ɢöꜱᴛᴇʀɪʀ (ᴋᴏɴꜱᴏʟ).</gray>"
+        - "<dark_gray>▸</dark_gray> <white>/global-gamerule</white> <dark_gray>›</dark_gray> <gray>ᴋᴜʀᴀʟı ᴛüᴍ ᴅüɴʏᴀʟᴀʀᴅᴀ ᴀʏᴀʀʟᴀʀ.</gray>"
+        - "<dark_gray>▸</dark_gray> <white>/item-info</white> <dark_gray>›</dark_gray> <gray>ᴍᴀᴛᴇʀʏᴀʟ ᴠᴇ ʜᴀꜱᴀʀ ʙɪʟɢɪꜱɪɴɪ ɢöꜱᴛᴇʀɪʀ.</gray>"
+        - "<dark_gray>▸</dark_gray> <white>/item-to-base64</white> <dark_gray>›</dark_gray> <gray>ᴇşʏᴀʏı ʙᴀꜱᴇ64 ᴅɪᴢᴇꜱɪɴᴇ çᴇᴠɪʀɪʀ.</gray>"
+        - "<dark_gray>▸</dark_gray> <white>/item-to-nbt</white> <dark_gray>›</dark_gray> <gray>ᴇşʏᴀʏı ɴʙᴛ ʙɪçɪᴍɪɴᴇ çᴇᴠɪʀɪʀ.</gray>"
+        - "<dark_gray>▸</dark_gray> <white>/item-to-yml</white> <dark_gray>›</dark_gray> <gray>ᴇşʏᴀʏı ʙᴜᴋᴋɪᴛ ʏᴀᴍʟ ʙɪçɪᴍɪɴᴇ çᴇᴠɪʀɪʀ.</gray>"
+        - ""
+    reload-success: "<gray>ʏᴀᴘıʟᴀɴᴅıʀᴍᴀ ᴅᴏꜱʏᴀʟᴀʀı ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇɴᴅɪ.</gray> <green>(✔)</green>"
+
+  item-info:
+    modern:
+      - ""
+      - "<dark_gray>▸</dark_gray> <gray>xᴍᴀᴛᴇʀɪᴀʟ</gray> <dark_gray>›</dark_gray> <#33EEBB>{xmaterial}</#33EEBB>"
+      - "<dark_gray>▸</dark_gray> <gray>ʙᴜᴋᴋɪᴛ ᴍᴀᴛᴇʀʏᴀʟɪ</gray> <dark_gray>›</dark_gray> <#33EEBB>{material}</#33EEBB>"
+      - "<dark_gray>▸</dark_gray> <gray>ᴠᴀɴɪʟʟᴀ ᴋɪᴍʟɪğɪ</gray> <dark_gray>›</dark_gray> <#33EEBB>{vanilla}</#33EEBB>"
+    legacy:
+      - ""
+      - "<dark_gray>▸</dark_gray> <gray>ᴇꜱᴋɪ ᴋɪᴍʟɪᴋ</gray> <dark_gray>›</dark_gray> <#33EEBB>{material_id}</#33EEBB>"
+      - "<dark_gray>▸</dark_gray> <gray>ᴇꜱᴋɪ ᴠᴇʀɪ</gray> <dark_gray>›</dark_gray> <#33EEBB>{data}</#33EEBB>"

@@ -1,0 +1,8 @@
+# ArrowStats collects anonymous usage data for the plugins on this server.
+# Set 'enabled' to false to opt out for ALL plugins that use ArrowStats.
+
+enabled: true
+serverUuid: 41f019f1-35e0-4936-97d3-dcabcc90b60c
+logFailedRequests: false
+logSentData: false
+logResponseStatusText: false

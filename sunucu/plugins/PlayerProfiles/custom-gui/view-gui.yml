@@ -1,0 +1,73 @@
+#############################################################
+#                                                           #
+#                   Player Profiles - Template GUI
+#                        DO NOT DELETE THIS GUI!
+#############################################################
+
+title: "&8Oyuncu Profili (&f{target}&8)"
+size: 27
+
+fillItems:
+  enabled: true
+  material: BLACK_STAINED_GLASS_PANE
+  name: "&f"
+  lore: []
+
+items:
+  1:
+    material: head;{target}
+    name: "&#33EEBB&l{target} Bilgileri &8(&#5CC8FFℹ&8)"
+    slots: [ 12 ]
+    glowing: false
+    hideAttributes: false
+    customModelData: 0
+    onlyVisitor: false
+    onlyOwner: false
+    usePermission: false
+    permission: "custom.permission"
+    priority: 0
+    lore:
+      - "&r&8· &7Seçilen oyuncunun anlık profil özetidir."
+      - "&r&8· &7Konum ve hareket bilgisini incelersiniz."
+      - " "
+      - "&r&8❖ &#33EEBB&lᴛᴇᴍᴇʟ ʙɪʟɢɪʟᴇʀ"
+      - "&r&8▸ &7Profil Durumu &8› &f{target_status} olarak görünür."
+      - "&r&8▸ &7Can Değeri &8› &#FF77FF{target_health} &fcan puanı bulunuyor."
+      - "&r&8▸ &7Deneyim &8› &#FF77FF{target_level} &fseviye, &#FF77FF{target_exp} &fpuanı var."
+      - "&r&8▸ &7Bulunduğu Dünya &8› &f{target_world} bölgesindedir."
+      - " "
+      - "&r&8❖ &#33EEBB&lᴀɴʟıᴋ ᴅᴜʀᴜᴍ ᴠᴇ ᴀɢ"
+      - "&r&8▸ &7Uçuş ve Eğilme &8› &f%player_is_flying% &8/ &f%player_is_sneaking% durumdadır."
+      - "&r&8▸ &7Koşu ve Yetki &8› &f%player_is_sprinting% &8/ &fOP durumu &f%player_is_op%."
+      - "&r&8▸ &7Ağ Gecikmesi &8› &#FF77FF%player_ping% &fms bağlantı süresi. &8(&#5CC8FFℹ&8)"
+    leftClickCommands: []
+    rightClickCommands: []
+
+  2:
+    material: DIRT
+    name: "&#33EEBB&lOyuncuya İltifat Et &8(&#5CFF8A✔&8)"
+    slots: [ 14 ]
+    glowing: false
+    hideAttributes: true
+    customModelData: 0
+    onlyVisitor: false
+    onlyOwner: false
+    lore:
+      - "&r&8· &7Seçilen oyuncuya dostça mesaj gönderir."
+      - "&r&8· &7Aranızdaki oyun iletişiminipekiştirir."
+      - " "
+      - "&r&8❖ &#33EEBB&lᴇᴛᴋɪʟᴇşɪᴍ ʙɪʟɢɪsɪ"
+      - "&r&8▸ &7Alıcı Oyuncu &8› &f{target} adına mesaj iletilir."
+      - "&r&8▸ &7Mesaj İçeriği &8› &fÖzel sohbetten iltifat gider."
+      - "&r&8▸ &7Bildirim &8› &fİşlem sonrası menü kapanır. &8(&#5CC8FFℹ&8)"
+      - " "
+      - "&r&7&o\"Güzel bir söz, en sert savaşı yumuşatır.\""
+      - "&r&#5CFF8A➥ &fOyuncuya iltifat etmek için &#FFD84Dsol tıklayın&7."
+    leftClickCommands:
+      - "[PLAYER] msg {target} tarzını ve oyununu çok beğendim!"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{player} &7size dostça bir iltifatta bulundu. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"
+    rightClickCommands:
+      - "[PLAYER] msg {target} tarzını ve oyununu çok beğendim!"
+      - "[MESSAGE] &#33EEBB&lᴘʀᴏғɪʟ &8┃ &f{player} &7size dostça bir iltifatta bulundu. &8(&#5CFF8A✔&8)"
+      - "[CLOSE]"

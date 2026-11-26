@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "hardsurvival/modeller",
+  "title": "HARD SURVIVAL ◆ Veri Modelleri",
+  "description": "Ekonomi ve ilerleme sisteminin varlık tanımları. Kalıcı veri her eklentinin kendi deposunda tutulur; bu şemalar o verinin mantıksal birleşik görünümüdür ve ileride tek bir çekirdek eklentiye (veya web paneline) taşınırken sözleşme görevi görür.",
+  "$defs": {
+    "EsyaDegerKaydi": {
+      "type": "object",
+      "description": "Bir eşyanın emek temelli değeri. Kaynak: kaynak/deger_kayit.yml",
+      "required": ["material", "emek_sn", "kategori"],
+      "properties": {
+        "material": {"type": "string", "pattern": "^[A-Z0-9_]+$"},
+        "emek_sn": {"type": "number", "exclusiveMinimum": 0, "description": "Medyan oyuncu emeği (sn/adet)"},
+        "kategori": {"enum": ["toplu_blok", "ciftlik", "odun", "maden", "ganimet", "nadir", "efsane"]},
+        "satilabilir": {"type": "boolean", "default": true},
+        "alim_cagi": {"type": ["integer", "null"], "minimum": 1, "maximum": 6},
+        "turetilmis": {
+          "type": "object",
+          "description": "Üretici tarafından hesaplanır; elle girilmez",
+          "properties": {
+            "V": {"type": "number", "description": "emek_sn × 2000 / 3600"},
+            "S0": {"type": "number", "description": "V × 0.50"},
+            "S_taban": {"type": "number", "description": "S0 × 0.30"},
+            "B0": {"type": "number", "description": "V × 1.60"},
+            "B_tavan": {"type": "number", "description": "B0 × 2.00"},
+            "H": {"type": "integer", "description": "Yarı ömür (adet/gün/oyuncu)"}
+          }
+        }
+      }
+    },
+    "CagTanimi": {
+      "type": "object",
+      "required": ["sira", "ad", "izin"],
+      "properties": {
+        "sira": {"type": "integer", "minimum": 1, "maximum": 6},
+        "ad": {"type": "string"},
+        "izin": {"type": "string", "pattern": "^hs\\.cag\\.[1-6]$"},
+        "luckperms_grubu": {"type": "string", "pattern": "^cag-[1-6]$"},
+        "hedef_ucret_saat": {"type": "integer"},
+        "gereksinim": {
+          "type": "object",
+          "properties": {
+            "para": {"type": "integer"}, "ruh": {"type": "integer"}, "kadim_parca": {"type": "integer"},
+            "oyun_saati": {"type": "integer"}, "yetenek_gucu": {"type": "integer"}, "meslek_toplam": {"type": "integer"}
+          }
+        },
+        "kilitler": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "OyuncuEkonomiProfili": {
+      "type": "object",
+      "description": "Oyuncunun birleşik görünümü (PlaceholderAPI üzerinden okunur)",
+      "required": ["uuid"],
+      "properties": {
+        "uuid": {"type": "string", "format": "uuid"},
+        "cag": {"type": "integer", "minimum": 1, "maximum": 6, "x-kaynak": "LuckPerms track 'cag'"},
+        "muhur": {"type": "integer", "minimum": 0, "maximum": 10, "x-kaynak": "izin hs.muhur.N"},
+        "bakiye": {"type": "number", "x-kaynak": "%vault_eco_balance%"},
+        "ruh": {"type": "integer", "x-kaynak": "%excellenteconomy_balance_raw_souls%"},
+        "kadim_parca": {"type": "integer", "x-kaynak": "%excellenteconomy_balance_raw_parca%"},
+        "oyun_saati": {"type": "number", "x-kaynak": "%statistic_hours_played%"},
+        "yetenek_gucu": {"type": "integer", "x-kaynak": "%auraskills_power%"},
+        "meslek_toplam": {"type": "integer", "x-kaynak": "%jobsr_user_totallevels%"},
+        "gunluk_satis": {
+          "type": "object", "description": "UltimateShop sell-times-player; 00:00'da sıfırlanır",
+          "additionalProperties": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "EliteYaratik": {
+      "type": "object",
+      "required": ["id", "tur", "can", "hasar"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^hs_[a-z_]+$"},
+        "tur": {"type": "string"},
+        "dunya": {"type": "string"},
+        "can": {"type": "number"}, "hasar": {"type": "number"},
+        "olcek": {"type": "string", "const": "Can=V(1+0.15(L-1)), Hasar=V(1+0.08(L-1)), L=1+floor(mesafe/400)"},
+        "spawn": {"type": "object", "properties": {
+          "yontem": {"const": "REPLACE"}, "sans": {"type": "number"}, "kosullar": {"type": "array", "items": {"type": "string"}}}},
+        "odul": {"type": "object", "properties": {
+          "ruh_taban": {"type": "integer"}, "ruh_seviye_basina": {"const": 1},
+          "parca_sans": {"type": "number", "minimum": 0, "maximum": 1}}}
+      }
+    },
+    "ParaHareketi": {
+      "type": "object",
+      "description": "Enflasyon izleme için tek tip işlem kaydı (ExcellentEconomy operations.log + Jobs + UltimateShop logları bu forma normalize edilir)",
+      "required": ["zaman", "uuid", "tur", "miktar", "birim"],
+      "properties": {
+        "zaman": {"type": "string", "format": "date-time"},
+        "uuid": {"type": "string", "format": "uuid"},
+        "tur": {"enum": ["KAYNAK_MESLEK", "KAYNAK_SATIS", "KAYNAK_GOREV", "KAYNAK_OY", "KAYNAK_YARATIK",
+                          "YUTAK_ALIS", "YUTAK_VERGI", "YUTAK_OLUM", "YUTAK_CAG", "YUTAK_MUHUR", "YUTAK_TEZGAH",
+                          "YUTAK_KOMUT", "TRANSFER"]},
+        "miktar": {"type": "number"},
+        "birim": {"enum": ["para", "ruh", "parca"]},
+        "kaynak_eklenti": {"type": "string"}
+      }
+    },
+    "SaglikGostergeleri": {
+      "type": "object",
+      "description": "Haftalık izlenecek makro göstergeler ve müdahale eşikleri",
+      "properties": {
+        "yutak_kaynak_orani": {"type": "number", "x-hedef": "0.70 – 0.95", "x-mudahale": "< 0.6 → yari_omur %15 düşür; > 1.0 → satis_orani +0.05"},
+        "kisi_basi_para_buyumesi_haftalik": {"type": "number", "x-hedef": "< %12"},
+        "gini_bakiye": {"type": "number", "x-hedef": "< 0.65"},
+        "medyan_saatlik_kazanc_sapma": {"type": "number", "x-hedef": "W(e) ± %20"}
+      }
+    }
+  }
+}

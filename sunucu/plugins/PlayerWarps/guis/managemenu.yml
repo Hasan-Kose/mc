@@ -1,0 +1,239 @@
+title: '&f七七七七七七七七'
+rows: 6
+
+# Types:
+#  SET_ADMISSION
+#  SET_DISPLAYNAME
+#  SET_DESCRIPTION
+#  SET_PREVIEW_ITEM
+#  OPEN_CATEGORY_SELECTION
+#  SET_STATUS
+#  RELOCATE
+#  RENAME
+#  TRANSFER
+#  FEATURE
+#  REMOVE
+
+content:
+  
+  main-menu:
+    item: CustomModel[PAPER]{100009}
+    type: OPEN_MAIN_MENU
+    slots:
+    - 48
+    name: <#33EEBB>&lKategoriler
+    actions:
+    - '[open] categories'
+    lore:
+    - '&r&8· &7Kategori seçim menüsüne dönersiniz.'
+  
+  my-warps:
+    item: CustomModel[PAPER]{100009}
+    slots:
+    - 49
+    name: <#33EEBB>&lWarplarım
+    actions:
+    - '[open] mywarps'
+    lore:
+    - '&r&8· &7Sahibi olduğunuz warpları görürsünüz.'
+  
+  saved-warps:
+    item: CustomModel[PAPER]{100009}
+    slots:
+    - 50
+    name: <#33EEBB>&lKayıtlı Warplar
+    actions:
+    - '[open] favorites'
+    lore:
+    - '&r&8· &7Kaydettiğiniz warpları görürsünüz.'
+  
+  overview:
+    item: OAK_HANGING_SIGN
+    name: <#33EEBB>&lWarp &8› &f%warp%
+    lore:
+    - '&7%lore%'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Giriş Ücreti &8› &#FFC94D%price% ⛃ &fakçe, her girişte.'
+    - '&r&8▸ &7Erişim Durumu &8› &f%status%&f, şu anda geçerli.'
+    - '&r&8▸ &7Toplam Ziyaret &8› &#FF77FF%visits%&f, bugün &#FF77FF%today%&f.'
+    - '&r&8▸ &7Oluşturulma Tarihi &8› &f%creationDate% &ftarihinde.'
+    - '&r&8▸ &7Oyuncu Puanı &8› &#FF77FF%ratings% &foy ile &#FFD84D%stars%&f.'
+    slots:
+    - 18
+  
+  admission:
+    type: SET_ADMISSION
+    item: SUNFLOWER
+    name: <#FFC94D>&lIşınlanma Ücreti
+    lore:
+    - '&r&8· &7Bu warpa ışınlanan her oyuncunun'
+    - '&r&8· &7ödeyeceği giriş ücretini belirlersiniz.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Mevcut Ücret &8› &#FFC94D%price% ⛃ &fakçe, her girişte.'
+    - '&r&8▸ &7Ödeme &8› &fHer ışınlanmada hesabınıza geçer.'
+    - ' '
+    - '&r&#5CFF8A➥ &fYeni ücreti yazmak için &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 11
+  
+  category:
+    type: OPEN_CATEGORY_SELECTION
+    item: DIAMOND
+    name: <#33EEBB>&lKategoriyi Değiştir
+    lore:
+    - '&r&8· &7Warpınızın hangi kategori listesinde'
+    - '&r&8· &7yer alacağını bu menüden seçersiniz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Seçenekler &8› &fYapı, Çiftlik, Dükkân ve Diğer.'
+    - '&r&8▸ &7Etki &8› &fWarp seçilen kategoride listelenir.'
+    - ' '
+    - '&r&#5CFF8A➥ &fKategoriyi seçmek için &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 12
+  
+  displayname:
+    type: SET_DISPLAYNAME
+    item: WRITABLE_BOOK
+    name: <#33EEBB>&lGörünen Adı Değiştir
+    lore:
+    - '&r&8· &7Warpınızın listelerde görünen adını'
+    - '&r&8· &7dilediğiniz gibi yeniden yazarsınız.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Etki &8› &fYalnızca listelerdeki ad değişir.'
+    - '&r&8▸ &7Komut Adı &8› &fAynı kalır, warp adıyla açılır.'
+    - ' '
+    - '&r&#5CFF8A➥ &fGörünen adı yazmak için &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 13
+  
+  preview-item:
+    type: SET_PREVIEW_ITEM
+    item: ITEM_FRAME
+    name: <#33EEBB>&lSimgeyi Değiştir
+    lore:
+    - '&r&8· &7Listelerde warpınızın simgesi olan'
+    - '&r&8· &7eşyayı elinizdekiyle değiştirirsiniz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Kaynak &8› &fElinizde tuttuğunuz eşya alınır.'
+    - '&r&8▸ &7Etki &8› &fTüm listelerde yeni simge görünür.'
+    - ' '
+    - '&r&#5CFF8A➥ &fYeni simgeyi seçmek için &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 14
+  
+  description:
+    type: SET_DESCRIPTION
+    item: NAME_TAG
+    name: <#33EEBB>&lAçıklamayı Değiştir
+    lore:
+    - '&r&8· &7Warpınızın altında görünen tanıtım'
+    - '&r&8· &7açıklamasını yeniden kaleme alırsınız.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Görünürlük &8› &fTüm listelerde adın altında.'
+    - '&r&8▸ &7Amaç &8› &fZiyaretçilere warpı kısaca tanıtır.'
+    - ' '
+    - '&r&#5CFF8A➥ &fAçıklamayı yazmak için &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 15
+  
+  status:
+    type: OPEN_STATUS_SELECTION
+    item: OAK_DOOR
+    name: <#33EEBB>&lWarp Erişimi
+    lore:
+    - '&r&8· &7Warpınızın erişim durumunu seçerek'
+    - '&r&8· &7kimlerin ışınlanabileceğini belirlersiniz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Mevcut Durum &8› &f%status%&f, şu anda geçerli.'
+    - '&r&8▸ &7Etki &8› &fKapalı warp listelerde görünmez.'
+    - ' '
+    - '&r&#5CFF8A➥ &fDurumu değiştirmek için &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 20
+  
+  feature:
+    type: FEATURE
+    item: CustomModel[PAPER]{100009}
+    name: <#FFAA00>&lWarpı Öne Çıkar
+    lore:
+    - '&r&8· &7Warpınızı ana sayfadaki sponsorlu'
+    - '&r&8· &7konumlardan birinde tanıtırsınız.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Ücret &8› &#FFC94D%feature-price% ⛃ &fakçe, tek sefer ödenir.'
+    - '&r&8▸ &7Yer &8› &fKategoriler menüsünde alt sırada.'
+    - ' '
+    - '&r&#5CFF8A➥ &fWarpı öne çıkarmak için &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 31
+  
+  transfer-warp:
+    type: TRANSFER
+    item: PLAYER_HEAD
+    name: <#33EEBB>&lWarpı Devret
+    lore:
+    - '&r&8· &7Warpınızın sahipliğini seçeceğiniz başka'
+    - '&r&8· &7bir oyuncuya kalıcı olarak devredersiniz.'
+    - ' '
+    - '&r&8❖ &#FFA94D&lşᴀʀᴛʟᴀʀ'
+    - '&r&8▸ &fYeni sahibin oyuncu adını yazmanız istenir.'
+    - '&r&8▸ &fDevirden sonra yönetim yetkiniz biter. &8(&#FFA94D⚠&8)'
+    - ' '
+    - '&r&#5CFF8A➥ &fWarpı devretmek için hemen &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 23
+  
+  relocate-warp:
+    type: RELOCATE
+    item: WHITE_BANNER
+    name: <#33EEBB>&lWarpı Taşı
+    lore:
+    - '&r&8· &7Warpınızın ışınlanma noktasını şu anda'
+    - '&r&8· &7durduğunuz yere ve yöne taşırsınız.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Yeni Konum &8› &fDurduğunuz yer ve yön.'
+    - '&r&8▸ &7Etki &8› &fZiyaretçiler artık bu noktaya gelir.'
+    - ' '
+    - '&r&#5CFF8A➥ &fWarpı buraya taşımak için &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 22
+  
+  rename-warp:
+    type: RENAME
+    item: OAK_SIGN
+    name: <#33EEBB>&lWarpı Yeniden Adlandır
+    lore:
+    - '&r&8· &7Warpınızın komutlarda ve aramalarda'
+    - '&r&8· &7geçen asıl adını yeniden belirlersiniz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lʙɪʟɢɪʟᴇʀ'
+    - '&r&8▸ &7Etki &8› &fWarp yeni adıyla açılır ve aranır.'
+    - '&r&8▸ &7Görünen Ad &8› &fAyrı ayarlanır, değişmez.'
+    - ' '
+    - '&r&#5CFF8A➥ &fYeni warp adını yazmak için &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 21
+  
+  remove-warp:
+    type: REMOVE
+    name: <#FF5C5C>&lWarpı Kaldır
+    item: BARRIER
+    lore:
+    - '&r&8· &7Warpınızı tüm listelerden ve sunucu'
+    - '&r&8· &7kayıtlarından kalıcı olarak silersiniz.'
+    - ' '
+    - '&r&8❖ &#FFA94D&lşᴀʀᴛʟᴀʀ'
+    - '&r&8▸ &fSilinen warp bir daha geri getirilemez. &8(&#FFA94D⚠&8)'
+    - '&r&8▸ &fZiyaret ve puan kayıtları da birlikte silinir.'
+    - ' '
+    - '&r&#5CFF8A➥ &fWarpı tamamen kaldırmak için &#FFD84Dsol tıklayın&7.'
+    slots:
+    - 24

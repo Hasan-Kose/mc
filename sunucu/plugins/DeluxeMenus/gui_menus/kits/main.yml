@@ -1,0 +1,64 @@
+menu_title: '&f七七七七七七七七'
+open_command: kits
+register_command: true
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'normal_kits':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 10
+      - 11
+      - 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lɴᴏʀᴍᴀʟ ᴋɪᴛʟᴇʀ'
+    lore:
+      - '&r&8· &7Savaş, inşaat, tarım, madencilik ve keşif için'
+      - '&r&8· &7hazırlanmış beş temel kitin içeriğini inceleyin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋɪᴛ sᴇçᴇɴᴇᴋʟᴇʀɪ'
+      - '&r&8▸ &7Kitler &8› &fPvP, İnşaatçı, Çiftçi, Madenci, Kâşif.'
+      - '&r&8▸ &7Yenilenme &8› &fÇiftçi &#FF77FF48&f, diğerleri &#FF77FF24 &fsaatte bir.'
+      - '&r&8▸ &7Önizleme &8› &fİçeriği görmek için kite sağ tıklayın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fNormal kit menüsünü açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] normal_kits"
+
+  'ranked_kits':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 14
+      - 15
+      - 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lʀüᴛʙᴇʟɪ ᴋɪᴛʟᴇʀ'
+    lore:
+      - '&r&8· &7Guardian’dan King’e kadar beş rütbenin'
+      - '&r&8· &7haftalık kitlerini ve içeriklerini inceleyin.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋɪᴛ sᴇçᴇɴᴇᴋʟᴇʀɪ'
+      - '&r&8▸ &7Kitler &8› &fGuardian, Champion, Warlord, Titan, King.'
+      - '&r&8▸ &7Yenilenme &8› &fHer rütbe kiti &#FF77FF7 &fgünde bir alınabilir.'
+      - '&r&8▸ &7Önizleme &8› &fİçeriği görmek için kite sağ tıklayın.'
+      - ' '
+      - '&r&#5CFF8A➥ &fRütbe kit menüsünü açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] ranked_kits"
+

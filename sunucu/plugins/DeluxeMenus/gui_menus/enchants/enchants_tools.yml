@@ -1,0 +1,475 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'enchants_1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fZırh büyülerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_armor"
+
+  'enchants_2':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fAlet büyülerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'enchants_3':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fEvrensel büyüleri görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_universal"
+
+  'enchants_4':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fYay büyülerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_bow"
+
+  'enchants_5':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fSilah büyülerini görüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_weapon"
+
+
+
+
+
+
+
+
+
+#Enchants
+  'enchants_purchase_1':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 19
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lʙʟᴀsᴛ ᴍɪɴɪɴɢ'
+    lore:
+      - '&r&8· &7Blokları patlamalarla kazar.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1 &8- &#FF77FF5&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF3.500 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_blast_mining"
+
+  'enchants_purchase_2':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 20
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lɢʟᴀss ʙʀᴇᴀᴋᴇʀ'
+    lore:
+      - '&r&8· &7Camı anında kırar.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f    &8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF800 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_glass_breaker"
+
+  'enchants_purchase_3':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 21
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lʜᴀsᴛᴇ'
+    lore:
+      - '&r&8· &7Kazarken acele etkisi verir.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1 &8- &#FF77FF3&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f    &8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF1.800 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_haste"
+
+  'enchants_purchase_4':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lʟᴜᴄᴋʏ ᴍɪɴᴇʀ'
+    lore:
+      - '&r&8· &7Kazılan bloklardan daha fazla XP verir.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1 &8- &#FF77FF3&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.200 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_lucky_miner"
+
+  'enchants_purchase_5':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 23
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lʀᴇᴘʟᴀɴᴛᴇʀ'
+    lore:
+      - '&r&8· &7Hasatta veya sağ tıklayınca'
+      - '&r&8· &7ekinleri yeniden eker.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF1.200 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_replanter"
+
+  'enchants_purchase_6':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 24
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lsɪʟᴋ ᴄʜᴇsᴛ'
+    lore:
+      - '&r&8· &7Sandıklar içeriğini koruyarak düşer.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.500 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_silk_chest"
+
+  'enchants_purchase_7':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 25
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lsᴍᴇʟᴛᴇʀ'
+    lore:
+      - '&r&8· &7Düşen eşyaları tariflerine göre eritir.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1 &8- &#FF77FF5&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f    &8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.500 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_smelter"
+
+  'enchants_purchase_8':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 28
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lᴛᴇʟᴇᴋɪɴᴇsɪs'
+    lore:
+      - '&r&8· &7Tüm blok ganimetini'
+      - '&r&8· &7doğrudan envantere taşır.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f    &8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.000 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_telekinesis"
+
+  'enchants_purchase_9':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 29
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lᴛʀᴇᴇғᴇʟʟᴇʀ'
+    lore:
+      - '&r&8· &7Ağacın tamamını keser.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF3.000 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_treefeller"
+
+  'enchants_purchase_10':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 30
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lᴛᴜɴɴᴇʟ'
+    lore:
+      - '&r&8· &71X2, 2x2, 3x3 alan kazar.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1 &8- &#FF77FF3&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f   &8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF2.800 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_tunnel"
+
+  'enchants_purchase_11':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 31
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lᴠᴇɪɴᴍɪɴᴇʀ'
+    lore:
+      - '&r&8· &7Cevher damarının tamamını'
+      - '&r&8· &7tek seferde kazar.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1 &8- &#FF77FF3&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF3.000 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_veinminer"
+
+  'enchants_purchase_12':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 32
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lsᴜʀᴠɪᴠᴀʟɪsᴛ'
+    lore:
+      - '&r&8· &7Tutulan balık çiğse otomatik olarak pişirir.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF800 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_survivalist"
+
+  'enchants_purchase_13':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 33
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lᴀᴜᴛᴏ ʀᴇᴇʟ'
+    lore:
+      - '&r&8· &7Balık vurunca oltayı otomatik olarak çeker.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF600 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_auto_reel"
+
+  'enchants_purchase_14':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 34
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lCurse Of Drowned'
+    lore:
+      - '&r&8· &7Oltayla boğuk tutma şansı verir.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1 &8- &#FF77FF3&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF1.000 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_curse_of_drowned"
+
+  'enchants_purchase_15':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 37
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lᴅᴏᴜʙʟᴇ ᴄᴀᴛᴄʜ'
+    lore:
+      - '&r&8· &7Oltayla tutulan eşya'
+      - '&r&8· &7miktarını iki katına çıkarır.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1 &8- &#FF77FF3&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF1.500 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_double_catch"
+
+  'enchants_purchase_16':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 38
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lʀɪᴠᴇʀ ᴍᴀsᴛᴇʀ'
+    lore:
+      - '&r&8· &7Olta atma mesafesini artırır.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1 &8- &#FF77FF5&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF700 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_river_master"
+
+  'enchants_purchase_17':
+    material: ENCHANTED_BOOK
+    amount: 1
+    slot: 39
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a55eea&lsᴇᴀsᴏɴᴇᴅ ᴀɴɢʟᴇʀ'
+    lore:
+      - '&r&8· &7Kazanılan XP miktarını artırır.'
+      - ' '
+      - '&r&8▸ &7Seviyeler &8› &#FF77FF1 &8- &#FF77FF3&7.'
+      - '&r&8▸ &7Uygulandığı eşya &8› &f&8.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF1.200 &#7FDBFF✧ &fruh&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_souls% &#7FDBFF✧ &fruh.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSeviyeleri ve fiyatları görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] enchants_seasoned_angler"
+

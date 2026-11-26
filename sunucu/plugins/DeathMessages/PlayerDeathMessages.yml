@@ -1,0 +1,1609 @@
+# DeathMessages by Dreeam__ (Original by MrShawn/Joshb_/CosmoConsole[DeathMessagesPrime Author])
+#
+# All configs from this plugin has an auto updater. Meaning if I add a value in the config from updates,
+# the value will be automatically added without regenerating the configs.
+#
+# Player Death Messages Config
+#
+#Placeholders:
+# %player% - returns the player name
+# %player_display% - returns the custom display name of the player
+# %weapon% - returns a tooltip of the item name, lore, and enchantments
+# %killer% - returns the entity's name. If there is no name set, it will be the entity type.
+# %killer_display% - if the killer is a player, returns the display name of the player, otherwise fallback to %killer%
+# %killer_type% - returns the entity type from Mobs.<Mob> in Messages.yml
+# %biome% - returns the biome name the player located
+# %world% - returns the world name
+# %world_environment% - returns the environment of the world (normal, nether, the_end) (These are configurable in Messages.yml (Environment))
+# %x% - returns the x position the player died at.
+# %y% - returns the y position the player died at.
+# %z% - returns the z position the player died at.
+# %distance% represents the distance between the player and the killer in blocks (if applicable)
+#
+#Text components:
+#
+# Using "::" in the messages will create text components.
+# Format as followed: Base text::Hover text::Action
+# Actions must start with either COMMAND:, or SUGGEST_COMMAND:
+# You can add lines in the hover messages like so "line one\nLine Two....."
+# Examples:
+# "%player% was killed by [%killer%::&cLocations: X:%x%, Y:%y%, Z:%z%::COMMAND::tppos %x% %y% %z%]"
+# "%player% was killed by [%killer%::&cLocations: X:%x%, Y:%y%, Z:%z%]"
+# "%player% was killed by [%killer%::&cLocations: X:%x%, Y:%y%, Z:%z%::SUGGEST_COMMAND::msg %player% lol noob]"
+#
+# Permissions Based Messages
+#
+# For victims that have a specific permission set, EX: deathmessages.premium, the death message
+# will be sent that is formatted as followed:
+# PERMISSION[YOUR.PERM.HERE]%player% dead lol
+#
+# For killers that have a specific permission set, EX: deathmessages.premium, the death message
+# will be sent that is formatted as followed:
+# PERMISSION_KILLER[YOUR.PERM.HERE]%killer% REKT %player%
+#
+# Players that are in a region (With WorldGuard hook enabled) and is defined below, will be sending a custom
+# region messages.
+# Formatted as followed: "REGION[REGION_NAME]%player% died in a region"
+# Example:
+#
+# Mobs:
+#   player:
+#     Melee:
+#       - "%player% was slain by %killer%"
+#       - "PERMISSION[deathmessages.premium]&6Premium %player% &fdied to %killer%
+#       - "REGION[spawn]Idiot %player% died in spawn lol"
+#       If the player has permission and in a region
+#       - "REGION[spawn]PERMISSION[deathmessages.premium]Idiot premium %player% died in spawn lol"
+#
+# To completely remove the message for a certain death. Configure as followed:
+# Natrual-Death:
+#   Bed: [""]
+# or
+# Mobs:
+#   Creeper:
+#     Solo:
+#       Explosion: [""]
+
+# Due for there being no cure for laziness, this option ignores everything in the Mobs section and makes all messages
+# appear the same.
+
+Basic-Mode:
+  Enabled: false
+  Solo:
+    Projectile-Arrow:
+    - '%player%, %killer% tarafından %weapon% ile vuruldu.'
+    Explosion:
+    - '%player%, %killer% tarafından havaya uçuruldu.'
+    Projectile-Fireball:
+    - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+    Projectile-ShulkerBullet:
+    - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+    Projectile-Trident:
+    - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+    Magic:
+    - '%player%, %killer% tarafından büyüyle öldürüldü.'
+    Sonic-Boom:
+    - '%player%, sonik bir çığlıkla yok edildi.'
+    Weapon:
+    - '%player%, %killer% tarafından %weapon% ile öldürüldü.'
+    Melee:
+    - '%player%, %killer% tarafından öldürüldü.'
+    Contact:
+    - '%player%, %killer% tarafından kaktüse itildi.'
+  Gang:
+    Projectile-Arrow:
+    - '%player%, bir grup %killer% tarafından %weapon% ile vuruldu.'
+    Explosion:
+    - '%player%, bir grup %killer% tarafından havaya uçuruldu.'
+    Projectile-Fireball:
+    - '%player%, bir grup %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+    Projectile-ShulkerBullet:
+    - '%player%, bir grup %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+    Projectile-Trident:
+    - '%player%, bir grup %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+    Magic:
+    - '%player%, bir grup %killer% tarafından büyüyle öldürüldü.'
+    Sonic-Boom:
+    - '%player%, sonik bir çığlıkla yok edildi.'
+    Weapon:
+    - '%player%, bir grup %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+    Melee:
+    - '%player%, bir grup %killer% tarafından öldürüldü.'
+    Contact:
+    - '%player%, bir grup %killer% tarafından kaktüse itildi.'
+Natural-Cause:
+  Bed:
+  - '%player%, %world_environment% boyutunda uyumayı denedi. :kappa:'
+  Respawn-Anchor:
+  - '%player%, %world_environment% boyutunda diriltici kullanmayı denedi!'
+  Contact:
+  - '%player% dikenlere batarak öldü.'
+  Melee:
+  - '%player% kendini öldürdü.'
+  Projectile-Unknown:
+  - '%player% kendini vurdu.'
+  Projectile-Arrow:
+  - '%player%, %weapon% ile kendini vurdu.'
+  Projectile-Egg:
+  - '%player% kendi attığı yumurtayla öldü.'
+  Projectile-EnderPearl:
+  - '%player% kendini vurdu.'
+  Projectile-Fireball:
+  - '%player% kendi ateş topuyla öldü.'
+  Projectile-FishHook:
+  - '%player% olta kancasını kendi kafasına taktı.'
+  Projectile-Snowball:
+  - '%player% kendini kar topuyla vurdu.'
+  Projectile-Trident:
+  - '%player% kendini üç dişli mızrakla vurdu.'
+  Suffocation:
+  - '%player% ezilerek öldü.'
+  - PERMISSION[deathmessages.premium]%player% fena hâlde ezildi.
+  Fall:
+  - '%player% yüksekten düştü.'
+  Climbable:
+  - '%player% daha yükseğe tırmanmak isterken düştü (%climbable%).'
+  Fire:
+  - '%player%, ateşin içinde durmayı iyi bir fikir sandı.'
+  Fire-Tick:
+  - '%player% yanıp kül oldu.'
+  Melting:
+  - '%player% eriyip gitti.'
+  Lava:
+  - '%player% lavı jakuzi sandı.'
+  Drowning:
+  - '%player% sonsuza dek yüzebileceğini sandı.'
+  Explosion:
+  - '%player% havaya uçtu.'
+  TNT:
+  - '%player% TNT ile oynuyordu.'
+  Firework:
+  - '%player%, havai fişekle oynamayı iyi bir fikir sandı.'
+  End-Crystal:
+  - '%player% havaya uçtu! End kristaliyle oynuyordu!'
+  Void:
+  - '%player% boşluğa düştü.'
+  Lightning:
+  - '%player% yıldırım çarpması sonucu öldü.'
+  Suicide:
+  - '%player% kendini öldürdü.'
+  Starvation:
+  - '%player% açlıktan öldü.'
+  Poison:
+  - '%player% zehirle oynuyordu.'
+  Magic:
+  - '%player% büyüyle oynuyordu.'
+  Wither:
+  - '%player% solup gitti.'
+  Falling-Block:
+  - '%player%, %block% altında ezildi.'
+  Dragon-Breath:
+  - '%player%, havada asılı kalan ejderha nefesinden öldü.'
+  Custom:
+  - '%player% kendine özgü bir şekilde öldü.'
+  Fly-Into-Wall:
+  - '%player% uçarken duvara çarptı.'
+  Hot-Floor:
+  - '%player% magma bloğunun üzerinde fazla oyalandı.'
+  Cramming:
+  - '%player% kalabalıkta sıkışarak öldü.'
+  Dryout:
+  - '%player% suya aitti, karaya değil.'
+  Freeze:
+  - '%player% oynamaya çıkmadan önce kar tulumunu giymedi.'
+  Thorns:
+  - '%player% dikenli zırhla oynamayı denedi.'
+  Kill:
+  - '%player% öldürüldü.'
+  World-Border:
+  - '%player% bu dünyanın sınırlarını aştı.'
+  # Hook related deaths
+  CombatLogX-Kill:
+  - '%player% gerçeklerden kaçmak istedi ama yine de başka bir boyuta gönderildi.
+    -.-'
+  Unknown:
+  - '%player% öldü.'
+Mobs:
+  elderguardian:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  witherskeleton:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  stray:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  husk:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  zombievillager:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  skeletonhorse:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  zombiehorse:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  armorstand:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  donkey:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  mule:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  evoker:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Magic:
+      - '%player%, %killer% tarafından büyüyle öldürüldü.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Magic:
+      - '%player%, birkaç %killer% tarafından büyüyle öldürüldü.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  vex:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  vindicator:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  illusioner:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  creeper:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Explosion:
+      - '%player%, %killer% tarafından havaya uçuruldu.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Explosion:
+      - '%player%, birkaç %killer% tarafından havaya uçuruldu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  skeleton:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  spider:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  giant:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  zombie:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  slime:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  ghast:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Projectile-Fireball:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Projectile-Fireball:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  pigzombie:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  enderman:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  cavespider:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  silverfish:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  blaze:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Projectile-Fireball:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Projectile-Fireball:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  magmacube:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  enderdragon:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  wither:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Explosion:
+      - '%player%, %killer% doğarken fazla yakınında durdu.'
+      Projectile-Fireball:
+      - '%player% bir Wither kafatasıyla öldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Explosion:
+      - '%player%, birkaç %killer% doğarken fazla yakınlarında durdu.'
+      Projectile-Fireball:
+      - '%player% Wither kafataslarıyla öldü.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  bat:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  witch:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Magic:
+      - '%player%, %killer% tarafından büyüyle öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Magic:
+      - '%player%, birkaç %killer% tarafından büyüyle öldürüldü.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  endermite:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  guardian:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  shulker:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Projectile-ShulkerBullet:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Projectile-ShulkerBullet:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  pig:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  sheep:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  cow:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  chicken:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  squid:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  wolf:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  mushroomcow:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  snowman:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  ocelot:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  irongolem:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  horse:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  rabbit:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  polarbear:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  llama:
+    Solo:
+      Projectile-LlamaSpit:
+      - '%player%, %killer% tarafından tükürüğe tutuldu.'
+      Projectile-Arrow:
+      - '%player%, %killer% saldırısına uğradı ve %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-LlamaSpit:
+      - '%player%, birkaç %killer% tarafından tükürüğe tutuldu.'
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  parrot:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  villager:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  turtle:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  phantom:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  cod:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  salmon:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  pufferfish:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  tropicalfish:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  drowned:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Projectile-Trident:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Projectile-Trident:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  dolphin:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  cat:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  panda:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  pillager:
+    Solo:
+      Contact:
+      - '%player%, %killer% tarafından kaktüse itildi.'
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Contact:
+      - '%player%, birkaç %killer% tarafından kaktüse itildi.'
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  ravager:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  traderllama:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  wanderingtrader:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  fox:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  bee:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile sokuldu.'
+      Melee:
+      - '%player%, %killer% tarafından sokuldu.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  hoglin:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  piglin:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  strider:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  zoglin:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  piglinbrute:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  # 1.17
+  goat:
+    Solo:
+      Melee:
+      - '%player%, %killer% tarafından savruldu.'
+    Gang:
+      Melee:
+      - '%player%, bir sürü %killer% tarafından savruldu.'
+  # 1.19
+  warden:
+    Solo:
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+      Sonic-Boom:
+      - '%player%, sonik bir çığlıkla yok edildi.'
+    Gang:
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+      Sonic-Boom:
+      - '%player%, art arda gelen sonik çığlıklarla yok edildi.'
+  # 1.21
+  bogged:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından bataklığa gömüldü.'
+      Weapon:
+      - '%player%, %killer% tarafından %weapon% ile bataklığa gömüldü.'
+      Melee:
+      - '%player%, %killer% tarafından savruldu.'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, bir sürü %killer% tarafından bataklığa gömüldü.'
+      Weapon:
+      - '%player%, bir sürü %killer% tarafından %weapon% ile bataklığa gömüldü.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından savruldu.'
+  breeze:
+    Solo:
+      Projectile-Fireball:
+      - '%player%, %killer% tarafından savruldu.'
+      Melee:
+      - '%player%, %killer% tarafından savruldu.'
+    Gang:
+      Projectile-Fireball:
+      - '%player%, bir sürü %killer% tarafından savruldu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından savruldu.'
+  # 1.21.4
+  creaking:
+    Solo:
+      Projectile-Fireball:
+      - '%player%, %killer% tarafından savruldu.'
+      Melee:
+      - '%player%, %killer% tarafından savruldu.'
+    Gang:
+      Projectile-Fireball:
+      - '%player%, bir sürü %killer% tarafından savruldu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından savruldu.'
+  # 1.21.11
+  nautilus:
+    Solo:
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  zombienautilus:
+    Solo:
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+  parched:
+    Solo:
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+    Gang:
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+  player:
+    Solo:
+      Bed:
+      - '%player%, %world_environment% boyutunda %killer% adlı oyuncunun yatağına
+        fazla yaklaştı.'
+      Respawn-Anchor:
+      - '%player%, %world_environment% boyutunda %killer% adlı oyuncunun dirilticisine
+        fazla yaklaştı.'
+      Contact:
+      - '%player%, %killer% tarafından kaktüse itildi.'
+      Projectile-Unknown:
+      - '%player%, %killer% tarafından vuruldu.'
+      Projectile-Arrow:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile vuruldu.'
+      Projectile-Fireball:
+      - '%player%, %killer% tarafından ateş topuyla vuruldu.'
+      Projectile-Snowball:
+      - '%player%, %killer% tarafından atılan kar topunu kafasına yedi.'
+      Projectile-Trident:
+      - '%player%, %killer% tarafından şişlendi.'
+      Weapon:
+      - '%player%, %killer% tarafından nasıl olduysa %weapon% ile öldürüldü.'
+      Melee:
+      - '%player%, %killer% tarafından öldürüldü.'
+      Suffocation:
+      - '%player%, %killer_display% ile dövüşürken duvarda boğuldu.'
+      Fall:
+      - '%player%, %killer% tarafından yüksekten itildi.'
+      Lava:
+      - '%player%, %killer% tarafından lava itildi.'
+      Explosion:
+      - '%player%, %killer% tarafından havaya uçuruldu.'
+      TNT:
+      - '%player%, %killer% tarafından TNT ile havaya uçuruldu.'
+      Firework:
+      - '%player%, %killer% adlı oyuncunun havai fişeklerine fazla yaklaştı.'
+      End-Crystal:
+      - '%player%, %killer% tarafından patlatılan End kristaliyle öldü!'
+      Void:
+      - '%player%, %killer% tarafından boşluğa itildi.'
+      Wither:
+      - '%player%, %killer% büyüsüyle solup gitti.'
+      Thorns:
+      - '%player%, %killer% adlı oyuncunun dikenli zırhıyla oynamayı denedi.'
+      # Hook related deaths
+      CombatLogX-Kill:
+      - '%player%, %killer% ile savaşırken oyundan çıktı ama yine de öldü. -.-'
+    Gang:
+      Projectile-Arrow:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri onu %weapon%
+        ile vurdu.'
+      Weapon:
+      - '%player%, %killer% sürüsünün saldırısına uğradı! İçlerinden biri ona %weapon%
+        ile vurdu.'
+      Melee:
+      - '%player%, bir sürü %killer% tarafından öldürüldü.'
+Custom-Mobs:
+  Mythic-Mobs:
+    SkeletalMinion:
+      Solo:
+        Projectile-Arrow:
+        - '%player%, %killer% tarafından vuruldu.'

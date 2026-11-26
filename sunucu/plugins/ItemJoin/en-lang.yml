@@ -1,0 +1,129 @@
+# --{ =-=-=-=-=-=-=-=-=-= ItemJoin's English Language file, by RockinChaos =-=-=-=-=-=-=-=-=-= }--
+# If you don't want a message to be sent, fully remove it from below or make it blank.
+
+# Modifying this will cause the file to break and regenerate.
+en-Version: 8
+
+# This is the prefix that will be sent at the beginning of every single message sent in the language file.
+Prefix: '&8[&#33EEBBItemJoin&8]'
+
+# These are simply general messages sent from the plugin item usages.
+general:
+  failedOverwrite: '%prefix% &fÜzerine yazma yetkiniz olmadığı için &#FF77FF%fail_count% &feşya verilemedi. &8(&#FF5C5C✘&8)'
+  failedInventory: '%prefix% &fEnvanteriniz dolu olduğu için &#FF77FF%fail_count% &feşya verilemedi. &8(&#FFA94D⚠&8)'
+  econSuccess: '%prefix% &fKomut &#FFC94D%cost% ⛃ &fakçe karşılığında çalıştırıldı. &8(&#5CFF8A✔&8)'
+  econFailed: '%prefix% &fBu komutu çalıştırmak için yeterli akçeniz yok. &8(&#FF5C5C✘&8) \n%prefix% &7Gereken &8› &#FFC94D%cost% ⛃ &8| &7Bakiye &8› &#FFC94D%balance% ⛃&f.'
+  itemSuccess: '%prefix% &fKomut &#FF77FF%cost% &f%item_type% karşılığında çalıştırıldı. &8(&#5CFF8A✔&8)'
+  itemFailed: '%prefix% &fBu komutu çalıştırmak için yeterli %item_type% eşyanız yok. &8(&#FF5C5C✘&8) \n%prefix% &7Gereken &8› &#FF77FF%cost% &f%item_type% &8| &7Mevcut &8› &#FF77FF%balance%&f.'
+  warmingUp: '%prefix% &f%item% &feşyası hazırlanıyor. &8(&#FFD84D⌛&8)'
+  warmingTime: '%prefix% &f%item% &feşyası &#FFD84D%time_left% &fsaniye içinde çalışacak. &8(&#FFD84D⌛&8)'
+  warmingHalted: '%prefix% &f%item% &feşyasının çalıştırılması iptal edildi. &8(&#FF5C5C✘&8)'
+
+# These messages are specific to the plugin commands.
+commands:
+  default:
+    unknownCommand: '%prefix% &fBilinmeyen komut; komut listesi için &#33EEBB/itemjoin help &fyazın. &8(&#FF5C5C✘&8)'
+    noPermission: '%prefix% &fBu komutu kullanmak için yetkiniz yok. &8(&#FF5C5C✘&8)'
+    configReload: '%prefix% &fYapılandırma dosyaları yeniden yüklendi. &8(&#5CFF8A✔&8)'
+    noPlayer: '%prefix% &fBu komutu yalnızca oyuncular kullanabilir. &8(&#FF5C5C✘&8)'
+    noTarget: '%prefix% &f%target_player% adlı oyuncu bulunamadı. &8(&#FF5C5C✘&8)'
+  menu:
+    openMenu: '%prefix% &fYönetim menüsü açıldı. &8(&#5CFF8A✔&8)'
+    itemSaved: '%prefix% &f%item% &feşyası başarıyla kaydedildi. &8(&#5CFF8A✔&8)'
+    itemRemoved: '%prefix% &f%item% &feşyası başarıyla kaldırıldı. &8(&#5CFF8A✔&8)'
+    noInteger: '%prefix% &fGirilen &#FF77FF%input% &fdeğeri geçerli bir tam sayı değil. &8(&#FF5C5C✘&8)'
+    noMaterial: '%prefix% &fGirilen &#FF77FF%input% &fdeğeri geçerli bir malzeme değil. &8(&#FF5C5C✘&8)'
+    inputType: '%prefix% &fEşyanızda olmasını istediğiniz &#33EEBB%input% &fdeğerini yazın. &8(&#5CC8FFℹ&8)'
+    inputSet: '%prefix% &fEşyanın &#33EEBB%input% &fdeğeri başarıyla ayarlandı. &8(&#5CFF8A✔&8)'
+    inputExample: '%prefix% &7Örnek &8› &f%input_example%.'
+  item:
+    noItemHeld: '%prefix% &fElinizde herhangi bir eşya tutmuyorsunuz. &8(&#FF5C5C✘&8)'
+    noItem: '%prefix% &f%item% &fadında bir eşya bulunamadı. &8(&#FF5C5C✘&8)'
+    badCommand: '%prefix% &f%command% komutunu bu eşyayla kullanamazsınız. &8(&#FF5C5C✘&8)'
+  info:
+    material: '&8▸ &7Malzeme Türü &8› &#33EEBB%item%&f.'
+    data: '&8▸ &7Veri Türü &8› &#33EEBB%item%&f.'
+  query:
+    node: '&8▸ &7Düğüm &8› &#33EEBB%item%&f.'
+    material: '&8▸ &7Malzeme &8› &#33EEBB%item_type%&f.'
+    slot: '&8▸ &7Yuva &8› &#FF77FF%item_slot%&f.'
+    permission: '&8▸ &7Yetki &8› &f%item_permission%.'
+    badSyntax: '%prefix% &fHatalı kullanım; doğrusu: &#33EEBB/itemjoin query <eşya>&f. &8(&#FF5C5C✘&8)'
+  list:
+    worldHeader: '&#33EEBB&l%world%:'
+    itemRow: '&8▸ &f%item%.'
+    noItems: '&8▸ &7Bu dünya için tanımlı eşya bulunmuyor. &8(&#FF5C5C✘&8)'
+  world:
+    worldFound: '&7Bulunan dünyalar:'
+    worldHeader: '&7Bulunduğunuz dünya:'
+    worldRow: '&8▸ &#33EEBB%world%&f.'
+  updates:
+    checkRequest: '%prefix% &f%player% adlı oyuncu güncelleme denetimi istedi. &8(&#5CC8FFℹ&8)'
+    updateRequest: '%prefix% &f%player% adlı oyuncu eklentinin güncellenmesini istedi. &8(&#5CC8FFℹ&8)'
+  get:
+    givenYou: '%prefix% &fEnvanterinize &#FF77FF%amount% &fadet %item% &feklendi. &8(&#5CFF8A✔&8)'
+    givenYou_All: '%prefix% &fTüm tanımlı eşyalar envanterinize eklendi. &8(&#5CFF8A✔&8)'
+    givenTarget: '%prefix% &f%target_player% adlı oyuncuya &#FF77FF%amount% &fadet %item% &fverildi. &8(&#5CFF8A✔&8)'
+    givenTarget_All: '%prefix% &f%target_player% adlı oyuncuya tüm eşyalar verildi. &8(&#5CFF8A✔&8)'
+    givenOnline: '%prefix% &fÇevrimiçi oyunculara &#FF77FF%amount% &fadet %item% &fverildi: &7%players%. &8(&#5CFF8A✔&8)'
+    targetTriedGive: '%prefix% &f%target_player% size %item% &fvermeyi denedi ancak eşya zaten sizde var. &8(&#FFA94D⚠&8)'
+    targetTriedGive_All: '%prefix% &f%target_player% tüm eşyaları vermeyi denedi ancak hepsi sizde var. &8(&#FFA94D⚠&8)'
+    failedInventory: '%prefix% &f%item% &feşyası envanterinizde zaten bulunuyor. &8(&#FF5C5C✘&8)'
+    failedInventory_All: '%prefix% &fTanımlı eşyaların tamamına zaten sahipsiniz. &8(&#FF5C5C✘&8)'
+    targetFailedInventory: '%prefix% &f%target_player% adlı oyuncuda %item% &feşyası zaten var. &8(&#FF5C5C✘&8)'
+    targetFailedInventory_All: '%prefix% &f%target_player% adlı oyuncuda tüm eşyalar zaten var. &8(&#FF5C5C✘&8)'
+    onlineFailedInventory: '%prefix% &fÇevrimiçi oyuncuların tamamında %item% &fzaten var. &8(&#FF5C5C✘&8)'
+    targetNoPermission: '%prefix% &f%target_player% adlı oyuncunun %item% &fiçin yetkisi yok. &8(&#FF5C5C✘&8)'
+    targetNoPermission_All: '%prefix% &f%target_player% adlı oyuncuda yetki eksikliği nedeniyle bazı eşyalar verilmedi. &8(&#FFA94D⚠&8)'
+    noPermission: '%prefix% &f%item% &feşyasını almak için gereken yetkiniz yok. &8(&#FF5C5C✘&8)'
+    noPermission_All: '%prefix% &fYetki eksikliği nedeniyle bazı eşyalar tarafınıza verilmedi. &8(&#FFA94D⚠&8)'
+    usageSyntax: '%prefix% &fKonsoldan &#33EEBB/itemjoin get <eşya> <oyuncu> &fbiçiminde kullanmalısınız. &8(&#FF5C5C✘&8)'
+    badSyntax: '%prefix% &fHatalı kullanım; doğrusu: &#33EEBB/itemjoin get <eşya> [miktar]&f. &8(&#FF5C5C✘&8)'
+    badOnlineSyntax: '%prefix% &fHatalı kullanım; doğrusu: &#33EEBB/itemjoin getOnline <eşya> [miktar]&f. &8(&#FF5C5C✘&8)'
+  remove:
+    removedYou: '%prefix% &fEnvanterinizden &#FF77FF%amount% &fadet %item% &fkaldırıldı. &8(&#5CFF8A✔&8)'
+    removedYou_All: '%prefix% &fTüm tanımlı eşyalar envanterinizden kaldırıldı. &8(&#5CFF8A✔&8)'
+    removedTarget: '%prefix% &f%target_player% adlı oyuncudan &#FF77FF%amount% &fadet %item% &fkaldırıldı. &8(&#5CFF8A✔&8)'
+    removedTarget_All: '%prefix% &f%target_player% adlı oyuncudan tüm eşyalar kaldırıldı. &8(&#5CFF8A✔&8)'
+    removedOnline: '%prefix% &fŞu oyunculardan &#FF77FF%amount% &fadet %item% &fkaldırıldı: &7%players%. &8(&#5CFF8A✔&8)'
+    targetTriedRemoval: '%prefix% &f%target_player% sizden %item% &fsilmeyi denedi ancak eşya sizde yok. &8(&#FFA94D⚠&8)'
+    targetTriedRemoval_All: '%prefix% &f%target_player% tüm eşyaları silmeyi denedi ancak envanterinizde yok. &8(&#FFA94D⚠&8)'
+    failedInventory: '%prefix% &f%item% &feşyası envanterinizde bulunmuyor. &8(&#FF5C5C✘&8)'
+    failedInventory_All: '%prefix% &fEnvanterinizde tanımlı hiçbir eşya bulunmuyor. &8(&#FF5C5C✘&8)'
+    targetFailedInventory: '%prefix% &f%target_player% adlı oyuncunun envanterinde %item% &fyok. &8(&#FF5C5C✘&8)'
+    targetFailedInventory_All: '%prefix% &f%target_player% adlı oyuncunun envanterinde tanımlı eşya yok. &8(&#FF5C5C✘&8)'
+    onlineFailedInventory: '%prefix% &fÇevrimiçi oyuncuların hiçbirinde %item% &fbulunmuyor. &8(&#FF5C5C✘&8)'
+    usageSyntax: '%prefix% &fKonsoldan &#33EEBB/itemjoin remove <eşya> <oyuncu> &fbiçiminde kullanmalısınız. &8(&#FF5C5C✘&8)'
+    badSyntax: '%prefix% &fHatalı kullanım; doğrusu: &#33EEBB/itemjoin remove <eşya>&f. &8(&#FF5C5C✘&8)'
+    badOnlineSyntax: '%prefix% &fHatalı kullanım; doğrusu: &#33EEBB/itemjoin removeOnline <eşya>&f. &8(&#FF5C5C✘&8)'
+  database:
+    purgeWarn: '%prefix% &fVeritabanı temizliği, %target_player% için tüm &#33EEBB%purge_data% &fverisini siler. &8(&#FFA94D⚠&8)'
+    purgeSuccess: '%prefix% &f%target_player% için &#33EEBB%purge_data% &fverisi veritabanından temizlendi. &8(&#5CFF8A✔&8)'
+    purgeConfirm: '%prefix% &fİşlemi onaylamak için &#FFD84D5 &fsaniye içinde tekrar &#33EEBB%command% &fyazın. &8(&#FFD84D⌛&8)'
+    purgeTimeOut: '%prefix% &fTemizlik işlemi &#FFD84D5 &fsaniye içinde onaylanmadığı için iptal edildi. &8(&#FF5C5C✘&8)'
+  enabled:
+    forPlayer: '%prefix% &f%target_player% adlı oyuncu için tüm eşyalar etkinleştirildi. &8(&#5CFF8A✔&8)'
+    forTarget: '%prefix% &f%player% sizin için tüm eşyaları etkinleştirdi. &8(&#5CFF8A✔&8)'
+    forPlayerFailed: '%prefix% &f%player% için eşyalar zaten etkin durumda. &8(&#FFA94D⚠&8)'
+    forPlayerWorld: '%prefix% &f%player% için &#33EEBB%world% &fdünyası eşyaları etkinleştirildi. &8(&#5CFF8A✔&8)'
+    forTargetWorld: '%prefix% &f%player% sizin için &#33EEBB%world% &fdünyası eşyalarını etkinleştirdi. &8(&#5CFF8A✔&8)'
+    forPlayerWorldFailed: '%prefix% &f%player% için &#33EEBB%world% &fdünyası eşyaları zaten etkin. &8(&#FFA94D⚠&8)'
+    globalPlayers: '%prefix% &fTüm oyuncular için eşyalar etkinleştirildi. &8(&#5CFF8A✔&8)'
+    globalPlayersFailed: '%prefix% &fTüm oyuncular için eşyalar zaten etkin durumda. &8(&#FFA94D⚠&8)'
+    toggleEnable: '%prefix% &f%item% &feşyası etkinleştirildi; artık tarafınıza verilecek. &8(&#5CFF8A✔&8)'
+    togglePlayerFailed: '%prefix% &fGenel eşya alımınız kapalı olduğu için %item% &façılamaz. &8(&#FF5C5C✘&8)'
+  disabled:
+    forPlayer: '%prefix% &f%target_player% adlı oyuncu için tüm eşyalar devre dışı bırakıldı. &8(&#5CFF8A✔&8)'
+    forTarget: '%prefix% &f%player% sizin için tüm eşyaları devre dışı bıraktı. &8(&#FFA94D⚠&8)'
+    forPlayerFailed: '%prefix% &f%player% için eşyalar zaten devre dışı durumda. &8(&#FFA94D⚠&8)'
+    forPlayerWorld: '%prefix% &f%player% için &#33EEBB%world% &fdünyası eşyaları devre dışı bırakıldı. &8(&#5CFF8A✔&8)'
+    forTargetWorld: '%prefix% &f%player% sizin için &#33EEBB%world% &fdünyası eşyalarını devre dışı bıraktı. &8(&#FFA94D⚠&8)'
+    forPlayerWorldFailed: '%prefix% &f%player% için &#33EEBB%world% &fdünyası eşyaları zaten devre dışı. &8(&#FFA94D⚠&8)'
+    globalPlayers: '%prefix% &fTüm oyuncular için eşyalar devre dışı bırakıldı. &8(&#5CFF8A✔&8)'
+    globalPlayersFailed: '%prefix% &fTüm oyuncular için eşyalar zaten devre dışı durumda. &8(&#FFA94D⚠&8)'
+    toggleDisable: '%prefix% &f%item% &feşyası devre dışı bırakıldı; artık tarafınıza verilmeyecek. &8(&#5CFF8A✔&8)'
+    togglePlayerFailed: '%prefix% &fGenel eşya alımınız kapalı olduğu için %item% &fkapatılamaz. &8(&#FF5C5C✘&8)'
+
+# These placeholders are specific to the plugin messages.
+placeholders:
+  PLAYER_INTERACT: 'Bilinmiyor'

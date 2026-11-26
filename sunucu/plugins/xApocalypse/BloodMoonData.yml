@@ -1,0 +1,10 @@
+bloodmoon:
+  persisted: false
+  persisted-day: -1
+  forced: false
+  forced-start-time: -1
+  forced-duration-minutes: -1
+  last-warned-day: 629
+  atmosphere:
+    state-version: 2
+    rare-scare-used: false

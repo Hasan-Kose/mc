@@ -1,0 +1,235 @@
+menu_title: '&f七七七七七七七七'
+open_command: coinshop
+register_command: true
+size: 36
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'cosmetics':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 0
+    - 1
+    - 2
+    - 3
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#ea32a7&lᴋᴏᴢᴍᴇᴛɪᴋʟᴇʀ'
+    lore:
+      - '&r&8· &7Şapka, parçacık ve balon gibi kozmetikler satın'
+      - '&r&8· &7alıp kuşanarak kalabalığın içinde öne çıkarsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴀɢᴀᴢᴀ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Ürün &8› &#FF77FF14 &fkozmetik, iki sayfada listelenir.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &file &#FF77FF400 &faltın arasında değişir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın bulunuyor.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKozmetik vitrinini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] coinshop_cosmetics_1'
+
+  'keys':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 5
+    - 6
+    - 7
+    - 8
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#ea3251&lᴋᴀsᴀ ᴀɴᴀʜᴛᴀʀʟᴀʀı'
+    lore:
+      - '&r&8· &7Kasaları açmak için gereken anahtarları tekli'
+      - '&r&8· &7veya toplu paketler hâlinde satın alırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴀɢᴀᴢᴀ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Türler &8› &fSunshine, Blaze, Oceanic, Amethyst.'
+      - '&r&8▸ &7Fiyat &8› &fTek anahtar fiyatı &#FF77FF50 &faltından başlar.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - '&r&8▸ &7Paket &8› &f1, 5 ve 10''lu; 10''lu pakette indirim var.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAnahtar mağazasını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] coinshop_keys'
+
+  'battlepass':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    priority: 1
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#f7a326&lʙᴀᴛᴛʟᴇᴘᴀss ᴘʀᴇᴍɪᴜᴍ &8(&#5CFF8A✔&8)'
+    lore:
+      - '&r&8· &7Premium Pass hesabınızda açık; görevleri'
+      - '&r&8· &7tamamladıkça Premium ödüller de açılır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴀɢᴀᴢᴀ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Mevcut Durum &8› &fPremium Pass sizde açık. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Ödüller &8› &f/battlepass menüsünden teslim alınır.'
+      - ' '
+      - '&r&#5CC8FF➥ &fBu ürün tekrar satın alınamaz. &8(&#5CC8FFℹ&8)'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.premium
+    click_commands:
+      - '[sound] BLOCK_NOTE_BLOCK_PLING'
+      - "[message] &f Zaten Premium Pass'e sahipsiniz. &8(&#5CC8FFℹ&8)"
+      - '[close]'
+  'battlepass_1':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 9
+    - 10
+    - 11
+    - 12
+    priority: 2
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#f7a326&lʙᴀᴛᴛʟᴇᴘᴀss ᴘʀᴇᴍɪᴜᴍ'
+    lore:
+      - '&r&8· &7Premium Pass, Battlepass''in Premium ödül'
+      - '&r&8· &7sırasını açar; her kademede ek ödül alırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴀɢᴀᴢᴀ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF250 &faltın, yalnızca bir kez ödenir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın bulunuyor.'
+      - '&r&8▸ &7Onay &8› &fSatın almadan önce onay ekranı açılır.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın alma ekranını açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] coinshop_battlepass'
+
+  'toolskins':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 14
+    - 15
+    - 16
+    - 17
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#6aea32&lᴀʟᴇᴛ ɢöʀüɴüᴍʟᴇʀɪ'
+    lore:
+      - '&r&8· &7Kılıç, kazma ve diğer aletlerinize özel görünümler'
+      - '&r&8· &7satın alarak onlara farklı bir hava katarsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴀɢᴀᴢᴀ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Ürün &8› &#FF77FF20 &fgörünüm, &#FF77FF8 &ffarklı alet türü için.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF600 &file &#FF77FF800 &faltın arasında değişir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - '&r&8▸ &7Etki &8› &fYalnızca görünüm değişir, güç aynı kalır.'
+      - ' '
+      - '&r&#5CFF8A➥ &fGörünüm vitrinini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] coinshop_toolskins_1'
+
+  'tags':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 18
+    - 19
+    - 20
+    - 21
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#3471f2&lᴏʏᴜɴᴄᴜ ᴇᴛɪᴋᴇᴛʟᴇʀɪ'
+    lore:
+      - '&r&8· &7Adınızın yanında görünen özel etiketleri satın'
+      - '&r&8· &7alıp kuşanarak sohbette farkınızı gösterirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴀɢᴀᴢᴀ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Ürün &8› &#FF77FF6 &fadet satın alınabilir özel etiket.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF25 &file &#FF77FF200 &faltın arasında değişir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - '&r&8▸ &7Kuşanma &8› &fEtiketinizi /tags ile seçersiniz.'
+      - ' '
+      - '&r&#5CFF8A➥ &fEtiket vitrinini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] coinshop_tags'
+
+  'sellwands':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 23
+    - 24
+    - 25
+    - 26
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#28e0eb&lsᴀᴛış ᴀsᴀʟᴀʀı'
+    lore:
+      - '&r&8· &7Sandığa sağ tıklayarak içindeki her şeyi tek'
+      - '&r&8· &7seferde dükkâna satan asalar satın alırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴀɢᴀᴢᴀ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Kademe &8› &#FF77FF5 &fkademe; kullanım hakkı artar.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF50 &file &#FF77FF350 &faltın arasında değişir.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+      - '&r&8▸ &7Kullanım &8› &fSol tıkla sandığın değeri görülür.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatış asası vitrinini açmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] UI_BUTTON_CLICK'
+      - '[openguimenu] coinshop_sellwands'
+
+  'coins':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 30
+    - 31
+    - 32
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#FFC94D&lʙᴀᴋɪʏᴇɴɪᴢ'
+    lore:
+      - '&r&8· &7Bu mağazadaki tüm ürünler altınla alınır; altın'
+      - '&r&8· &7bakiyenizi web mağazasından artırabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʜᴇsᴀᴘ ʙɪʟɢɪʟᴇʀɪ'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın bulunuyor.'
+      - '&r&8▸ &7Ücretsiz &8› &fGünlük ödüller de altın verir.'
+      - '&r&8▸ &7Mağaza &8› &f/store komutuyla bağlantı açılır.'
+      - ' '
+      - '&r&#5CFF8A➥ &fWeb mağazası bağlantısı için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - '[sound] ENTITY_EXPERIENCE_ORB_PICKUP'
+      - '[player] store'
+      - '[close]'

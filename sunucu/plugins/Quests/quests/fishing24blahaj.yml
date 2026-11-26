@@ -1,0 +1,32 @@
+tasks:
+  fish:
+    type: "evenmorefish_fishing"
+    amount: 1
+    rarity: "Legendary"
+    fish: "BLAHAJ"
+display:
+  name: "&#33EEBB&lBalıkçılık ▪ BLÅHAJ"
+  lore-normal:
+    - "&r&8· &7Oltayla tuttuğunuz her uygun balık"
+    - "&r&8· &7ilerlemenize anında eklenip sayılır."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF1 &fBLÅHAJ tutun."
+    - "&r&8▸ &7Ödül &8› &#FF77FF5.000 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:fishing24blahaj_task:fish_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:fishing24blahaj_task:fish_goal}_fullbar:&f% &#FF77FF{fish:progress}&7/&#FF77FF1 &ftutuldu."
+  type: "PLAYER_HEAD"
+  owner-base64: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTIxODhiYzk1YjhhM2M3MWZmYzQwNjZmYTNkZGYyMDRlMDYxYTNiM2NlNGUxODY3YzA0YjI1ZmRmNjhhMjA3MCJ9fX0="
+rewards:
+  - "eco give {player} 5000"
+progress-placeholders:
+  '*': "&#FF77FF{fish:progress}&7/&#FF77FF1 &ftutuldu"
+options:
+  category: "fishing"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 24

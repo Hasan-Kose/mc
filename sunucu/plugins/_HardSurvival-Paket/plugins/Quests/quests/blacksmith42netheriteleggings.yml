@@ -1,0 +1,34 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (2000 → 140 ⛃, çağ 1) değişti.
+tasks:
+  craft:
+    type: "smithing"
+    amount: 1
+    item: NETHERITE_LEGGINGS
+    mode: "transform"
+display:
+  name: "&#33EEBB&lDemirci ▪ Netherit Pantolon"
+  lore-normal:
+    - "&r&8· &7Demirci masasında elmas bir eşyayı"
+    - "&r&8· &7Netherit ile yükselttiğinizde sayılır."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF1 &fNetherit Pantolon üretin."
+    - "&r&8▸ &7Ödül &8› &#FF77FF140 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:blacksmith42netheriteleggings_task:craft_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:blacksmith42netheriteleggings_task:craft_goal}_fullbar:&f% &#FF77FF{craft:progress}&7/&#FF77FF1 &füretildi."
+  type: "NETHERITE_LEGGINGS"
+  itemflags:
+    - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 140"
+progress-placeholders:
+  '*': "&#FF77FF{craft:progress}&7/&#FF77FF1 &füretildi"
+options:
+  category: "blacksmith"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 42

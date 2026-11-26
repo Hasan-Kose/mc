@@ -1,0 +1,18 @@
+display-item:
+  material: STICK
+  name: '&#33EEBB&lSatış Asası &8(&#FF77FF5 &7kullanım&8)'
+  lore:
+    - '&r&#5CFF8A➥ &fSandıktakileri satmak için &#FF5C5Csağ tıklayın&7.'
+    - ''
+    - '&r&8▸ &7Kalan Kullanım &8› &#FF77FF{times}&7.'
+
+usage-times: 5
+
+multiplier: 1.2
+
+actions:
+  1:
+    type: sound
+    sound: 'block.note_block.pling'
+
+conditions: []

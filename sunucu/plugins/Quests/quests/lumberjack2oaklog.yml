@@ -1,0 +1,34 @@
+tasks:
+  chop:
+    type: "blockbreak"
+    amount: 250
+    block: OAK_LOG
+    reverse-if-placed: true
+display:
+  name: "&#33EEBB&lOduncu ▪ Meşe Kütüğü II"
+  lore-normal:
+    - "&r&8· &7Baltanızla kırdığınız her uygun blok"
+    - "&r&8· &7sayılır; koyduğunuz bloklar sayılmaz."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF250 &fMeşe Kütüğü kesin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF3&f, orta zorluk seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:lumberjack2oaklog_task:chop_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:lumberjack2oaklog_task:chop_goal}_fullbar:&f% &#FF77FF{chop:progress}&7/&#FF77FF250 &fkesildi."
+  type: "OAK_LOG"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{chop:progress}&7/&#FF77FF250 &fkesildi"
+options:
+  category: "lumberjack"
+  requires:
+    - "lumberjack1oaklog"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 2

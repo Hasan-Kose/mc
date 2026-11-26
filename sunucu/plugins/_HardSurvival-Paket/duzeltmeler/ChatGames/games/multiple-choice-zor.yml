@@ -1,0 +1,1036 @@
+# ChatGames 1.4.6 — GRAINLORD Türkçe tasarım v5 · Zorluk: Zor
+name: "multiple-choice-zor"
+type: "multiple-choice"
+display-name: "<green>Çoktan Seçmeli</green> <dark_gray>·</dark_gray> <white>Zor</white>"
+timeout: 50
+cooldown: 60
+reward-commands:
+  - "give {player} netherite_scrap {rand:1-2}"
+  - "give {player} diamond {rand:2-3}"
+  - "give {player} golden_apple 1"
+messages:
+  start: |-
+    <dark_gray></dark_gray>                      <dark_gray>━━━</dark_gray> <green><bold>çᴏᴋᴛᴀɴ sᴇçᴍᴇʟɪ</bold></green> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>           <dark_gray>(</dark_gray><yellow>⌛</yellow><dark_gray>)</dark_gray> <gray>Doğru seçeneği ilk yazan oyuncu kazanır.</gray>
+
+    <dark_gray>▪</dark_gray> <gray>Zorluk</gray> <dark_gray>»</dark_gray> <yellow>★★★</yellow> <white>Zor</white>
+    <dark_gray>▪</dark_gray> <gray>Süre</gray> <dark_gray>»</dark_gray> <yellow>⌛ {timeout} saniye</yellow>
+    <dark_gray>▪</dark_gray> <gray>Ödül</gray> <dark_gray>»</dark_gray> <#B784A7>1–2 Netherit Hurdası</#B784A7>
+    <dark_gray>▪</dark_gray> <gray>Ek Ödül</gray> <dark_gray>»</dark_gray> <green>2–3 Elmas + 1 Altın Elma</green>
+
+    {question}
+    <dark_gray></dark_gray>  <dark_gray>»</dark_gray> <gray>Doğru seçeneğin harfini (A, B, C veya D) sohbete yazınız.</gray>
+  win: |-
+    <dark_gray></dark_gray>                      <dark_gray>━━━</dark_gray> <green><bold>çᴏᴋᴛᴀɴ sᴇçᴍᴇʟɪ</bold></green> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>                   <dark_gray>(</dark_gray><green>✔</green><dark_gray>)</dark_gray> <green>Tebrikler, doğru yanıt verildi!</green>
+
+    <dark_gray>▪</dark_gray> <gray>Kazanan</gray> <dark_gray>»</dark_gray> <white>{player}</white>
+    <dark_gray>▪</dark_gray> <gray>Doğru Yanıt</gray> <dark_gray>»</dark_gray> <#FF8EFF>{answer}</#FF8EFF>
+    <dark_gray>▪</dark_gray> <gray>Ödül</gray> <dark_gray>»</dark_gray> <#B784A7>1–2 Netherit Hurdası</#B784A7>
+    <dark_gray>▪</dark_gray> <gray>Ek Ödül</gray> <dark_gray>»</dark_gray> <green>2–3 Elmas + 1 Altın Elma</green>
+  timeout: |-
+    <dark_gray></dark_gray>                      <dark_gray>━━━</dark_gray> <green><bold>çᴏᴋᴛᴀɴ sᴇçᴍᴇʟɪ</bold></green> <dark_gray>━━━</dark_gray>
+    <dark_gray></dark_gray>              <dark_gray>(</dark_gray><red>✖</red><dark_gray>)</dark_gray> <red>Süre doldu, bu turda kazanan çıkmadı.</red>
+
+    <dark_gray>▪</dark_gray> <gray>Doğru Yanıt</gray> <dark_gray>»</dark_gray> <#FF8EFF>{answer}</#FF8EFF>
+questions:
+  q1:
+    question: "<#FF8EFF>Ender ejderhasının kaç can puanı vardır?</#FF8EFF>"
+    answers:
+      - "A. <white>200</white>"
+      - "B. <white>100</white>"
+      - "C. <white>300</white>"
+      - "D. <white>500</white>"
+    correct-answer: "A"
+  q2:
+    question: "<#FF8EFF>Wither’ın (Java sürümü) kaç can puanı vardır?</#FF8EFF>"
+    answers:
+      - "A. <white>500</white>"
+      - "B. <white>300</white>"
+      - "C. <white>150</white>"
+      - "D. <white>200</white>"
+    correct-answer: "B"
+  q3:
+    question: "<#FF8EFF>Tam güçteki işaret feneri piramidi kaç bloktan oluşur?</#FF8EFF>"
+    answers:
+      - "A. <white>196</white>"
+      - "B. <white>164</white>"
+      - "C. <white>128</white>"
+      - "D. <white>100</white>"
+    correct-answer: "B"
+  q4:
+    question: "<#FF8EFF>Altın elma için kaç altın külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>4</white>"
+      - "C. <white>8</white>"
+      - "D. <white>9</white>"
+    correct-answer: "C"
+  q5:
+    question: "<#FF8EFF>Ender sandığı tarifinde kaç obsidyen kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>4</white>"
+      - "C. <white>9</white>"
+      - "D. <white>6</white>"
+    correct-answer: "A"
+  q6:
+    question: "<#FF8EFF>Altın karşılığında takas yapan yaratık hangisidir?</#FF8EFF>"
+    answers:
+      - "A. <white>Piglin</white>"
+      - "B. <white>Hoglin</white>"
+      - "C. <white>Köylü</white>"
+      - "D. <white>Gezgin tüccar</white>"
+    correct-answer: "A"
+  q7:
+    question: "<#FF8EFF>Hangi büyü büyü masasında çıkmaz?</#FF8EFF>"
+    answers:
+      - "A. <white>Kırılmazlık</white>"
+      - "B. <white>Keskinlik</white>"
+      - "C. <white>Onarım</white>"
+      - "D. <white>Verimlilik</white>"
+    correct-answer: "C"
+  q8:
+    question: "<#FF8EFF>Hangi büyü yaya uygulanamaz?</#FF8EFF>"
+    answers:
+      - "A. <white>Sonsuzluk</white>"
+      - "B. <white>Alev</white>"
+      - "C. <white>Güç</white>"
+      - "D. <white>Keskinlik</white>"
+    correct-answer: "D"
+  q9:
+    question: "<#FF8EFF>Sonsuzluk büyüsüyle aynı yayda hangisi kullanılamaz?</#FF8EFF>"
+    answers:
+      - "A. <white>Onarım</white>"
+      - "B. <white>Alev</white>"
+      - "C. <white>Güç</white>"
+      - "D. <white>Darbe</white>"
+    correct-answer: "A"
+  q10:
+    question: "<#FF8EFF>Servet büyüsüyle aynı alette hangisi kullanılamaz?</#FF8EFF>"
+    answers:
+      - "A. <white>Kırılmazlık</white>"
+      - "B. <white>Onarım</white>"
+      - "C. <white>İpeksi Dokunuş</white>"
+      - "D. <white>Verimlilik</white>"
+    correct-answer: "C"
+  q11:
+    question: "<#FF8EFF>Overworld’ün en alt Y seviyesi kaçtır?</#FF8EFF>"
+    answers:
+      - "A. <white>0</white>"
+      - "B. <white>-32</white>"
+      - "C. <white>-128</white>"
+      - "D. <white>-64</white>"
+    correct-answer: "D"
+  q12:
+    question: "<#FF8EFF>Minecraft’ta bir saniyede kaç tick vardır?</#FF8EFF>"
+    answers:
+      - "A. <white>30</white>"
+      - "B. <white>60</white>"
+      - "C. <white>10</white>"
+      - "D. <white>20</white>"
+    correct-answer: "D"
+  q13:
+    question: "<#FF8EFF>Bir creeper’ın fitili kaç saniye sürer?</#FF8EFF>"
+    answers:
+      - "A. <white>2,5</white>"
+      - "B. <white>1,5</white>"
+      - "C. <white>3</white>"
+      - "D. <white>1</white>"
+    correct-answer: "B"
+  q14:
+    question: "<#FF8EFF>İşaret feneri tarifinde hangi malzeme kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>Blaze çubuğu</white>"
+      - "B. <white>Elmas</white>"
+      - "C. <white>Ender gözü</white>"
+      - "D. <white>Nether yıldızı</white>"
+    correct-answer: "D"
+  q15:
+    question: "<#FF8EFF>Elytra doğal olarak nerede bulunur?</#FF8EFF>"
+    answers:
+      - "A. <white>Okyanus anıtı</white>"
+      - "B. <white>Orman köşkü</white>"
+      - "C. <white>End şehri gemisi</white>"
+      - "D. <white>Nether kalesi</white>"
+    correct-answer: "C"
+  q16:
+    question: "<#FF8EFF>Kaplumbağa kabuğu hangi iksirde kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>Kaplumbağa Ustası</white>"
+      - "B. <white>Yavaş Düşüş</white>"
+      - "C. <white>Su Altında Nefes</white>"
+      - "D. <white>Yenilenme</white>"
+    correct-answer: "A"
+  q17:
+    question: "<#FF8EFF>Fantom zarı hangi iksirde kullanılır?</#FF8EFF>"
+    answers:
+      - "A. <white>Gece Görüşü</white>"
+      - "B. <white>Görünmezlik</white>"
+      - "C. <white>Yavaş Düşüş</white>"
+      - "D. <white>Hız</white>"
+    correct-answer: "C"
+  q18:
+    question: "<#FF8EFF>Ölümsüzlük Totemi hangi yaratıktan düşer?</#FF8EFF>"
+    answers:
+      - "A. <white>Vindicator</white>"
+      - "B. <white>Cadı</white>"
+      - "C. <white>Evoker</white>"
+      - "D. <white>Pillager</white>"
+    correct-answer: "C"
+  q19:
+    question: "<#FF8EFF>Antik kalıntı en çok hangi Y seviyesinde bulunur?</#FF8EFF>"
+    answers:
+      - "A. <white>64</white>"
+      - "B. <white>100</white>"
+      - "C. <white>-58</white>"
+      - "D. <white>15</white>"
+    correct-answer: "D"
+  q20:
+    question: "<#FF8EFF>Shulker kutusu için kaç shulker kabuğu gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>1</white>"
+      - "B. <white>2</white>"
+      - "C. <white>3</white>"
+      - "D. <white>4</white>"
+    correct-answer: "B"
+  q21:
+    question: "<#FF8EFF>Elmas eşyayı netherite yükseltmek için ne gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>Netherit yükseltme şablonu</white>"
+      - "B. <white>Nether yıldızı</white>"
+      - "C. <white>Ender gözü</white>"
+      - "D. <white>Zırh süsleme şablonu</white>"
+    correct-answer: "A"
+  q22:
+    question: "<#FF8EFF>Minecraft’ta kaç farklı boya rengi vardır?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>16</white>"
+      - "C. <white>12</white>"
+      - "D. <white>24</white>"
+    correct-answer: "B"
+  q23:
+    question: "<#FF8EFF>Yalnızca Derin Karanlık biyomunda ortaya çıkan yaratık hangisidir?</#FF8EFF>"
+    answers:
+      - "A. <white>Ravager</white>"
+      - "B. <white>Warden</white>"
+      - "C. <white>Wither</white>"
+      - "D. <white>Breeze</white>"
+    correct-answer: "B"
+  q24:
+    question: "<#FF8EFF>Deneme Odalarında (Trial Chamber) ortaya çıkan rüzgâr yaratığı hangisidir?</#FF8EFF>"
+    answers:
+      - "A. <white>Vex</white>"
+      - "B. <white>Blaze</white>"
+      - "C. <white>Allay</white>"
+      - "D. <white>Breeze</white>"
+    correct-answer: "D"
+  q25:
+    question: "<#FF8EFF>Bir okyanus anıtında kaç yaşlı muhafız bulunur?</#FF8EFF>"
+    answers:
+      - "A. <white>3</white>"
+      - "B. <white>4</white>"
+      - "C. <white>2</white>"
+      - "D. <white>1</white>"
+    correct-answer: "A"
+  q26:
+    question: "<#FF8EFF>Redstone yineleyici tarifini 3 kez uygulamak için toplam kaç redstone meşalesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>7</white>"
+      - "C. <white>6</white>"
+      - "D. <white>5</white>"
+    correct-answer: "C"
+  q27:
+    question: "<#FF8EFF>Gün ışığı algılayıcısı tarifini 8 kez uygulamak için toplam kaç nether kuvarsı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>23</white>"
+      - "B. <white>27</white>"
+      - "C. <white>24</white>"
+      - "D. <white>22</white>"
+    correct-answer: "C"
+  q28:
+    question: "<#FF8EFF>Ender sandığı tarifini 5 kez uygulamak için toplam kaç ender gözü gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>3</white>"
+      - "B. <white>4</white>"
+      - "C. <white>7</white>"
+      - "D. <white>5</white>"
+    correct-answer: "D"
+  q29:
+    question: "<#FF8EFF>Fırça tarifini 10 kez uygulamak için toplam kaç tüy gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>13</white>"
+      - "C. <white>9</white>"
+      - "D. <white>10</white>"
+    correct-answer: "D"
+  q30:
+    question: "<#FF8EFF>Gün ışığı algılayıcısı tarifini 7 kez uygulamak için toplam kaç nether kuvarsı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>22</white>"
+      - "B. <white>24</white>"
+      - "C. <white>21</white>"
+      - "D. <white>19</white>"
+    correct-answer: "C"
+  q31:
+    question: "<#FF8EFF>Kanal tarifini 10 kez uygulamak için toplam kaç denizin kalbi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>12</white>"
+      - "C. <white>10</white>"
+      - "D. <white>9</white>"
+    correct-answer: "C"
+  q32:
+    question: "<#FF8EFF>Redstone yineleyici tarifini 5 kez uygulamak için toplam kaç redstone meşalesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>10</white>"
+      - "C. <white>8</white>"
+      - "D. <white>12</white>"
+    correct-answer: "B"
+  q33:
+    question: "<#FF8EFF>Koyu prizmarin tarifini 3 kez uygulamak için toplam kaç siyah boya gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>3</white>"
+      - "B. <white>5</white>"
+      - "C. <white>2</white>"
+      - "D. <white>4</white>"
+    correct-answer: "A"
+  q34:
+    question: "<#FF8EFF>Netherit bloğu tarifini 3 kez uygulamak için toplam kaç netherit külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>27</white>"
+      - "B. <white>29</white>"
+      - "C. <white>30</white>"
+      - "D. <white>25</white>"
+    correct-answer: "A"
+  q35:
+    question: "<#FF8EFF>Tuzak kancası tarifini 3 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>4</white>"
+      - "B. <white>3</white>"
+      - "C. <white>1</white>"
+      - "D. <white>2</white>"
+    correct-answer: "B"
+  q36:
+    question: "<#FF8EFF>Etkinleştirici ray tarifi 10 kez uygulanırsa toplam kaç adet elde edilir?</#FF8EFF>"
+    answers:
+      - "A. <white>63</white>"
+      - "B. <white>60</white>"
+      - "C. <white>62</white>"
+      - "D. <white>59</white>"
+    correct-answer: "B"
+  q37:
+    question: "<#FF8EFF>Fırça tarifini 8 kez uygulamak için toplam kaç tüy gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>10</white>"
+      - "C. <white>8</white>"
+      - "D. <white>6</white>"
+    correct-answer: "C"
+  q38:
+    question: "<#FF8EFF>İşaret feneri tarifini 3 kez uygulamak için toplam kaç obsidyen gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>9</white>"
+      - "C. <white>10</white>"
+      - "D. <white>12</white>"
+    correct-answer: "B"
+  q39:
+    question: "<#FF8EFF>Tuzak kancası tarifini 7 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>8</white>"
+      - "C. <white>5</white>"
+      - "D. <white>7</white>"
+    correct-answer: "D"
+  q40:
+    question: "<#FF8EFF>End kristali tarifini 7 kez uygulamak için toplam kaç ender gözü gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>5</white>"
+      - "C. <white>7</white>"
+      - "D. <white>10</white>"
+    correct-answer: "C"
+  q41:
+    question: "<#FF8EFF>Maden fırını tarifini 7 kez uygulamak için toplam kaç fırın gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>10</white>"
+      - "C. <white>9</white>"
+      - "D. <white>5</white>"
+    correct-answer: "A"
+  q42:
+    question: "<#FF8EFF>Dağıtıcı tarifini 5 kez uygulamak için toplam kaç kırık taş gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>38</white>"
+      - "B. <white>35</white>"
+      - "C. <white>36</white>"
+      - "D. <white>33</white>"
+    correct-answer: "B"
+  q43:
+    question: "<#FF8EFF>Kurtarma pusulası tarifini 10 kez uygulamak için toplam kaç yankı parçası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>80</white>"
+      - "B. <white>79</white>"
+      - "C. <white>83</white>"
+      - "D. <white>82</white>"
+    correct-answer: "A"
+  q44:
+    question: "<#FF8EFF>Büyü masası tarifini 5 kez uygulamak için toplam kaç elmas gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>9</white>"
+      - "C. <white>11</white>"
+      - "D. <white>10</white>"
+    correct-answer: "D"
+  q45:
+    question: "<#FF8EFF>Dağıtıcı tarifini 8 kez uygulamak için toplam kaç yay gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>11</white>"
+      - "C. <white>7</white>"
+      - "D. <white>8</white>"
+    correct-answer: "D"
+  q46:
+    question: "<#FF8EFF>Prizmarin tuğlaları tarifini 8 kez uygulamak için toplam kaç prizmarin parçası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>70</white>"
+      - "B. <white>71</white>"
+      - "C. <white>75</white>"
+      - "D. <white>72</white>"
+    correct-answer: "D"
+  q47:
+    question: "<#FF8EFF>Büyü masası tarifini 7 kez uygulamak için toplam kaç obsidyen gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>29</white>"
+      - "B. <white>27</white>"
+      - "C. <white>28</white>"
+      - "D. <white>26</white>"
+    correct-answer: "C"
+  q48:
+    question: "<#FF8EFF>Maden fırını tarifini 10 kez uygulamak için toplam kaç fırın gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>11</white>"
+      - "C. <white>8</white>"
+      - "D. <white>9</white>"
+    correct-answer: "A"
+  q49:
+    question: "<#FF8EFF>Dağıtıcı tarifini 7 kez uygulamak için toplam kaç kırık taş gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>52</white>"
+      - "B. <white>49</white>"
+      - "C. <white>51</white>"
+      - "D. <white>47</white>"
+    correct-answer: "B"
+  q50:
+    question: "<#FF8EFF>Bileme taşı tarifini 8 kez uygulamak için toplam kaç taş döşeme gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>7</white>"
+      - "C. <white>9</white>"
+      - "D. <white>8</white>"
+    correct-answer: "D"
+  q51:
+    question: "<#FF8EFF>End kristali tarifini 10 kez uygulamak için toplam kaç cam gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>68</white>"
+      - "B. <white>71</white>"
+      - "C. <white>70</white>"
+      - "D. <white>69</white>"
+    correct-answer: "C"
+  q52:
+    question: "<#FF8EFF>Redstone karşılaştırıcı tarifini 7 kez uygulamak için toplam kaç redstone meşalesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>20</white>"
+      - "B. <white>19</white>"
+      - "C. <white>24</white>"
+      - "D. <white>21</white>"
+    correct-answer: "D"
+  q53:
+    question: "<#FF8EFF>Etkinleştirici ray tarifini 5 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>32</white>"
+      - "B. <white>31</white>"
+      - "C. <white>30</white>"
+      - "D. <white>29</white>"
+    correct-answer: "C"
+  q54:
+    question: "<#FF8EFF>Mıknatıs taşı tarifini 8 kez uygulamak için toplam kaç oyma taş tuğlaları gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>63</white>"
+      - "B. <white>64</white>"
+      - "C. <white>65</white>"
+      - "D. <white>67</white>"
+    correct-answer: "B"
+  q55:
+    question: "<#FF8EFF>Redstone yineleyici tarifini 3 kez uygulamak için toplam kaç taş gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>8</white>"
+      - "C. <white>9</white>"
+      - "D. <white>11</white>"
+    correct-answer: "C"
+  q56:
+    question: "<#FF8EFF>Gözlemci tarifini 8 kez uygulamak için toplam kaç nether kuvarsı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>7</white>"
+      - "C. <white>11</white>"
+      - "D. <white>8</white>"
+    correct-answer: "D"
+  q57:
+    question: "<#FF8EFF>Yeniden doğma çapası tarifini 3 kez uygulamak için toplam kaç ağlayan obsidyen gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>18</white>"
+      - "B. <white>16</white>"
+      - "C. <white>21</white>"
+      - "D. <white>17</white>"
+    correct-answer: "A"
+  q58:
+    question: "<#FF8EFF>Arbalet tarifini 3 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>1</white>"
+      - "B. <white>2</white>"
+      - "C. <white>3</white>"
+      - "D. <white>4</white>"
+    correct-answer: "C"
+  q59:
+    question: "<#FF8EFF>Ruh kamp ateşi tarifini 3 kez uygulamak için toplam kaç kütük gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>12</white>"
+      - "C. <white>10</white>"
+      - "D. <white>9</white>"
+    correct-answer: "D"
+  q60:
+    question: "<#FF8EFF>Ender sandığı tarifini 8 kez uygulamak için toplam kaç obsidyen gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>64</white>"
+      - "B. <white>67</white>"
+      - "C. <white>63</white>"
+      - "D. <white>66</white>"
+    correct-answer: "A"
+  q61:
+    question: "<#FF8EFF>Prizmarin tuğlaları tarifini 3 kez uygulamak için toplam kaç prizmarin parçası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>30</white>"
+      - "B. <white>27</white>"
+      - "C. <white>26</white>"
+      - "D. <white>25</white>"
+    correct-answer: "B"
+  q62:
+    question: "<#FF8EFF>Arbalet tarifini 3 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>12</white>"
+      - "C. <white>10</white>"
+      - "D. <white>8</white>"
+    correct-answer: "A"
+  q63:
+    question: "<#FF8EFF>Gün ışığı algılayıcısı tarifini 7 kez uygulamak için toplam kaç ahşap döşeme gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>20</white>"
+      - "B. <white>19</white>"
+      - "C. <white>21</white>"
+      - "D. <white>24</white>"
+    correct-answer: "C"
+  q64:
+    question: "<#FF8EFF>Mıknatıs taşı tarifini 5 kez uygulamak için toplam kaç oyma taş tuğlaları gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>43</white>"
+      - "B. <white>42</white>"
+      - "C. <white>41</white>"
+      - "D. <white>40</white>"
+    correct-answer: "D"
+  q65:
+    question: "<#FF8EFF>Balkabağı turtası tarifini 3 kez uygulamak için toplam kaç şeker gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>4</white>"
+      - "B. <white>2</white>"
+      - "C. <white>1</white>"
+      - "D. <white>3</white>"
+    correct-answer: "D"
+  q66:
+    question: "<#FF8EFF>Redstone karşılaştırıcı tarifini 3 kez uygulamak için toplam kaç taş gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>10</white>"
+      - "C. <white>9</white>"
+      - "D. <white>11</white>"
+    correct-answer: "C"
+  q67:
+    question: "<#FF8EFF>Pasta tarifini 5 kez uygulamak için toplam kaç şeker gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>11</white>"
+      - "C. <white>9</white>"
+      - "D. <white>13</white>"
+    correct-answer: "A"
+  q68:
+    question: "<#FF8EFF>End kristali tarifini 10 kez uygulamak için toplam kaç ender gözü gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>13</white>"
+      - "B. <white>8</white>"
+      - "C. <white>10</white>"
+      - "D. <white>9</white>"
+    correct-answer: "C"
+  q69:
+    question: "<#FF8EFF>Etkinleştirici ray tarifini 8 kez uygulamak için toplam kaç redstone meşalesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>8</white>"
+      - "C. <white>11</white>"
+      - "D. <white>10</white>"
+    correct-answer: "B"
+  q70:
+    question: "<#FF8EFF>Redstone yineleyici tarifini 10 kez uygulamak için toplam kaç taş gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>28</white>"
+      - "B. <white>32</white>"
+      - "C. <white>30</white>"
+      - "D. <white>33</white>"
+    correct-answer: "C"
+  q71:
+    question: "<#FF8EFF>Redstone yineleyici tarifini 8 kez uygulamak için toplam kaç taş gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>22</white>"
+      - "B. <white>27</white>"
+      - "C. <white>26</white>"
+      - "D. <white>24</white>"
+    correct-answer: "D"
+  q72:
+    question: "<#FF8EFF>Arbalet tarifini 10 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>28</white>"
+      - "B. <white>30</white>"
+      - "C. <white>31</white>"
+      - "D. <white>29</white>"
+    correct-answer: "B"
+  q73:
+    question: "<#FF8EFF>İşaret feneri tarifini 3 kez uygulamak için toplam kaç nether yıldızı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>1</white>"
+      - "B. <white>2</white>"
+      - "C. <white>6</white>"
+      - "D. <white>3</white>"
+    correct-answer: "D"
+  q74:
+    question: "<#FF8EFF>Dağıtıcı tarifini 10 kez uygulamak için toplam kaç kırık taş gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>71</white>"
+      - "B. <white>70</white>"
+      - "C. <white>69</white>"
+      - "D. <white>68</white>"
+    correct-answer: "B"
+  q75:
+    question: "<#FF8EFF>Piston tarifini 10 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>28</white>"
+      - "B. <white>29</white>"
+      - "C. <white>30</white>"
+      - "D. <white>33</white>"
+    correct-answer: "C"
+  q76:
+    question: "<#FF8EFF>Güçlendirilmiş ray tarifini 8 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>9</white>"
+      - "C. <white>11</white>"
+      - "D. <white>10</white>"
+    correct-answer: "A"
+  q77:
+    question: "<#FF8EFF>Kamp ateşi tarifini 5 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>17</white>"
+      - "B. <white>15</white>"
+      - "C. <white>16</white>"
+      - "D. <white>13</white>"
+    correct-answer: "B"
+  q78:
+    question: "<#FF8EFF>Gözlemci tarifini 10 kez uygulamak için toplam kaç kırık taş gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>63</white>"
+      - "B. <white>58</white>"
+      - "C. <white>59</white>"
+      - "D. <white>60</white>"
+    correct-answer: "D"
+  q79:
+    question: "<#FF8EFF>Netherit bloğu tarifini 7 kez uygulamak için toplam kaç netherit külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>62</white>"
+      - "B. <white>61</white>"
+      - "C. <white>65</white>"
+      - "D. <white>63</white>"
+    correct-answer: "D"
+  q80:
+    question: "<#FF8EFF>Balkabağı turtası tarifini 10 kez uygulamak için toplam kaç şeker gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>12</white>"
+      - "C. <white>13</white>"
+      - "D. <white>11</white>"
+    correct-answer: "A"
+  q81:
+    question: "<#FF8EFF>Piston tarifini 7 kez uygulamak için toplam kaç kırık taş gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>31</white>"
+      - "B. <white>26</white>"
+      - "C. <white>28</white>"
+      - "D. <white>27</white>"
+    correct-answer: "C"
+  q82:
+    question: "<#FF8EFF>Ruh kamp ateşi tarifini 7 kez uygulamak için toplam kaç ruh ateşi taban bloğu gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>5</white>"
+      - "C. <white>9</white>"
+      - "D. <white>7</white>"
+    correct-answer: "D"
+  q83:
+    question: "<#FF8EFF>Netherit külçesi tarifini 3 kez uygulamak için toplam kaç altın külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>14</white>"
+      - "C. <white>13</white>"
+      - "D. <white>10</white>"
+    correct-answer: "A"
+  q84:
+    question: "<#FF8EFF>Kurtarma pusulası tarifini 3 kez uygulamak için toplam kaç yankı parçası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>24</white>"
+      - "B. <white>22</white>"
+      - "C. <white>25</white>"
+      - "D. <white>26</white>"
+    correct-answer: "A"
+  q85:
+    question: "<#FF8EFF>Tuzak kancası tarifini 10 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>10</white>"
+      - "C. <white>12</white>"
+      - "D. <white>8</white>"
+    correct-answer: "B"
+  q86:
+    question: "<#FF8EFF>Piston tarifini 10 kez uygulamak için toplam kaç redstone tozu gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>13</white>"
+      - "C. <white>10</white>"
+      - "D. <white>8</white>"
+    correct-answer: "C"
+  q87:
+    question: "<#FF8EFF>Gözlemci tarifini 5 kez uygulamak için toplam kaç nether kuvarsı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>4</white>"
+      - "B. <white>8</white>"
+      - "C. <white>6</white>"
+      - "D. <white>5</white>"
+    correct-answer: "D"
+  q88:
+    question: "<#FF8EFF>Redstone karşılaştırıcı tarifini 3 kez uygulamak için toplam kaç redstone meşalesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>9</white>"
+      - "C. <white>12</white>"
+      - "D. <white>11</white>"
+    correct-answer: "B"
+  q89:
+    question: "<#FF8EFF>Arbalet tarifini 10 kez uygulamak için toplam kaç tuzak kancası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>9</white>"
+      - "C. <white>10</white>"
+      - "D. <white>13</white>"
+    correct-answer: "C"
+  q90:
+    question: "<#FF8EFF>Ruh kamp ateşi tarifini 3 kez uygulamak için toplam kaç ruh ateşi taban bloğu gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>3</white>"
+      - "B. <white>1</white>"
+      - "C. <white>2</white>"
+      - "D. <white>5</white>"
+    correct-answer: "A"
+  q91:
+    question: "<#FF8EFF>Pasta tarifini 3 kez uygulamak için toplam kaç süt kovası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>12</white>"
+      - "C. <white>8</white>"
+      - "D. <white>7</white>"
+    correct-answer: "A"
+  q92:
+    question: "<#FF8EFF>Tuzak kancası tarifini 5 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>5</white>"
+      - "B. <white>7</white>"
+      - "C. <white>4</white>"
+      - "D. <white>6</white>"
+    correct-answer: "A"
+  q93:
+    question: "<#FF8EFF>Güçlendirilmiş ray tarifini 5 kez uygulamak için toplam kaç redstone tozu gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>4</white>"
+      - "C. <white>5</white>"
+      - "D. <white>3</white>"
+    correct-answer: "C"
+  q94:
+    question: "<#FF8EFF>End kristali tarifini 3 kez uygulamak için toplam kaç ghast gözyaşı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>1</white>"
+      - "B. <white>4</white>"
+      - "C. <white>3</white>"
+      - "D. <white>2</white>"
+    correct-answer: "C"
+  q95:
+    question: "<#FF8EFF>Kamp ateşi tarifini 10 kez uygulamak için toplam kaç kömür gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>12</white>"
+      - "B. <white>11</white>"
+      - "C. <white>10</white>"
+      - "D. <white>13</white>"
+    correct-answer: "C"
+  q96:
+    question: "<#FF8EFF>Ruh kamp ateşi tarifini 3 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>10</white>"
+      - "B. <white>9</white>"
+      - "C. <white>8</white>"
+      - "D. <white>12</white>"
+    correct-answer: "B"
+  q97:
+    question: "<#FF8EFF>Güçlendirilmiş ray tarifini 10 kez uygulamak için toplam kaç altın külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>62</white>"
+      - "B. <white>60</white>"
+      - "C. <white>59</white>"
+      - "D. <white>58</white>"
+    correct-answer: "B"
+  q98:
+    question: "<#FF8EFF>Kurtarma pusulası tarifini 5 kez uygulamak için toplam kaç pusula gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>3</white>"
+      - "B. <white>4</white>"
+      - "C. <white>5</white>"
+      - "D. <white>6</white>"
+    correct-answer: "C"
+  q99:
+    question: "<#FF8EFF>Arbalet tarifini 5 kez uygulamak için toplam kaç tuzak kancası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>5</white>"
+      - "C. <white>3</white>"
+      - "D. <white>6</white>"
+    correct-answer: "B"
+  q100:
+    question: "<#FF8EFF>İşaret feneri tarifini 8 kez uygulamak için toplam kaç nether yıldızı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>11</white>"
+      - "C. <white>9</white>"
+      - "D. <white>8</white>"
+    correct-answer: "D"
+  q101:
+    question: "<#FF8EFF>Gün ışığı algılayıcısı tarifini 5 kez uygulamak için toplam kaç cam gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>18</white>"
+      - "B. <white>15</white>"
+      - "C. <white>14</white>"
+      - "D. <white>13</white>"
+    correct-answer: "B"
+  q102:
+    question: "<#FF8EFF>Etkinleştirici ray tarifini 10 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>62</white>"
+      - "B. <white>61</white>"
+      - "C. <white>60</white>"
+      - "D. <white>63</white>"
+    correct-answer: "C"
+  q103:
+    question: "<#FF8EFF>Maden fırını tarifini 7 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>36</white>"
+      - "B. <white>35</white>"
+      - "C. <white>34</white>"
+      - "D. <white>38</white>"
+    correct-answer: "B"
+  q104:
+    question: "<#FF8EFF>Gün ışığı algılayıcısı tarifini 8 kez uygulamak için toplam kaç ahşap döşeme gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>24</white>"
+      - "B. <white>26</white>"
+      - "C. <white>25</white>"
+      - "D. <white>22</white>"
+    correct-answer: "A"
+  q105:
+    question: "<#FF8EFF>Arbalet tarifini 10 kez uygulamak için toplam kaç i̇plik gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>18</white>"
+      - "B. <white>22</white>"
+      - "C. <white>19</white>"
+      - "D. <white>20</white>"
+    correct-answer: "D"
+  q106:
+    question: "<#FF8EFF>Gün ışığı algılayıcısı tarifini 5 kez uygulamak için toplam kaç ahşap döşeme gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>18</white>"
+      - "B. <white>15</white>"
+      - "C. <white>14</white>"
+      - "D. <white>16</white>"
+    correct-answer: "B"
+  q107:
+    question: "<#FF8EFF>Ruh kamp ateşi tarifini 10 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>30</white>"
+      - "B. <white>32</white>"
+      - "C. <white>33</white>"
+      - "D. <white>28</white>"
+    correct-answer: "A"
+  q108:
+    question: "<#FF8EFF>Redstone yineleyici tarifini 7 kez uygulamak için toplam kaç redstone tozu gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>7</white>"
+      - "B. <white>9</white>"
+      - "C. <white>10</white>"
+      - "D. <white>6</white>"
+    correct-answer: "A"
+  q109:
+    question: "<#FF8EFF>Kanal tarifini 3 kez uygulamak için toplam kaç nautilus kabuğu gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>27</white>"
+      - "B. <white>23</white>"
+      - "C. <white>26</white>"
+      - "D. <white>24</white>"
+    correct-answer: "D"
+  q110:
+    question: "<#FF8EFF>Prizmarin tuğlaları tarifini 10 kez uygulamak için toplam kaç prizmarin parçası gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>92</white>"
+      - "B. <white>91</white>"
+      - "C. <white>88</white>"
+      - "D. <white>90</white>"
+    correct-answer: "D"
+  q111:
+    question: "<#FF8EFF>Deniz feneri tarifini 10 kez uygulamak için toplam kaç prizmarin kristali gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>51</white>"
+      - "B. <white>52</white>"
+      - "C. <white>49</white>"
+      - "D. <white>50</white>"
+    correct-answer: "D"
+  q112:
+    question: "<#FF8EFF>Mıknatıs taşı tarifini 10 kez uygulamak için toplam kaç netherit külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>9</white>"
+      - "C. <white>13</white>"
+      - "D. <white>10</white>"
+    correct-answer: "D"
+  q113:
+    question: "<#FF8EFF>Balkabağı turtası tarifini 8 kez uygulamak için toplam kaç balkabağı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>8</white>"
+      - "B. <white>7</white>"
+      - "C. <white>9</white>"
+      - "D. <white>11</white>"
+    correct-answer: "A"
+  q114:
+    question: "<#FF8EFF>Arbalet tarifini 8 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>23</white>"
+      - "B. <white>25</white>"
+      - "C. <white>22</white>"
+      - "D. <white>24</white>"
+    correct-answer: "D"
+  q115:
+    question: "<#FF8EFF>Yeniden doğma çapası tarifini 8 kez uygulamak için toplam kaç işık taşı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>24</white>"
+      - "B. <white>22</white>"
+      - "C. <white>26</white>"
+      - "D. <white>27</white>"
+    correct-answer: "A"
+  q116:
+    question: "<#FF8EFF>Gün ışığı algılayıcısı tarifini 10 kez uygulamak için toplam kaç nether kuvarsı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>29</white>"
+      - "B. <white>32</white>"
+      - "C. <white>30</white>"
+      - "D. <white>28</white>"
+    correct-answer: "C"
+  q117:
+    question: "<#FF8EFF>End kristali tarifini 10 kez uygulamak için toplam kaç ghast gözyaşı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>11</white>"
+      - "B. <white>12</white>"
+      - "C. <white>8</white>"
+      - "D. <white>10</white>"
+    correct-answer: "D"
+  q118:
+    question: "<#FF8EFF>Gözlemci tarifini 5 kez uygulamak için toplam kaç kırık taş gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>30</white>"
+      - "B. <white>31</white>"
+      - "C. <white>33</white>"
+      - "D. <white>32</white>"
+    correct-answer: "A"
+  q119:
+    question: "<#FF8EFF>Piston tarifini 8 kez uygulamak için toplam kaç demir külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>8</white>"
+      - "C. <white>9</white>"
+      - "D. <white>11</white>"
+    correct-answer: "B"
+  q120:
+    question: "<#FF8EFF>Bileme taşı tarifini 10 kez uygulamak için toplam kaç çubuk gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>22</white>"
+      - "B. <white>20</white>"
+      - "C. <white>19</white>"
+      - "D. <white>21</white>"
+    correct-answer: "B"
+  q121:
+    question: "<#FF8EFF>Balkabağı turtası tarifini 8 kez uygulamak için toplam kaç yumurta gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>6</white>"
+      - "B. <white>8</white>"
+      - "C. <white>7</white>"
+      - "D. <white>11</white>"
+    correct-answer: "B"
+  q122:
+    question: "<#FF8EFF>Netherit bloğu tarifini 10 kez uygulamak için toplam kaç netherit külçesi gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>93</white>"
+      - "B. <white>91</white>"
+      - "C. <white>90</white>"
+      - "D. <white>89</white>"
+    correct-answer: "C"
+  q123:
+    question: "<#FF8EFF>Yeniden doğma çapası tarifini 10 kez uygulamak için toplam kaç işık taşı gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>33</white>"
+      - "B. <white>32</white>"
+      - "C. <white>30</white>"
+      - "D. <white>31</white>"
+    correct-answer: "C"
+  q124:
+    question: "<#FF8EFF>Bileme taşı tarifini 3 kez uygulamak için toplam kaç tahta gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>9</white>"
+      - "B. <white>5</white>"
+      - "C. <white>6</white>"
+      - "D. <white>7</white>"
+    correct-answer: "C"
+  q125:
+    question: "<#FF8EFF>Pasta tarifini 8 kez uygulamak için toplam kaç şeker gerekir?</#FF8EFF>"
+    answers:
+      - "A. <white>14</white>"
+      - "B. <white>15</white>"
+      - "C. <white>16</white>"
+      - "D. <white>17</white>"
+    correct-answer: "C"

@@ -1,0 +1,224 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'titan_kit':
+    material: PAPER
+    model_data: 7
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB'
+    lore:
+      - '&r&8· &7Titan rütbesine özel bu haftalık paket size'
+      - '&r&8· &7netherit parçalı güçlü bir elmas set verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma IV, netherit kask ve çizme.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik V, Ganimet III elmas kılıç.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fServet III ve İpeksi büyülü kazmalar.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF32 &faltın elma ve &#FF77FF24 &fEnder incisi.'
+
+
+  'titan_kit_cooldown':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 27
+     - 28
+     - 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#FFD84D&lʙᴇᴋʟᴇᴍᴇᴅᴇ'
+    lore:
+      - '&r&8▸ &7Durum &8› &fBekleme süresi sürüyor. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &#FF77FF%essentials_kit_time_until_available_titan% &fsonra hazır olur.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_titan%"
+          output: "no"
+    click_commands:
+      - "[sound] BLOCK_NOTE_BLOCK_BASS"
+      - "[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_titan% &fbekleyin. &8(&#FFD84D⌛&8)"
+
+
+  'titan_kit_available':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 27
+     - 28
+     - 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#5CFF8A&lᴋɪᴛɪ ᴀʟ'
+    lore:
+      - '&r&8▸ &7Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti teslim almak için &#FFD84Dtıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[player] essentials:kit titan"
+      - '[message] &f Titan kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - "[close]"
+
+
+
+
+
+
+  '1':
+    material: DIAMOND_SWORD
+    amount: 1
+    slot: 12
+    enchantments:
+      - sharpness;5
+      - unbreaking;3
+      - fire_aspect;2
+      - looting;3
+      - knockback;2
+    display_name: '&#892bc4&lTitan Kılıcı'
+
+  '2':
+    material: NETHERITE_HELMET
+    amount: 1
+    slot: 13
+    enchantments:
+      - protection;3
+      - unbreaking;3
+      - mending;1
+    display_name: '&#892bc4&lTitan Kaskı'
+
+  '3':
+    material: DIAMOND_CHESTPLATE
+    amount: 1
+    slot: 14
+    enchantments:
+      - protection;4
+      - unbreaking;3
+      - mending;1
+    display_name: '&#892bc4&lTitan Göğüslüğü'
+
+  '4':
+    material: DIAMOND_LEGGINGS
+    amount: 1
+    slot: 15
+    enchantments:
+      - protection;4
+      - unbreaking;3
+      - mending;1
+    display_name: '&#892bc4&lTitan Pantolonu'
+
+  '5':
+    material: NETHERITE_BOOTS
+    amount: 1
+    slot: 16
+    enchantments:
+      - protection;4
+      - unbreaking;3
+      - mending;1
+      - feather_falling;2
+    display_name: '&#892bc4&lTitan Botları'
+
+
+  '6':
+    material: NETHERITE_PICKAXE
+    amount: 1
+    slot: 21
+    enchantments:
+      - efficiency;4
+      - fortune;3
+      - unbreaking;3
+      - mending;1
+    display_name: '&#892bc4&lTitan Kazması'
+
+
+  '7':
+    material: DIAMOND_PICKAXE
+    amount: 1
+    slot: 22
+    enchantments:
+      - efficiency;4
+      - silk_touch;1
+      - unbreaking;3
+    display_name: '&#892bc4&lTitan İpeksi Kazması'
+
+
+  '8':
+    material: BOW
+    amount: 1
+    slot: 23
+    enchantments:
+      - power;4
+      - infinity;1
+      - unbreaking;3
+      - mending;1
+    display_name: '&#892bc4&lTitan Yayı'
+
+  '9':
+    material: ENCHANTED_GOLDEN_APPLE
+    amount: 8
+    slot: 24
+
+  '10':
+    material: ARROW
+    amount: 64
+    slot: 25
+
+  '11':
+    material: GOLDEN_APPLE
+    amount: 24
+    slot: 30
+
+  '12':
+    material: COOKED_BEEF
+    amount: 64
+    slot: 31
+
+  '13':
+    material: ENDER_PEARL
+    amount: 24
+    slot: 32
+
+  '14':
+    material: IRON_INGOT
+    amount: 42
+    slot: 33
+
+
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Rütbe kit menüsüne geri dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] ranked_kits"
+

@@ -1,0 +1,440 @@
+menu_title: '&f七七七七七七七七'
+open_command: guide
+register_command: true
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'getting_started':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 10
+      - 11
+      - 12
+      - 19
+      - 20
+      - 21
+      - 28
+      - 29
+      - 30
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d19f76&lBaşlarken'
+    lore:
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ʙᴀşʟᴀɴıʀ'
+      - '&r&8· &7Önce /rtp komutuyla veya'
+      - '&r&8· &7spawn''daki Işınlayıcı NPC''siyle'
+      - '&r&8· &7konuşarak Üst Dünya''ya ışınlanın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴢᴇɴɢɪɴ ᴏʟᴜɴᴜʀ'
+      - '&r&8· &7Eşya dükkânına veya çiftçiye eşya'
+      - '&r&8· &7satabilir, günlük ödülleri toplayabilir,'
+      - '&r&8· &7balık tutup balıkçıya satabilirsiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_1':
+    material: PAPER
+    model_data: 142
+    amount: 1
+    slot: 37
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&a&lAkçe'
+    lore:
+      - '&r&8· &7Sunucuda akçe harcayabileceğiniz'
+      - '&r&8· &7pek çok şey vardır. Akçe'
+      - '&r&8· &7kazanmanın yolları aşağıdadır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙᴀᴋɪʏᴇ sᴏʀɢᴜʟᴀᴍᴀ'
+      - '&r&8▸ &f/bal komutuyla.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀᴋçᴇ ᴋᴀᴢᴀɴᴍᴀ ʏᴏʟʟᴀʀı'
+      - '&r&8▸ &fMeslek yapmak ve günlük görevler.'
+      - '&r&8▸ &fBattlepass, mezat ve eşya dükkânına satış.'
+      - '&r&8▸ &fÇiftçiye satış ve balıkçıya satış.'
+      - '&r&8▸ &fArananları öldürmek.'
+      - '&r&8▸ &fBunların dışında başka yollar da vardır.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_2':
+    material: PAPER
+    model_data: 143
+    amount: 1
+    slot: 38
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&6&lAltın'
+    lore:
+      - '&r&8· &7Altın, sunucunun premium para birimidir.'
+      - '&r&8· &7Akçeyle alınamayan çeşitli premium'
+      - '&r&8· &7eşyaları satın almak için kullanılır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙᴀᴋɪʏᴇ sᴏʀɢᴜʟᴀᴍᴀ'
+      - '&r&8▸ &f/coins komutuyla.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀʟᴛıɴ ᴋᴀᴢᴀɴᴍᴀ ʏᴏʟʟᴀʀı'
+      - '&r&8▸ &fGünlük ödüller, kasalar ve Battlepass.'
+      - '&r&8▸ &fSunucu web mağazası &8› &7/store&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_3':
+    material: PAPER
+    model_data: 273
+    amount: 1
+    slot: 39
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#3a88d3&lRuh'
+    lore:
+      - '&r&8· &7Ruh, sunucuya özgü para birimidir.'
+      - '&r&8· &7Spawn''daki Büyücü NPC''sinden özel'
+      - '&r&8· &7büyüler satın almak için kullanılır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʙᴀᴋɪʏᴇ sᴏʀɢᴜʟᴀᴍᴀ'
+      - '&r&8▸ &f/souls komutuyla.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴀᴢᴀɴᴍᴀ ʏᴏʟʟᴀʀı'
+      - '&r&8▸ &fZindanlardaki yaratıklar.'
+      - '&r&8▸ &fZindanlardaki bosslar.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_4':
+    material: GOLDEN_SHOVEL
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#fed330&lAlan Sahiplenme'
+    lore:
+      - '&r&8· &7Üst Dünya''da kendinize bir alan'
+      - '&r&8· &7sahiplenebilirsiniz. Bu alan, /trust'
+      - '&r&8· &7ile güvendiğiniz oyuncular dışında'
+      - '&r&8· &7diğer oyunculara karşı korunur.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ sᴀʜɪᴘʟᴇɴɪʟɪʀ'
+      - '&r&8· &7Elinizde altın kürek varken'
+      - '&r&8· &7alanın iki köşesine sağ tıklayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴀʟᴀɴ ᴋᴏᴍᴜᴛʟᴀʀı'
+      - '&r&8▸ &f/trust &8› &7Oyunculara alanınızda yetki verir.'
+      - '&r&8▸ &f/untrust &8› &7Oyuncuların alanınızdaki yetkisini kaldırır.'
+      - '&r&8▸ &f/accesstrust &8› &7Oyunculara sandık kullanma yetkisi verir.'
+      - '&r&8▸ &f/abandonclaim &8› &7Alanınızı siler.'
+      - '&r&8▸ &f/trapped &8› &7Bir alanda sıkışırsanız sizi dışarı çıkarır.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_5':
+    material: PAPER
+    model_data: 170
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#ffb108&lBattlepass'
+    lore:
+      - '&r&8· &7Battlepass''te, görevleri tamamlayarak'
+      - '&r&8· &7açabileceğiniz 25 ödül bulunur. Ödüller'
+      - '&r&8· &7iki kademedir: Ücretsiz ve Premium.'
+      - '&r&8· &7Premium ödüller Premium Pass ile açılır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴀçıʟıʀ'
+      - '&r&8· &7Spawn''daki Battlepass NPC''si'
+      - '&r&8· &7veya /battlepass komutu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀss ᴛüʀʟᴇʀɪ'
+      - '&r&8▸ &fÜcretsiz.'
+      - '&r&8▸ &fPremium &8› &7/store&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_6':
+    material: NETHERITE_SWORD
+    model_data: 13
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f19645&lAlet Görünümleri'
+    lore:
+      - '&r&8· &7Aletlerinize görünüm uygulayarak'
+      - '&r&8· &7nasıl göründüklerini değiştirebilirsiniz.'
+      - '&r&8· &7Alet Görünümleri NPC''siyle netherit'
+      - '&r&8· &7aletinize görünüm uygulayabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴋᴜşᴀɴıʟıʀ'
+      - '&r&8▸ &fSpawn''daki Alet Görünümleri NPC''si.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀüɴüᴍ ᴛüʀʟᴇʀɪ'
+      - '&r&8▸ &fKılıç, kazma, balta, kürek ve çapa.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_7':
+    material: FLINT
+    model_data: 3
+    amount: 1
+    slot: 23
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#6dcdff&lKozmetikler'
+    lore:
+      - '&r&8· &7Kozmetikler kalabalıktan sıyrılmanızı'
+      - '&r&8· &7sağlar. Görev Panosu yakınındaki'
+      - '&r&8· &7kozmetik mağazasında bulunan'
+      - '&r&8· &7Kozmetik NPC''sinden ulaşabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &fSpawn''daki Kozmetik NPC''si.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴏᴢᴍᴇᴛɪᴋ ᴛüʀʟᴇʀɪ'
+      - '&r&8▸ &fŞapkalar, balonlar, ok efektleri ve emojiler.'
+      - '&r&8▸ &fParçacıklar, parlamalar ve sohbet renkleri.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_8':
+    material: PAPER
+    model_data: 6
+    amount: 1
+    slot: 24
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#df4242&lKitler'
+    lore:
+      - '&r&8❖ &#33EEBB&lsᴇçᴇʙɪʟᴇᴄᴇɢɪɴ ɪᴋɪ ᴛüʀ ᴋɪᴛ ᴠᴀʀ'
+      - '&r&8· &7İki kit türü vardır: Normal ve Rütbeli. Rütbeli'
+      - '&r&8· &7kitleri yalnızca rütbeli oyuncular alabilir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &f/kits komutuyla.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴏʀᴍᴀʟ ᴋɪᴛʟᴇʀ'
+      - '&r&8▸ &fPvP, inşaatçı, çiftçi, madenci ve kâşif.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʀüᴛʙᴇʟɪ ᴋɪᴛʟᴇʀ'
+      - '&r&8▸ &fGuardian, Champion, Warlord, Titan ve King.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_9':
+    material: FLINT
+    model_data: 8
+    amount: 1
+    slot: 25
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#ac6440&lSırt Çantaları'
+    lore:
+      - '&r&8· &7Envanteriniz sık sık doluyorsa'
+      - '&r&8· &7sırt çantalarını kullanabilirsiniz.'
+      - '&r&8· &7Değerli malzemelerinizi saklamanız'
+      - '&r&8· &7için envanterinizde ek yer açar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴇʀᴇᴅᴇɴ ᴀʟıɴıʀ'
+      - '&r&8▸ &fSpawn''daki Sırt Çantası NPC''si.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lsıʀᴛ çᴀɴᴛᴀsı ᴛüʀʟᴇʀɪ'
+      - '&r&8▸ &fKüçük, orta ve büyük.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_10':
+    material: PAPER
+    model_data: 71
+    amount: 1
+    slot: 32
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a8b5ca&lKelle Ödülleri'
+    lore:
+      - '&r&8· &7Bir oyuncudan intikam almak istiyorsanız'
+      - '&r&8· &7kelle ödüllerini kullanabilirsiniz.'
+      - '&r&8· &7Düşmanınızın başına ödül koyup PvP'
+      - '&r&8· &7arenasında kovalanışını izleyebilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8· &7Arenadaki Kelle Ödülü NPC''si'
+      - '&r&8· &7veya /bounty komutu.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_11':
+    material: PAPER
+    model_data: 175
+    amount: 1
+    slot: 33
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#9e5eb8&lWarplar'
+    lore:
+      - '&r&8· &7Warplarla spawn''daki önemli noktalara'
+      - '&r&8· &7birkaç saniyede ışınlanabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &f/warps komutuyla.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴠᴀʀᴘ ʟɪsᴛᴇsɪ'
+      - '&r&8▸ &7Etkinlik &8› &fArena, Oyun Salonu, Zindan ve Kasalar.'
+      - '&r&8▸ &7Ticaret &8› &fBalıkçı, Çiftçi, Mobilya ve AFK Havuzu.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_12':
+    material: PAPER
+    model_data: 171
+    amount: 1
+    slot: 34
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#25bce6&lOyuncu Warpları'
+    lore:
+      - '&r&8· &7Oyuncu warplarıyla, diğer'
+      - '&r&8· &7oyuncuların da kullanabileceği'
+      - '&r&8· &7kendi warplarınızı oluşturabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8· &7Spawn''daki Oyuncu Warpları'
+      - '&r&8· &7NPC''si veya /warps komutu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴏʏᴜɴᴄᴜ ᴠᴀʀᴘı ᴋᴏᴍᴜᴛʟᴀʀı'
+      - '&r&8▸ &f/pw create &8› &7Oyuncu warpı oluşturur.'
+      - '&r&8▸ &f/pw remove &8› &7Oyuncu warpını siler.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_13':
+    material: PAPER
+    model_data: 172
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#ed664c&lMezat'
+    lore:
+      - '&r&8· &7Mezatta eşyalarınızı, diğer'
+      - '&r&8· &7oyuncuların satın alması veya teklif'
+      - '&r&8· &7vermesi için satışa çıkarabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &fSpawn''daki Mezat NPC''si veya /ah komutu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴇᴢᴀᴛ ᴋᴏᴍᴜᴛʟᴀʀı'
+      - '&r&8▸ &f/ah sell &8› &7Eşyayı satışa çıkarır.'
+      - '&r&8▸ &f/ah bid &8› &7Eşyayı açık artırmaya çıkarır.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_14':
+    material: PAPER
+    model_data: 173
+    amount: 1
+    slot: 42
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lEvcil Hayvanlar'
+    lore:
+      - '&r&8· &7Evcil hayvanlar, maceralarınızda yanınızda'
+      - '&r&8· &7olabilecek sevimli yol arkadaşlarıdır.'
+      - '&r&8· &7Creeper bile evcil hayvanınız olabilir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8· &7Evcil hayvan dükkânındaki'
+      - '&r&8· &7Hayvan Bakıcısı NPC''si.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴ ᴛüʀʟᴇʀɪ'
+      - '&r&8▸ &fYavru.'
+      - '&r&8▸ &fYetişkin.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_15':
+    material: PAPER
+    model_data: 174
+    amount: 1
+    slot: 43
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#45aaf2&lÖzel Balıklar'
+    lore:
+      - '&r&8· &7Bu sunucuda vanilla balıkların yanında nadirlik'
+      - '&r&8· &7seviyeleri olan özel balıklar da bulunur.'
+      - '&r&8· &770''ten fazla özel balığı tutup satabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋɪᴍᴇ sᴀᴛıʟıʀ'
+      - '&r&8▸ &fSpawn''daki Balıkçı NPC''si.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'next':
+    material: PAPER
+    model_data: 167
+    amount: 1
+    slot: 26
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Sonraki Sayfa'
+    lore:
+      - '&r&8· &7Sonraki sayfaya geçersiniz.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] guide_2"

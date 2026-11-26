@@ -1,0 +1,32 @@
+tasks:
+  walk:
+    type: "walking"
+    distance: 5000
+display:
+  name: "&#33EEBB&lÇeşitli ▪ Yürüyüş II"
+  lore-normal:
+    - "&r&8· &7Yürüyerek ya da koşarak geçtiğiniz"
+    - "&r&8· &7her blok ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF5.000 &fblok yürüyün."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF3&f, orta zorluk seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:misc2walk_task:walk_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:misc2walk_task:walk_goal}_fullbar:&f% &#FF77FF{walk:progress}&7/&#FF77FF5.000 &fblok kat edildi."
+  type: "LEATHER_BOOTS"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{walk:progress}&7/&#FF77FF5.000 &fblok kat edildi"
+options:
+  category: "misc"
+  requires:
+    - "misc1walk"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 2

@@ -1,0 +1,83 @@
+content:
+  
+  main-menu:
+    item: CustomModel[PAPER]{100009}
+    type: OPEN_MAIN_MENU
+    slots:
+    - 48
+    name: <#33EEBB>&lKategoriler
+    actions:
+    - '[open] categories'
+    lore:
+    - '&r&8· &7Kategori seçim menüsüne dönersiniz.'
+  
+  my-warps:
+    item: CustomModel[PAPER]{100009}
+    slots:
+    - 49
+    name: <#33EEBB>&lWarplarım
+    actions:
+    - '[open] mywarps'
+    lore:
+    - '&r&8· &7Sahibi olduğunuz warpları görürsünüz.'
+  
+  saved-warps:
+    item: CustomModel[PAPER]{100009}
+    slots:
+    - 50
+    name: <#33EEBB>&lKayıtlı Warplar
+    actions:
+    - '[open] favorites'
+    lore:
+    - '&r&8· &7Kaydettiğiniz warpları görürsünüz.'
+  
+  next-page:
+    item: CustomModel[PAPER]{100009}
+    slots:
+    - 53
+    name: <#33EEBB>&lSonraki Sayfa →
+    actions:
+    - '[next_page]'
+    lore:
+    - '&r&8· &7Bir sonraki sayfaya geçersiniz.'
+  
+  previous-page:
+    item: CustomModel[PAPER]{100009}
+    slots:
+    - 45
+    name: <#33EEBB>&l← Önceki Sayfa
+    actions:
+    - '[previous_page]'
+    lore:
+    - '&r&8· &7Bir önceki sayfaya dönersiniz.'
+  
+  search-warp:
+    item: CustomModel[PAPER]{100009}
+    type: SEARCH_WARP
+    slots:
+    - 52
+    name: <#33EEBB>&lWarp Ara
+    actions:
+    - '[search]'
+    lore:
+    - '&r&8· &7Yazdığınız ada göre warp ararsınız.'
+    - ' '
+    - '&r&#5CFF8A➥ &fAd yazıp aramak için &#FFD84Dsol tıklayın&7.'
+  
+  sort-warps:
+    item: CustomModel[PAPER]{100009}
+    slots:
+    - 46
+    name: <#33EEBB>&lSırala
+    lore:
+    - '&r&8· &7Listenin sıralama ölçütünü seçersiniz.'
+    - ' '
+    - '&r&8❖ &#5CC8FF&lsıʀᴀʟᴀᴍᴀ'
+    - '&r&8▸ &7%current-alphabetical% &fAlfabetik, ada göre sıralı.'
+    - '&r&8▸ &7%current-visits% &fZiyaret, en çok gezilen.'
+    - '&r&8▸ &7%current-latest% &fEn yeni, son eklenen önce.'
+    - '&r&8▸ &7%current-rating% &fPuan, en beğenilen önce.'
+    - ' '
+    - '&r&#5CFF8A➥ &fÖlçütü seçmek için &#FFD84Dsol tıklayın&7.'
+    actions:
+    - '[sort]'

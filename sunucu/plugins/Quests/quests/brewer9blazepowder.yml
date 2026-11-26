@@ -1,0 +1,33 @@
+tasks:
+  brew:
+    type: "brewing"
+    amount: 30
+    ingredient: BLAZE_POWDER
+display:
+  name: "&#33EEBB&lSimyacı ▪ Blaze Tozu İksiri III"
+  lore-normal:
+    - "&r&8· &7Simya standında demlediğiniz her"
+    - "&r&8· &7iksir ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &fBlaze Tozu ile &#FF77FF30 &fiksir demleyin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF3&7/&#FF77FF3&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF2.000 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:brewer9blazepowder_task:brew_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:brewer9blazepowder_task:brew_goal}_fullbar:&f% &#FF77FF{brew:progress}&7/&#FF77FF30 &fdemlendi."
+  type: "BLAZE_POWDER"
+rewards:
+  - "eco give {player} 2000"
+progress-placeholders:
+  '*': "&#FF77FF{brew:progress}&7/&#FF77FF30 &fdemlendi"
+options:
+  category: "brewer"
+  requires:
+    - "brewer8blazepowder"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 9

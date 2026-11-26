@@ -1,0 +1,45 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'info1':
+    material: WOODEN_SHOVEL
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lᴋᴀᴢı'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Kırmızı kum &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_digger}-1)*0.01))-((1+(1*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_digger}-1)*0.01))-((1+(1*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7İri taneli toprak &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_digger}-1)*0.01))-((1+(1*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_digger}-1)*0.01))-((1+(1*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Toprak &8› &#FF77FF%math_2_(0.25+(0.25*({jobsr_user_jlevel_digger}-1)*0.01))-((0.25+(0.25*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(0.25+(0.25*({jobsr_user_jlevel_digger}-1)*0.01))-((0.25+(0.25*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_0.25-(0.25*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Çimenli toprak &8› &#FF77FF%math_2_(0.3+(0.3*({jobsr_user_jlevel_digger}-1)*0.01))-((0.3+(0.3*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(0.3+(0.3*({jobsr_user_jlevel_digger}-1)*0.01))-((0.3+(0.3*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_0.3-(0.3*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Çakıl &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_digger}-1)*0.01))-((1+(1*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_digger}-1)*0.01))-((1+(1*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kum &8› &#FF77FF%math_2_(0.4+(0.4*({jobsr_user_jlevel_digger}-1)*0.01))-((0.4+(0.4*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(0.4+(0.4*({jobsr_user_jlevel_digger}-1)*0.01))-((0.4+(0.4*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_0.5-(0.5*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+      - '&r&8▸ &7Kil &8› &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_digger}-1)*0.01))-((1+(1*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &#FFC94D⛃ &8· &#FF77FF%math_2_(1+(1*({jobsr_user_jlevel_digger}-1)*0.01))-((1+(1*({jobsr_user_jlevel_digger}-1)*0.01))*(({jobsr_user_joinedjobcount}-1)*0.05))% &fpuan &8· &#FF77FF%math_2_1-(1*(({jobsr_user_joinedjobcount}-1)*0.01))% &fXP&7.'
+
+
+  'back':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 40
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] digger_job"

@@ -1,0 +1,33 @@
+tasks:
+  smelt:
+    type: "smelting"
+    amount: 128
+    item: BAKED_POTATO
+display:
+  name: "&#33EEBB&lEritici ▪ Patates III"
+  lore-normal:
+    - "&r&8· &7Ocakta eritip aldığınız her ürün, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF128 &fPatates pişirin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF3&7/&#FF77FF3&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF1.000 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:smelter24bakedpotato_task:smelt_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:smelter24bakedpotato_task:smelt_goal}_fullbar:&f% &#FF77FF{smelt:progress}&7/&#FF77FF128 &feritildi."
+  type: "POTATO"
+rewards:
+  - "eco give {player} 1000"
+progress-placeholders:
+  '*': "&#FF77FF{smelt:progress}&7/&#FF77FF128 &feritildi"
+options:
+  category: "smelter"
+  requires:
+    - "smelter23bakedpotato"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 24

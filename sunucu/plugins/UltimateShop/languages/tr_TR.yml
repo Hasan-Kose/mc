@@ -1,0 +1,1263 @@
+error:
+  product-not-found: '&#33EEBBᴅüᴋᴋâɴ &8› &f{product} adlı ürün bulunamadı. &8(&#FF5C5C✘&8)'
+  shop-not-found: '&#33EEBBᴅüᴋᴋâɴ &8› &f{shop} adlı dükkân bulunamadı. &8(&#FF5C5C✘&8)'
+  player-not-found: '&#33EEBBᴅüᴋᴋâɴ &8› &f{player} adlı oyuncu bulunamadı. &8(&#FF5C5C✘&8)'
+  item-not-found: '&#33EEBBᴅüᴋᴋâɴ &8› &f{item} adlı satış asası bulunamadı. &8(&#FF5C5C✘&8)'
+  save-item-not-found: '&#33EEBBᴅüᴋᴋâɴ &8› &f{item} adlı kayıtlı eşya bulunamadı. &8(&#FF5C5C✘&8)'
+  args: '&#33EEBBᴅüᴋᴋâɴ &8› &fKomut hatalı; yardım için &#33EEBB/shop help &fyazın. &8(&#FF5C5C✘&8)'
+  in-game: '&#33EEBBᴅüᴋᴋâɴ &8› &fBu komutu yalnızca oyun içinde kullanabilirsiniz. &8(&#FF5C5C✘&8)'
+  miss-permission: '&#33EEBBᴅüᴋᴋâɴ &8› &fBu komutu kullanmak için yetkiniz yok. &8(&#FF5C5C✘&8)'
+  menu-not-found: '&#33EEBBᴅüᴋᴋâɴ &8› &f{menu} adlı menü bulunamadı. &8(&#FF5C5C✘&8)'
+  buy-more-menu-direct-open: '&#33EEBBᴅüᴋᴋâɴ &8› &fMiktar seçme menüsü doğrudan açılamaz. &8(&#FF5C5C✘&8)'
+  shop-menu-not-found: '&#33EEBBᴅüᴋᴋâɴ &8› &f{shop} dükkânına ait {menu} menüsü bulunamadı. &8(&#FF5C5C✘&8)'
+  shop-does-not-have-menu: '&#33EEBBᴅüᴋᴋâɴ &8› &f{shop} dükkânının geçerli bir menüsü yok. &8(&#FF5C5C✘&8)'
+  random-placeholder-not-found: '&#33EEBBᴅüᴋᴋâɴ &8› &f{placeholder} adlı rastgele yer tutucu bulunamadı. &8(&#FF5C5C✘&8)'
+  custom-placeholder-not-found: '&#33EEBBᴅüᴋᴋâɴ &8› &f{placeholder} adlı özel yer tutucu bulunamadı. &8(&#FF5C5C✘&8)'
+  custom-placeholder-invalid-number: '&#33EEBBᴅüᴋᴋâɴ &8› &fÖzel yer tutucu değeri sayı olmalıdır: &#FF77FF{value}&f. &8(&#FF5C5C✘&8)'
+  custom-placeholder-player-arg-required: '&#33EEBBᴅüᴋᴋâɴ &8› &f{placeholder} için bir oyuncu belirtin. &8(&#FF5C5C✘&8)'
+  random-placeholder-player-arg-required: '&#33EEBBᴅüᴋᴋâɴ &8› &f{placeholder} için bir oyuncu belirtin. &8(&#FF5C5C✘&8)'
+  result-empty: '&#33EEBBᴅüᴋᴋâɴ &8› &fBu eşya hiçbir dükkânda satılmıyor. &8(&#FF5C5C✘&8)'
+  favourite-empty: '&#33EEBBᴅüᴋᴋâɴ &8› &fFavoriler menüsünde henüz ürün yok. &8(&#5CC8FFℹ&8)'
+  favourite-not-allowed: '&#33EEBBᴅüᴋᴋâɴ &8› &f{item} adlı ürün favorilere eklenemez. &8(&#FF5C5C✘&8)'
+  favourite-limit-reached: '&#33EEBBᴅüᴋᴋâɴ &8› &f{menu} favoriler menüsü dolu; sınır &#FF77FF{limit} &fürün. &8(&#FFA94D⚠&8)'
+plugin:
+  reloading: '&#33EEBBᴅüᴋᴋâɴ &8› &fEklenti yeniden yükleniyor; TPS düşebilir. &8(&#FFA94D⚠&8)'
+  reloaded: '&#33EEBBᴅüᴋᴋâɴ &8› &fEklenti yeniden yüklendi. &8(&#5CFF8A✔&8)'
+  reload-close-gui: '&#33EEBBᴅüᴋᴋâɴ &8› &fEklenti yeniden yüklendiği için menünüz kapatıldı. &8(&#5CC8FFℹ&8)'
+  saved: '&#33EEBBᴅüᴋᴋâɴ &8› &fEşya kaydedildi. &8(&#5CFF8A✔&8)'
+  generated: '&#33EEBBᴅüᴋᴋâɴ &8› &fEşya biçimi eklenti klasörüne kaydedildi. &8(&#5CFF8A✔&8)'
+  search: '&#33EEBB&lᴀʀᴀᴍᴀ sᴏɴᴜᴄᴜ
+
+    &8▸ &7Eşya &8› &f{item-name}, {shop} dükkânında satılıyor. &8(&#33EEBB/shop menu {shop}&8)
+
+    &8▸ &7Alış Fiyatı &8› &f{buy-price}&7.
+
+    &8▸ &7Satış Fiyatı &8› &f{sell-price}&7.
+
+    '
+  search-gui-name-input: '&#33EEBBᴅüᴋᴋâɴ &8› &fEşya adını yazın; silmek için &#33EEBB{value} &fyazın.'
+  search-gui-name-empty: Yok
+  item-sell-no-price: '&fSatılabilir eşya yok. &8(&#FF5C5C✘&8)'
+  item-sell-nothing: '&#33EEBBᴅüᴋᴋâɴ &8› &fBu menüde satılabilir eşya yok. &8(&#FF5C5C✘&8)'
+placeholderapi:
+  unknown-shop: Bilinmeyen Dükkân
+  unknown-product: Bilinmeyen Ürün
+command-tab:
+  unknown-shop: '[Bilinmeyen Dükkân]'
+  unknown-random-placeholder: '[Bilinmeyen Rastgele Yer Tutucu]'
+  type-item-id: '[Eşya Kimliği]'
+  unknown-custom-placeholder: '[Bilinmeyen özel yer tutucu]'
+help:
+  main: '&#33EEBB&lᴅüᴋᴋâɴ ᴋᴏᴍᴜᴛʟᴀʀı
+
+    &f/shop help &8› &7Bu yardım listesini gösterir.
+
+    &f/shop menu <menüAdı> &8› &7Belirtilen genel menüyü açar.
+
+    &f/shop menu <dükkânAdı> &8› &7Belirtilen dükkânın menüsünü açar.
+
+    &f/shop sellall &8› &7Tümünü sat menüsünü açar.
+
+    '
+  main-admin: '&#33EEBB&lᴅüᴋᴋâɴ ᴋᴏᴍᴜᴛʟᴀʀı &8(&7Yönetici&8)
+
+    &f/shop help &8› &7Bu yardım listesini gösterir.
+
+    &f/shop menu <menüAdı> &8› &7Belirtilen genel menüyü açar.
+
+    &f/shop menu <dükkânAdı> &8› &7Belirtilen dükkânın menüsünü açar.
+
+    &f/shop quickbuy <dükkânAdı> <ürünAdı> &8› &7Ürünü menü açmadan hızlıca satın alır.
+
+    &f/shop quicksell <dükkânAdı> <ürünAdı> &8› &7Ürünü menü açmadan hızlıca satar.
+
+    &f/shop reload &8› &7Eklentiyi yeniden yükler.
+
+    &f/shop sellall &8› &7Tümünü sat menüsünü açar.
+
+    &f/shop setbuytimes <dükkânAdı> <ürünAdı> <oyuncuAdı> [miktar] &8› &7Alım sayısını belirler.
+
+    &f/shop setselltimes <dükkânAdı> <ürünAdı> <oyuncuAdı> [miktar] &8› &7Satış sayısını belirler.
+
+    &f/shop addbuytimes <dükkânAdı> <ürünAdı> <oyuncuAdı> <miktar> &8› &7Alım sayısını artırır.
+
+    &f/shop addselltimes <dükkânAdı> <ürünAdı> <oyuncuAdı> <miktar> &8› &7Satış sayısını artırır.
+
+    &f/shop resetrandomplaceholder <yerTutucuKimliği> &8› &7Rastgele yer tutucuyu sıfırlar. &8(&#FF5C5CPremium&8)
+
+    &f/shop setrandomplaceholder <yerTutucuKimliği> [değer] &8› &7Rastgele yer tutucuya değer atar. &8(&#FF5C5CPremium&8)
+
+    &f/shop getplaceholdervalue <metin> &8› &7Yer tutucunun değerini gösterir. &8(&#FF5C5CPremium&8)
+
+    &f/shop givesellstick <eşyaKimliği> <oyuncuAdı> [miktar] &8› &7Oyuncuya satış asası verir. &8(&#FF5C5CPremium&8)
+
+    &f/shop saveitem <eşyaKimliği> &8› &7Elinizdeki eşyayı kaydeder.
+
+    &f/shop generateitemformat &8› &7Elinizdeki eşyanın biçimini oluşturur.
+
+    '
+  main-console: '&#33EEBB&lᴅüᴋᴋâɴ ᴋᴏᴍᴜᴛʟᴀʀı &8(&7Konsol&8)
+
+    &f/shop help &8› &7Bu yardım listesini gösterir.
+
+    &f/shop menu <menüAdı> &8› &7Belirtilen genel menüyü açar.
+
+    &f/shop menu <dükkânAdı> &8› &7Belirtilen dükkânın menüsünü açar.
+
+    &f/shop setbuytimes <dükkânAdı> <ürünAdı> <oyuncuAdı> [miktar] &8› &7Alım sayısını belirler.
+
+    &f/shop setselltimes <dükkânAdı> <ürünAdı> <oyuncuAdı> [miktar] &8› &7Satış sayısını belirler.
+
+    &f/shop addbuytimes <dükkânAdı> <ürünAdı> <oyuncuAdı> <miktar> &8› &7Alım sayısını artırır.
+
+    &f/shop addselltimes <dükkânAdı> <ürünAdı> <oyuncuAdı> <miktar> &8› &7Satış sayısını artırır.
+
+    &f/shop resetrandomplaceholder <yerTutucuKimliği> &8› &7Rastgele yer tutucuyu sıfırlar. &8(&#FF5C5CPremium&8)
+
+    &f/shop setrandomplaceholder <yerTutucuKimliği> [değer] &8› &7Rastgele yer tutucuya değer atar. &8(&#FF5C5CPremium&8)
+
+    &f/shop getplaceholdervalue <metin> &8› &7Yer tutucunun değerini gösterir. &8(&#FF5C5CPremium&8)
+
+    &f/shop givesellstick <eşyaKimliği> <oyuncuAdı> [miktar] &8› &7Oyuncuya satış asası verir. &8(&#FF5C5CPremium&8)
+
+    &f/shop reload &8› &7Eklentiyi yeniden yükler.
+
+    '
+inventory-full: '&#33EEBBᴅüᴋᴋâɴ &8› &fEnvanteriniz dolu olduğu için işlem yapılamadı. &8(&#FFA94D⚠&8)'
+start-sell-all: '&#33EEBBᴅüᴋᴋâɴ &8› &#FF77FF{amount} &fadet eşya {reward} &fkarşılığında satıldı. &8(&#5CFF8A✔&8)'
+start-sell-stick: '&#33EEBBᴅüᴋᴋâɴ &8› &fDepodaki eşyalar &#FF77FFx{multiplier} &fçarpanla satıldı: {reward}&f. &8(&#5CFF8A✔&8)'
+give-sell-stick: '&#33EEBBᴅüᴋᴋâɴ &8› &f{player} adlı oyuncuya &#FF77FF{amount} &f{item} verildi. &8(&#5CFF8A✔&8)'
+give-save-item: '&#33EEBBᴅüᴋᴋâɴ &8› &f{player} adlı oyuncuya &#FF77FF{amount} &f{item} verildi. &8(&#5CFF8A✔&8)'
+add-times: '&#33EEBBᴅüᴋᴋâɴ &8› &f{player} için {item} kullanımına &#FF77FF{times} &feklendi. &8(&#5CFF8A✔&8)'
+set-times: '&#33EEBBᴅüᴋᴋâɴ &8› &f{player} için {item} kullanımı &#FF77FF{times} &foldu. &8(&#5CFF8A✔&8)'
+add-times-shop: '&#33EEBBᴅüᴋᴋâɴ &8› &f{player} için {shop} ürünlerine &#FF77FF{times} &feklendi. &8(&#5CFF8A✔&8)'
+set-times-shop: '&#33EEBBᴅüᴋᴋâɴ &8› &f{player} için {shop} ürünleri &#FF77FF{times} &foldu. &8(&#5CFF8A✔&8)'
+success-buy: '&#33EEBBᴅüᴋᴋâɴ &8› &#FF77FF{amount} &fadet {item} &f{price} &fkarşılığında satın alındı. &8(&#5CFF8A✔&8)'
+success-sell: '&#33EEBBᴅüᴋᴋâɴ &8› &#FF77FF{amount} &fadet {item} &f{price} &fkarşılığında satıldı. &8(&#5CFF8A✔&8)'
+menu-condition-not-meet: '&#33EEBBᴅüᴋᴋâɴ &8› &fBu menüyü açma koşullarını karşılamıyorsunuz. &8(&#FF5C5C✘&8)'
+buy-condition-not-meet: '&#33EEBBᴅüᴋᴋâɴ &8› &fBu ürünün alım koşullarını karşılamıyorsunuz. &8(&#FF5C5C✘&8)'
+sell-condition-not-meet: '&#33EEBBᴅüᴋᴋâɴ &8› &fBu ürünün satış koşullarını karşılamıyorsunuz. &8(&#FF5C5C✘&8)'
+limit-reached-buy-player: '&#33EEBBᴅüᴋᴋâɴ &8› &f{item} alım hakkınız doldu: &#FF77FF{times} &8/ &#FF77FF{limit}&f. Yenilenme: &#FFD84D{refresh}&f. &8(&#FFD84D⌛&8)'
+limit-reached-sell-player: '&#33EEBBᴅüᴋᴋâɴ &8› &f{item} satış hakkınız doldu: &#FF77FF{times} &8/ &#FF77FF{limit}&f. Yenilenme: &#FFD84D{refresh}&f. &8(&#FFD84D⌛&8)'
+limit-reached-buy-server: '&#33EEBBᴅüᴋᴋâɴ &8› &f{item} stoğu tükendi: &#FF77FF{times} &8/ &#FF77FF{limit}&f. Yenilenme: &#FFD84D{refresh}&f. &8(&#FFD84D⌛&8)'
+limit-reached-sell-server: '&#33EEBBᴅüᴋᴋâɴ &8› &f{item} satış sınırı doldu: &#FF77FF{times} &8/ &#FF77FF{limit}&f. Yenilenme: &#FFD84D{refresh}&f. &8(&#FFD84D⌛&8)'
+buy-price-not-enough: '&#33EEBBᴅüᴋᴋâɴ &8› &f{item} satın almak için bakiyeniz yetersiz. &8(&#FF5C5C✘&8)'
+sell-products-not-enough: '&#33EEBBᴅüᴋᴋâɴ &8› &fSatmak için envanterinizde yeterli {item} yok. &8(&#FF5C5C✘&8)'
+parsed-value: '&#33EEBBᴅüᴋᴋâɴ &8› &7Yer Tutucu Değeri &8› &f{text}&7.'
+reset-random-placeholder: '&#33EEBBᴅüᴋᴋâɴ &8› &f{placeholder} sıfırlandı; yeni değer &#FF77FF{value}&f. &8(&#5CFF8A✔&8)'
+set-random-placeholder: '&#33EEBBᴅüᴋᴋâɴ &8› &f{placeholder} değeri &#FF77FF{value} &foldu; süre değişmedi. &8(&#5CC8FFℹ&8)'
+gui-updated: '&#33EEBBᴅüᴋᴋâɴ &8› &f{player} adlı oyuncunun menüsü güncellendi. &8(&#5CFF8A✔&8)'
+gui-not-opened: '&#33EEBBᴅüᴋᴋâɴ &8› &f{player} adlı oyuncunun açık bir menüsü yok. &8(&#FF5C5C✘&8)'
+override-lang:
+  shop-title: Sunucu Dükkânı
+  buy-more-title: Miktar Seçin
+  buy-more-add-1: '&r&#5CFF8A➥ &fMiktara &#FF77FF1 &fadet eklemek için &#FFD84Dtıklayın&7.'
+  buy-more-add-10: '&r&#5CFF8A➥ &fMiktara &#FF77FF10 &fadet eklemek için &#FFD84Dtıklayın&7.'
+  buy-more-add-32: '&r&#5CFF8A➥ &fMiktara &#FF77FF32 &fadet eklemek için &#FFD84Dtıklayın&7.'
+  buy-more-reduce-1: '&r&#33EEBB➥ &fMiktardan &#FF77FF1 &fadet düşmek için &#FFD84Dtıklayın&7.'
+  buy-more-reduce-10: '&r&#33EEBB➥ &fMiktardan &#FF77FF10 &fadet düşmek için &#FFD84Dtıklayın&7.'
+  buy-more-reduce-32: '&r&#33EEBB➥ &fMiktardan &#FF77FF32 &fadet düşmek için &#FFD84Dtıklayın&7.'
+  buy-more-buy-button: '&#5CFF8A&lAlımı Onayla'
+  buy-more-sell-button: '&#5CFF8A&lSatışı Onayla'
+  buy-more-buy-button-lore-1: '&r&8· &7Seçilen miktar satın alınır.'
+  buy-more-buy-button-lore-2: '&r&#5CFF8A➥ &fOnaylamak için &#FFD84Dtıklayın&7.'
+  buy-more-sell-button-lore-1: '&r&8· &7Seçtiğiniz miktar satılır.'
+  buy-more-sell-button-lore-2: '&r&#5CFF8A➥ &fOnaylamak için &#FFD84Dtıklayın&7.'
+  back-button: '&#33EEBB&lGeri Dön'
+  close-button: '&#FF5C5C&lKapat'
+  next-page-button: '&#33EEBB&lSonraki Sayfa'
+  previous-page-button: '&#33EEBB&lÖnceki Sayfa'
+  welcome-message: '&7Kategorilere göz atın, ürün arayın veya favorilerinizi açın.'
+  farming-name: '&#33EEBB&lÇiftçilik'
+  farming-lore-1: '&r&8· &7Tohumlar, ekinler ve hasat ürünleri.'
+  farming-lore-2: '&r&8· &7Hayatta kalmanın ilk ve temel adımı.'
+  drops-name: '&#33EEBB&lYaratık Ganimetleri'
+  drops-lore-1: '&r&8· &7Kemik, inci, balçık ve çok daha fazlası.'
+  drops-lore-2: '&r&8· &7Yaratıklardan düşen değerli ganimetler.'
+  concretes-name: '&#33EEBB&lBeton'
+  concretes-lore-1: '&r&8· &7Büyük yapılar için beton bloklar.'
+  concretes-lore-2: '&r&8· &7Her renkten seçenek bulunur.'
+  flowers-name: '&#33EEBB&lÇiçekler'
+  flowers-lore-1: '&r&8· &7Bahçe ve yollar için doğal süsler.'
+  flowers-lore-2: '&r&8· &7Boya yapılabilen bitkiler de var.'
+  logs-name: '&#33EEBB&lAğaç Ürünleri'
+  logs-lore-1: '&r&8· &7İnşaat için ağaç kütükleri.'
+  logs-lore-2: '&r&8· &7Yeniden dikim için fidanlar.'
+  minerals-name: '&#33EEBB&lMadenler'
+  minerals-lore-1: '&r&8· &7Cevherler, değerli taşlar ve külçeler.'
+  minerals-lore-2: '&r&8· &7İlerlemeniz için en değerli kaynaklar.'
+  blocks-name: '&#33EEBB&lBloklar'
+  blocks-lore-1: '&r&8· &7Günlük yapılar için temel bloklar.'
+  blocks-lore-2: '&r&8· &7Doğal malzemeler de bu bölümde.'
+  terracotta-name: '&#33EEBB&lTerakota'
+  terracotta-lore-1: '&r&8· &7Her renkten terakota blokları.'
+  terracotta-lore-2: '&r&8· &7Sıcak ve rustik yapılar için ideal.'
+  glass-name: '&#33EEBB&lCam'
+  glass-lore-1: '&r&8· &7Cam, renkli cam ve cam panel blokları.'
+  glass-lore-2: '&r&8· &7Pencereler için dekoratif seçenekler.'
+  wool-name: '&#33EEBB&lYün'
+  wool-lore-1: '&r&8· &7Her renkten yumuşak yün blokları.'
+  wool-lore-2: '&r&8· &7Sancak ve piksel sanatı için ideal.'
+  special-items-name: '&#33EEBB&lÖzel'
+  special-items-lore-1: '&r&8· &7Günlük stokta olmayan eşyalar.'
+  special-items-lore-2: '&r&8· &7Nadir ve kullanışlı seçenekler.'
+  redstone-name: '&#33EEBB&lKızıltaş'
+  redstone-lore-1: '&r&8· &7Otomasyon parçaları ve devreler.'
+  redstone-lore-2: '&r&8· &7Teknik yapılar için gerekli bileşenler.'
+  fish-name: '&#33EEBB&lBalık'
+  fish-lore-1: '&r&8· &7Çiğ ve pişmiş taze balık çeşitleri.'
+  fish-lore-2: '&r&8· &7Birkaç nadir okyanus avı da var.'
+  transports-name: '&#33EEBB&lUlaşım'
+  transports-lore-1: '&r&8· &7Raylar, vagonlar ve donanımlar.'
+  transports-lore-2: '&r&8· &7Maden ve yolculuk hatları için.'
+  blocks-shop-name: Blok Dükkânı
+  concretes-shop-name: Beton Dükkânı
+  drops-shop-name: Ganimet Dükkânı
+  farming-shop-name: Çiftçilik Dükkânı
+  fish-shop-name: Balık Dükkânı
+  flowers-shop-name: Çiçek Dükkânı
+  glass-shop-name: Cam Dükkânı
+  logs-shop-name: Kütük Dükkânı
+  minerals-shop-name: Maden Dükkânı
+  redstone-shop-name: Kızıltaş Dükkânı
+  special-items-shop-name: Özel Dükkân
+  terracotta-shop-name: Terakota Dükkânı
+  wools-shop-name: Yün Dükkânı
+  daily-shop-name: Günlük Dükkân (Premium)
+  transport-shop-name: Ulaşım Dükkânı
+  menu:
+    sell-all:
+      title: '&fTümünü Sat &7(Onay: Esc)'
+    bedrock:
+      price-extra-line:
+        default: '&7Alış &8› &f{buy-price} &8| &7Satış &8› &f{sell-price}&7.'
+        only-buy: '&7Alış &8› &f{buy-price}&7.'
+        only-sell: '&7Satış &8› &f{sell-price}&7.'
+      buy-or-sell:
+        title: 'Miktar Seç: {item-name}'
+        buttons:
+          amount:
+            name: Miktar
+            tip: Miktarı buraya yazın.
+      info:
+        title: 'Ürün Bilgisi: {item-name} x{amount}'
+        buttons:
+          buy: Satın Al
+          sell: Sat
+          buy-more: Miktar Seç
+          sell-all: Tümünü Sat
+          back: '&#33EEBBGeri Dön'
+      favourite-edit:
+        title: 'Favoriyi Düzenle: {item-name}'
+        content: '&7{index} numaralı favoriyi nasıl düzenlemek istediğinizi seçin.'
+        buttons:
+          forward: '&#33EEBBÖne Taşı'
+          backward: '&#33EEBBGeriye Taşı'
+          remove: '&#FF5C5CKaldır'
+          back: '&7Geri Dön'
+    prompt:
+      cancel-keyword: iptal
+    search-gui:
+      title: '&8Ürün Arama'
+      prompt:
+        clear-keyword: temizle
+    favourite:
+      title: '&8Favori Listesi'
+      content: '&7En sık alıp sattığınız ürünleri kaydedin, tek tıklamayla ulaşın.'
+    dialog:
+      default-button: Tamam
+      search:
+        input: Ara
+        buttons:
+          search: Ara
+      buy-more:
+        title: 'Miktar Seç: {item-name}'
+        input: Miktar
+        buttons:
+          confirm: Onayla
+      info:
+        title: 'Ürün Bilgisi: {item-name} x{amount}'
+        buttons:
+          buy: Satın Al
+          sell: Sat
+          buy-more: Miktar Seç
+          sell-all: Tümünü Sat
+          back: '&#33EEBBGeri Dön'
+      favourite-edit:
+        title: 'Favoriyi Düzenle: {item-name}'
+        content: '&7{index} numaralı favoriyi nasıl düzenlemek istediğinizi seçin.'
+        buttons:
+          forward: '&#33EEBBÖne Taşı'
+          backward: '&#33EEBBGeriye Taşı'
+          remove: '&#FF5C5CKaldır'
+          back: '&7Geri Dön'
+  placeholder:
+    compare:
+      up: ↑
+      down: ↓
+      same: '-'
+    cron:
+      format: yyyy-MM-dd HH:mm:ss
+    refresh:
+      format: yyyy-MM-dd HH:mm:ss
+      never: Asla
+    next:
+      with-day-format: '{d}g {h}sa {m}dk {s}sn'
+      without-day-format: '{h}sa {m}dk {s}sn'
+      never: Yenilenme bekleniyor
+    price:
+      split-symbol-any: ', '
+      split-symbol-all: ', '
+      replace-new-line-symbol: ', '
+      unknown: Bilinmiyor
+      unknown-price-type: Bilinmeyen fiyat türü
+      empty: Fiyat belirlenmemiş
+    click:
+      buy: '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+      sell: '&r&#33EEBB➥ &fSatmak için &#FF5C5Csağ tıklayın&7.'
+      buy-with-no-sell: '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+      sell-with-no-buy: '&r&#5CFF8A➥ &fSatmak için &#FFD84Dsol tıklayın&7.'
+      buy-max-limit-player: '&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+      buy-max-limit-server: '&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+      sell-max-limit-player: '&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+      sell-max-limit-server: '&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+      buy-price-not-enough: '&r&8▸ &7Durum &8› &fBakiyeniz yetersiz. &8(&#FF5C5C✘&8)'
+      sell-price-not-enough: '&r&8▸ &7Durum &8› &fYeterli eşyanız yok. &8(&#FF5C5C✘&8)'
+      error: '&r&8▸ &7Durum &8› &fBir hata oluştu. &8(&#FF5C5C✘&8)'
+      buy-condition-not-meet: '&r&8▸ &7Durum &8› &fAlım koşulu karşılanmıyor. &8(&#FF5C5C✘&8)'
+      sell-condition-not-meet: '&r&8▸ &7Durum &8› &fSatış koşulu karşılanmıyor. &8(&#FF5C5C✘&8)'
+    sell-stick:
+      infinite: '&#FF77FFSınırsız'
+  display-item:
+    add-lore:
+    - '@n '
+    - '@a&r&8▸ &7Alış Fiyatı &8› &f{buy-price}&7.'
+    - '@b&r&8▸ &7Satış Fiyatı &8› &f{sell-price}&7.'
+    - '@c&r&8▸ &7Kişisel Alım &8› &#FF77FF{buy-times-player}&8/&#FF77FF{buy-limit-player}&7.'
+    - '@d&r&8▸ &7Sunucu Stoğu &8› &#FF77FF{buy-times-server}&8/&#FF77FF{buy-limit-server}&7.'
+    - '@e&r&8▸ &7Kişisel Satış &8› &#FF77FF{sell-times-player}&8/&#FF77FF{sell-limit-player}&7.'
+    - '@f&r&8▸ &7Sunucu Satışı &8› &#FF77FF{sell-times-server}&8/&#FF77FF{sell-limit-server}&7.'
+    - '@g '
+    - '@g&r&8▸ &7Durum &8› &fAlım hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@g&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@i '
+    - '@i&r&8▸ &7Durum &8› &fStok tükendi. &8(&#FF5C5C✘&8)'
+    - '@i&r&8▸ &7Yenilenme &8› &#FFD84D{buy-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@h '
+    - '@h&r&8▸ &7Durum &8› &fSatış hakkınız doldu. &8(&#FF5C5C✘&8)'
+    - '@h&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-player}&7. &8(&#FFD84D⌛&8)'
+    - '@j'
+    - '@j&r&8▸ &7Durum &8› &fSunucu satış sınırı doldu. &8(&#FF5C5C✘&8)'
+    - '@j&r&8▸ &7Yenilenme &8› &#FFD84D{sell-refresh-server}&7. &8(&#FFD84D⌛&8)'
+    - '@n '
+    - '@a@u{buy-click}'
+    - '@b@v@y{sell-click}'
+    - '@k@q@y '
+    - '@k@q@y&r&#33EEBB➥ &fMiktar seçmek için &#FF5C5CShift + sağ tıklayın&7.'
+    - '@m@v@y(@w)&r&#33EEBB➥ &fTümünü satmak için &#FFD84DQ tuşuna basın&7.'
+  item-sell-title: Eşya Sat
+  item-sell-confirm-name: '&#5CFF8A&lSatışı Onayla'
+  item-sell-confirm-price: '&r&8▸ &7Fiyat &8› &f{price}&7.'
+  item-sell-confirm-original-price: '&r&8▸ &7Asıl Fiyat &8› &f{original-price}&7.'
+  item-sell-confirm-multiplier: '&r&8▸ &7Çarpan &8› &#FF77FFx{multiplier}&7.'
+  item-sell-confirm-amount: '&r&8▸ &7Satılabilir &8› &#FF77FF{item-amount} &fadet.'
+  item-sell-confirm-unsellable: '&r&8▸ &7Satılamaz &8› &#FF77FF{unsellable-amount} &fadet.'
+  item-sell-confirm-click: '&r&#5CFF8A➥ &fYukarıdakileri satmak için &#FFD84Dtıklayın&7.'
+  search-gui-guide-name: '&#33EEBB&lArama Filtreleri'
+  search-gui-guide-line-1: '&r&8· &7Aşağıdaki yuvalara eşya koyun.'
+  search-gui-guide-line-2: '&r&8· &7Ya da sohbete ürün adı yazın.'
+  search-gui-guide-line-3: '&r&8· &7Eşleşen tüm ürünler listelenir.'
+  search-gui-guide-line-4: '&r&8· &7Tüm dükkânlar birlikte taranır.'
+  search-gui-clear-name: '&#FF5C5C&lAramayı Sıfırla'
+  search-gui-clear-line-1: '&r&8· &7Filtre eşyaları iade edilir, ad araması temizlenir.'
+  search-gui-empty-name: '&#33EEBB&lAramaya Başlayın'
+  search-gui-empty-line-1: '&r&8· &7Aşağıdaki filtre yuvalarına eşya koyun.'
+  search-gui-empty-line-2: '&r&8· &7Adla aramak için yukarıdaki huniyi kullanın.'
+  search-gui-state-name: '&#33EEBB&lArama Özeti'
+  search-gui-state-line-1: '&r&8▸ &7Eşleşen Ürün &8› &#FF77FF{result-amount} &fadet.'
+  search-gui-state-line-2: '&r&8▸ &7Gösterilen &8› &#FF77FF{showing-amount} &fsonuç, &#FF77FF{input-amount} &ffiltre.'
+  search-gui-state-line-3: '&r&8▸ &7Ad Filtresi &8› &f{name-keyword}&7.'
+  search-gui-no-result-name: '&#FF5C5C&lSonuç Yok'
+  search-gui-no-result-line-1: '&r&8· &7Filtrelerinizle eşleşen ürün yok.'
+  search-gui-no-result-line-2: '&r&8· &7Farklı bir eşya veya ad deneyin.'
+  search-gui-result-shop: '&r&8▸ &7Dükkân &8› &f{shop}&7.'
+  search-gui-result-product: '&r&8▸ &7Ürün &8› &f{product}&7.'
+  search-gui-result-click: '&r&#5CFF8A➥ &fAlıp satmak için &#FFD84Dtıklayın&7.'
+  favourite-empty-name: '&7&lBoş Yuva'
+  favourite-empty-line-1: '&r&8· &7Dükkân menülerinden ürün kaydedin.'
+  favourite-empty-line-2: '&r&8· &7Sıralamak için düzenleme modunu açın.'
+  favourite-result-shop: '&r&8▸ &7Dükkân &8› &f{shop}&7.'
+  favourite-result-product: '&r&8▸ &7Ürün &8› &f{product}&7.'
+  favourite-result-click: '&r&#5CFF8A➥ &fAlıp satmak için &#FFD84Dtıklayın&7.'
+  favourite-result-enter-edit: '&r&8· &7Düzenlemek için alttaki düğmeyi kullanın.'
+  favourite-result-edit-forward: '&r&#33EEBB➥ &fÖne taşımak için &#FFD84Dsol tıklayın&7.'
+  favourite-result-edit-backward: '&r&#33EEBB➥ &fGeriye taşımak için &#FF5C5Csağ tıklayın&7.'
+  favourite-result-edit-remove: '&r&#33EEBB➥ &fKaldırmak için &#FFD84DQ tuşuna basın&7.'
+  edit-mode-enable-name: '&#33EEBB&lDüzenlemeyi Başlat'
+  edit-mode-enable-line-1: '&r&8· &7Kayıtlı ürünleri sıralayın veya kaldırın.'
+  edit-mode-disable-name: '&#5CFF8A&lDüzenlemeyi Bitir'
+  edit-mode-disable-line-1: '&r&8· &7Normal alışverişe geri dönün.'
+  add-favourite-action: Favorilere Ekle
+  search-menu-button-name: '&#33EEBB&lÜrün Arama'
+  search-menu-button-line-1: '&r&8· &7Eşyayla veya adla arama yapın.'
+  search-menu-button-line-2: '&r&8· &7Aradığınızı saniyeler içinde bulun.'
+  favourite-menu-button-name: '&#33EEBB&lFavori Listesi'
+  favourite-menu-button-line-1: '&r&8· &7En çok kullandığınız ürünler.'
+  favourite-menu-button-line-2: '&r&8· &7Tek menüde ve hızlı erişimle.'
+  sell-all-menu-button-name: '&#33EEBB&lTümünü Sat'
+  sell-all-menu-button-line-1: '&r&8· &7Envanterinizi tek seferde satın.'
+  sell-all-menu-button-line-2: '&r&8· &7Toplu satış menüsünü hemen açar.'
+  sell:
+    sell-chest:
+      price-empty: Satış geçmişi yok.
+editor:
+  scope:
+    shop: Mağaza
+    menu: Menü
+    shop_menu_template: mağaza menüsü şablonu
+    buy_more_menu: daha fazla satın al Menü
+    favourite_menu: favoriler menüsü
+    search_menu: arama menüsü
+    item_sell_menu: eşya satış menüsü
+  common:
+    root: kök
+    back:
+      name: '&eGeri'
+      desc: '&7geri dön bu önceki ekran'
+    refresh:
+      name: '&eYenile'
+    reload:
+      name: '&aeklentiyi yeniden yükle'
+    clear:
+      name: '&cTemizle'
+      desc: '&7bunu kaldır değer'
+    enabled: etkin
+    disabled: devre dışı
+    previous-page:
+      name: '&eönceki sayfa'
+      desc: '&7git bu önceki sayfa'
+    next-page:
+      name: '&esonraki sayfa'
+      desc: '&7git bu sonraki sayfa'
+  action:
+    open: '&aAçmak için sol tıkla'
+    edit: '&aDüzenlemek için sol tıkla'
+    delete: '&cSilmek için sağ tıkla'
+    toggle: '&aAçıp kapatmak için sol tıkla'
+    cycle: '&aDeğiştirmek için sol tıkla'
+    cycle-back: '&aGeri değiştirmek için Shift+sol tıkla'
+    cycle-action: '&aEylem türünü değiştirmek için sol tıkla'
+    cycle-condition: '&aKoşul türünü değiştirmek için sol tıkla'
+    increase-ten: '&asol tıklama için ekle 10'
+    decrease-ten: '&csağ tıklama için çıkar 10'
+    increase-one: '&aShift + sol tıklama için ekle 1'
+    decrease-one: '&cShift + sağ tıklama için çıkar 1'
+    middle-clear: '&eorta tıklama için temizle'
+    read-only: '&7Salt okunur özet'
+  summary:
+    type: '&7Geçerli Tür: &f{value}'
+    section: Bölüm
+    list: Liste
+    keys: '&7Alt anahtarlar: &f{value}'
+    size: '&7Geçerli boyut: &f{value}'
+    value: '&7Geçerli değer: &f{value}'
+  lore:
+    path: '&7Yol: &f{value}'
+    kind: '&7Tür: &f{value}'
+    description: '&7Açıklama: &f{value}'
+    not-set: '&7geçerli değer: &f<değil ayarla>'
+  value-kind:
+    item_section: Eşya bölümü
+    economy_section: Ekonomi bölümü
+    action_collection: Eylem koleksiyonu
+    condition_collection: Koşul koleksiyonu
+    action_type: Eylem türü
+    condition_type: Koşul türü
+    boolean: Mantıksal
+    integer: Tam sayı
+    double: Sayı
+    string: Metin
+    string_list: Metin listesi
+    integer_list: Tam sayı listesi
+    section: Bölüm
+    unknown: Bilinmiyor
+  root:
+    title: UltimateShop Düzenleyici
+    shops:
+      name: '&emağazaları düzenle'
+      desc: '&7Aç mağaza yml dosyalar altında &f/shops'
+    menus:
+      name: '&emenüleri düzenle'
+      desc: '&7Aç menü yml dosyalar altında &f/menus'
+    close:
+      name: '&cKapat'
+      desc: '&7kapat düzenleyici'
+    shop-menu-templates:
+      name: '&emağaza menüsü şablonlarını düzenle'
+      desc: '&7Aç menü yml dosyalar altında &f/shop_menu_templates'
+    buy-more-menus:
+      name: '&eçoklu satın alma menülerini düzenle'
+      desc: '&7Aç menü yml dosyalar altında &f/buy_more_menus'
+    favourite-menus:
+      name: '&efavori menülerini düzenle'
+      desc: '&7Aç menü yml dosyalar altında &f/favourite_menus'
+    search-menus:
+      name: '&earama menülerini düzenle'
+      desc: '&7Aç menü yml dosyalar altında &f/search_menus'
+    item-sell-menus:
+      name: '&eeşya satış menülerini düzenle'
+      desc: '&7Aç menü yml dosyalar altında &f/item_sell_menus'
+  file-list:
+    title: Düzenleyici {scope}s
+    type: '&7Tür: &f{value}'
+    file: '&7Dosya: &f{value}'
+    back: '&7Düzenleyici ana sayfasına dön'
+    refresh: '&7Dosya listesini yeniden yükle'
+  section:
+    path:
+      name: '&egeçerli yol'
+      desc: '&f{value}'
+    reload:
+      line-1: '&7Değişiklikler dır zaten yazıldı için disk.'
+      line-2: '&7Kullan bu için yeniden oluştur canlı mağaza/menu nesneler.'
+    add-child:
+      name: '&eEkle Alt öğe'
+      numbered: '&7Yeni numaralı giriş ekle'
+      named: '&7Yeni adlandırılmış bölüm girişi oluştur'
+      generic: '&7Bu bölümün altına yeni alt düğüm ekle'
+      value-mode: '&7Anahtardan sonra değeri doğrudan girin. Bir bölüm oluşturmak için &fsection &7veya &f{} &7kullanın.'
+      thing-item: '&asol tıklama: ekle eşya şablon'
+      thing-economy: '&esağ tıklama: ekle ekonomi şablon'
+  preset:
+    raw:
+      name: '&eHam Bölüm'
+      desc: '&7aç ham bölüm yedek düzenleyici'
+    reload:
+      desc: '&7Uygula değişiklikler için canlı mağaza/menu nesneler'
+    add-limit-group:
+      name: '&eEkle sınır grubu'
+      desc: '&7Oluştur bir yeni adlandırılmış koşul grubu için bu sınır bölüm'
+  item:
+    title: 'Eşya Düzenleyici: {path}'
+    slot:
+      name: '&eItemFormat Yuva'
+      line-1: '&7Koyun bu hedef eşya içine yuva 13.'
+      line-2: '&7Ardından tıkla kaydet için DebuildItem içine yaml.'
+    apply:
+      name: '&aUygula Eşya'
+      desc: '&7Serileştir yuva 13 içine bu geçerli bölüm'
+    raw:
+      name: '&eHam Bölüm'
+      desc: '&7Aç tümü anahtarlar içinde bu eşya bölüm'
+    clear:
+      name: '&cTemizle Section'
+      desc: '&7bunu sil tüm eşya bölüm'
+    back:
+      desc: '&7geri dön bu üst bölüm'
+  economy:
+    title: 'Ekonomi Düzenleyici: {path}'
+    current: '&7Geçerli: &f{value}'
+    provider:
+      name: '&eSağlayıcı'
+    currency:
+      name: '&ePara birimi Tür'
+    amount:
+      name: '&eMiktar'
+    placeholder:
+      name: '&eYer tutucu'
+    conditions:
+      name: '&eKoşullar'
+      desc: '&7aç iç içe koşullar bölüm'
+    raw:
+      name: '&eHam Bölüm'
+      desc: '&7Aç tümü anahtarlar içinde bu ekonomi bölüm'
+    delete:
+      name: '&cSil Bölüm'
+      desc: '&7bunu sil ekonomi biçimi bölüm'
+    back:
+      desc: '&7geri dön bu üst bölüm'
+  thing-item:
+    title: 'Öğe ItemFormat: {path}'
+    slot:
+      name: '&eSatır içi ItemFormat'
+      line-1: '&7Eşyayı 13. slota koyun.'
+      line-2: '&7Bu yalnızca eşya biçimi alanlarını yeniler.'
+      line-3: '&7Ortak tek öğe seçenekleri korunur.'
+    apply:
+      name: '&aUygula ItemFormat'
+      desc: '&7Güncelle eşya veri içinde bu tek öğe'
+    apply-conditions:
+      name: '&eUygula Koşullar'
+      desc: '&7Aç uygula-koşullar için bu tek öğe'
+    require-conditions:
+      name: '&eGerektir Koşullar'
+      desc: '&7Aç gerektir-koşullar için bu tek öğe'
+    give-actions:
+      name: '&eVer Eylemler'
+      desc: '&7Aç ver-eylemler için bu tek öğe'
+    take-actions:
+      name: '&eAl Eylemler'
+      desc: '&7Aç al-eylemler için bu tek öğe'
+    preset:
+      name: '&eÖn ayar Düzenleyici'
+      desc: '&7geri dön bu tek öğe ön ayar düzenleyici'
+    raw:
+      name: '&eHam Bölüm'
+      desc: '&7Aç tümü anahtarlar içinde bu tek öğe'
+    clear:
+      name: '&cTemizle Item Fields'
+      desc: '&7Kaldır malzeme / bağlantılı-eşya / eşya-biçim alanlar yalnızca'
+    back:
+      desc: '&7geri dön bu ön ayar düzenleyici'
+  thing-economy:
+    title: 'Öğe EconomyFormat: {path}'
+    provider:
+      name: '&eSağlayıcı'
+      desc: '&7Değiştir bu tek öğe için bir vanilla veya bağlı ekonomi biçimi.'
+    currency:
+      name: '&ePara birimi Tür'
+      desc: '&7Para birimi kimliği tarafından kullanılan bu seçili ekonomi sağlayıcı.'
+    placeholder:
+      name: '&eYer tutucu'
+      desc: '&7görünen metin için kullanılan bu tek öğe fiyat veya ürün.'
+    apply-conditions:
+      name: '&eUygula Koşullar'
+      desc: '&7Aç uygula-koşullar için bu tek öğe'
+    require-conditions:
+      name: '&eGerektir Koşullar'
+      desc: '&7Aç gerektir-koşullar için bu tek öğe'
+    give-actions:
+      name: '&eVer Eylemler'
+      desc: '&7Aç ver-eylemler için bu tek öğe'
+    take-actions:
+      name: '&eAl Eylemler'
+      desc: '&7Aç al-eylemler için bu tek öğe'
+    preset:
+      name: '&eÖn ayar Düzenleyici'
+      desc: '&7geri dön bu tek öğe ön ayar düzenleyici'
+    raw:
+      name: '&eHam Bölüm'
+      desc: '&7Aç tümü anahtarlar içinde bu tek öğe'
+    apply:
+      name: '&aUygula EconomyFormat'
+      desc: '&7Dönüştür bu tek öğe için ekonomi biçimi ve koru ortak kontrol alanlar'
+    clear:
+      name: '&cTemizle Ekonomi Alanlar'
+      desc: '&7Kaldır ekonomi-eklenti / ekonomi-tür alanlar yalnızca'
+    back:
+      desc: '&7geri dön bu ön ayar düzenleyici'
+  prompt:
+    description: '&f{value}'
+    cancel-keyword: iptal
+    cancel-tip: '&7Bu düzenlemeyi iptal etmek için &f{value} &7yazın.'
+    new-entry-id: Yeni giriş kimliğini girin
+    new-condition-id: Yeni koşul grubu kimliğini girin
+    string: '&f{path} için yeni metni girin'
+    integer: '&f{path} için yeni tam sayıyı girin'
+    double: '&f{path} için yeni sayıyı girin'
+    string-list: '&f{path} için yeni listeyi girin &7(ayraç olarak &f;; &7kullanın)'
+    string-list-entry: '&f{path} için yeni liste girdisini girin'
+    string-list-entry-edit: Liste girdisi &f#{index} için yeni değeri girin
+    integer-list: '&f{path} için yeni tam sayı listesini girin &7(ayraç olarak &f;; &7kullanın)'
+    integer-list-entry: '&f{path} için yeni tam sayı listesi girdisini girin'
+    integer-list-entry-edit: Liste girdisi &f#{index} için yeni tam sayıyı girin
+    new-child: Yeni alt öğe için anahtar adını girin
+    new-child-value: '&f{path}&7 için değeri girin. Bölüm oluşturmak için &fsection &7veya &f{} &7kullanın. Listeler için &f;; &7kullanın.'
+  message:
+    target-not-found: '&cHedef dosya bulunamadı.'
+    saved: '&aKaydedildi &f{value}'
+    save-failed: '&cDosya kaydedilemedi: {value}'
+    empty-id: '&cGiriş kimliği boş olamaz.'
+    enable-confirm-required: '&cEditor is still experimental. Read and confirm every item in &f{file}&c before using it.'
+    enable-confirm-details: '&7Back up data, read the wiki, accept possible errors, then set every confirmation in &f{file} &7to true.'
+    unknown-type: '&cBilinmiyor type. Use section/string/int/double/boolean/list/int-list.'
+    invalid-integer: '&cBu geçerli bir tam sayı değil.'
+    invalid-number: '&cBu geçerli bir sayı değil.'
+    invalid-new-child-value: '&cGeçersiz değer. section/{}, boolean, sayı, liste (;;), veya düz metin kullanın.'
+    invalid-integer-list: '&cDeğerlerden biri tam sayı değil.'
+    child-format: '&cŞu biçimi kullanın: anahtar tür'
+    command-usage: '&c/Shop editor [shop|menu] <id> kullanın'
+    target-missing: '&c{scope} bulunamadı: {id}'
+  list:
+    title: 'Liste Düzenleyici: {path}'
+    current: '&7Geçerli: &f{value}'
+    add:
+      name: '&eEkle Satır'
+      desc: '&7ekle yeni satır için bu liste'
+    clear:
+      name: '&cTemizle List'
+      desc: '&7tümünü kaldır girdiler itibaren bu liste'
+    move-up: '&eYukarı taşımak için Shift+sol tıkla'
+    move-down: '&eAşağı taşımak için Shift+sağ tıkla'
+  sub-button:
+    title: 'Alt düğme: {path}'
+    current: '&7Geçerli: &f{value}'
+    not-set: <ayarlanmadı>
+    same-shop:
+      name: '&eGeçerli Mağaza Ürün'
+    cross-shop:
+      name: '&eHedef Mağaza'
+    cross-product:
+      name: '&eHedef Ürün'
+    preview:
+      name: '&eÖnizleme'
+    same-preview: '&7Aynı mağaza: &f{value}'
+    cross-preview: '&7Diğer mağaza: &f{value}'
+    apply-same:
+      name: '&aKullan Geçerli Mağaza Hedef'
+      desc: '&7Kaydet olarak &fProductID'
+    apply-cross:
+      name: '&aKullan Çapraz Mağaza Hedef'
+      desc: '&7Kaydet olarak &fShopID;;ProductID'
+    clear:
+      name: '&cTemizle'
+      desc: '&7as-sub-button değerini kaldır'
+  click-binding:
+    title: 'Tıkla Türler: {path}'
+    state: '&7Seçili: &f{value}'
+  reset-time:
+    title: 'sıfırlama zamanı: {path}'
+    current: '&7Geçerli: &f{value}'
+    mode:
+      name: '&egeçerli mod'
+      value: '&7Mod: &f{value}'
+      desc: '&7Bu düzenleyici değişiklikler davranış temelinde bu seçili sıfırlama modu.'
+    add:
+      name: '&eEkle Zaman'
+      desc: '&7ekle yeni sıfırlama zamanı girdi'
+    random:
+      name: '&erastgele yer tutucu'
+    manual:
+      name: '&eDüzenle Değer'
+    never:
+      name: '&eYok sıfırlama zamanı Gerekli'
+      desc: '&7Bu sıfırlama modu değil kullan bir zaman değer.'
+    prompt-add: Girdi bu yeni sıfırlama zamanı için &f{path}
+    prompt-edit: Girdi bu yeni sıfırlama zamanı için girdi &f#{index}
+  presets:
+    root_shop:
+      title: Mağaza Ön ayar
+      fields:
+        settings:
+          menu:
+            name: Menü Dosya
+            desc: Bağla bu mağaza için bir menü dosya kimliği.
+          menu-settings:
+            name: Satır içi Menü Ayarlar
+            desc: Geçersiz kıl bölüm nin bu menü ayarlar yalnızca bu mağaza.
+            buy-more:
+              name: Varsayılan daha fazla satın al
+              desc: Olup olmadığı ürünler içinde bu mağaza aç satın al-daha fazla menü tarafından varsayılan.
+            shop-name:
+              name: Mağaza görünen ad
+              desc: görünen ad tarafından kullanılan yer tutucular örneğin {shop-name}.
+            allow-favourite:
+              name: Izin ver Favori
+              desc: Izin ver ürünler itibaren bu mağaza için olmak eklenen favori menüler.
+          hide-message:
+            name: Gizle başarı iletisini
+            desc: gizle varsayılan başarı iletisini için bu mağaza.
+          secret-shop-items:
+            name: Gizli Mağaza Eşyalar
+            desc: Gizle ürünler olduğunda onların gösterim kurallar değildir karşılandı.
+          custom-command:
+            name:
+              name: Komut Ad
+              desc: Komut oyuncular yapabilir kullan için aç bu mağaza.
+            description:
+              name: Komut açıklaması
+              desc: Bu mağaza komutu için gösterilen açıklama.
+        general-configs:
+          name: Genel Yapılandırmalar
+          desc: Varsayılan değerler paylaşılan tarafından tümü ürünler içinde bu mağaza.
+        items:
+          name: Ürünler
+          desc: Tümü düzenlenebilir ürünler içinde bu mağaza.
+        buttons:
+          name: Düğmeler
+          desc: Ek menü düğmeler gösterilen içinde bu mağaza menüsü.
+    root_menu:
+      title: Menü Ön ayar
+      fields:
+        title:
+          name: Başlık
+          desc: Envanter başlık gösterilen oyuncular.
+        size:
+          name: Boyut
+          desc: Envanter boyut, genellikle bir katı nin 9.
+        dynamic-layout:
+          name: Dinamik Düzen
+          desc: Yeniden oluştur bu düzen her zaman bu menü açar.
+        bedrock:
+          name: Bedrock Ayarlar
+          desc: Bedrock belirli gösterim ve uyumluluk ayarlar.
+          enabled:
+            name: Etkin
+            desc: bu öğenin menü gerekir kullan Bedrock-belirli desteği.
+          content:
+            name: Içerik
+            desc: Bedrock-belirli içerik değer için bu menü.
+        layout:
+          name: Düzen
+          desc: Düzen metin liste kullanılan için yerleştir düğmeler ve ürünler.
+        conditions:
+          name: Aç Koşullar
+          desc: koşullar olmalıdır karşılandı önce bu menü yapabilir aç.
+        open-actions:
+          name: Aç Eylemler
+          desc: çalıştırılan eylemler olduğunda menü açar.
+        close-actions:
+          name: Kapat Eylemler
+          desc: çalıştırılan eylemler olduğunda menü kapanır.
+        buttons:
+          name: Düğmeler
+          desc: Tümü düğmeler yerleştirilen içinde bu menü.
+        custom-command:
+          name:
+            name: Komut Ad
+            desc: Komut oyuncular yapabilir kullan için aç bu menü.
+          description:
+            name: Komut açıklaması
+            desc: Açıklama gösterilen için bu menü komut.
+    shop_item:
+      title: Ürün Ön ayar
+      fields:
+        display-name:
+          name: görünen ad
+          desc: Mantıksal görünen ad nin bu ürün.
+        display-item:
+          name: Gösterim Eşya
+          desc: Bu GUI eşya oyuncular gör içinde bu menü.
+        add-lore:
+          name: Ekle Açıklama
+          desc: Ek açıklama satırlar eklendi için bu gösterim eşya.
+        price-mode:
+          name: Fiyat Mod
+          desc: Nasıl katı fiyatlar dır birleşik için ödeme.
+        product-mode:
+          name: Ürün Mod
+          desc: Nasıl katı ürünler dır birleşik için ödül teslim.
+        products:
+          name: Ürünler
+          desc: tek öğe girdiler bu oyuncu alır veya öder olarak ürünler.
+        buy-prices:
+          name: Satın al Fiyatlar
+          desc: tek öğe girdiler tüketildi olduğunda satın alma.
+        sell-prices:
+          name: Sat Fiyatlar
+          desc: tek öğe girdiler verildi olduğunda satış.
+        conditions:
+          name: Paylaşılan Koşullar
+          desc: Eski paylaşılan koşullar için her ikisi satın al ve sat.
+        buy-conditions:
+          name: Satın al Koşullar
+          desc: denetlenen koşullar yalnızca satın alma.
+        sell-conditions:
+          name: Sat Koşullar
+          desc: denetlenen koşullar yalnızca satış.
+        display-conditions:
+          name: Gösterim Koşullar
+          desc: koşullar belirler bu öğenin ürün dır gösterilen.
+        buy-actions:
+          name: Satın al Eylemler
+          desc: çalıştırılan eylemler sonra bir başarılı satın al.
+        sell-actions:
+          name: Sat Eylemler
+          desc: çalıştırılan eylemler sonra bir başarılı sat.
+        fail-actions:
+          name: Başarısız Eylemler
+          desc: çalıştırılan eylemler olduğunda bir ticaret yap başarısız olur.
+        click-event:
+          name: Tıkla Olay
+          desc: Özel tıkla kurallar için bu ürün düğme.
+        buy-more:
+          name: daha fazla satın al
+          desc: bu öğenin ürün yapabilir aç miktar seçim GUI.
+        buy-more-menu:
+          name: daha fazla satın al Menü
+          desc: Özel satın al-daha fazla menü için bu ürün.
+          menu:
+            name: Menü Dosya
+            desc: Menü dosya kullanılan olduğunda bu ürün açar bu satın al-daha fazla GUI.
+          max-amount:
+            name: En fazla Miktar
+            desc: Max miktar seçilebilir içinde bu satın al-daha fazla menü.
+          hide-message:
+            name: Gizle Ileti
+            desc: bunu gizle ürün başarı iletisini.
+          sell-all:
+            name: Etkinleştir tümünü sat
+            desc: Izin ver bu ürün için olmak işlenen tarafından sat-tümü.
+          allow-favourite:
+            name: Izin ver Favori
+            desc: Izin ver bu ürün için olmak eklenen favori menüler.
+        as-sub-button:
+          name: Olarak Alt Düğme
+          desc: Göster bu ürün olarak bir alt düğme nin başka ürün.
+        bedrock:
+          name: Bedrock Ayarlar
+          desc: Bedrock belirli gösterim ayarlar için bu ürün.
+          hide:
+            name: Gizle
+            desc: bu öğenin ürün gerekir olmak gizli üzerinde Bedrock.
+          icon:
+            name: Simge
+            desc: Bu ürün için Bedrock simge değeri veya URL’si.
+        limits:
+          name: Paylaşılan Sınırlar
+          desc: Paylaşılan stok ve kullanım sınırlar için satın al ve sat.
+        limits-conditions:
+          name: Paylaşılan Sınır Gruplar
+          desc: Adlandırılmış koşul gruplar tarafından kullanılan bu paylaşılan sınır bölüm.
+        buy-limits:
+          name: Satın al Sınırlar
+          desc: Stok veya sayıları sınırlar uygulandı için satın alma.
+        buy-limits-conditions:
+          name: Satın al Sınır Gruplar
+          desc: Adlandırılmış koşul gruplar tarafından kullanılan bu satın al sınır bölüm.
+        sell-limits:
+          name: Sat Sınırlar
+          desc: Stok veya sayıları sınırlar uygulandı için satış.
+        sell-limits-conditions:
+          name: Sat Sınır Gruplar
+          desc: Adlandırılmış koşul gruplar tarafından kullanılan bu sat sınır bölüm.
+        buy-times-reset-mode:
+          name: Satın al sıfırlama modu
+          desc: Nasıl bu satın alma sayacı sayaç sıfırlanır.
+        buy-times-reset-time:
+          name: Satın al sıfırlama zamanı
+          desc: olduğunda satın alma sayacı sayaç sıfırlanır.
+        buy-times-reset-time-format:
+          name: Satın al sıfırlama zamanı Biçim
+          desc: Zaman biçim kullanılan için ayrıştırmak bu satın al sıfırlama zamanı değer.
+        buy-times-reset-value:
+          name: Satın al Sıfırla Değer
+          desc: Değer uygulandı olduğunda satın alma sayacı sayaç sıfırlanır.
+        buy-times-max-value:
+          name: Satın al En fazla Değer
+          desc: Max satın alma sayacı değer izin verildi önce sıfırla.
+        shared-use-times:
+          name: paylaşılan kullanım sayaçları Grup
+          desc: Ürünler ile bu aynı grup kimliği olacak paylaş satın al/sell sayıları ve bekleme süresi veri.
+        sell-times-reset-mode:
+          name: Sat sıfırlama modu
+          desc: Nasıl bu satış sayacı sayaç sıfırlanır.
+        sell-times-reset-time:
+          name: Sat sıfırlama zamanı
+          desc: olduğunda satış sayacı sayaç sıfırlanır.
+        sell-times-reset-time-format:
+          name: Sat sıfırlama zamanı Biçim
+          desc: Zaman biçim kullanılan için ayrıştırmak bu sat sıfırlama zamanı değer.
+        sell-times-reset-value:
+          name: Sat Sıfırla Değer
+          desc: Değer uygulandı olduğunda satış sayacı sayaç sıfırlanır.
+        sell-times-max-value:
+          name: Sat En fazla Değer
+          desc: Max satış sayacı değer izin verildi önce sıfırla.
+    button_entry:
+      title: Düğme Ön ayar
+      fields:
+        display-item:
+          name: Gösterim Eşya
+          desc: Bu gösterim eşya için kullanılan bu düğme.
+        actions:
+          name: Eylemler
+          desc: çalıştırılan eylemler sonra tıklama bu düğme.
+        fail-actions:
+          name: Başarısız Eylemler
+          desc: çalıştırılan eylemler olduğunda düğme koşullar değildir karşılandı.
+        conditions:
+          name: Koşullar
+          desc: koşullar olmalıdır karşılandı önce bu düğme yapabilir olmak kullanılan.
+        display-conditions:
+          name: Gösterim Koşullar
+          desc: koşullar belirler bu öğenin düğme dır gösterilen.
+    limits_section:
+      title: Sınır Bölüm Ön ayar
+      fields:
+        default:
+          name: Varsayılan Sınır
+          desc: Sınır kullanılan olduğunda oyuncu değil eşleştir herhangi özel sınır koşul grubu.
+        global:
+          name: Genel Sınır
+          desc: Genel paylaşılan sınır uygulandı için bu tüm sunucu için bu ürün.
+    single_thing:
+      title: tek öğe Ön ayar
+      fields:
+        display:
+          name: Algılanan Öğe Tür
+          desc: Bu eklenti algılar bu tek öğe tür itibaren bu alanlar şu şu anda mevcut olmak.
+        inline-item:
+          name: ItemFormat
+          desc: Sürükleyin bir eşya buraya için yenile eşya-biçim alanlar sırasında koruyarak ortak kontrol alanlar.
+        inline-economy:
+          name: EconomyFormat
+          desc: Değiştir bu tek öğe için ekonomi biçimi sırasında koruyarak miktar, eylemler ve koşul alanlar.
+        amount:
+          name: Miktar
+          desc: Miktar değer. Destekler sabit sayılar, formüller veya yer tutucular bağlı üzerinde bağlama.
+        material:
+          name: Malzeme
+          desc: Temel malzeme için bir vanilla eşya biçimi.
+        hook-plugin:
+          name: Bağlantılı Eşya Eklenti
+          desc: Harici eşya eklenti ad tarafından kullanılan bu tek öğe.
+        hook-item:
+          name: Bağlantılı Eşya Kimliği
+          desc: Harici eşya kimliği itibaren bu bağlı eklenti.
+        match-item:
+          name: Eşleştir Eşya
+          desc: Kullan eşleştir kurallar yerine bir tam eşya yığın.
+        match-placeholder:
+          name: Eşleştir Yer tutucu
+          desc: Yer tutucu kullanılan için oku özel değerler için karşılaştırma.
+        economy-plugin:
+          name: Ekonomi Eklenti
+          desc: Ekonomi sağlayıcı eklenti tarafından kullanılan bu fiyat girdi.
+        economy-type:
+          name: Ekonomi Tür
+          desc: Para birimi tür, exp, seviyeler, veya çoklu-para birimi kimliği.
+        placeholder:
+          name: Gösterim Yer tutucu
+          desc: görünen metin kullanılan içinde açıklama ve fiyat yer tutucular.
+        min-amount:
+          name: En az Miktar
+          desc: Min miktar olduğunda miktar dır dinamik.
+        max-amount:
+          name: En fazla Miktar
+          desc: Max miktar olduğunda miktar dır dinamik.
+        start-apply:
+          name: Başlangıç Uygula
+          desc: Başlangıç uygulama itibaren bu işlem sayısı.
+        end-apply:
+          name: Bitiş Uygula
+          desc: Durdur uygulama sonra bu işlem sayısı.
+        apply:
+          name: Uygula Liste
+          desc: yalnızca uygula üzerinde bu işlem sayılar.
+        apply-conditions:
+          name: Uygula Koşullar
+          desc: koşullar belirler bu öğenin tek öğe katılır bu geçerli ticaret yap.
+        require-conditions:
+          name: Gerektir Koşullar
+          desc: koşullar must geçmek sonra bu tek öğe dır seçili.
+        give-actions:
+          name: Ver Eylemler
+          desc: çalıştırılan eylemler olduğunda bu tek öğe dır verildi.
+        take-actions:
+          name: Al Eylemler
+          desc: çalıştırılan eylemler olduğunda bu tek öğe dır alındı.
+        give-item:
+          name: Ver Eşya
+          desc: Eğer devre dışı, yalnızca ver-eylemler çalıştır ve bu eşya kendisi değildir verildi.
+        take:
+          name: Al
+          desc: Eğer devre dışı, yalnızca denetle sahiplik yerine gerçekten alma onu.
+    action_entry:
+      title: Eylem Ön ayar
+      fields:
+        type:
+          name: Tür
+          desc: Eylem tür için çalıştır.
+        start-apply:
+          name: Başlangıç Uygula
+          desc: Başlangıç çalıştırma itibaren bu işlem sayısı.
+        end-apply:
+          name: Bitiş Uygula
+          desc: Durdur çalıştırma sonra bu işlem sayısı.
+        apply:
+          name: Uygula Liste
+          desc: yalnızca çalıştır üzerinde bu işlem sayılar.
+        multi-once:
+          name: Çoklu Bir kez
+          desc: yalnızca çalıştır bir kez sırasında çoklu-satın al veya çoklu-sat.
+        sell-all-once:
+          name: tümünü sat Bir kez
+          desc: yalnızca çalıştır bir kez sırasında sat-tümü.
+        open-once:
+          name: Aç Bir kez
+          desc: yapmayın çalıştır yeniden olduğunda menü yeniden açılır.
+        click-type:
+          name: tıklama türü
+          desc: Sınır bu eylem için bir belirli tıklama türü.
+        bedrock-only:
+          name: Bedrock Yalnızca
+          desc: yalnızca çalıştır için Bedrock oyuncular.
+        java-only:
+          name: Java Yalnızca
+          desc: yalnızca çalıştır için Java oyuncular.
+        fail-type:
+          name: Başarısız Tür
+          desc: yalnızca çalıştır için bu belirtilen başarısızlık türü.
+        message:
+          name: Ileti
+          desc: Ileti metin gönderilen tarafından bu eylem.
+        main-title:
+          name: Ana Başlık
+          desc: Ana başlık metin.
+        sub-title:
+          name: Alt Başlık
+          desc: Alt başlık metin.
+        fade-in:
+          name: belirme
+          desc: belirme zaman içinde tick.
+        stay:
+          name: Kalma
+          desc: Kalma zaman içinde tick.
+        fade-out:
+          name: solma
+          desc: solma zaman içinde tick.
+        sound:
+          name: Ses
+          desc: Ses kimliği için çal.
+        volume:
+          name: Ses düzeyi
+          desc: Ses düzeyi değer.
+        particle:
+          name: Parçacık
+          desc: Parçacık kimliği için oluştur.
+        count:
+          name: Sayı
+          desc: Sayı nin parçacıklar için oluştur.
+        offset-x:
+          name: Ofset X
+          desc: Parçacık X ofset.
+        offset-y:
+          name: Ofset Y
+          desc: Parçacık Y ofset.
+        offset-z:
+          name: Ofset Z
+          desc: Parçacık Z ofset.
+        speed:
+          name: Hız
+          desc: Parçacık hız.
+        command:
+          name: Komut
+          desc: Komut çalıştırılan tarafından bu eylem.
+        shop:
+          name: Mağaza
+          desc: Hedef mağaza kimliği tarafından kullanılan bu eylem.
+        menu:
+          name: Menü
+          desc: Hedef menü kimliği tarafından kullanılan bu eylem.
+        item:
+          name: Eşya
+          desc: Hedef ürün veya eşya kimliği tarafından kullanılan bu eylem.
+        amount:
+          name: Miktar
+          desc: Miktar veya sayı tarafından kullanılan bu eylem.
+        sell-all:
+          name: tümünü sat
+          desc: olup olmadığını eylem gerekir işle tümü eşleşen eşyalar.
+        rate:
+          name: Olasılık
+          desc: Başarı olasılık itibaren 0 için 100.
+        actions:
+          name: Iç içe Eylemler
+          desc: Iç içe çalıştırılan eylemler tarafından bu eylem.
+        conditions:
+          name: Koşullar
+          desc: denetlenen koşullar tarafından bu eylem.
+        server:
+          name: Sunucu
+          desc: Hedef sunucu ad.
+        potion:
+          name: Iksir
+          desc: Iksir efekt kimliği.
+        duration:
+          name: Süre
+          desc: Süre içinde tick.
+        level:
+          name: Seviye
+          desc: Seviye değer tarafından kullanılan bu eylem.
+        ambient:
+          name: Ortam
+          desc: olup olmadığını efekt dır ortam.
+        particles:
+          name: Parçacıklar
+          desc: olup olmadığını efekt gösterir parçacıklar.
+        icon:
+          name: Simge
+          desc: olup olmadığını efekt gösterir bir simge.
+        entity:
+          name: Varlık
+          desc: Varlık veya MythicMob kimliği için oluştur.
+        world:
+          name: Dünya
+          desc: Dünya ad tarafından kullanılan bu eylem.
+        x:
+          name: X
+          desc: X koordinatı.
+        y:
+          name: Y
+          desc: Y koordinatı.
+        z:
+          name: Z
+          desc: Z koordinatı.
+        yaw:
+          name: Yaw
+          desc: Yaw dönüş.
+        pitch:
+          name: Perde
+          desc: Perde dönüş veya ses perde.
+    condition_entry:
+      title: Koşul ön ayarı
+      fields:
+        type:
+          name: Tür
+          desc: Koşul tür için denetle.
+        start-apply:
+          name: Başlangıç Uygula
+          desc: Başlangıç denetleme itibaren bu işlem sayısı.
+        end-apply:
+          name: Bitiş Uygula
+          desc: Durdur denetleme sonra bu işlem sayısı.
+        apply:
+          name: Uygula Liste
+          desc: yalnızca denetle üzerinde bu işlem sayılar.
+        click-type:
+          name: tıklama türü
+          desc: Sınır bu koşul için bir belirli tıklama türü.
+        bedrock-only:
+          name: Bedrock Yalnızca
+          desc: yalnızca denetle için Bedrock oyuncular.
+        java-only:
+          name: Java Yalnızca
+          desc: yalnızca denetle için Java oyuncular.
+        meet-actions:
+          name: Karşılanan Eylemler
+          desc: çalıştırılan eylemler olduğunda koşul geçer.
+        not-meet-actions:
+          name: Değil Karşılanan Eylemler
+          desc: çalıştırılan eylemler olduğunda koşul başarısız olur.
+        permission:
+          name: Izin
+          desc: Izin düğüm bu oyuncu sahip olmalıdır.
+        placeholder:
+          name: Yer tutucu
+          desc: Yer tutucu tarafından kullanılan bu koşul.
+        rule:
+          name: Kural
+          desc: Karşılaştırma kural örneğin ==, >=, <=.
+        value:
+          name: Değer
+          desc: Hedef değer için kullanılan karşılaştırma.
+        biome:
+          name: Biyom
+          desc: Gerekli biyom ad.
+        world:
+          name: Dünya
+          desc: Gerekli dünya ad.
+        conditions:
+          name: İç içe koşullar
+          desc: Bu koşul tarafından kullanılan iç içe koşul listesi.
+        menu:
+          name: Menü
+          desc: Gerekli şu anda açık menü kimliği.
+        menu-type:
+          name: Menü Tür
+          desc: Gerekli şu anda açık menü tür örneğin Favori veya Arama.
+set-custom-placeholder: '&#33EEBBᴅüᴋᴋâɴ &8› &f{placeholder} değeri &#FF77FF{value} &folarak belirlendi. &8(&#5CFF8A✔&8)'
+dupe-removed: '&#33EEBBᴅüᴋᴋâɴ &8› &fEnvanterinizdeki geçersiz bir eşya kaldırıldı. &8(&#FFA94D⚠&8)'
+favourite-added: '&#33EEBBᴅüᴋᴋâɴ &8› &f{item} ürünü {menu} listesine eklendi. &8(&#5CFF8A✔&8)'
+favourite-removed: '&#33EEBBᴅüᴋᴋâɴ &8› &f{item} ürünü {menu} listesinden çıkarıldı. &8(&#5CFF8A✔&8)'

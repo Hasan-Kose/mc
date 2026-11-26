@@ -1,0 +1,75 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ GECE SPAWN TABLOSU
+#  Action: REPLACE → vanilla doğal spawn'ı devralır; ek spawn ve TPS maliyeti yok.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+hs_rs_gece_avcisi:
+  Action: REPLACE
+  Type: hs_gece_avcisi
+  Worlds: world
+  Reason: NATURAL
+  Chance: 0.05
+  Priority: 10
+  PositionType: LAND
+  UseWorldScaling: true
+  Conditions:
+  - night true
+  - outside true
+hs_rs_kemik_okcu:
+  Action: REPLACE
+  Type: hs_kemik_okcu
+  Worlds: world
+  Reason: NATURAL
+  Chance: 0.04
+  Priority: 9
+  PositionType: LAND
+  UseWorldScaling: true
+  Conditions:
+  - night true
+  - outside true
+hs_rs_magara_dokumacisi:
+  Action: REPLACE
+  Type: hs_magara_dokumacisi
+  Worlds: world
+  Reason: NATURAL
+  Chance: 0.04
+  Priority: 8
+  PositionType: LAND
+  UseWorldScaling: true
+  Conditions:
+  - 'height{h=<40} true'
+hs_rs_kul_muhafiz:
+  Action: REPLACE
+  Type: hs_kul_muhafiz
+  Worlds: world_nether
+  Reason: NATURAL
+  Chance: 0.04
+  Priority: 10
+  PositionType: LAND
+  UseWorldScaling: true
+hs_rs_hiclik_gezgini:
+  Action: REPLACE
+  Type: hs_hiclik_gezgini
+  Worlds: world_the_end
+  Reason: NATURAL
+  Chance: 0.03
+  Priority: 10
+  PositionType: LAND
+  UseWorldScaling: true
+  Conditions:
+  - 'distanceFromSpawn{d=>800} true'
+hs_rs_curuk_lord:
+  Action: REPLACE
+  Type: hs_curuk_lord
+  Worlds: world
+  Reason: NATURAL
+  Chance: 0.0015
+  Priority: 50
+  PositionType: LAND
+  UseWorldScaling: true
+  Cooldown: 1800
+  Conditions:
+  - night true
+  - outside true
+  - 'distanceFromSpawn{d=>1500} true'

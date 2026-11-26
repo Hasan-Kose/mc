@@ -1,0 +1,58 @@
+# AxGraves — GRAINLORD Türkçe dil dosyası
+# Belgeler: https://docs.artillex-studios.com/axgraves.html
+
+# Mezarın üzerinde görünen hologram
+# Kullanılabilir değişkenler: %player% %item% %xp% %despawn-time%
+hologram:
+- '&#FF6B6B&l☠ &#33EEBB&l%player% &#FF6B6B&l☠'
+- '&7Eşya &8› &#FF77FF%item% &8· &7Tecrübe &8› &#FF77FF%xp%&7.'
+- '&7Kalan Süre &8› &#FFD84D%despawn-time%&7. &8(&#FFD84D⌛&8)'
+- '&#5CFF8A➠ &fAçmak için &#FF5C5Csağ tıklayın&7.'
+- '&#33EEBB➠ &fTümünü almak için &#FF5C5Cshift + sağ tıklayın&7.'
+
+help:
+- ' '
+- '                     &#33EEBB&l❖ ᴍᴇᴢᴀʀ ᴋᴏᴍᴜᴛʟᴀʀɪ ❖'
+- ' '
+- '&8▸ &f/mezar list &8› &7Aktif mezarlarınızı listeler.'
+- '&8▸ &f/mezartp &8› &7Son mezarınıza ışınlar; bedel &#FFC94D500 ⛃ &fakçedir.'
+- '&8▸ &f/mezar tp &8› &7Ücretsiz mezar ışınlaması; yetkili komutu.'
+- '&8▸ &f/mezar reload &8› &7Eklentiyi yeniden yükler; yetkili komutu.'
+- ' '
+
+gui-name: '&#5A1E1E&lᴍᴇᴢᴀʀ &8┃ &8%player%'
+
+# Sunucu yeniden başlatıldığında sahibin adı bulunamazsa bu ad kullanılır.
+unknown-player: 'Bilinmeyen Oyuncu'
+
+reload:
+  success: '&fEklenti başarıyla yeniden yüklendi. &8(&#5CFF8A✔&8)'
+  failed: '&f%file% dosyasında hata var; konsolu kontrol edin. &8(&#FF5C5C✘&8)'
+
+interact:
+  not-your-grave: '&fYalnızca kendi mezarınızı açabilirsiniz. &8(&#FF5C5C✘&8)'
+
+death-message:
+  # Ölüm mesajı ve ışınlanma düğmesi Skript/grainlord-mezar.sk tarafından gönderilir.
+  enabled: false
+  message: '&#FF6B6B☠ &fMezar &#33EEBB%world% &8› &f%x%, %y%, %z%&f; &#FFD84D10 dk &fkorunur. &8(&#FFA94D⚠&8)'
+
+grave-list:
+  header: '                      &#33EEBB&l❖ ᴀᴋᴛɪғ ᴍᴇᴢᴀʀʟᴀʀ ❖'
+  grave: '&8▸ &f%player% &8· &7%world% &8› &f%x%, %y%, %z% &8· &7Kalan &8› &#FFD84D%time%&7. &8(&#FFD84D⌛&8)'
+  no-graves: '&fAktif mezar bulunamadı. &8(&#FF5C5C✘&8)'
+
+commands:
+  invalid-value: '&fGeçersiz değer girdiniz &8› &#FF5C5C%value%&f. &8(&#FF5C5C✘&8)'
+  invalid-command: '&fGeçersiz komut girdiniz; komut listesi için &#33EEBB/mezar &fyazın. &8(&#FF5C5C✘&8)'
+  missing-argument: '&fEksik değer girdiniz; lütfen &#FF77FF%value% &fiçin bir değer girin. &8(&#FF5C5C✘&8)'
+  no-permission: '&fBu komutu kullanmak için yetkiniz yok. &8(&#FF5C5C✘&8)'
+  out-of-range: '&fGirdiğiniz &#FF77FF%number% &fdeğeri &#FF77FF%min% &file &#FF77FF%max% &farasında olmalıdır. &8(&#FF5C5C✘&8)'
+  player-only: '&fBu komut yalnızca oyuncular tarafından kullanılabilir. &8(&#FF5C5C✘&8)'
+  invalid-player: '&f%player% adlı oyuncu bulunamadı. &8(&#FF5C5C✘&8)'
+  invalid-selector: '&fBu komutta hedef seçici (@a, @p vb.) kullanılamaz. &8(&#FF5C5C✘&8)'
+
+update-notifier: '&fAxGraves güncellendi: &#FF5C5C%current% &8› &#5CFF8A%latest%&f. &8(&#5CC8FFℹ&8)'
+
+# Düzenlemeyiniz
+version: 6

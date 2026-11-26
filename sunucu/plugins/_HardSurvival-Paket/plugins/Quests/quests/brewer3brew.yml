@@ -1,0 +1,33 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (1000 → 170 ⛃, çağ 3) değişti.
+tasks:
+  brew:
+    type: "brewing"
+    amount: 50
+display:
+  name: "&#33EEBB&lSimyacı ▪ İksir Demle III"
+  lore-normal:
+    - "&r&8· &7Simya standında demlediğiniz her"
+    - "&r&8· &7iksir ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF50 &fiksir demleyin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF3&7/&#FF77FF3&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF170 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:brewer3brew_task:brew_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:brewer3brew_task:brew_goal}_fullbar:&f% &#FF77FF{brew:progress}&7/&#FF77FF50 &fdemlendi."
+  type: "POTION"
+rewards:
+  - "eco give {player} 170"
+progress-placeholders:
+  '*': "&#FF77FF{brew:progress}&7/&#FF77FF50 &fdemlendi"
+options:
+  category: "brewer"
+  requires:
+    - "brewer2brew"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 3

@@ -1,0 +1,42 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ ESSENTIALS config.yml YAMASI
+#  Ev sınırları ve komut bedelleri (para yutakları).
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+#  Canlı config.yml'deki AYNI bölümlere ekleyin; diğer kayıtlar olduğu gibi kalır.
+#  Canlı sethome-multiple: default: 3, guardian: 5, champion: 10, warlord: 20 (guardian, champion, warlord korunur).
+#  S40: default: 3 → 2 (DEĞİŞTİRİN). essentials.sethome.multiple izni olan
+#  herkes için taban budur; Çakıl sınırı (2) ancak böyle etkili olur. Mevcut fazla ev
+#  silinmez, yalnızca yenisi kurulamaz. Geri almak: kararlar.S40_ev_varsayilan: null.
+sethome-multiple:
+  default: 2
+  cag1: 2
+  cag2: 3
+  cag3: 4
+  cag4: 5
+  cag5: 6
+  cag6: 8
+
+# Komut bedelleri: oran × W(3) = oran × 3604 ⛃ (denge.yml → yutaklar.essentials.komut_oran).
+# Essentials command-costs grup bazlı değildir; tek fiyat referans çağa göre ayarlandı.
+# Muafiyet: essentials.nocommandcost.<komut>. Canlıda command-costs boş.
+command-costs:
+  home: 20
+  tpa: 35
+  tpahere: 35
+  back: 35
+  warp: 20
+  pay: 20
+  repair: 360
+  repair-all: 1100
+  feed: 70
+  heal: 360
+  hat: 35
+  enderchest: 35
+  ptime: 20
+
+# S44: min-money: -10000 → 0 (DEĞİŞTİRİN). essentials.eco.loan izni olan oyuncu
+# eksi bakiyeye inerek para basabiliyordu; 0 borçlanmayı tümüyle kapatır. Geri almak:
+# kararlar.S44_essentials_min_para: null (canlı değer kalır).
+min-money: 0

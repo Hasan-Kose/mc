@@ -1,0 +1,27 @@
+menu_title: '&f七七七七七七七七七七七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'phead':
+    material: head-%notbounties_top_1_current_name%
+    model_data: 1
+    slot: 31
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#77655d☠ &#bda08e&lᴇɴ çᴏᴋ ᴀʀᴀɴᴀɴ &#77655d☠'
+    lore:
+      - '&r&8· &7Kelle ödülünü almak için bu'
+      - '&r&8· &7oyuncuyu öldürmeniz gerekir.'
+      - ' '
+      - '&r&8▸ &7İsim &8› &#b59b8b%notbounties_top_1_current_name%&7.'
+      - '&r&8▸ &7Ödül &8› &#FF77FF%notbounties_top_1_current_formatted% &#FFC94D⛃ &fakçe&7.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKelle ödüllerini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[player] notbounties:bounty"

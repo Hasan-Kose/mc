@@ -1,0 +1,4 @@
+prefix: "<gray>[<gold>DungeonDoors<gray>] "
+reload-success: "<prefix><green>Eklenti başarıyla yeniden yüklendi!"
+no-permission: "<prefix><red>Bu komutu kullanma yetkin yok."
+mob-kill-progress: "<gold><kills>/<required> <yellow>yaratık öldürüldü <gray>(kalan: <remaining>)"

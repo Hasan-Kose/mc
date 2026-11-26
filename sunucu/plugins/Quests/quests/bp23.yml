@@ -1,0 +1,31 @@
+tasks:
+  milk:
+    type: "milking"
+    amount: 20
+    mob: "COW"
+display:
+  name: "&#33EEBB&lGörev 23"
+  lore-normal:
+    - "&r&8· &7Görevleri sırayla bitirerek Battlepass"
+    - "&r&8· &7kademelerinin kilidini teker teker açın."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF20 &finek sağın."
+    - "&r&8▸ &7Ödül &8› &fBattlepass &#FF77FF23&f. kademesi."
+    - "&r&8▸ &7Sonraki &8› &fGörev &#FF77FF24 &fkilidi açılır."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:bp23_task:milk_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:bp23_task:milk_goal}_fullbar:&f% &#FF77FF{milk:progress}&7/&#FF77FF20 &fsağıldı."
+  type: "BOOK"
+rewards:
+  - "lp user {player} permission set battlepass.quest.23 false"
+  - "lp user {player} permission set battlepass.tier.23 true"
+  - "lp user {player} permission set battlepass.quest.24 true"
+progress-placeholders:
+  '*': "&#FF77FF{milk:progress}&7/&#FF77FF20 &fsağıldı"
+options:
+  category: "battlepass"
+  requires:
+    - "bp22"
+  repeatable: false

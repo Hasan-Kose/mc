@@ -1,0 +1,88 @@
+#Turkish Language default "config.yml" translated by Over_Brave
+#Replace the original "config.yml" to use!
+
+LightUpdate:
+  Period: 10
+Database:
+  Type: SQLITE
+  MYSQL:
+    Host: localhost
+    Port: 3306
+    Database: InteractionVisualizer
+    Username: mysql
+    Password: "DEGISTIR"
+Messages:
+  NoPermission: '&fBunun için yetkiniz yok. &8(&#FF5C5C✘&8)'
+  Reload: '&fInteractionVisualizer yapılandırması yeniden yüklendi. &8(&#5CFF8A✔&8)'
+  Toggle:
+    Usage: '&7Doğru kullanım &8› &#33EEBB/interactionvisualizer toggle <itemstand/itemdrop/hologram>&f. &8(&#FFA94D⚠&8)'
+    Modes: '&7Açıp kapatabileceğiniz görünümler &8› &#33EEBBitemstand&f, &#33EEBBitemdrop&f, &#33EEBBhologram&f. &8(&#5CC8FFℹ&8)'
+    Console: '&fLütfen bir oyuncu adı girin &8› &#33EEBB/interactionvisualizer toggle <mod> [oyuncu]&f. &8(&#FFA94D⚠&8)'
+    ToggleOn: '&#33EEBB%s &fgörünümü açıldı. &8(&#5CFF8A✔&8)'
+    ToggleOff: '&#33EEBB%s &fgörünümü kapatıldı. &8(&#FF5C5C✘&8)'
+    PlayerNotFound: '&fBelirtilen oyuncu şu anda çevrim içi değil. &8(&#FF5C5C✘&8)'
+GarbageCollector:
+  Period: 600
+TileEntityUpdate:
+  ChunksPerTick: 4
+  LoadTileEntitiesAsync: true
+Blocks:
+  Anvil:
+    Enabled: true
+  Beacon:
+    Enabled: true
+    CheckingPeriod: 20
+  BlastFurnace:
+    Enabled: true
+    CheckingPeriod: 20
+  BrewingStand:
+    Enabled: true
+    CheckingPeriod: 20
+  CartographyTable:
+    Enabled: true
+  Chest:
+    Enabled: true
+  CraftingTable:
+    Enabled: true
+  DoubleChest:
+    Enabled: true
+  EnchantmentTable:
+    Enabled: true
+  EnderChest:
+    Enabled: true
+  Furnace:
+    Enabled: true
+    CheckingPeriod: 20
+  Grindstone:
+    Enabled: true
+  JukeBox:
+    Enabled: true
+    CheckingPeriod: 20
+  Loom:
+    Enabled: true
+  NoteBlock:
+    Enabled: true
+  SmithingTable:
+    Enabled: true
+  Smoker:
+    Enabled: true
+    CheckingPeriod: 20
+  Stonecutter:
+    Enabled: true
+  ShulkerBox:
+    Enabled: true
+Entities:
+  Villager:
+    Enabled: true
+Modules:
+  ItemStand:
+    Enabled: true
+  ItemDrop:
+    Enabled: true
+  Hologram:
+    Enabled: true
+Settings:
+  UseHandSwingAnimation: true
+Options:
+  Updater: true
+  DownloadLanguageFiles: true

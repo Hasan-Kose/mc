@@ -1,0 +1,75 @@
+# xApocalypse v1.7.1 - Localization File
+# SUPPORTS BOTH FORMATS:
+# - MiniMessage: <gradient:red:blue>Text</gradient>, <rainbow>Text</rainbow>, <#FF5555>Hex</#FF5555>
+# - Legacy: &a, &b, &l, &n, §c, etc.
+# Use {0}, {1} for placeholders
+# Hard Survival: Small Caps, piksel simetrisi ve sunucu renk paletiyle düzenlendi.
+
+# General Messages
+prefix: "<dark_gray>[<gradient:#FF6B6B:#FFA94D><bold>ᴋᴀɴʟı ᴀʏ</bold></gradient><dark_gray>]<reset>"
+reload-success: "<white>Yapılandırma ve dil dosyaları yeniden yüklendi. <dark_gray>(<#5CFF8A>✔<dark_gray>)"
+reload-error: "<white>Yeniden yükleme sırasında hata oluştu: <#FF5C5C>{0}<white>. <dark_gray>(<#FF5C5C>✘<dark_gray>)"
+no-permission: "<white>Bu komutu kullanmak için yetkiniz yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)"
+player-not-found: "<#33EEBB>{0} <white>adlı oyuncu bulunamadı. <dark_gray>(<#FF5C5C>✘<dark_gray>)"
+
+# Commands
+commands:
+  unknown: "<white>Bilinmeyen alt komut: <#FF5C5C>{0}<white>. Yardım için <#33EEBB>/xa help <white>yazın. <dark_gray>(<#FF5C5C>✘<dark_gray>)"
+  help:
+    title: "<dark_gray><st>          </st> <#FF6B6B>❖ <gradient:#FF6B6B:#FFA94D><bold>ᴋᴀɴʟı ᴀʏ ʀᴇʜʙᴇʀɪ</bold></gradient> <#FFA94D>❖ <dark_gray><st>          </st>"
+    author: "<dark_gray>▸ <gray>Geliştirici <dark_gray>› <white>xDele1ed <dark_gray>(<gray>v1.7.1<dark_gray>)."
+    help: "<dark_gray>▸ <#33EEBB>/xa help <dark_gray>› <white>Komut listesini ve açıklamalarını gösterir."
+    spawn: "<dark_gray>▸ <#33EEBB>/xa spawn <gray><tür|horde> [adet] [çap] <dark_gray>› <white>Zombi veya sürü çağırır."
+    item: "<dark_gray>▸ <#33EEBB>/xa item <gray><eşya> [oyuncu] [adet] <dark_gray>› <white>Oyuncuya özel eşya verir."
+    forcebloodmoon: "<dark_gray>▸ <#33EEBB>/xa fbm <gray>[dakika] <dark_gray>› <#FF6B6B>☠ ᴋᴀɴʟı ᴀʏ <white>felaketini hemen başlatır."
+    stopbloodmoon: "<dark_gray>▸ <#33EEBB>/xa sbm <dark_gray>› <white>Devam eden <#FF6B6B>☠ ᴋᴀɴʟı ᴀʏ <white>felaketini sonlandırır."
+    reload: "<dark_gray>▸ <#33EEBB>/xa reload <dark_gray>› <white>Yapılandırma ve dil dosyalarını yeniler."
+    footer: "<dark_gray>· <gray>Komutları <#33EEBB>/xa<gray>, <#33EEBB>/xapocalypse <gray>ve <#33EEBB>/zombie <gray>ile kullanabilirsiniz."
+
+  item:
+    usage: "<white>Doğru kullanım: <#33EEBB>/xa item <gray><eşya> [oyuncu] [adet]<white>. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)"
+    unknown: "<white>Böyle bir özel eşya bulunamadı: <#FF5C5C>{0}<white>. <dark_gray>(<#FF5C5C>✘<dark_gray>)"
+    received: "<#FFD27A>⚗ {0} <white>eşyası envanterinize eklendi. <dark_gray>(<#5CFF8A>✔<dark_gray>)"
+    given: "<#33EEBB>{0} <white>adlı oyuncuya <#FFD27A>⚗ {1} <white>eşyası verildi. <dark_gray>(<#5CFF8A>✔<dark_gray>)"
+
+# Blood Moon
+bloodmoon:
+  force-start: "<#FF6B6B>☠ <gradient:#FF6B6B:#FFA94D><bold>ᴋᴀɴʟı ᴀʏ</bold></gradient> <white>yetkili tarafından başlatıldı. <dark_gray>(<#FFA94D>⚠<dark_gray>)"
+  force-time-set: "<gray>Felaketin hemen başlaması için vakit geceye alındı. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)"
+  natural-start: "<#FF6B6B>☠ <gradient:#FF6B6B:#FFA94D><bold>ᴋᴀɴʟı ᴀʏ ʏüᴋsᴇʟɪʏᴏʀ!</bold></gradient> <white>Savunmaya geçin. <dark_gray>(<#FFA94D>⚠<dark_gray>)"
+  sleep-blocked: "<#FF6B6B>☠ ᴋᴀɴʟı ᴀʏ <white>gökyüzündeyken uyuyamazsınız. <dark_gray>(<#FF5C5C>✘<dark_gray>)"
+  # Countdown warnings (broadcast at dawn on each of the last 'days-before' days — see config.yml).
+  # Add/edit a numbered list per remaining-day count; 'generic' ({0} = days left) is used when no
+  # exact match exists (e.g. days-before > 3).
+  warning:
+    days:
+      "3":
+        - "<dark_gray>· <gray>Havada tekinsiz, karanlık bir ağırlık hissediliyor."
+        - "<dark_gray>· <gray>Köylüler yaklaşan <#FF6B6B>☠ ᴋᴀɴʟı ᴀʏ <gray>felaketini konuşuyor."
+        - "<dark_gray>▸ <white>Felakete <#FFD84D>3 gün <white>kaldı; hazırlığınızı tamamlayın. <dark_gray>(<#FFA94D>⚠<dark_gray>)"
+      "2":
+        - "<dark_gray>· <gray>Geceler her geçen gün daha da karanlıklaşıyor."
+        - "<dark_gray>· <gray>Karanlıktaki yaratıklar huzursuz ve daha güçlü."
+        - "<dark_gray>▸ <#FF6B6B>☠ ᴋᴀɴʟı ᴀʏ <#FFD84D>2 gün <white>sonra gökyüzüne doğacak. <dark_gray>(<#FFA94D>⚠<dark_gray>)"
+      "1":
+        - "<dark_gray>· <gray>Bu size yapılan son uyarı; vakit hızla daralıyor."
+        - "<dark_gray>· <gray>Silahlarınızı bileyin ve sığınaklarınızı güçlendirin."
+        - "<dark_gray>· <gray>Sabaha sağ çıkmak istiyorsanız savunmada kalın."
+        - "<dark_gray>▸ <#FF6B6B>☠ ᴋᴀɴʟı ᴀʏ <#FFD84D>yarın gece <white>gökyüzüne doğacak. <dark_gray>(<#FFA94D>⚠<dark_gray>)"
+    generic:
+      - "<dark_gray>▸ <#FF6B6B>☠ ᴋᴀɴʟı ᴀʏ <#FFD84D>{0} gün <white>sonra gökyüzüne doğacak. <dark_gray>(<#FFA94D>⚠<dark_gray>)"
+    title: "<#FF6B6B>❖ <gradient:#FF6B6B:#FFA94D><bold>ᴋᴀɴʟı ᴀʏ ʏᴀᴋʟᴀşıʏᴏʀ</bold></gradient> <#FFA94D>❖"
+    subtitle: "<gray>Felakete <#FFD84D>{0} gün <gray>kaldı."
+
+# Immunity System
+immunity:
+  item-name: "<#33EEBB>❖ <gradient:#33EEBB:#5CFF8A><bold>ᴢᴏᴍʙɪ ʙᴀɢıʀsᴀɢı</bold></gradient> <#5CFF8A>❖"
+  item-lore:
+    - "<dark_gray>· <gray>Tüketildiğinde <#FFD84D>10 dakika <gray>zombi gizliliği kazandırır."
+    - "<dark_gray>▸ <#FFD27A>⚗ Yan Etki <dark_gray>› <white>Azami can <#FF77FF>5 kalp <white>seviyesine düşer."
+
+  consumed: "<#FFD27A>⚗ ᴢᴏᴍʙɪ ʙᴀɢıʀsᴀɢı <white>tüketildi; <#FFD84D>10 dakika <white>gizlisiniz. <dark_gray>(<#5CFF8A>✔<dark_gray>)"
+  already-immune: "<white>Bağışıklığınız aktif; sürenin bitmesini bekleyin. <dark_gray>(<#FFD84D>⌛<dark_gray>)"
+  bossbar: "<#FFD27A>⚗ <gradient:#33EEBB:#5CFF8A><bold>ᴢᴏᴍʙɪ ʙᴀɢışıᴋʟıɢı</bold></gradient> <dark_gray>› <#FFD84D>{0}"
+  expired: "<#FFD27A>⚗ ᴢᴏᴍʙɪ ʙᴀɢıʀsᴀɢı <white>etkisi bitti; zombiler sizi görebilir. <dark_gray>(<#FFA94D>⚠<dark_gray>)"
+  health-restored: "<white>Yan etki geçti ve azami canınız normale döndü. <dark_gray>(<#5CFF8A>✔<dark_gray>)"

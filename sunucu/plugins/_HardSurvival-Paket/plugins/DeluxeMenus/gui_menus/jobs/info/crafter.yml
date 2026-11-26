@@ -1,0 +1,306 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca %math% ödeme ifadeleri yeni meslek
+# denklemine ve taban değerlerine çevrildi (J6). Tasarımla eklenen girdiler menüde gösterilmez.
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'info1':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Çubuk &8› &#FF77FF%math_2_0.04*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.01*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_0.61*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Fırlatıcı &8› &#FF77FF%math_2_1.48*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_24.25*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Nota bloğu &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Elektrikli ray &8› &#FF77FF%math_2_1.85*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.46*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_30.31*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Algılayıcı ray &8› &#FF77FF%math_2_1.85*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.46*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_30.31*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Yapışkan piston &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7TNT &8› &#FF77FF%math_2_1.48*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_24.25*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Sandık &8› &#FF77FF%math_2_0.48*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.12*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_7.88*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Çalışma masası &8› &#FF77FF%math_2_0.26*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.06*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_4.24*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Ocak &8› &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.09*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_6.06*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info2':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Merdiven &8› &#FF77FF%math_2_0.04*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.01*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_0.61*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Ray &8› &#FF77FF%math_2_0.41*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.1*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_6.67*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Müzik kutusu &8› &#FF77FF%math_2_3.7*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_60.63*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Beyaz boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Turuncu boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Eflatun boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Açık mavi boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Sarı boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Açık yeşil boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Pembe boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info3':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Gri boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Açık gri boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Camgöbeği boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Mor boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Mavi boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kahverengi boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Yeşil boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kırmızı boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Siyah boyalı cam &8› &#FF77FF%math_2_0.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.03*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.82*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kırık taş merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info4':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Akasya merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Huş merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Tuğla merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Koyu meşe merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Koyu prizmarin merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Orman ağacı merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Nether tuğlası merdiveni &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Meşe merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Prizmarin tuğlası merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Prizmarin merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info5':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Purpur merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kuvars merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kırmızı kum taşı merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kum taşı merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Ladin merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Taş tuğlası merdiven &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Büyü masası &8› &#FF77FF%math_2_11.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_2.78*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_181.89*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Fener &8› &#FF77FF%math_2_37.04*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_9.26*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_606.29*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Örs &8› &#FF77FF%math_2_7.41*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_1.85*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_121.26*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info6':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Tuzaklı sandık &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Taş basınç plakası &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Meşe basınç plakası &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Ladin basınç plakası &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Huş basınç plakası &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Orman ağacı basınç plakası &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Akasya basınç plakası &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Koyu meşe basınç plakası &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Hassas ağırlıklı basınç plakası &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info7':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Sert ağırlıklı basınç plakası &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Gün ışığı algılayıcısı &8› &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.23*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_15.16*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Huni &8› &#FF77FF%math_2_2.59*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.65*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_42.44*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Etkinleştirici ray &8› &#FF77FF%math_2_1.48*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_24.25*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Bırakıcı &8› &#FF77FF%math_2_0.74*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_12.13*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Beyaz terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Turuncu terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Eflatun terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info8':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 19
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Açık mavi terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Sarı terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Açık yeşil terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Pembe terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Gri terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Açık gri terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Camgöbeği terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Mor terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Mavi terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info9':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 20
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Kahverengi terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Yeşil terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kırmızı terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Siyah terakota &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Cam &8› &#FF77FF%math_2_0.07*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.02*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_1.21*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Balçık bloğu &8› &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.09*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_6.06*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Prizmarin &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Prizmarin tuğlası &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Koyu prizmarin &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info10':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 21
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Deniz feneri &8› &#FF77FF%math_2_3.7*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.93*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_60.63*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Meşe çit kapısı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Ladin çit kapısı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Huş çit kapısı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Orman ağacı çit kapısı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Akasya çit kapısı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Koyu meşe çit kapısı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Meşe çit &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Ladin çit &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info11':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 22
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Huş çit &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Orman ağacı çit &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Akasya çit &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Koyu meşe çit &8› &#FF77FF%math_2_0.56*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.14*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_9.09*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Meşe kapı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Ladin kapı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Huş kapı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Orman ağacı kapı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Akasya kapı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+  'info12':
+    material: CRAFTING_TABLE
+    amount: 1
+    slot: 23
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#8f96ab&lüʀᴇᴛɪᴍ'
+    lore:
+      - '&r&8· &7Bu görevi yaptığınızda kazanacağınız'
+      - '&r&8· &7akçe, puan ve XP aşağıdadır.'
+      - ' '
+      - '&r&8▸ &7Koyu meşe kapı &8› &#FF77FF%math_2_0.19*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.05*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_3.03*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Demir kapı &8› &#FF77FF%math_2_2.96*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.74*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_48.5*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kitap &8› &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.09*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_6.06*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Pusula &8› &#FF77FF%math_2_1.48*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.37*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_24.25*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Saat &8› &#FF77FF%math_2_2.59*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.65*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_42.44*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Pasta &8› &#FF77FF%math_2_2.96*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.74*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_48.5*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Yatak &8› &#FF77FF%math_2_1.11*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.28*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_18.19*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7İksir tezgâhı &8› &#FF77FF%math_2_1.04*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.26*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_16.98*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+      - '&r&8▸ &7Kazan &8› &#FF77FF%math_2_2.59*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &#FFC94D⛃ &8· &#FF77FF%math_2_0.65*(1+0.6*{jobsr_user_jlevel_crafter}/({jobsr_user_jlevel_crafter}+40))*(1-0.1*({jobsr_user_joinedjobcount}-1))% &fpuan &8· &#FF77FF%math_2_42.44*(1-0.05*({jobsr_user_joinedjobcount}-1))% &fXP&7.'
+
+
+  'back':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 40
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Bir önceki menüye dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] crafter_job"

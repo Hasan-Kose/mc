@@ -1,0 +1,33 @@
+tasks:
+  craft:
+    type: "crafting"
+    amount: 128
+    item: ARROW
+display:
+  name: "&#33EEBB&lDemirci ▪ Ok II"
+  lore-normal:
+    - "&r&8· &7Üretim masasında ürettiğiniz her"
+    - "&r&8· &7eşya ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF128 &fOk üretin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF3&f, orta zorluk seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:blacksmith45arrowx128_task:craft_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:blacksmith45arrowx128_task:craft_goal}_fullbar:&f% &#FF77FF{craft:progress}&7/&#FF77FF128 &füretildi."
+  type: "ARROW"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{craft:progress}&7/&#FF77FF128 &füretildi"
+options:
+  category: "blacksmith"
+  requires:
+    - "blacksmith44arrowx64"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 45

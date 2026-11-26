@@ -1,0 +1,37 @@
+Command:
+  Argument:
+    Name:
+      Level: seviye
+      Slot: yuva
+  List:
+    Desc: Özel büyülerin listesi.
+    DoneOthers: <gray><soft_yellow>%player_name%</soft_yellow> için büyüler arayüzü açıldı.</gray>
+  Enchant:
+    Desc: Belirli yuvadaki eşyayı büyüler.
+    Done:
+      Self: <gray><soft_yellow>%item%</soft_yellow>, <soft_yellow>%enchant% %level%</soft_yellow> ile büyülendi!</gray>
+      Others: <gray><soft_yellow>%player_display_name%</soft_yellow> adlı oyuncunun <soft_yellow>%item%</soft_yellow> eşyası <soft_yellow>%enchant% %level%</soft_yellow> ile büyülendi!</gray>
+    Error:
+      NoItem: <soft_red>Büyülenecek eşya yok!</soft_red>
+  Disenchant:
+    Desc: Belirli yuvadaki eşyanın büyüsünü kaldırır.
+    Done:
+      Self: <gray><soft_yellow>%item%</soft_yellow> eşyasından <soft_yellow>%enchant%</soft_yellow> büyüsü kaldırıldı!</gray>
+      Others: <gray><soft_yellow>%player_display_name%</soft_yellow> adlı oyuncunun <soft_yellow>%item%</soft_yellow> eşyasından <soft_yellow>%enchant%</soft_yellow> büyüsü kaldırıldı!</gray>
+  Book:
+    Desc: Belirli bir büyüye sahip kitap verir.
+    Done: <gray><soft_yellow>%player_display_name%</soft_yellow> adlı oyuncuya <soft_yellow>%enchant% %level%</soft_yellow> kitabı verdin.</gray>
+  RandomBook:
+    Desc: Rastgele büyülü bir kitap verir.
+  GiveFuel:
+    Desc: Büyü yakıtı eşyası verir.
+  Syntax:
+    InvalidSlot: <gray><soft_red>%input%</soft_red> geçerli bir yuva değil!</gray>
+Charges:
+  Fuel:
+    Gave: <gray><soft_yellow>%player_name%</soft_yellow> adlı oyuncuya <soft_yellow>x%amount% %name%</soft_yellow> yakıtı verdin.</gray>
+    BadEnchantment: <gray><soft_red>%name%</soft_red> büyüsü şarj edilemez.</gray>
+Error:
+  Command:
+    Argument:
+      InvalidSlot: <gray><soft_red>%value%</soft_red> geçerli bir yuva değil!</gray>

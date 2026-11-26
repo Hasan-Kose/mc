@@ -1,0 +1,524 @@
+# HARD SURVIVAL ◆ generator.py: canlıdan türetildi; yalnızca izin reddi metni değişti (kararlar.S57_dil_kilit_mesaji, S57).
+prefix: '&r'
+player-prefix: ''
+player-suffix: ''
+unknown-number: '&f &fGeçersiz bir sayı girdiniz. &8(&#FF5C5C✘&8)'
+unknown-player: '&f{receiver} adlı oyuncu bulunamadı. &8(&#FF5C5C✘&8)'
+unknown-command: '&fKomut listesi için &#33EEBB/bounty help &fyazın. &8(&#5CC8FFℹ&8)'
+unknown-material: '&fBilinmeyen malzeme &8› &7{material}. &8(&#FF5C5C✘&8)'
+bounty-success: '&f &#33EEBB{receiver} &fiçin &#FFC94D{amount} &fkelle ödülü konuldu;
+  toplam ödül &#FFC94D{bounty} &foldu. &8(&#5CFF8A✔&8)'
+bounty-receiver: '&f &#33EEBB{player} &fbaşınıza &#FFC94D{amount} &fkelle ödülü koydu;
+  toplam ödül &#FFC94D{bounty} &foldu. &8(&#FFA94D⚠&8)'
+bounty-broadcast: '&f &#33EEBB{player}&f, &#33EEBB{receiver} &fiçin &#FFC94D{amount}
+  &fkelle ödülü koydu; toplam ödül &#FFC94D{bounty}&f. &8(&#FFA94D⚠&8)'
+no-permission: '&f &fYetkiniz yok; kelle ödülü koymak &#E8834A◈ Bakır Çağı &file açılır. &8(&7⛓&8)'
+broke: '&f &fBunun için yeterli akçeniz yok. &8(&#FF5C5C✘&8)'
+claim-bounty-broadcast: '&#33EEBB{player}&f, &#33EEBB{receiver} &füzerindeki &#FFC94D{amount}
+  &fkelle ödülünü aldı. &8(&#5CFF8A✔&8)'
+no-bounty: '&f{receiver} üzerinde kelle ödülü bulunmuyor. &8(&#FF5C5C✘&8)'
+check-bounty: '&#33EEBB{receiver} &füzerinde &#FFC94D{amount} &fkelle ödülü bulunuyor.
+  &8(&#5CC8FFℹ&8)'
+list-setter: '&8▸ &#33EEBB{player} &8› &#FFC94D{amount} &7{items} &7({time}).'
+list-total: '&8▸ &#33EEBB{player} &8› &#FFC94D{amount}&f.'
+offline-bounty: '&f &#33EEBB{player}&f, siz çevrimdışıyken başınıza &#FFC94D{amount}
+  &fkelle ödülü koydu. &8(&#FFA94D⚠&8)'
+success-remove-bounty: '&f &#33EEBB{receiver} &füzerindeki kelle ödülü kaldırıldı.
+  &8(&#5CFF8A✔&8)'
+success-edit-bounty: '&f &#33EEBB{receiver} &füzerindeki kelle ödülü düzenlendi.
+  &8(&#5CFF8A✔&8)'
+no-setter: '&#33EEBB{player}&f, {receiver} için kelle ödülü koymamış. &8(&#FF5C5C✘&8)'
+repeat-command-bounty: '&fKelle ödülünü &#FFC94D{amount} &fkarşılığında satın almayı
+  onaylamak için komutu &#FFD84D30 &fsaniye içinde tekrar yazın. &8(&#FFD84D⌛&8)'
+repeat-command-immunity: '&fDokunulmazlığı &#FFC94D{amount} &fkarşılığında satın almayı
+  onaylamak için komutu &#FFD84D30 &fsaniye içinde tekrar yazın. &8(&#FFD84D⌛&8)'
+permanent-immunity: '&f &#33EEBB{player} &fkelle ödüllerine karşı kalıcı olarak dokunulmazdır.
+  &8(&#5CC8FFℹ&8)'
+scaling-immunity: '&f &#33EEBB{player}&f, &#FFC94D{amount} &faltındaki kelle ödüllerine
+  karşı dokunulmazdır. &8(&#5CC8FFℹ&8)'
+time-immunity: '&#33EEBB{player}&f, &#FFD84D{time} &fboyunca kelle ödüllerine karşı
+  dokunulmazdır. &8(&#FFD84D⌛&8)'
+buy-permanent-immunity: '&fKelle ödüllerine karşı kalıcı dokunulmazlık satın aldınız.
+  &8(&#5CFF8A✔&8)'
+buy-scaling-immunity: '&#FFC94D{amount} &faltındaki kelle ödüllerine karşı dokunulmazlık
+  satın aldınız. &8(&#5CFF8A✔&8)'
+buy-time-immunity: '&#FFD84D{time} &fboyunca kelle ödüllerine karşı dokunulmazlık
+  satın aldınız. &8(&#5CFF8A✔&8)'
+grace-period: '&#33EEBB{player} &füzerindeki kelle ödülü az önce alındı; tekrar denemek
+  için &#FFD84D{time} &fbekleyin. &8(&#FFD84D⌛&8)'
+min-bounty: '&f &fKelle ödülü en az &#FFC94D{amount} &folmalıdır. &8(&#FF5C5C✘&8)'
+max-bounty: '&fKelle ödülü en fazla &#FFC94D{amount} &folabilir. &8(&#FF5C5C✘&8)'
+already-bought-perm: '&fZaten kalıcı dokunulmazlığınız bulunuyor. &8(&#FF5C5C✘&8)'
+removed-immunity: '&fKelle ödüllerine karşı dokunulmazlığınız kaldırıldı. &8(&#5CFF8A✔&8)'
+removed-other-immunity: '&#33EEBB{receiver} &fadlı oyuncunun kelle ödüllerine karşı
+  dokunulmazlığı kaldırıldı. &8(&#5CFF8A✔&8)'
+no-immunity: '&fSatın alınmış bir dokunulmazlığınız bulunmuyor. &8(&#FF5C5C✘&8)'
+no-immunity-other: '&#33EEBB{receiver} &fadlı oyuncunun satın alınmış dokunulmazlığı
+  bulunmuyor. &8(&#FF5C5C✘&8)'
+immunity-expire: '&fKelle ödülü dokunulmazlığınızın süresi doldu. &8(&#FFA94D⚠&8)'
+expired-bounty: '&#33EEBB{player} &fiçin koyduğunuz kelle ödülünün süresi doldu; &#FFC94D{amount}
+  &fiade edildi. &8(&#5CC8FFℹ&8)'
+bounty-tracker-name: '&#33EEBB&lKelle İzleyici &8› &f{player}'
+bounty-tracker-lore:
+- ''
+- '&r&8· &7{player} adlı oyuncunun konumunu'
+- '&r&8· &7bulmak için bu pusulayı takip edin.'
+- ''
+empty-tracker-name: '&#33EEBB&lBoş Kelle İzleyici'
+empty-tracker-lore:
+- ''
+- '&r&8· &7Bir kelle ödülünü adım adım izlemek için'
+- '&r&8· &7aranıyor afişine sağ tıklayın veya pusulayı'
+- '&r&8· &7ilgili oyuncunun kafasıyla birleştirin.'
+- ''
+tracker-offline: '&7Çevrimdışı.'
+tracker-no-permission: '&fBunun için yetkiniz yok. &8(&#FF5C5C✘&8)'
+tracker-give: '&#33EEBB{receiver} &fadlı oyuncuya &#33EEBB{player} &fadlı oyuncuyu
+  izleyen bir pusula verdiniz. &8(&#5CFF8A✔&8)'
+tracker-receive: '&#33EEBB{player} &fiçin bir kelle izleyici aldınız. &8(&#5CFF8A✔&8)'
+tracker-receive-empty: '&fBoş bir kelle izleyici aldınız; bir aranıyor afişine tıklayın
+  veya oyuncu kafasıyla birleştirin. &8(&#5CC8FFℹ&8)'
+tracked-notify: '&fBir kelle avcısı tarafından izleniyorsunuz. &8(&#FFA94D⚠&8)'
+bounty-top: '&8▸ &#FF77FF#{rank} &#33EEBB{player} &8› &#FFC94D{amount}&f.'
+bounty-top-title: '&8&m               &r &#33EEBB&lKelle Ödülü Sıralaması &8&m               '
+enable-broadcast: '&fKelle ödülü duyurularını etkinleştirdiniz. &8(&#5CFF8A✔&8)'
+disable-broadcast: '&fKelle ödülü duyurularını devre dışı bıraktınız. &8(&#FFA94D⚠&8)'
+bounty-voucher-name: '&#33EEBB{player} &7Üzerinden Alınan &#FFC94D{bounty} &7Ödül'
+bounty-voucher-lore:
+- ''
+- '&r&8▸ &7Kazanan &8› &#33EEBB{receiver}&f.'
+- '&r&8· &7Bu oyuncunun kelle ödülü kuponunu'
+- '&r&8· &7bozdurmak için &#FF5C5Csağ tıklayın&7.'
+- ''
+redeem-voucher: '&#FFC94D{amount} &fdeğerindeki kelle ödülü kuponu bozduruldu. &8(&#5CFF8A✔&8)'
+big-bounty: '&fBaşınızdaki kelle ödülü oldukça yüksek bir seviyeye ulaştı. &8(&#FFA94D⚠&8)'
+whitelisted-players: '&7İzin listenizdeki oyuncular &8› &f'
+whitelist-max: '&fİzin listesindeki oyuncu sayısı sınırına ulaştınız. &8(&#FF5C5C✘&8)'
+whitelist-reset: '&f &fİzin listeniz başarıyla sıfırlandı. &8(&#5CFF8A✔&8)'
+whitelist-change: '&fİzin listeniz güncellendi. &8(&#5CFF8A✔&8)'
+whitelist-toggle: '&fListeniz izin listesi moduna alındı. &8(&#5CFF8A✔&8)'
+blacklist-toggle: '&fListeniz engel listesi moduna alındı. &8(&#FFA94D⚠&8)'
+whitelist-lore:
+- '&r&8▸ &7Durum &8› &fBu oyuncu izin listesinde. &8(&#5CFF8A✔&8)'
+- ''
+blacklist-lore:
+- '&r&8▸ &7Durum &8› &fBu oyuncu engel listesinde. &8(&#FF5C5C✘&8)'
+- ''
+whitelist-notify:
+- '&r&8▸ &fBu kelle ödülünün izin listesindesiniz. &8(&#5CFF8A✔&8)'
+- ''
+not-whitelisted:
+- '&r&8▸ &fBu kelle ödülünün bir kısmı izin listesine bağlıdır. &8(&#FFA94D⚠&8)'
+- ''
+death-tax: '&fKelle ödülü nedeniyle öldürüldünüz ve &#FF5C5C{items} &fkaybettiniz.
+  &8(&#FF5C5C✘&8)'
+max-setters: '&fBu oyuncu için kelle ödülü koyabilecek kişi sınırına ulaşıldı. &8(&#FF5C5C✘&8)'
+map-name: '&#FF5C5C&lARANIYOR &8› &f{player}'
+map-lore:
+- ''
+- '&r&8❖ &#FFC94D&lᴏᴅüʟ ᴍɪᴋᴛᴀʀı'
+- '&r&8▸ &#FFC94D{amount}&f.'
+- '&r&8❖ &#33EEBB&lᴋᴀʏıᴛ ᴛᴀʀɪʜɪ'
+- '&r&8▸ &7{time}.'
+- ''
+map-give: '&#33EEBB{receiver} &fadlı oyuncuya {player} için bir aranıyor afişi verdiniz.
+  &8(&#5CFF8A✔&8)'
+map-receive: '&#33EEBB{player} &fiçin bir aranıyor afişi aldınız. &8(&#5CFF8A✔&8)'
+admin-edit-lore:
+- '&f &fKaldırmak için &#FFD84Dsol tıklayın&7.'
+- '&f &fDüzenlemek için &#FF5C5Csağ tıklayın&7.'
+buy-back-lore:
+- '&f &#FFC94D{amount} &fkarşılığında geri almak için &#FFD84Dsol tıklayın&7.'
+murder: '&#33EEBB{player} &fadlı oyuncuyu öldürdüğünüz için kelle ödülünüz artırıldı.
+  &8(&#FFA94D⚠&8)'
+reward-head-name: '&#FF5C5C&l{player} Kafası'
+reward-head-lore:
+- ''
+- '&r&8· &7Bu kafanın üzerindeki &#FFC94D{amount}'
+- '&r&8· &7değerindeki kelle ödülünü alan avcı:'
+- '&r&8▸ &#33EEBB{killer}&f.'
+- ''
+update-stat: '&#33EEBB{player} &fiçin &#33EEBB{leaderboard_name} &fdeğeri &#FF77FF{amount}
+  &folarak ayarlandı. &8(&#5CFF8A✔&8)'
+self-set-deny: '&fKendi başınıza kelle ödülü koyamazsınız. &8(&#FF5C5C✘&8)'
+entity-remove: '&#FF77FF{amount} &fadet varlık başarıyla kaldırıldı. &8(&#5CFF8A✔&8)'
+prompt-cancel: '&fİşlemi iptal ettiniz. &8(&#FF5C5C✘&8)'
+prompt-expire: '&fİşlemin süresi doldu. &8(&#FFD84D⌛&8)'
+combat-tag: '&fSavaşa girdiniz; &#FFD84D{time} &fboyunca oyundan çıkmayın. &8(&#FFA94D⚠&8)'
+combat-safe: '&fSavaş durumu sona erdi; güvenle çıkabilirsiniz. &8(&#5CFF8A✔&8)'
+wait-command: '&fBu komutu tekrar kullanmak için &#FFD84D{time} &fbekleyin. &8(&#FFD84D⌛&8)'
+give-tracker-lore:
+- '&r&#5CFF8A➥ &fİzleyici almak için &#FFD84Dsol tıklayın&7.'
+give-poster-lore:
+- '&r&#33EEBB➥ &fAfiş almak için &#FF5C5Csağ tıklayın&7.'
+view-bounty-lore:
+- '&r&#5CC8FF➥ &fAyrıntıları görmek için &#FFD84Dbırakma tuşuna&7 basın.'
+remove-bounty-lore:
+- '&f &fKaldırmak için &#FFD84Dsol tıklayın&7.'
+edit-bounty-lore:
+- '&f &fDüzenlemek için &#FF5C5Csağ tıklayın&7.'
+no-empty-tracker: '&fElinizde boş bir kelle izleyici bulunmuyor. &8(&#FF5C5C✘&8)'
+stolen-bounty: '&#33EEBB{player} &fadlı oyuncunun koyduğu &#FFC94D{amount} &fkelle
+  ödülünü çaldınız. &8(&#5CFF8A✔&8)'
+stolen-bounty-broadcast: '&#33EEBB{receiver}&f, &#33EEBB{player} &fadlı oyuncunun
+  koyduğu &#FFC94D{amount} &fkelle ödülünü çaldı; yeni ödül &#FFC94D{bounty}&f. &8(&#FFA94D⚠&8)'
+challenge-completion: '&fBir görevi tamamladınız; görmek için &#33EEBB/bounty challenges
+  &fyazın. &8(&#5CFF8A✔&8)'
+challenge-gui-claim: '&r&#5CFF8A➥ &fÖdülünüzü almak için &#FFD84Dsol tıklayın&7.'
+challenge-claim-deny: '&fBu görevin ödülünü alamazsınız. &8(&#FF5C5C✘&8)'
+trickle-bounty: '&#33EEBB{player} &füzerindeki kelle ödülünün &#FFC94D{amount} &fkadarı
+  size aktarıldı. &8(&#5CFF8A✔&8)'
+natural-death: '&fÖldüğünüz için kelle ödülünüzün &#FFC94D{amount} &fkadarı silindi.
+  &8(&#FFA94D⚠&8)'
+bedrock-open-gui: '&fMenü penceresi açılıyor… &8(&#FFD84D⌛&8)'
+paused: '&fNotBounties duraklatıldı; etkinleştirmek için &#33EEBB/bounty unpause &fyazın.
+  &8(&#FFA94D⚠&8)'
+bounty-set-cooldown: '&fYeni bir kelle ödülü koymak için &#FFD84D{time} &fbekleyin.
+  &8(&#FFD84D⌛&8)'
+update-notification: |-
+  &fYeni bir güncelleme mevcut; mevcut sürüm &#FF77FF{current}&f, son sürüm &#5CFF8A{latest}&f. &8(&#5CC8FFℹ&8)
+  &7İndirme bağlantısı &8› &fhttps://www.spigotmc.org/resources/104484/.
+skip-update: '&fBu güncellemeyi atlamak için &#FFD84Dsol tıklayın&7.'
+disable-update-notification: '&7Bu bildirimi kapatmak için &#FFD84Dsol tıklayın&7.'
+edit-bounty-clickable: '&f &#33EEBB{receiver} &füzerindeki kelle ödülünü düzenlemek
+  için &#FFD84Dburaya tıklayın &fve miktarı yazın &7(ör. 10, -500, 10k).'
+edit-setter-clickable: '&#33EEBB{player} &fadlı oyuncunun &#33EEBB{receiver} &fiçin
+  koyduğu miktarı düzenlemek için &#FFD84Dbu mesaja tıklayın &fve miktarı yazın &7(ör.
+  10, -500, 10k).'
+deny-entry: '&fBaşınızda kelle ödülü varken bu bölgeye giremezsiniz. &8(&#FF5C5C✘&8)'
+deny-exit: '&fBaşınızda kelle ödülü varken bu bölgeden çıkamazsınız. &8(&#FF5C5C✘&8)'
+blocked-bounty-command: '&fBaşınızda kelle ödülü varken bu komutu kullanamazsınız
+  &7(/bounty). &8(&#FF5C5C✘&8)'
+bounty-stat:
+  all:
+    name: Tüm Zamanlar
+    long: '&7Tüm zamanlardaki kelle ödülünüz &8› &#FFC94D{amount}&f.'
+    short: '&7Tüm zamanlar &8› &#FFC94D{amount}&f.'
+  kills:
+    name: Kelle Avları
+    long: '&fBaşında ödül olan &#FF77FF{amount} &foyuncu öldürdünüz.'
+    short: '&7Kelle avı &8› &#FF77FF{amount}&f.'
+  claimed:
+    name: Alınan Ödüller
+    long: '&fKelle ödüllerinden toplam &#FFC94D{amount} &fkazandınız.'
+    short: '&7Alınan ödül &8› &#FFC94D{amount}&f.'
+  deaths:
+    name: Ödüllü Ölümler
+    long: '&fBaşınızda ödül varken &#FF77FF{amount} &fkez öldünüz.'
+    short: '&7Ödüllü ölüm &8› &#FF77FF{amount}&f.'
+  set:
+    name: Konulan Ödüller
+    long: '&fToplam &#FF77FF{amount} &fadet kelle ödülü koydunuz.'
+    short: '&7Konulan ödül &8› &#FF77FF{amount}&f.'
+  immunity:
+    name: Dokunulmazlık
+    long: '&fDokunulmazlığa toplam &#FFC94D{amount} &fharcadınız.'
+    short: '&7Dokunulmazlık &8› &#FFC94D{amount}&f.'
+  current:
+    name: Güncel
+help:
+  title: '&8&m                     &r &#33EEBB&lNotBounties &8&m                     '
+  footer: '&8&m          {prev}&8&m             &7[{page}]&8&m             {next}&8&m          '
+  next-page: '&7Sonraki Sayfa'
+  next-text: '&#5CFF8A&l⋙⋙⋙'
+  next-deny: '&8&m     '
+  previous-page: '&7Önceki Sayfa'
+  prev-text: '&#5CFF8A&l⋘⋘⋘'
+  prev-deny: '&8&m     '
+  basic:
+  - '&8▸ &7Güncel kelle ödülü vergisi &8› &#FF77FF%{tax}&f.'
+  - '&8▸ &7Güncel izin listesi ücreti &8› &fOyuncu başına &#FFC94D{whitelist_cost}&f.'
+  - '&8▸ &#33EEBB/bounty help &8› &fBu yardım mesajını gösterir.'
+  - '&8▸ &#33EEBB/bounty tutorial &8› &fYazılı rehberi gösterir.'
+  - '&8▸ &#33EEBB/bounty bdc &8› &fKelle ödülü duyurularını açar veya kapatır.'
+  view:
+  - '&8▸ &#33EEBB/bounty check (oyuncu) <list> &8› &fBir kelle ödülünü kontrol eder.'
+  - '&8▸ &#33EEBB/bounty list &8› &fTüm kelle ödüllerini listeler.'
+  - '&8▸ &#33EEBB/bounty &8› &fKelle ödülü menüsünü açar.'
+  stats:
+  - '&8▸ &#33EEBB/bounty top (all/kills/claimed/deaths/set/immunity) <list> &8› &fİlk
+    10 oyuncuyu listeler.'
+  - '&8▸ &#33EEBB/bounty stat (all/kills/claimed/deaths/set/immunity) &8› &fKelle
+    ödülü istatistiklerinizi gösterir.'
+  - '&8▸ &#33EEBB/bounty stat (all/kills/claimed/deaths/set/immunity) (oyuncu) &8›
+    &fOyuncunun istatistiklerini gösterir.'
+  set:
+  - '&8▸ &#33EEBB/bounty (oyuncu) (miktar) <izinli oyuncular> &8› &fOyuncunun başına
+    kelle ödülü koyar.'
+  - '&8▸ &#33EEBB/bounty (oyuncu) (malzeme):(miktar),... <izinli oyuncular> &8› &fEşyalardan
+    oluşan kelle ödülü koyar.'
+  - '&8▸ &#33EEBB/bounty set <offline> &8› &fKelle ödülü koyma menüsünü açar.'
+  whitelist:
+  - '&8▸ &#33EEBB/bounty whitelist (add/remove/set) (oyuncular) &8› &fÖdülü alabilecek
+    oyuncuları değiştirir.'
+  - '&8▸ &#33EEBB/bounty whitelist <offline> &8› &fİzin listesi menüsünü açar.'
+  - '&8▸ &#33EEBB/bounty whitelist reset &8› &fİzin listenizi sıfırlar.'
+  - '&8▸ &#33EEBB/bounty whitelist view &8› &fİzin listenizdeki oyuncuları sohbette
+    gösterir.'
+  blacklist:
+  - '&8▸ &#33EEBB/bounty whitelist toggle &8› &fİzin listenizi engel listesine veya
+    tersine çevirir.'
+  buy-own:
+  - '&8▸ &#33EEBB/bounty buy &8› &fKendi kelle ödülünüzü &#FF77FF{buy_back_interest}
+    &fkatı fiyata satın alır.'
+  buy-immunity:
+    permanent:
+    - '&8▸ &#33EEBB/bounty immunity &8› &#FFC94D{permanent_cost} &fkarşılığında kalıcı
+      dokunulmazlık satın alır.'
+    scaling:
+    - '&8▸ &#33EEBB/bounty immunity (fiyat) &8› &fTutarın &#FF77FF{scaling_ratio}
+      &fkatına kadar dokunulmazlık satın alır.'
+    time:
+    - '&8▸ &#33EEBB/bounty immunity (fiyat) &8› &fFiyat × &#FFD84D{time_immunity}
+      &fsüresince dokunulmazlık satın alır.'
+  remove-immunity:
+  - '&8▸ &#33EEBB/bounty immunity remove &8› &fSatın aldığınız dokunulmazlığı kaldırır.'
+  remove-set:
+  - '&8▸ &#33EEBB/bounty remove (oyuncu) &8› &fOyuncunun başına koyduğunuz kelle ödüllerini
+    kaldırır.'
+  poster-own:
+  - '&8▸ &#33EEBB/bounty poster (oyuncu) &8› &fOyuncunun kelle ödülü için size bir
+    aranıyor afişi verir.'
+  poster-other:
+  - '&8▸ &#33EEBB/bounty poster (oyuncu) (alıcı) &8› &fAlıcıya oyuncunun aranıyor
+    afişini verir.'
+  tracker-own:
+  - '&8▸ &#33EEBB/bounty tracker (oyuncu) &8› &fBaşında ödül olan oyuncuyu izleyen
+    bir pusula verir.'
+  tracker-other:
+  - '&8▸ &#33EEBB/bounty tracker (oyuncu) (alıcı) &8› &fAlıcıya ödüllü oyuncuyu izleyen
+    bir pusula verir.'
+  challenges:
+  - '&8▸ &#33EEBB/bounty challenges &8› &fGörevler menüsünü açar.'
+  - '&8▸ &#33EEBB/bounty challenges claim <görev no> &8› &fBir görevin ödülünü teslim
+    alır.'
+  - '&8▸ &#33EEBB/bounty challenges check <görev no> &8› &fGörev bilgisini sohbette
+    gösterir.'
+  admin:
+  - '&8▸ &#33EEBB/bounty immunity remove (oyuncu) &8› &fOyuncunun satın aldığı dokunulmazlığı
+    kaldırır.'
+  - '&8▸ &#33EEBB/bounty remove (oyuncu) &8› &fOyuncunun üzerindeki tüm kelle ödüllerini
+    kaldırır.'
+  - '&8▸ &#33EEBB/bounty remove (oyuncu) from (koyan) &8› &fOyuncunun üzerindeki belirli
+    bir ödülü kaldırır.'
+  - '&8▸ &#33EEBB/bounty edit (oyuncu) (miktar) &8› &fOyuncunun toplam kelle ödülünü
+    düzenler.'
+  - '&8▸ &#33EEBB/bounty edit (oyuncu) from (koyan) (miktar) &8› &fBelirli bir kelle
+    ödülünü düzenler.'
+  - '&8▸ &#33EEBB/bounty stat (tür) (oyuncu) edit (değişim) &8› &fOyuncunun istatistik
+    değerini düzenler.'
+  - '&8▸ &#33EEBB/bounty stat (tür) (oyuncu) setValue (değer) &8› &fOyuncunun istatistik
+    değerini ayarlar.'
+  - '&8▸ &#33EEBB/bounty board <sıra> &8› &fGüncel kelle ödülleri için bir pano oluşturur.'
+  - '&8▸ &#33EEBB/bounty board clear &8› &fTüm kelle ödülü panolarını kaldırır.'
+  - '&8▸ &#33EEBB/bounty board remove &8› &fBelirli bir kelle ödülü panosunu kaldırır.'
+  - '&8▸ &#33EEBB/bounty cleanEntities <yarıçap> &8› &fKalıcı kelle ödülü varlıklarını
+    kaldırır.'
+  - '&8▸ &#33EEBB/bounty reload &8› &fEklentiyi yeniden yükler.'
+  - '&8▸ &#33EEBB/bounty debug &8› &fHata ayıklama bilgisini gösterir.'
+  - '&8▸ &#33EEBB/bounty pause/unpause &8› &fGörüntüleme dışındaki tüm özellikleri
+    duraklatır.'
+  - '&8▸ &#33EEBB/bountyadmin (oyuncu) <komut> &8› &fBir oyuncu adına kelle ödülü
+    komutu çalıştırır.'
+  immune:
+  - '&8▸ &fBaşınıza kelle ödülü konulmasına karşı dokunulmazsınız. &8(&#5CC8FFℹ&8)'
+  hunt-start:
+  - '&8▸ &#33EEBB/bounty hunt &8› &fKelle avı menüsünü açar.'
+  - '&8▸ &#33EEBB/bounty hunt (oyuncu) (süre) &8› &fBir oyuncu için kelle avı başlatır.'
+  hunt-participate:
+  - '&8▸ &#33EEBB/bounty hunt join (oyuncu) &8› &fBir oyuncu için kelle avına katılır.'
+  - '&8▸ &#33EEBB/bounty hunt leave (oyuncu) &8› &fBir oyuncu için kelle avından ayrılır.'
+  - '&8▸ &#33EEBB/bounty hunt list &8› &fEtkin tüm kelle avlarını listeler.'
+  sort:
+  - '&8▸ &#33EEBB/bounty sort (menü türü) <#> &8› &fMenülerin sıralama türünü değiştirir.'
+  tracker-exempt:
+  - '&8▸ &#33EEBB/bounty tracker exempt &8› &fSizi izlenmekten muaf tutar.'
+tutorial:
+  run-command-hover: '&#FFD84DKomutu Çalıştır'
+  suggest-command-hover: '&#FFD84DKomutu Yaz'
+  next-page-hover: '&7Sonraki Sayfa'
+  previous-page-hover: '&7Önceki Sayfa'
+  broadcast:
+  - '&8❖ &#33EEBB&lᴋᴇʟʟᴇ öᴅüʟü ᴅᴜʏᴜʀᴜʟᴀʀı'
+  - '&7Konulan ve alınan her kelle ödülü için bildirim almak.'
+  - '&7bazen yorucu olabilir; sizi ilgilendirmeyen kelle ödülü.'
+  - '&7mesajlarını &#33EEBB{run_command=/bounty bdc}&7 komutuyla kapatabilirsiniz.'
+  bounty-information:
+  - '&8❖ &#33EEBB&lᴋᴇʟʟᴇ öᴅüʟü ʙɪʟɢɪsɪ'
+  - '&7Kelle ödüllerini görmek için menüyü &#33EEBB{run_command=/bounty}&7 ile açın.'
+  - '&7Sohbette görmek için &#33EEBB{run_command=/bounty list}&7 yazın; bir kelle
+    ödülü.'
+  - '&7hakkında daha fazla bilgi için şu komutu kullanabilirsiniz:'
+  - '&#33EEBB{suggest_command=/bounty check (player)}&7. Bu komut, ilgili oyuncunun.'
+  - '&7başına kelle ödülü koyan tüm oyuncuları listeler.'
+  bounty-statistics:
+  - '&8❖ &#33EEBB&lᴋᴇʟʟᴇ öᴅüʟü ɪsᴛᴀᴛɪsᴛɪᴋʟᴇʀɪ'
+  - '&7Kelle ödülü sıralamaları için çeşitli istatistikler.'
+  - '&7kaydedilir; sunucuda tutulan başlıca değerler şunlardır:'
+  - '&8▸ &fBiriken toplam kelle ödülü &7(All).'
+  - '&8▸ &fTamamlanan kelle avları &7(Kills).'
+  - '&8▸ &fKelle ödüllerinden kazanılan tutar &7(Claimed).'
+  - '&8▸ &fBaşınızda ödül varken gerçekleşen ölümler &7(Deaths).'
+  - '&8▸ &fGüncel dokunulmazlık harcaması &7(Immunity).'
+  - '&7Değerlerinizi &#33EEBB{suggest_command=/bounty stat (keyword)}&7 ile görebilirsiniz.'
+  - '&7Anahtar kelimeler parantez içindedir; sıralama menüsünü açmak.'
+  - '&7için &#33EEBB{suggest_command=/bounty top (keyword)}&7 yazın veya komutun sonuna.'
+  - '&7"list" ekleyerek sıralamayı doğrudan sohbette görüntüleyin.'
+  bounty-whitelist:
+  - '&8❖ &#33EEBB&lᴋᴇʟʟᴇ öᴅüʟü ɪᴢɪɴ ʟɪsᴛᴇsɪ'
+  - '&7Koyduğunuz bir kelle ödülü için izin listenize en fazla &#FF77FF10 &7oyuncu.'
+  - '&7seçebilirsiniz; listenizdeki her ek oyuncu, kelle ödüllerinin.'
+  - '&7maliyetini &#FFC94D{whitelist_cost} &7artırır ve izin listesi menüsünü.'
+  - '&#33EEBB{run_command=/bounty whitelist}&7 ile açabilirsiniz; listenizi düzenlemek
+    için.'
+  - '&#33EEBB{run_command=/bounty whitelist (add/remove/set) (whitelisted players)}&7
+    yazın.'
+  - '&7Gerekirse birden çok oyuncuyu aralarında boşluk bırakarak.'
+  - '&7yazabilirsiniz; listenizdeki oyuncuları sohbette görmek için.'
+  - '&#33EEBB{run_command=/bounty whitelist view}&7 yazın veya listenizi temizlemek
+    için.'
+  - '&#33EEBB{run_command=/bounty whitelist reset}&7 komutunu kullanabilirsiniz.'
+  variable-whitelist:
+  - '&8❖ &#33EEBB&lᴅᴇɢɪşᴋᴇɴ ɪᴢɪɴ ʟɪsᴛᴇsɪ'
+  - '&7Birkaç oyuncuyu eklemeyi unutursanız endişelenmeyin.'
+  - '&7İzin listenizi sonradan değiştirebilirsiniz; koyduğunuz tüm.'
+  - '&7kelle ödüllerinin izin listesi de buna göre güncellenir.'
+  fixed-whitelist:
+  - '&8❖ &#33EEBB&lsᴀʙɪᴛ ɪᴢɪɴ ʟɪsᴛᴇsɪ'
+  - '&7Kelle ödülü koymadan önce izin listenizi ayarlamalısınız.'
+  - '&7Kelle ödülü konulduktan sonra listenizi değiştirmeniz.'
+  - '&7önceden koyduğunuz kelle ödüllerini etkilemez.'
+  bounty-set:
+  - '&8❖ &#33EEBB&lᴋᴇʟʟᴇ öᴅüʟü ᴋᴏʏᴍᴀ'
+  - '&7Kelle ödülü koymak oldukça basittir; yalnızca iki bilgi gerekir:'
+  - '&7hedefinizin adı ve ödül tutarı; kelle ödülünü menüden.'
+  - '&#33EEBB{run_command=/bounty set}&7 veya &#33EEBB{suggest_command=/bounty (player)}&7
+    ile koyabilirsiniz.'
+  - '&7Kelle ödüllerinde &#FF77FF%{tax} &7oranında vergi uygulanır ve maliyeti.'
+  - '&7menüde önceden görebilirsiniz; doğrudan komutla ödül koymak için.'
+  - '&#33EEBB{suggest_command=/bounty (player) (amount)}&7 yazın ve onay menüsünü.'
+  - '&7atlamak isterseniz komutun sonuna &f--confirm &7ekleyin.'
+  bounty-buy:
+  - '&8❖ &#33EEBB&lᴋᴇʟʟᴇ öᴅüʟüɴü sᴀᴛıɴ ᴀʟᴍᴀ'
+  - '&7Başınıza konulan kelle ödülünü kaldırmak mı istiyorsunuz?'
+  - '&7Kendi ödülünüzü, tutarın &#FF77FF%{buy_back_interest} &7karşılığında geri alabilirsiniz.'
+  - '&7Satın almak için menüde kendi kelle ödülünüze sol tıklayın.'
+  - '&7veya doğrudan &#33EEBB{run_command=/bounty buy}&7 komutunu kullanın.'
+  immunity-general:
+  - '&8❖ &#33EEBB&lᴅᴏᴋᴜɴᴜʟᴍᴀᴢʟıᴋ'
+  - '&7Kendi kelle ödülünüzü satın alırken yüksek faiz ödememek için.'
+  - '&7kelle ödüllerine karşı dokunulmazlık satın alabilirsiniz.'
+  permanent-immunity:
+  - '&8❖ &#33EEBB&lᴋᴀʟıᴄı ᴅᴏᴋᴜɴᴜʟᴍᴀᴢʟıᴋ'
+  - '&7Bu dokunulmazlık kalıcıdır ve &#FFC94D{permanent_cost} &7tutar; satın almak
+    için.'
+  - '&#33EEBB{run_command=/bounty immunity}&7 komutunu kullanabilirsiniz.'
+  scaling-immunity:
+  - '&8❖ &#33EEBB&lᴏʀᴀɴʟı ᴅᴏᴋᴜɴᴜʟᴍᴀᴢʟıᴋ'
+  - '&7Bu dokunulmazlık, harcadığınız tutarın &#FF77FF{scaling_ratio} &7katının altındaki.'
+  - '&7ödüllerden sizi korur; almak için &#33EEBB{suggest_command=/bounty immunity
+    (price)}&7 yazın.'
+  time-immunity:
+  - '&8❖ &#33EEBB&lsüʀᴇʟɪ ᴅᴏᴋᴜɴᴜʟᴍᴀᴢʟıᴋ'
+  - '&7Bu dokunulmazlık, harcadığınız tutarın &#FFD84D{time_immunity} &7ile çarpımı
+    kadar.'
+  - '&7süre boyunca sizi korur; almak için &#33EEBB{suggest_command=/bounty immunity
+    (price)}&7 yazın.'
+  remove-immunity:
+  - '&8❖ &#33EEBB&lᴅᴏᴋᴜɴᴜʟᴍᴀᴢʟıɢı ᴋᴀʟᴅıʀᴍᴀ'
+  - '&7Dokunulmazlığınızı sonlandırmak isterseniz şu komutla kaldırabilirsiniz:'
+  - '&#33EEBB{run_command=/bounty immunity remove}&7. Bu işlemde iade yapılmaz.'
+  bounty-trackers:
+  - '&8❖ &#33EEBB&lᴋᴇʟʟᴇ ɪᴢʟᴇʏɪᴄɪʟᴇʀ'
+  - '&7Hedef oyuncuları bulmak bazen zor olabilir ancak kelle.'
+  - '&7izleyici pusulası ile hedefleri kolayca takip edebilirsiniz.'
+  - '&7Bir ödül koyduktan sonra boş izleyicinin tarifi tarif kitabında.'
+  - '&7açılır; boş izleyici, belirli bir kelle ödülünü izlemek için.'
+  - '&7oyuncu kafasıyla birleştirilebilir ve izleyiciyi sıfırlamak.'
+  - '&7için su dolu bir kazana atmanız yeterlidir; böylece yeniden.'
+  - '&7kullanılabilir boş bir kelle izleyici elde edersiniz.'
+  wanted-posters:
+  - '&8❖ &#33EEBB&lᴀʀᴀɴıʏᴏʀ ᴀғɪşʟᴇʀɪ'
+  - '&7Aranıyor afişleri, koyduğunuz bir kelle ödülünü herkese.'
+  - '&7duyurmak için kullanışlıdır; boş bir harita ve başında ödül.'
+  - '&7olan oyuncunun kafasıyla bir afiş üretebilirsiniz ve hedefi.'
+  - '&7izlemek için eşya çerçevesindeki afişe boş bir izleyiciyle.'
+  - '&7sağ tıklayabilirsiniz; afişi temizlemek içinse su dolu bir.'
+  - '&7kazana atmanız yeterlidir.'
+  commands:
+  - '&8❖ &#33EEBB&lᴋᴏᴍᴜᴛʟᴀʀ'
+  - '&7Kullanabildiğiniz tüm komutları görmek için &#33EEBB{run_command=/bounty help}&7
+    yazın.'
+unknown-gui: '&fBilinmeyen arayüz &8› &7{gui}. &8(&#FF5C5C✘&8)'
+invalid-range: '&fGeçersiz aralık; geçerli değer aralığı &8› &7{range}. &8(&#FF5C5C✘&8)'
+extended-bounty-broadcast:
+- ''
+- '&8❖ &#FF5C5C&lᴀʀᴀɴıʏᴏʀ'
+- ''
+- '&8▸ &7Koyan &8› &#33EEBB{player}&f.'
+- '&8▸ &7Hedef &8› &#FF5C5C{receiver}&f.'
+- '&8▸ &7Eklenen Ödül &8› &#FFC94D{amount}&f.'
+- '&8▸ &7Toplam Ödül &8› &#FFC94D{bounty}&f.'
+new-player-immunity: '&#33EEBB{player} &fsunucuda yeni; tekrar denemek için &#FFD84D{time}
+  &fbekleyin. &8(&#FFD84D⌛&8)'
+permission-immunity: '&7{permission} &fyetkisi sayesinde kelle ödüllerine karşı dokunulmazlığınız
+  var. &8(&#5CC8FFℹ&8)'
+refund: '&f{reason} &#FFC94D{amount} &ftarafınıza iade edildi. &8(&#5CC8FFℹ&8)'
+refund-reason-expire: '&#33EEBB{player} &fiçin koyduğunuz kelle ödülünün süresi dolduğu
+  için'
+refund-reason-remove: '&#33EEBB{player} &fiçin koyduğunuz kelle ödülü kaldırıldığı
+  için'
+refund-reason-bounty-cancel: '&#33EEBB{player} &fiçin koyduğunuz kelle ödülü iptal
+  edildiği için'
+refund-reason-gui-shutdown: '&fSiz kelle ödülü eklerken sunucu kapandığı için'
+refund-reason-reward-head: '&#33EEBB{player} &füzerindeki kelle ödülü alındığı için'
+require-empty-map: '&fElinizde boş bir harita bulunmuyor. &8(&#FF5C5C✘&8)'
+any-kill-head-name: '&#FF5C5C&l{player} Kafası'
+any-kill-head-lore: []
+hunt-broadcast: '&#33EEBB{player}&f, &#33EEBB{receiver} &fiçin kelle avı başlattı;
+  kalan süre &#FFD84D{time}&f, katılmak için &#33EEBB/bounty hunt join {receiver}
+  &fyazın. &8(&#FFA94D⚠&8)'
+hunt-end: '&#33EEBB{receiver} &fiçin başlatılan kelle avı sona erdi. &8(&#5CC8FFℹ&8)'
+no-hunt-found: '&#33EEBB{player} &fiçin etkin bir kelle avı bulunamadı. &8(&#FF5C5C✘&8)'
+max-hunts-joined: '&fKatılabileceğiniz kelle avı sayısı sınırına ulaştınız. &8(&#FF5C5C✘&8)'
+max-hunts-active: '&fSunucudaki etkin kelle avı sayısı sınırına ulaşıldı. &8(&#FF5C5C✘&8)'
+minimum-duration: '&fKelle avı en az &#FFD84D{time} &fdakika sürmelidir. &8(&#FF5C5C✘&8)'
+own-hunt: '&fKendi kelle avınıza katılamazsınız. &8(&#FF5C5C✘&8)'
+extend-hunt: '&#33EEBB{player} &fiçin kelle avının süresini uzattınız. &8(&#5CFF8A✔&8)'
+hunt-join: '&#33EEBB{player} &fiçin başlatılan kelle avına katıldınız. &8(&#5CFF8A✔&8)'
+hunt-leave: '&#33EEBB{player} &fiçin başlatılan kelle avından ayrıldınız. &8(&#FFA94D⚠&8)'
+not-in-hunt: '&fBu kelle avında yer almıyorsunuz. &8(&#FF5C5C✘&8)'
+list-hunts: '&7Etkin kelle avları:'
+list-hunt-players: '&#33EEBB{player} &7için kelle avına katılan oyuncular:'
+excluded-bounty-item: '&7{material} &fmalzemesi ile kelle ödülü koyamazsınız. &8(&#FF5C5C✘&8)'
+permission-immunity-bounty: '&fYetkiniz sayesinde tüm kelle ödüllerine karşı dokunulmazsınız.
+  &8(&#5CC8FFℹ&8)'
+permission-immunity-random: '&fYetkiniz sayesinde rastgele kelle ödüllerine karşı
+  dokunulmazsınız. &8(&#5CC8FFℹ&8)'
+permission-immunity-murder: '&fYetkiniz sayesinde cinayet kelle ödüllerine karşı dokunulmazsınız.
+  &8(&#5CC8FFℹ&8)'
+permission-immunity-timed: '&fYetkiniz sayesinde süreli kelle ödüllerine karşı dokunulmazsınız.
+  &8(&#5CC8FFℹ&8)'
+sort-change: '&#33EEBB{gui} &fiçin sıralama türünüz &#33EEBB{sort_type_name} &folarak
+  değiştirildi. &8(&#5CFF8A✔&8)'
+bounty-list-title: '&8&m               &r &#33EEBB&lKelle Ödülleri &8· &7Sayfa {page}
+  &8&m               '
+sort-type:
+  bounty:
+    '0': En yeni
+    '1': En eski
+    '2': En yüksek
+    '3': En düşük
+  player:
+    '-1': Varsayılan
+    '1': En yüksek
+    '2': En düşük
+    '3': Alfabetik
+    '4': Ters alfabetik
+tracker-immune: '&#33EEBB{player} &fadlı oyuncu pusulayla izlenemez. &8(&#FF5C5C✘&8)'
+tracker-exempt-cooldown: '&fAz önce kelle ödülü koydunuz; muaf olmak için &#FFD84D{time}
+  &fbeklemelisiniz. &8(&#FFD84D⌛&8)'
+tracker-exempt-bounty: '&fİzlenmekten muaf durumdayken kelle ödülü koyamazsınız. &8(&#FF5C5C✘&8)'
+tracker-exempt-enable: '&fArtık kelle izleyicilerle izlenmekten muafsınız. &8(&#5CFF8A✔&8)'
+tracker-exempt-disable: '&fArtık kelle izleyicilerle izlenmekten muaf değilsiniz.
+  &8(&#FFA94D⚠&8)'

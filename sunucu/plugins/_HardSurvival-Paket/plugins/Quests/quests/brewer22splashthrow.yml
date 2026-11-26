@@ -1,0 +1,32 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (250 → 45 ⛃, çağ 3) değişti.
+tasks:
+  throw:
+    type: "projectilelaunching"
+    amount: 5
+    projectile: SPLASH_POTION
+display:
+  name: "&#33EEBB&lSimyacı ▪ İksir Fırlat I"
+  lore-normal:
+    - "&r&8· &7Fırlattığınız her iksir şişesi bu görevin"
+    - "&r&8· &7ilerlemesine anında eklenir ve sayılır."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF5 &fFırlatılabilir İksir fırlatın."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF3&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF45 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:brewer22splashthrow_task:throw_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:brewer22splashthrow_task:throw_goal}_fullbar:&f% &#FF77FF{throw:progress}&7/&#FF77FF5 &ffırlatıldı."
+  type: "SPLASH_POTION"
+rewards:
+  - "eco give {player} 45"
+progress-placeholders:
+  '*': "&#FF77FF{throw:progress}&7/&#FF77FF5 &ffırlatıldı"
+options:
+  category: "brewer"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 22

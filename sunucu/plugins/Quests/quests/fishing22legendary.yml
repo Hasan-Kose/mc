@@ -1,0 +1,32 @@
+tasks:
+  fish:
+    type: "evenmorefish_fishing"
+    amount: 1
+    rarity: "Legendary"
+display:
+  name: "&#33EEBB&lBalıkçılık ▪ Efsanevi Balık I"
+  lore-normal:
+    - "&r&8· &7Oltayla tuttuğunuz her uygun balık"
+    - "&r&8· &7ilerlemenize anında eklenip sayılır."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF1 &fEfsanevi Balık tutun."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF2&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF3.000 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:fishing22legendary_task:fish_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:fishing22legendary_task:fish_goal}_fullbar:&f% &#FF77FF{fish:progress}&7/&#FF77FF1 &ftutuldu."
+  type: "PLAYER_HEAD"
+  owner-base64: "ewogICJ0aW1lc3RhbXAiIDogMTY1ODUwOTg3NzYwMiwKICAicHJvZmlsZUlkIiA6ICI5NmI1MTQxZTg0NzU0MjhjOTIzMmUxYjUyMmMzZmI1NyIsCiAgInByb2ZpbGVOYW1lIiA6ICJGaXJlQjB5MiIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mODkwZjliNmU0YjJmYjkzNjJiODQ2YTA0ZTZhNTdjN2FiY2Y0NDUyNjQxOTM2YjIxY2YyZjA0YTM0YWFhZWFkIgogICAgfQogIH0KfQ=="
+rewards:
+  - "eco give {player} 3000"
+progress-placeholders:
+  '*': "&#FF77FF{fish:progress}&7/&#FF77FF1 &ftutuldu"
+options:
+  category: "fishing"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 22

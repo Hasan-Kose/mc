@@ -1,0 +1,35 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (5000 → 360 ⛃, çağ 1) değişti.
+tasks:
+  mine:
+    type: "blockbreak"
+    amount: 30
+    block: EMERALD_ORE
+    reverse-if-placed: true
+display:
+  name: "&#33EEBB&lMadencilik ▪ Zümrüt Cevheri III"
+  lore-normal:
+    - "&r&8· &7Kazmanızla kırdığınız her uygun blok"
+    - "&r&8· &7sayılır; koyduğunuz bloklar sayılmaz."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF30 &fZümrüt Cevheri kazın."
+    - "&r&8▸ &7Kademe &8› &#FF77FF3&7/&#FF77FF3&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF360 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:mining27emeraldore_task:mine_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:mining27emeraldore_task:mine_goal}_fullbar:&f% &#FF77FF{mine:progress}&7/&#FF77FF30 &fkazıldı."
+  type: "EMERALD_ORE"
+rewards:
+  - "eco give {player} 360"
+progress-placeholders:
+  '*': "&#FF77FF{mine:progress}&7/&#FF77FF30 &fkazıldı"
+options:
+  category: "mining"
+  requires:
+    - "mining26emeraldore"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 27

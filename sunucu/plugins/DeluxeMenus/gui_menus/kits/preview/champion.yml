@@ -1,0 +1,204 @@
+menu_title: '&f七七七七七七七七'
+size: 45
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'champion_kit':
+    material: PAPER
+    model_data: 5
+    amount: 1
+    slot: 19
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB'
+    lore:
+      - '&r&8· &7Champion rütbesine özel bu paket, Onarım'
+      - '&r&8· &7büyülü elmas zırh ve güçlü aletler verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴀᴋᴇᴛ ɪçᴇʀɪɢɪ'
+      - '&r&8▸ &#55FFFF⛨ Zırh &8› &fKoruma II ve III, Onarım büyülü set.'
+      - '&r&8▸ &#FF5555⚔ Silah &8› &fKeskinlik II elmas kılıç ve Güç II yay.'
+      - '&r&8▸ &#FF5555⛏ Alet &8› &fVerimlilik III, Servet I elmas kazma.'
+      - '&r&8▸ &#FFD27A⚗ Erzak &8› &f&#FF77FF11 &faltın elma ve &#FF77FF12 &fEnder incisi.'
+
+
+  'champion_kit_cooldown':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 27
+     - 28
+     - 29
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#FFD84D&lʙᴇᴋʟᴇᴍᴇᴅᴇ'
+    lore:
+      - '&r&8▸ &7Durum &8› &fBekleme süresi sürüyor. &8(&#FFD84D⌛&8)'
+      - '&r&8▸ &7Kalan Süre &8› &#FF77FF%essentials_kit_time_until_available_champion% &fsonra hazır olur.'
+    view_requirement:
+      requirements:
+        cooldown:
+          type: string contains
+          input: "%essentials_kit_is_available_champion%"
+          output: "no"
+    click_commands:
+      - "[sound] BLOCK_NOTE_BLOCK_BASS"
+      - "[message] &f Bu kiti yeniden almak için &#FF77FF%essentials_kit_time_until_available_champion% &fbekleyin. &8(&#FFD84D⌛&8)"
+
+
+  'champion_kit_available':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+     - 27
+     - 28
+     - 29
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#5CFF8A&lᴋɪᴛɪ ᴀʟ'
+    lore:
+      - '&r&8▸ &7Durum &8› &fTeslim almaya hazır. &8(&#5CFF8A✔&8)'
+      - '&r&8▸ &7Yenilenme &8› &fHer &#FF77FF7 &fgünde bir alınır.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKiti teslim almak için &#FFD84Dtıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_PLAYER_LEVELUP"
+      - "[player] essentials:kit champion"
+      - '[message] &f Champion kiti envanterinize eklendi. &8(&#5CFF8A✔&8)'
+      - "[close]"
+
+
+
+
+
+
+  '1':
+    material: DIAMOND_SWORD
+    amount: 1
+    slot: 12
+    enchantments:
+      - sharpness;2
+      - unbreaking;3
+    display_name: '&#009ddb&lChampion Kılıcı'
+
+  '2':
+    material: DIAMOND_HELMET
+    amount: 1
+    slot: 13
+    enchantments:
+      - protection;2
+      - unbreaking;3
+    display_name: '&#009ddb&lChampion Kaskı'
+
+  '3':
+    material: DIAMOND_CHESTPLATE
+    amount: 1
+    slot: 14
+    enchantments:
+      - protection;3
+      - unbreaking;3
+      - mending;1
+    display_name: '&#009ddb&lChampion Göğüslüğü'
+
+  '4':
+    material: DIAMOND_LEGGINGS
+    amount: 1
+    slot: 15
+    enchantments:
+      - protection;2
+      - unbreaking;3
+      - mending;1
+    display_name: '&#009ddb&lChampion Pantolonu'
+
+  '5':
+    material: DIAMOND_BOOTS
+    amount: 1
+    slot: 16
+    enchantments:
+      - protection;2
+      - unbreaking;3
+    display_name: '&#009ddb&lChampion Botları'
+
+
+  '6':
+    material: DIAMOND_PICKAXE
+    amount: 1
+    slot: 21
+    enchantments:
+      - efficiency;3
+      - fortune;1
+      - unbreaking;3
+    display_name: '&#009ddb&lChampion Kazması'
+
+  '7':
+    material: BOW
+    amount: 1
+    slot: 22
+    enchantments:
+      - power;2
+      - infinity;1
+      - unbreaking;3
+    display_name: '&#009ddb&lChampion Yayı'
+
+  '8':
+    material: ENCHANTED_GOLDEN_APPLE
+    amount: 3
+    slot: 23
+
+  '9':
+    material: ARROW
+    amount: 16
+    slot: 24
+
+  '10':
+    material: GOLDEN_APPLE
+    amount: 8
+    slot: 32
+
+  '11':
+    material: COOKED_BEEF
+    amount: 24
+    slot: 25
+
+  '12':
+    material: ENDER_PEARL
+    amount: 12
+    slot: 30
+
+  '13':
+    material: IRON_INGOT
+    amount: 16
+    slot: 31
+
+
+
+  'close':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#33EEBB&lGeri Dön'
+    lore:
+      - '&r&8· &7Rütbe kit menüsüne geri dönersiniz.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] ranked_kits"
+

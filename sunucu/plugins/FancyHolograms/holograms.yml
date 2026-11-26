@@ -1,0 +1,1147 @@
+version: 2 # DO NOT CHANGE
+holograms:
+  survival:
+    type: TEXT
+    location:
+      world: lobby
+      x: 7.5
+      y: 120.75218200683594
+      z: 1.5
+      yaw: -90.246056
+      pitch: -3.430615
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f七七七'
+    - '&f'
+    - '&f'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    billboard: fixed
+    background: transparent
+  survival1:
+    type: TEXT
+    location:
+      world: lobby
+      x: 7.5
+      y: 119.36837005615234
+      z: 1.5
+      yaw: -90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&8· &fMerhaba &#33EEBB%player_name%&f, &#FFD84DSurvival &fdünyasına hoş geldiniz.'
+    - '&8· &7En zorlu mücadelelerin ve büyük maceraların diyarı.'
+    - '&f'
+    - '&8▸ &fVahşi doğayı &#5CFF8Akeşfedin&f, kendi bölgenizi &#FFA94Dinşa edin&f.'
+    - '&8▸ &fTicaret yaparak &#FFC94D⛃ akçe kazanın &fve &#33EEBBgücünüzü kanıtlayın&f.'
+    - '&f'
+    - '&8▸ &7Topluluğumuza katılmak için Discord sunucumuza gelin.'
+    - '&#33EEBB▸ &f%rp_discordhologram% &#33EEBB◂'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    billboard: fixed
+    background: transparent
+  afk:
+    type: TEXT
+    location:
+      world: lobby
+      x: -36.989051818847656
+      y: 138.09945678710938
+      z: -38.145912170410156
+      yaw: -174.76091
+      pitch: -4.2212863
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&8❖ &#5CC8FF&lᴀғᴋ ʜᴀᴠᴜᴢᴜ &8❖'
+    - '&f'
+    - '&8· &7Havuzda dinlenirken belirli aralıklarla ödül kazanırsınız.'
+    - '&8· &7Ödüller arasında &#FFC94D⛃ akçe &7ve &#FFAA00✶ kasa anahtarları &7bulunur.'
+    - '&f'
+    - '&8▸ &7Süre &8› &fHer birkaç dakikada bir otomatik verilir. &8(&#FFD84D⌛&8)'
+    - '&#5CFF8A➥ &fÖdül kazanmaya başlamak için &#FFD84Dhavuza atlayın&7.'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    billboard: vertical
+  pvp:
+    type: TEXT
+    location:
+      world: lobby
+      x: -6.082319736480713
+      y: 123.03237915039062
+      z: -80.41289520263672
+      yaw: -24.84131
+      pitch: -0.91812503
+    visibility_distance: 60
+    visibility: ALL
+    persistent: true
+    scale_x: 4.25
+    scale_y: 4.25
+    scale_z: 4.25
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&8⚔ &#f53f3d&lᴘᴠᴘ ᴀʀᴇɴᴀsı &8⚔'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    billboard: fixed
+  pvp1:
+    type: TEXT
+    location:
+      world: lobby
+      x: -19.264575958251953
+      y: 119.17692565917969
+      z: -98.2427978515625
+      yaw: -41.953857
+      pitch: 0.5313818
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 2.0
+    scale_y: 2.0
+    scale_z: 2.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&8❖ &#FF5C5C&lᴘᴠᴘ ʙöʟɢᴇsɪ &8❖'
+    - '&f'
+    - '&8▸ &7Durum &8› &fBu arenada çatışma açıktır. &8(&#FFA94D⚠&8)'
+    - '&8· &7Rakiplerinizle çarpışarak savaş yeteneklerinizi sergileyin.'
+    - '&8· &7Alanda dikkatli olun, her an saldırıya uğrayabilirsiniz.'
+    - '&f'
+    - '&#FF5C5C➥ &fMücadeleye katılmak için &#FFD84Darenaya atlayın&7.'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    billboard: vertical
+  auction:
+    type: TEXT
+    location:
+      world: lobby
+      x: 27.850000381469727
+      y: 140.9582977294922
+      z: -71.42591857910156
+      yaw: 90.32535
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 4.0
+    scale_y: 4.0
+    scale_z: 4.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: fixed
+    text:
+    - '&8⛃ &#ed664c&lᴏʏᴜɴᴄᴜ ᴘᴀᴢᴀʀı &8⛃'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  dailyquest:
+    type: TEXT
+    location:
+      world: lobby
+      x: 24.51968765258789
+      y: 121.0
+      z: -33.36180877685547
+      yaw: 1.349488
+      pitch: 0.25918263
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.35
+    scale_y: 1.35
+    scale_z: 1.35
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&8❖ &#d6926a&lɢöʀᴇᴠ ᴘᴀɴᴏsᴜ &8❖'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    billboard: fixed
+  dailyquest1:
+    type: TEXT
+    location:
+      world: lobby
+      x: 24.51968765258789
+      y: 120.53746795654297
+      z: -33.36180877685547
+      yaw: 1.349488
+      pitch: 0.25918263
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&8· &7Günlük görevleri tamamlayarak ek ödüller kazanın.'
+    - '&#d6926a▸ &#FFD84Dɢöʀᴇᴠʟᴇʀɪ ɪɴᴄᴇʟᴇᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#d6926a◂'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    billboard: fixed
+  petshop:
+    type: TEXT
+    location:
+      world: lobby
+      x: 45.849998474121094
+      y: 121.95829772949219
+      z: 30.41773223876953
+      yaw: 90.32535
+      pitch: 0.0
+    visibility_distance: 60
+    visibility: ALL
+    persistent: true
+    scale_x: 4.0
+    scale_y: 4.0
+    scale_z: 4.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    billboard: fixed
+    text:
+    - '&8✶ &#cd6a3e&lᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴ ᴅüᴋᴋᴀɴı &8✶'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+  pwarps:
+    type: TEXT
+    location:
+      world: lobby
+      x: 62.5492057800293
+      y: 140.58387756347656
+      z: -116.82591247558594
+      yaw: 1.00354
+      pitch: 0.07767224
+    visibility_distance: 60
+    visibility: ALL
+    persistent: true
+    scale_x: 4.0
+    scale_y: 4.0
+    scale_z: 4.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&8❖ &#5965ab&lᴏʏᴜɴᴄᴜ ᴡᴀʀᴘʟᴀʀı &8❖'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: fixed
+  backpack:
+    type: TEXT
+    location:
+      world: lobby
+      x: -9.5
+      y: 120.0
+      z: -21.5
+      yaw: -87.38471
+      pitch: 16.74945
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dçantaları ɪɴᴄᴇʟᴇᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  itemshop:
+    type: TEXT
+    location:
+      world: lobby
+      x: 4.5
+      y: 120.0
+      z: -39.5
+      yaw: 88.9754
+      pitch: -0.66327786
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dᴍᴀɢᴀᴢᴀʏı ᴀçᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  cosmetics:
+    type: TEXT
+    location:
+      world: lobby
+      x: 41.5
+      y: 119.0
+      z: -15.5
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dᴋᴏᴢᴍᴇᴛɪᴋʟᴇʀɪ ɢöʀᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  jobs:
+    type: TEXT
+    location:
+      world: lobby
+      x: 12.5
+      y: 120.0
+      z: -11.5
+      yaw: 55.991817
+      pitch: 35.575684
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dᴍᴇsʟᴇᴋ sᴇçᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  skills:
+    type: TEXT
+    location:
+      world: lobby
+      x: 1.508718729019165
+      y: 120.0
+      z: -7.012517929077148
+      yaw: 89.470856
+      pitch: -6.98862
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dʏᴇᴛᴇɴᴇᴋʟᴇʀɪ ɢöʀᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  rewards:
+    type: TEXT
+    location:
+      world: lobby
+      x: 4.5
+      y: 120.0
+      z: 7.5
+      yaw: 89.470856
+      pitch: -6.98862
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Döᴅüʟʟᴇʀɪ ᴀʟᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  battlepass:
+    type: TEXT
+    location:
+      world: lobby
+      x: 11.5
+      y: 120.0
+      z: 18.5
+      yaw: 89.470856
+      pitch: -6.98862
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dsᴇᴢᴏɴ ʙɪʟᴇᴛɪ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  kits:
+    type: TEXT
+    location:
+      world: lobby
+      x: 19.5
+      y: 120.0
+      z: 17.5
+      yaw: 89.470856
+      pitch: -6.98862
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dᴋɪᴛʟᴇʀɪ ɪɴᴄᴇʟᴇᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  toolskins:
+    type: TEXT
+    location:
+      world: lobby
+      x: 32.5
+      y: 120.0
+      z: 13.5
+      yaw: 89.470856
+      pitch: -6.98862
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dᴀʟᴇᴛ ɢöʀüɴüᴍʟᴇʀɪ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  zookeeper:
+    type: TEXT
+    location:
+      world: lobby
+      x: 55.5
+      y: 118.0
+      z: 41.5
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dᴇᴠᴄɪʟ ʜᴀʏᴠᴀɴʟᴀʀ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  teleporter:
+    type: TEXT
+    location:
+      world: lobby
+      x: 16.5
+      y: 121.0
+      z: 4.5
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dʙöʟɢᴇʟᴇʀᴇ ışınʟᴀɴᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  fisherman:
+    type: TEXT
+    location:
+      world: lobby
+      x: -50.5
+      y: 118.0
+      z: 43.5
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dʙᴀʟıᴋçı ᴅüᴋᴋᴀɴı ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  auctioner:
+    type: TEXT
+    location:
+      world: lobby
+      x: 41.5
+      y: 139.0
+      z: -71.5
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dɪʜᴀʟᴇ ᴇᴠɪɴɪ ᴀçᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  playerwarps:
+    type: TEXT
+    location:
+      world: lobby
+      x: 62.5
+      y: 139.0
+      z: -124.5
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dᴏʏᴜɴᴄᴜ ᴡᴀʀᴘʟᴀʀı ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  bounty:
+    type: TEXT
+    location:
+      world: lobby
+      x: -11.5
+      y: 118.0
+      z: -94.5
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#FF5C5C▸ &#FFD84Dᴋᴇʟʟᴇ ᴀᴠᴄısı ᴍᴇɴüsü ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#FF5C5C◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  furniture:
+    type: TEXT
+    location:
+      world: lobby
+      x: 49.5
+      y: 120.0
+      z: -199.5
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#2bcbba▸ &#FFD84Dᴍᴏʙɪʟʏᴀ ᴍᴀɢᴀᴢᴀsı ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#2bcbba◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  furniture1:
+    type: TEXT
+    location:
+      world: lobby
+      x: 49.5492057800293
+      y: 123.0
+      z: -191.82591247558594
+      yaw: 1.00354
+      pitch: 0.07767224
+    visibility_distance: 60
+    visibility: ALL
+    persistent: true
+    scale_x: 4.0
+    scale_y: 4.0
+    scale_z: 4.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&8✶ &#2bcbba&lᴍᴏʙɪʟʏᴀ ᴀᴛöʟʏᴇsɪ &8✶'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+    background: transparent
+    billboard: fixed
+  farmer:
+    type: TEXT
+    location:
+      world: lobby
+      x: 64.5
+      y: 120.0
+      z: -153.5
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#5CFF8A▸ &#FFD84Dçɪғᴛçɪ ᴘᴀᴢᴀʀı ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#5CFF8A◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  dungeons:
+    type: TEXT
+    location:
+      world: lobby
+      x: -19.579999923706055
+      y: 120.0
+      z: -35.08000183105469
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#FF6B6B▸ &#FFD84Dᴢɪɴᴅᴀɴʟᴀʀᴀ ɢɪʀᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#FF6B6B◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  enchanter:
+    type: TEXT
+    location:
+      world: lobby
+      x: 25.5
+      y: 120.0
+      z: 28.5
+      yaw: 89.470856
+      pitch: -6.98862
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#CC66FF▸ &#FFD84Dʙüʏüᴄü ᴍᴇɴüsü ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#CC66FF◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  dungeon1:
+    type: TEXT
+    location:
+      world: dungeon1
+      x: 115.0
+      y: 90.0
+      z: -17.5
+      yaw: -90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.5
+    scale_y: 1.5
+    scale_z: 1.5
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&8☠ &#4ea42d&lᴏᴠᴇʀɢʀᴏᴡɴ ᴢɪɴᴅᴀɴı &8☠'
+    - '&f'
+    - '&8· &7Zindanın derinliklerine inerek vahşi yaratıklarla çarpışın.'
+    - '&8· &7Bölge muhafızını alt ederek nadir ganimetleri ele geçirin.'
+    - '&f'
+    - '&8▸ &7Boss Doğuş Süresi &8› &#81c866%mythic_spawner_boss1_warmupleft%&f. &8(&#FFD84D⌛&8)'
+    - '&f'
+    - '&#5CFF8A➥ &fSavaşa katılmak için &#FFD84Dgeçide atlayın&7.'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 20
+    billboard: fixed
+    background: transparent
+  dungeon2:
+    type: TEXT
+    location:
+      world: dungeon2
+      x: 14.5
+      y: 70.0
+      z: 8.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: -1
+    visibility: ALL
+    persistent: true
+    scale_x: 1.5
+    scale_y: 1.5
+    scale_z: 1.5
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&8◎ &#864bca&lᴠᴏɪᴅsᴘɪʀᴇ ᴢɪɴᴅᴀɴı &8◎'
+    - '&f'
+    - '&8· &7Hiçlik kulesine adım atarak karanlık ordularla yüzleşin.'
+    - '&8· &7Hiçlik efendisini yenerek eşsiz hazinelerin sahibi olun.'
+    - '&f'
+    - '&8▸ &7Boss Doğuş Süresi &8› &#a880d7%mythic_spawner_boss2_warmupleft%&f. &8(&#FFD84D⌛&8)'
+    - '&f'
+    - '&#5CFF8A➥ &fSavaşa katılmak için &#FFD84Dgeçide atlayın&7.'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 20
+    billboard: fixed
+    background: transparent
+  quests:
+    type: TEXT
+    location:
+      world: lobby
+      x: 4.5
+      y: 120.0
+      z: -30.5
+      yaw: 89.470856
+      pitch: -6.98862
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dɢöʀᴇᴠ ᴍᴇɴüsü ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  coinshop:
+    type: TEXT
+    location:
+      world: lobby
+      x: 9.5
+      y: 120.0
+      z: -18.5
+      yaw: 55.991817
+      pitch: 35.575684
+    visibility_distance: 125
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#FFC94D▸ &#FFD84Dᴀʟᴛıɴ ᴍᴀɢᴀᴢᴀsı ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#FFC94D◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  tags:
+    type: TEXT
+    location:
+      world: lobby
+      x: 42.5
+      y: 119.0
+      z: -24.5
+      yaw: -179.85864
+      pitch: -2.9035072
+    visibility_distance: 125
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&#33EEBB▸ &#FFD84Dᴜɴᴠᴀɴʟᴀʀı sᴇçᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ. &#33EEBB◂'
+    text_shadow: false
+    see_through: false
+    text_alignment: center
+    update_text_interval: -1
+  top_kills:
+    type: TEXT
+    location:
+      world: lobby
+      x: -7.5
+      y: 119.0
+      z: 24.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&f'
+    - '&8&m                        &r'
+    - '&#FF5C5C① &f%topper_playerkills;top_name;1% &8› &#FF77FF%topper_playerkills;top_value;1%
+      &#FF5C5C⚔'
+    - '&#FF5C5C② &f%topper_playerkills;top_name;2% &8› &#FF77FF%topper_playerkills;top_value;2%
+      &#FF5C5C⚔'
+    - '&#FF5C5C③ &f%topper_playerkills;top_name;3% &8› &#FF77FF%topper_playerkills;top_value;3%
+      &#FF5C5C⚔'
+    - '&#FF5C5C④ &f%topper_playerkills;top_name;4% &8› &#FF77FF%topper_playerkills;top_value;4%
+      &#FF5C5C⚔'
+    - '&#FF5C5C⑤ &f%topper_playerkills;top_name;5% &8› &#FF77FF%topper_playerkills;top_value;5%
+      &#FF5C5C⚔'
+    - '&#FF5C5C⑥ &f%topper_playerkills;top_name;6% &8› &#FF77FF%topper_playerkills;top_value;6%
+      &#FF5C5C⚔'
+    - '&#FF5C5C⑦ &f%topper_playerkills;top_name;7% &8› &#FF77FF%topper_playerkills;top_value;7%
+      &#FF5C5C⚔'
+    - '&#FF5C5C⑧ &f%topper_playerkills;top_name;8% &8› &#FF77FF%topper_playerkills;top_value;8%
+      &#FF5C5C⚔'
+    - '&#FF5C5C⑨ &f%topper_playerkills;top_name;9% &8› &#FF77FF%topper_playerkills;top_value;9%
+      &#FF5C5C⚔'
+    - '&#FF5C5C⑩ &f%topper_playerkills;top_name;10% &8› &#FF77FF%topper_playerkills;top_value;10%
+      &#FF5C5C⚔'
+    - '&8&m                        &r'
+    - '&8▸ &7Sizin Öldürmeniz &8› &#FF77FF%statistic_player_kills% &#FF5C5C⚔&f.'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 120
+    background: transparent
+    billboard: vertical
+  top_balance:
+    type: TEXT
+    location:
+      world: lobby
+      x: -2.5
+      y: 119.0
+      z: 24.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&f'
+    - '&8&m                            &r'
+    - '&#5CFF8A① &f%topper_vaultecobalance;top_name;1% &8› &#FF77FF%topper_vaultecobalance;top_value;1;shorten%
+      &#FFC94D⛃'
+    - '&#5CFF8A② &f%topper_vaultecobalance;top_name;2% &8› &#FF77FF%topper_vaultecobalance;top_value;2;shorten%
+      &#FFC94D⛃'
+    - '&#5CFF8A③ &f%topper_vaultecobalance;top_name;3% &8› &#FF77FF%topper_vaultecobalance;top_value;3;shorten%
+      &#FFC94D⛃'
+    - '&#5CFF8A④ &f%topper_vaultecobalance;top_name;4% &8› &#FF77FF%topper_vaultecobalance;top_value;4;shorten%
+      &#FFC94D⛃'
+    - '&#5CFF8A⑤ &f%topper_vaultecobalance;top_name;5% &8› &#FF77FF%topper_vaultecobalance;top_value;5;shorten%
+      &#FFC94D⛃'
+    - '&#5CFF8A⑥ &f%topper_vaultecobalance;top_name;6% &8› &#FF77FF%topper_vaultecobalance;top_value;6;shorten%
+      &#FFC94D⛃'
+    - '&#5CFF8A⑦ &f%topper_vaultecobalance;top_name;7% &8› &#FF77FF%topper_vaultecobalance;top_value;7;shorten%
+      &#FFC94D⛃'
+    - '&#5CFF8A⑧ &f%topper_vaultecobalance;top_name;8% &8› &#FF77FF%topper_vaultecobalance;top_value;8;shorten%
+      &#FFC94D⛃'
+    - '&#5CFF8A⑨ &f%topper_vaultecobalance;top_name;9% &8› &#FF77FF%topper_vaultecobalance;top_value;9;shorten%
+      &#FFC94D⛃'
+    - '&#5CFF8A⑩ &f%topper_vaultecobalance;top_name;10% &8› &#FF77FF%topper_vaultecobalance;top_value;10;shorten%
+      &#FFC94D⛃'
+    - '&8&m                            &r'
+    - '&8▸ &7Sizin Bakiyeniz &8› &#FF77FF%vault_eco_balance_formatted% &#FFC94D⛃&f.'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 120
+    background: transparent
+    billboard: vertical
+  top_coins:
+    type: TEXT
+    location:
+      world: lobby
+      x: 2.5
+      y: 119.0
+      z: 24.5
+      yaw: 90.0
+      pitch: 0.0
+    visibility_distance: 100
+    visibility: ALL
+    persistent: true
+    scale_x: 1.0
+    scale_y: 1.0
+    scale_z: 1.0
+    translation_x: 0.0
+    translation_y: 0.0
+    translation_z: 0.0
+    shadow_radius: 0.0
+    shadow_strength: 1.0
+    text:
+    - '&f'
+    - '&f'
+    - '&8&m                          &r'
+    - '&#FFD84D① &f%topper_excellenteconomybalancerawcoins;top_name;1% &8› &#FF77FF%topper_excellenteconomybalancerawcoins;top_value;1;shorten%
+      &#E8C46A⚜'
+    - '&#FFD84D② &f%topper_excellenteconomybalancerawcoins;top_name;2% &8› &#FF77FF%topper_excellenteconomybalancerawcoins;top_value;2;shorten%
+      &#E8C46A⚜'
+    - '&#FFD84D③ &f%topper_excellenteconomybalancerawcoins;top_name;3% &8› &#FF77FF%topper_excellenteconomybalancerawcoins;top_value;3;shorten%
+      &#E8C46A⚜'
+    - '&#FFD84D④ &f%topper_excellenteconomybalancerawcoins;top_name;4% &8› &#FF77FF%topper_excellenteconomybalancerawcoins;top_value;4;shorten%
+      &#E8C46A⚜'
+    - '&#FFD84D⑤ &f%topper_excellenteconomybalancerawcoins;top_name;5% &8› &#FF77FF%topper_excellenteconomybalancerawcoins;top_value;5;shorten%
+      &#E8C46A⚜'
+    - '&#FFD84D⑥ &f%topper_excellenteconomybalancerawcoins;top_name;6% &8› &#FF77FF%topper_excellenteconomybalancerawcoins;top_value;6;shorten%
+      &#E8C46A⚜'
+    - '&#FFD84D⑦ &f%topper_excellenteconomybalancerawcoins;top_name;7% &8› &#FF77FF%topper_excellenteconomybalancerawcoins;top_value;7;shorten%
+      &#E8C46A⚜'
+    - '&#FFD84D⑧ &f%topper_excellenteconomybalancerawcoins;top_name;8% &8› &#FF77FF%topper_excellenteconomybalancerawcoins;top_value;8;shorten%
+      &#E8C46A⚜'
+    - '&#FFD84D⑨ &f%topper_excellenteconomybalancerawcoins;top_name;9% &8› &#FF77FF%topper_excellenteconomybalancerawcoins;top_value;9;shorten%
+      &#E8C46A⚜'
+    - '&#FFD84D⑩ &f%topper_excellenteconomybalancerawcoins;top_name;10% &8› &#FF77FF%topper_excellenteconomybalancerawcoins;top_value;10;shorten%
+      &#E8C46A⚜'
+    - '&8&m                          &r'
+    - '&8▸ &7Sizin Altınınız &8› &#FF77FF%excellenteconomy_balance_coins% &#E8C46A⚜&f.'
+    text_shadow: true
+    see_through: false
+    text_alignment: center
+    update_text_interval: 120
+    background: transparent
+    billboard: vertical

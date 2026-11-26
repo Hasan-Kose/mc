@@ -1,0 +1,260 @@
+###############################
+#######   Akıllı Alet   #######
+###############################
+
+# Akıllı Alet eklentisi, envanterinizin derinliklerindeki en uygun aracı, sihirli bir sezgiyle
+# otomatik olarak kuşanmanızı sağlayan kadim bir yardımcıdır. İster en sert blokları parçalayın,
+# ister vahşi yaratıklarla amansız savaşlara girin; Akıllı Alet, sizin için doğru seçimi yapar.
+# Dahası, hızlı erişim çubuğunuzdaki (hotbar) bloklar tükendiğinde, envanterinizden otomatik olarak
+# yenilerini doldurarak inşaat ve zanaat akışınızı kesintisiz kılar.
+# Kod Büyücüsü Notu: Bu eklenti, envanterin karmaşık yükünü omuzlarınızdan alarak, maceranızın
+# ve yaratıcılığınızın en saf haline odaklanmanızı sağlar. O sadece bir araç değil, bir yoldaştır.
+
+###############################
+#######   Komut Büyüleri    #######
+###############################
+
+# Bu bölüm, Akıllı Alet'in gücünü çağırmak için kullanabileceğiniz büyülü formülleri açıklar.
+
+# /besttools (veya /bt)       : Akıllı Alet özelliğini her oyuncu için etkinleştirir veya devre dışı bırakır.
+#                               (Bu komut, otomatik araç seçim büyüsünü kişisel olarak kontrol etmenizi sağlar.)
+# /besttools hotbar           : Akıllı Alet'in sadece hızlı erişim çubuğunuzdaki (hotbar) araçları
+#                               kullanıp kullanmayacağını değiştirir.
+#                               (Envanterinizin tamamından mı yoksa sadece elinizin altındaki sihirli slotlardan mı
+#                                araç seçeceğini belirler.)
+# /besttools reload           : Eklentinin kadim yapılandırma dosyasını yeniden yükler.
+#                               (Ayarlarda yaptığınız değişikliklerin büyülü dünyaya yansıması için gereklidir.)
+
+# /refill (veya /rf)          : Otomatik hızlı erişim çubuğu doldurma büyüsünü her oyuncu için etkinleştirir veya devre dışı bırakır.
+#                               (Bloklarınızın büyülü bir şekilde envanterinizden yenilenmesini sağlar.)
+
+# /besttools bl               : Kişisel kara listenizin (blacklist) sırlarını gözler önüne serer.
+# /besttools bl add           : Elinizdeki mevcut eşyayı kişisel kara listenize ekler.
+#                               (Bu eşyayı tutarken Akıllı Alet otomatik geçiş yapmaktan kaçınır.)
+# /besttools bl add <eşyalar...> : Belirtilen tüm eşyaları kişisel kara listenize ekler.
+#                               (Örn: /bt bl add DIAMOND_PICKAXE STONE_SHOVEL - Bu elmas kazma ve taş küreği kara listeye alır.)
+# /besttools bl add envanter  : Envanterinizdeki tüm eşyaları kişisel kara listenize ekler.
+# /besttools bl add hızlı_erişim_çubuğu : Hızlı erişim çubuğunuzdaki (hotbar) tüm eşyaları kara listenize ekler.
+# /besttools bl kaldır        : Elinizdeki mevcut eşyayı kişisel kara listenizden kaldırır.
+# /besttools bl kaldır <eşyalar...> : Belirtilen tüm eşyaları kişisel kara listenizden kaldırır.
+# /besttools bl kaldır envanter : Envanterinizdeki tüm eşyaları kişisel kara listenizden kaldırır.
+# /besttools bl kaldır hızlı_erişim_çubuğu : Hızlı erişim çubuğunuzdaki (hotbar) tüm eşyaları kara listenizden kaldırır.
+# /besttools bl sıfırla       : Kişisel kara listenizdeki tüm eşyaları tamamen temizler, her şeyi serbest bırakır.
+
+###############################
+#######   Kudret Listesi    #######
+###############################
+
+# Oyuncuların belirli Akıllı Alet özelliklerinin büyülü güçlerini kullanabilmesi için
+# gereken yetki (permission) listesidir. Bu yetkiler, sunucunuzdaki rütbe sistemleriyle entegre edilebilir.
+
+# besttools.use   : /besttools (veya /bt) komutunu kullanma kudretini verir.
+# besttools.refill: /refill (veya /rf) komutunu kullanma kudretini verir.
+# besttools.reload: /besttools reload komutunu kullanma kudretini verir.
+# besttools.blacklist: Kara liste komutlarını kullanma kudretini verir.
+
+###############################
+####### Sihirli Göstergeler #######
+###############################
+
+# PlaceholderAPI (PAPI) kullanıyorsanız, eklentinin anlık durumunu
+# büyüleyci metinlerde veya skor tablolarında görüntülemek için
+# aşağıdaki sihirli yer tutucuları (placeholders) kullanabilirsiniz:
+
+# %besttools_btenabled%     : Bu oyuncunun Akıllı Alet özelliği etkinse 'true' (gerçek), değilse 'false' (yalan) döner.
+# %besttools_rfenabled%     : Bu oyuncunun Otomatik Doldurma özelliği etkinse 'true', değilse 'false' döner.
+# %besttools_hotbaronly%    : Bu oyuncu Akıllı Alet'i sadece hızlı erişim çubuğuna (hotbar-only) göre ayarladıysa 'true' döner.
+# %besttools_favoriteslot%  : Oyuncunun favori slot olarak seçtiği büyülü slot numarasını gösterir.
+
+###############################
+####### Kadim Ayarlar #######
+###############################
+
+# Eklentinin genel çalışma prensiplerini ve sihirli davranışlarını belirleyen
+# en temel ve önemli ayarların bulunduğu bölümdür.
+
+# Yeni oyuncular sunucuya ilk katıldıklarında Akıllı Alet özelliği varsayılan olarak etkin olsun mu?
+# 'false' (yanlış) ise, oyuncuların Akıllı Alet'in gücünü etkinleştirmek için bir kere /besttools veya /bt komutunu çağırması gerekir.
+besttools-enabled-by-default: false
+
+# Yeni oyuncular sunucuya ilk katıldıklarında hızlı erişim çubuğu doldurma özelliği varsayılan olarak etkin olsun mu?
+# 'false' (yanlış) ise, oyuncuların otomatik doldurma büyüsünü etkinleştirmek için bir kere /refill veya /rf komutunu çağırması gerekir.
+refill-enabled-by-default: false
+
+# Akıllı Alet sadece hızlı erişim çubuğunuzdaki (hotbar) araçları mı kullansın?
+# Bu ayar, her oyuncu için /besttools hotbar komutuyla kişisel olarak değiştirilebilir.
+# 'true' (doğru) ise, envanterinizdeki diğer gizli araçları dikkate almaz, sadece elinizin altındaki sihirli slotlara bakar.
+# 'false' (yanlış) ise, envanterinizdeki tüm araçları en iyi seçimi yapmak için değerlendirir.
+hotbar-only: true
+
+# Akıllı Alet, envanterinizdeki bir aracı kullanması gerektiğinde (ve 'hotbar-only' kapalıysa)
+# bu aracı taşıyacağı tercih edilen hızlı erişim çubuğu (hotbar) slotu.
+# Değer 0 (en soldaki slot) ile 8 (en sağdaki slot) arasında olmalıdır.
+# Bu değeri -1 olarak ayarlarsanız, Akıllı Alet her zaman oyuncunun o anki aktif slotunu kullanmaya çalışır.
+# Kod Büyücüsü Notu: Bu, en kritik anlarda favori aracınızın her zaman elinizin altında olmasını sağlar.
+favorite-slot: 8
+
+# Akıllı Alet ve otomatik doldurma özellikleri macera (adventure) oyun modunda da çalışsın mı?
+# 'false' (yanlış) ise sadece hayatta kalma (survival) modunda çalışır.
+# 'true' (doğru) ise hayatta kalma ve macera modlarında da büyülü güçlerini sergiler.
+allow-in-adventure-mode: false
+
+# Etkinleştirildiğinde, oyuncu elinde kılıç, tatar yayı, yay veya üçlü mızrak (trident) tutuyorken
+# Akıllı Alet herhangi bir araç geçişi yapmaya çalışmayacaktır.
+# Bu, savaşın en hararetli anlarında istenmeyen araç değişimlerinin, büyülerin akışını bozmasını önler.
+dont-switch-during-battle: true
+
+# Yaprakları kırarken en iyi araç tırpan (shears) olsa da, Akıllı Alet tırpanınız yoksa
+# tırpan yerine çapaları (hoes) kullanmaya çalışacaktır.
+# Bu ayarı 'true' (doğru) yaparsanız, hem tırpan hem de çapaya sahip değilseniz, Akıllı Alet kılıçları da
+# denemeye çalışır. Ancak unutmayın ki kılıçlar yaprakları kırarken iki kat daha fazla dayanıklılık kaybeder,
+# bu da onları daha kırılgan kılar.
+consider-swords-for-leaves: false
+
+# Örümcek ağlarını temizlerken tırpanınız yoksa, Akıllı Alet kılıçları kullanmaya çalışır.
+# Kılıçlar, örümcek ağları için etkili bir çözüm olabilir.
+consider-swords-for-cobwebs: false
+
+# Yaratıklara saldırırken Akıllı Alet'in kılıcınıza veya baltanıza (hangisi daha iyi hasar veriyorsa) geçmesine izin verilsin mi?
+# Bu, düşmanlarınıza karşı her zaman en ölümcül darbeyi indirmenizi sağlar.
+use-sword-on-hostile-mobs: true
+
+# Eğer balta daha fazla hasar veriyorsa, kılıç yerine baltayı kullanılsın mı?
+# Not: Baltalar kılıçlara göre daha yavaştır ve "alan temizleme hasarı" (sweep damage) vermez.
+# Ancak, tekli hedeflere daha yüksek hasar verebilirler.
+use-axe-as-sword: false
+
+# BU AYARLAR HENÜZ BÜYÜ KİTABIMIZA EKLENMEMİŞTİR VE BİR SONRAKİ GÜNCELLEME İLE GELECEKTİR.
+# use-sword-on-friendly-mobs: false  # Dost canlısı yaratıklara saldırırken kılıç kullanılsın mı?
+# use-sword-on-players: false        # Diğer kahramanlara (oyunculara) saldırırken kılıç kullanılsın mı?
+
+###############################
+####### Global Yasaklı Diyar #######
+###############################
+
+# Buraya, Akıllı Alet'in otomatik geçiş yapmayacağı, tüm oyuncular için geçerli
+# olacak blokları ekleyebilirsiniz. Bu listede adı geçen bloklar kırılırken
+# Akıllı Alet sihirli müdahalede bulunmayacaktır.
+# Kod Büyücüsü Notu: Özellikle otomatik hasat veya özel mekanikler için
+# kullanılan bloklar, istenmeyen geçişleri önlemek amacıyla burada kara listeye alınabilir.
+
+# Örnek Kullanım: (Bu bölümü kopyalayıp blok ID'lerini değiştirebilirsiniz)
+#
+# global-block-blacklist:
+# - POTATOES   # Patates
+# - BEETROOTS  # Pancar
+# - CARROTS    # Havuç
+# - WHEAT      # Buğday
+# - OAK_LOG    # Meşe Kütüğü
+
+global-block-blacklist: # Global kara liste boş ise, tüm bloklar için otomatik geçiş etkin kalır.
+
+###############################
+####### Ufuktaki Yenilikler #######
+###############################
+
+# Eklentinin yeni sürümlerini ve büyülü geliştirmelerini kontrol etme ayarlarıdır (eşzamansız olarak çalışır).
+# Etkinleştirildiğinde, yeni bir sürüm keşfedildiğinde sunucu konsoluna bir mesaj fısıldanır.
+# Ayrıca, sunucuya katılan operatörler (OP'ler) yeni sürümün müjdesiyle bilgilendirilir.
+
+# 'true' (doğru) olarak ayarlanırsa, sunucu başlangıcında ve her X saatte bir (aşağıdaki "check-interval" ayarına bakın) güncelleyiciyi kontrol eder.
+# 'on-startup' (başlangıçta) olarak ayarlanırsa, sadece sunucu başladığında bir kez güncelleyiciyi kontrol eder.
+# 'false' (yanlış) olarak ayarlanırsa, Akıllı Alet'in ufuktaki yenilikleri kontrol etmesi tamamen engellenir.
+check-for-updates: true
+
+# "check-for-updates" ayarı 'true' (doğru) olarak ayarlandığında,
+# her güncelleme kontrolü arasındaki süreyi (saat cinsinden) tanımlayabilirsiniz.
+check-interval: 4
+
+###############################
+####### Yerelleştirme Büyüleri #######
+###############################
+
+# Bu bölümdeki mesajlar, Akıllı Alet'in oyuncularınızla nasıl iletişim kuracağını,
+# hangi tonda sesleneceğini ve onlara nasıl rehberlik edeceğini belirleyen
+# büyülü formüllerdir. Her mesaj, eklentinin kişiliğinin bir yansımasıdır.
+
+# Mevcut renk kodları (Minecraft'ın kendisinden gelen büyülü stillerdir):
+# &0 Siyah          &6 Altın             &c Kırmızı
+# &1 Koyu Mavi       &7 Gri               &d Açık Mor
+# &2 Koyu Yeşil      &8 Koyu Gri          &e Sarı
+# &3 Koyu Turkuaz    &9 Mavi              &f Beyaz
+# &4 Koyu Kırmızı    &a Yeşil
+# &5 Koyu Mor        &b Turkuaz
+
+# Mevcut biçimlendirme kodları (metinlerinize ruh katmak için):
+# &k Karışık (Obfuscated)     : Yazıyı sürekli değişen anlamsız karakterlere dönüştürerek gizem katar.
+# &l Kalın (Bold)             : Metni daha belirgin hale getirir.
+# &m Üstü Çizili (Strikethrough) : Metnin üzerinden bir çizgi çeker, iptal edilmiş veya eski bilgiyi belirtmek için kullanılabilir.
+# &o İtalik (Italic)          : Metni yatık yazar, genellikle düşünce veya vurgu için kullanılır.
+# &n Altı Çizili (Underline)   : Metnin altını çizer, önemli noktaları belirtmek için idealdir.
+# &r Sıfırla (Reset)          : Tüm önceki renk ve biçimlendirme büyülerini sıfırlar, metni varsayılan hale getirir.
+
+# Lütfen dikkat: GUI (Grafik Kullanıcı Arayüzü) içinde renk kodlarının kullanımı henüz tam olarak desteklenmemektedir.
+# Bu sınırlama, eklenti büyüsünün henüz ulaşamadığı bir noktadır.
+
+# Herhangi bir mesajı görüntülemek istemiyorsanız, ilgili ayarı boş bir String ("") olarak ayarlayabilirsiniz.
+# (Böylece o mesajın büyüsü tamamen kaybolur ve görünmez hale gelir.)
+
+##### Bu mesajları kendiniz düzenleyebilir veya mevcut çevirilerin yorum satırlarını kaldırarak kullanabilirsiniz.
+
+message-besttools-enabled: "&a &7ᴀᴋɪʟʟɪ ᴀʟᴇᴛ &aᴀᴋᴛɪғ ᴇᴅɪʟᴅɪ! &7ᴀʀᴛɪᴋ ᴇɴᴠᴀɴᴛᴇʀɪɴɪᴢᴅᴇᴋɪ ᴇɴ ᴋᴇsᴋɪɴ ᴀʀᴀᴄʟᴀʀ ᴏᴛᴏᴍᴀᴛɪᴋ ᴏʟᴀʀᴀᴋ ᴋᴜsᴀɴɪʟᴀᴄᴀᴋ. ɢᴜᴄ sɪᴢɪɴʟᴇ!"
+message-besttools-disabled: "&c &7ᴀᴋɪʟʟɪ ᴀʟᴇᴛ &cᴅᴇᴀᴋᴛɪғ ᴇᴅɪʟᴅɪ! &7ᴏᴛᴏᴍᴀᴛɪᴋ sᴇᴄɪᴍɪɴ ʙᴜʏᴜsᴜ sᴏɴᴀ ᴇʀᴅɪ, ᴍᴀɴᴜᴇʟ ᴀʀᴀᴄ ʏᴏɴᴇᴛɪᴍɪɴᴇ ɢᴇʀɪ ᴅᴏɴᴅᴜɴᴜᴢ."
+message-refill-enabled: "&e &7ᴏᴛᴏᴍᴀᴛɪᴋ ᴅᴏʟᴅᴜʀᴍᴀ &aᴀᴋᴛɪғ ᴇᴅɪʟᴅɪ! &7ʜɪᴢʟɪ ᴇʀɪsɪᴍ ᴄᴜʙᴜɢᴜɴᴜᴢᴅᴀᴋɪ ʙʟᴏᴋʟᴀʀ ᴀʀᴛɪᴋ sɪʜɪʀʟɪ ʙɪʀ sᴇᴋɪʟᴅᴇ ᴇɴᴠᴀɴᴛᴇʀɪɴɪᴢᴅᴇɴ ᴅᴏʟᴀᴄᴀᴋ."
+message-refill-disabled: "&e &7ᴏᴛᴏᴍᴀᴛɪᴋ ᴅᴏʟᴅᴜʀᴍᴀ &cᴅᴇᴀᴋᴛɪғ ᴇᴅɪʟᴅɪ! &7ᴀʀᴛɪᴋ ʙʟᴏᴋʟᴀʀɪɴɪᴢɪ ᴋᴇɴᴅɪɴɪᴢ ʏᴇɴɪʟᴇᴍᴇɴɪᴢ ɢᴇʀᴇᴋᴇᴄᴇᴋ, ᴅɪᴋᴋᴀᴛʟɪ ᴏʟᴜɴ!"
+message-besttools-usage: "&e &7ɪᴘucu: ʙʟᴏᴋʟᴀʀɪ ᴘᴀʀᴄᴀʟᴀʀᴋᴇɴ ᴠᴇʏᴀ ᴅᴇsᴛᴀɴsɪ sᴀᴠᴀsʟᴀʀᴅᴀ ᴅᴜsᴍᴀɴʟᴀʀʟᴀ ʙᴏɢᴜsᴜʀᴋᴇɴ, ᴀᴋɪʟʟɪ ᴀʟᴇᴛ'ɪɴ ᴏᴛᴏᴍᴀᴛɪᴋ ɢᴜᴄᴜɴᴅᴇɴ ғᴀʏᴅᴀʟᴀɴᴍᴀᴋ ɪᴄɪɴ &6/ʙᴇsᴛᴛᴏᴏʟs&7 (ᴠᴇʏᴀ &6/ʙᴛ&7) ᴋᴏᴍᴜᴛᴜɴᴜ ʙɪʀ ᴋᴇᴢ ᴋᴜʟʟᴀɴᴍᴀɴ ʏᴇᴛᴇʀʟɪ!"
+message-refill-usage: "&e &7ɪᴘucu: ʜɪᴢʟɪ ᴇʀɪsɪᴍ ᴄᴜʙᴜɢᴜɴᴜᴢᴅᴀᴋɪ ʙʟᴏᴋʟᴀʀɪ ᴏᴛᴏᴍᴀᴛɪᴋ ᴏʟᴀʀᴀᴋ ᴅᴏʟᴅᴜʀᴍᴀᴋ ɪᴄɪɴ &6/ʀᴇғɪʟʟ&7 (ᴠᴇʏᴀ ᴋɪsᴀᴄᴀ &6/ʀғ&7) ᴋᴏᴍᴜᴛᴜɴᴜ ᴋᴜʟʟᴀɴɪɴ. ɪɴsᴀᴀᴛɪɴɪᴢ ᴋᴇsɪɴᴛɪʏᴇ ᴜɢʀᴀᴍᴀsɪɴ!"
+message-hotbar-only-enabled: "&e &7ᴀᴋɪʟʟɪ ᴀʟᴇᴛ &aᴇᴛᴋɪɴ! &7sᴜ ᴀɴᴅᴀɴ ɪᴛɪʙᴀʀᴇɴ sᴀᴅᴇᴄᴇ ʜɪᴢʟɪ ᴇʀɪsɪᴍ ᴄᴜʙᴜɢᴜɴᴜᴢᴅᴀᴋɪ (ʜᴏᴛʙᴀʀ) ᴀʀᴀᴄʟᴀʀ ᴅᴇɢᴇʀʟᴇɴᴅɪʀɪʟᴇᴄᴇᴋᴛɪʀ. ᴅᴀʜᴀ ᴏᴅᴀᴋʟᴀɴᴍɪs ʙɪʀ sᴇᴄɪᴍ ɪᴄɪɴ!"
+message-hotbar-only-disabled: "&e &7ᴀᴋɪʟʟɪ ᴀʟᴇᴛ &cᴅᴇᴀᴋᴛɪғ! &7ᴀʀᴛɪᴋ ᴇɴᴠᴀɴᴛᴇʀɪɴɪᴢᴅᴇᴋɪ ᴛᴜᴍ ᴀʀᴀᴄʟᴀʀ ᴏᴛᴏᴍᴀᴛɪᴋ sᴇᴄɪᴍ ɪᴄɪɴ ᴅᴇɢᴇʀʟᴇɴᴅɪʀɪʟᴇᴄᴇᴋᴛɪʀ. ᴇɴᴠᴀɴᴛᴇʀɪɴɪᴢɪɴ ᴛᴀᴍᴀᴍɪɴɪ ᴋᴜʟʟᴀɴɪɴ!"
+gui-favorite-slot: "ғᴀᴠᴏʀɪ sʟᴏᴛᴜ sᴇᴄ"
+gui-favorite-slot-lore:
+  - "&7ʙᴜ sʟᴏᴛ, ᴀᴋɪʟʟɪ ᴀʟᴇᴛ'ɪɴ ᴇɴᴠᴀɴᴛᴇʀɪɴɪᴢᴅᴇɴ sɪᴢᴇ ɢᴇᴛɪʀᴇᴄᴇɢɪ ᴏᴢᴇʟ ʙɪʀ ᴀʀᴀᴄɪ"
+  - "&7ɪʟᴋ ʏᴇʀʟᴇsᴛɪʀᴇᴄᴇɢɪ ʙᴜʏᴜʟᴜ ᴀʟᴀɴᴅɪʀ. ᴇɢᴇʀ sʟᴏᴛ ᴅᴏʟᴜʏsᴀ, ᴅɪɢᴇʀ ʙᴏs ʏᴇʀʟᴇʀ ᴀʀᴀɴɪʀ."
+  - "&7ʙᴏʏʟᴇᴄᴇ sᴀᴠᴀsɪɴ ᴠᴇʏᴀ ɪɴsᴀᴀᴛɪɴ ᴇɴ ᴋʀɪᴛɪᴋ ᴀɴʟᴀʀɪɴᴅᴀ,"
+  - "&7ᴇɴ ᴠᴀᴢɢᴇᴄɪʟᴍᴇᴢ ʏᴏʟᴅᴀsʟᴀʀɪɴɪᴢ ʜᴇʀ ᴢᴀᴍᴀɴ ᴘᴀʀᴍᴀᴋʟᴀʀɪɴɪᴢɪɴ ᴜᴄᴜɴᴅᴀ ᴅᴜʀᴜʀ."
+gui-besttools-lore:
+  - "&7ʙᴜ sɪʜɪʀʟɪ ᴏᴢᴇʟʟɪᴋ ᴀᴋᴛɪғᴋᴇɴ, ʙʟᴏᴋʟᴀʀɪ ᴋɪʀᴀʀᴋᴇɴ ᴠᴇʏᴀ ʏᴀʀᴀᴛɪᴋʟᴀʀʟᴀ"
+  - "&7ᴀᴍᴀɴsɪᴢ sᴀᴠᴀsʟᴀʀᴀ ɢɪʀᴇʀᴋᴇɴ, ᴇɴᴠᴀɴᴛᴇʀɪɴɪᴢᴅᴇᴋɪ ʙɪɴʟᴇʀᴄᴇ ᴀʟᴇᴛ ᴀʀᴀsɪɴᴅᴀɴ"
+  - "&7sɪᴢᴇ ᴇɴ ᴜʏɢᴜɴ ᴏʟᴀɴɪ ᴏᴛᴏᴍᴀᴛɪᴋ ᴏʟᴀʀᴀᴋ sᴇᴄᴇʀ ᴠᴇ ᴋᴜsᴀɴɪʀ."
+  - "&aʜᴇʀ ᴅᴀʀʙᴇɴɪᴢ ɪsᴀʙᴇᴛʟɪ, ʜᴇʀ ᴀᴅɪᴍɪɴɪᴢ ᴋᴀʀᴀʀʟɪ ᴏʟsᴜɴ! ɢᴜᴄ sɪᴢɪɴʟᴇ ᴏʟsᴜɴ, ᴍᴀᴄᴇʀᴀᴄɪ!"
+gui-hotbar-lore:
+  - "&7ʙᴜ ᴏᴢᴇʟʟɪᴋ ᴀᴋᴛɪғᴋᴇɴ, ᴀᴋɪʟʟɪ ᴀʟᴇᴛ ᴇɴᴠᴀɴᴛᴇʀɪɴɪᴢᴅᴇᴋɪ ᴛᴜᴍ ᴀʀᴀᴄʟᴀʀɪ ᴅᴇɢɪʟ,"
+  - "&7sᴀᴅᴇᴄᴇ ʜɪᴢʟɪ ᴇʀɪsɪᴍ ᴄᴜʙᴜɢᴜɴᴜᴢᴅᴀᴋɪ (ʜᴏᴛʙᴀʀ) ᴀʀᴀᴄʟᴀʀɪ ᴅᴇɢᴇʀʟᴇɴᴅɪʀɪʀ ᴠᴇ ᴋᴜʟʟᴀɴɪʀ."
+  - "&7ᴅᴀʜᴀ ᴋᴏɴᴛʀᴏʟʟᴜ ᴠᴇ ᴍɪɴɪᴍᴀʟɪsᴛ ʙɪʀ ᴅᴇɴᴇʏɪᴍ ɪᴄɪɴ ɪᴅᴇᴀʟᴅɪʀ!"
+gui-refill-lore:
+  - "&7ʙᴜ ᴏᴢᴇʟʟɪᴋ ᴀᴋᴛɪғᴋᴇɴ, ʜɪᴢʟɪ ᴇʀɪsɪᴍ ᴄᴜʙᴜɢᴜɴᴜᴢᴅᴀᴋɪ (ʜᴏᴛʙᴀʀ) ʙʟᴏᴋʟᴀʀ ᴛᴜᴋᴇɴᴅɪɢɪɴᴅᴇ,"
+  - "&7ᴇɴᴠᴀɴᴛᴇʀɪɴɪᴢᴅᴇɴ ᴏᴛᴏᴍᴀᴛɪᴋ ᴏʟᴀʀᴀᴋ ʏᴇɴɪʟᴇʀɪʏʟᴇ ᴅᴏʟᴅᴜʀᴜʀ."
+  - "&7ʙᴏʏʟᴇᴄᴇ ɪɴsᴀᴀᴛ ᴀᴋɪsɪɴɪᴢ ᴋᴇsɪɴᴛɪʏᴇ ᴜɢʀᴀᴍᴀᴢ ᴠᴇ ʜᴇʀ ᴢᴀᴍᴀɴ ʏᴇᴛᴇʀʟɪ ᴍᴀʟᴢᴇᴍᴇɴɪᴢ ᴏʟᴜʀ."
+  - "&aɪɴsᴀ ᴇᴛᴍᴇʏᴇ ᴀʀᴀ ᴠᴇʀᴍᴇʏɪɴ, ᴅᴜʀᴍᴀᴋ ʏᴏᴋ!"
+
+############################
+##### Teknik Ayarlar! #####
+############################
+
+# Akıllı Alet'in teknik fısıltıları: Bu ayarlar eklentinin dahili işleyişini etkiler.
+
+# Sunucu başlangıcında Akıllı Alet'in bazı teknik bilgilerini konsola fısıldasın mı?
+# 'true' (doğru) ise, hata ayıklama veya bilgi toplama için faydalıdır.
+verbose: true
+
+# /bt debug komutunu kullanarak hata ayıklama modunu etkinleştirebilirsiniz (yetki: besttools.debug).
+# Bu mod, eklentinin iç ruhunu daha derinlemesine incelemenizi sağlar.
+# Sadece geliştiriciler veya sorun giderenler için tavsiye edilir, normal kullanımda kapalı tutulmalıdır.
+debug: false
+
+# Minecraft Materyal ile araç eşlemesini detaylı bir CSV dosyasına yazdırır.
+# Bu, özel eşleştirme analizleri yapmak isteyen büyücüler için faydalıdır.
+dump: false
+
+# /bt performance komutunu kullanarak Akıllı Alet'in performans testini etkinleştirebilirsiniz (yetki: besttools.debug).
+# Eklentinin sunucu üzerindeki etkisini ve ne kadar verimli çalıştığını ölçmek için kullanılır.
+measure-performance: false
+
+# Kötü kelime oyunlarını sever misiniz?
+# 'true' (doğru) ise, Akıllı Alet zaman zaman küçük, eğlenceli dil oyunları yapabilir.
+# Deneyiminize biraz mizah katmak için!
+puns: false
+
+# Lütfen aşağıdaki satırı değiştirmeyin! Bu sihirli imza, yapılandırma dosyanızın otomatik olarak
+# en son sürüme güncellenmesi için kullanılır. Yaptığınız tüm büyülü değişiklikler korunacaktır.
+config-version: 17

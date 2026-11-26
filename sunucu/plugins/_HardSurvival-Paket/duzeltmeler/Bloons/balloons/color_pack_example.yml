@@ -1,0 +1,61 @@
+# A configuration like this is expressed as a balloon "pack" internally
+# It can contain all the way from one balloon to technically an infinite
+# amount of balloons, as long as the server can handle it.
+blue:
+  type: single
+  id: blue
+  permission: balloon.blue
+  material: FLINT
+  custom-model-data: 3
+  name: '<blue><bold>ᴍᴀᴠɪ ʙᴀʟᴏɴ'
+  lore:
+    - '&8Bloons Varsayılan Balonu'
+    - ''
+    - '&eᴛᴀᴋᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.'
+green:
+  type: single
+  id: green
+  permission: balloon.green
+  material: FLINT
+  custom-model-data: 4
+  name: '<green><bold>ʏᴇşɪʟ ʙᴀʟᴏɴ'
+  lore:
+    - '&8Bloons Varsayılan Balonu'
+    - ''
+    - '&eᴛᴀᴋᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.'
+pink:
+  type: single
+  id: pink
+  permission: balloon.pink
+  material: FLINT
+  custom-model-data: 5
+  name: '<light_purple><bold>ᴘᴇᴍʙᴇ ʙᴀʟᴏɴ'
+  lore:
+    - '&8Bloons Varsayılan Balonu'
+    - ''
+    - '&eᴛᴀᴋᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.'
+yellow:
+  id: yellow
+  permission: balloon.yellow
+  material: FLINT
+  custom-model-data: 6
+  name: '<yellow><bold>sᴀʀı ʙᴀʟᴏɴ'
+  lore:
+    - '&8Bloons Varsayılan Balonu'
+    - ''
+    - '&eᴛᴀᴋᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.'
+creeper:
+  id: creeper
+  permission: balloon.creeper
+  material: FLINT
+  custom-model-data: 86
+  name: '<green><bold>ᴄʀᴇᴇᴘᴇʀ ʙᴀʟᴏɴᴜ'
+  lore:
+    - '&8Bloons Varsayılan Balonu'
+    - ''
+    - '&eᴛᴀᴋᴍᴀᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.'
+
+#db7fd9d1-a39f-4673-88f8-72b461a6f139
+#1aq3LpTxiV5WCdql69KU7z8TNrKyNDq4r
+# bbb-%%__BUILTBYBIT__%%
+# poly-%%__POLYMART__%%

@@ -1,0 +1,33 @@
+title: '&f七七七七七七七七'
+rows: 3
+filler: none
+
+content:
+  confirm-button:
+    type: CONFIRM
+    item: CustomModel[PAPER]{100009}
+    slots:
+    - 10
+    - 11
+    - 12
+    name: <#5CFF8A>&lOnayla
+    lore:
+    - '&r&8· &7İşlemi onaylar ve ücreti ödersiniz.'
+    - ' '
+    - '&r&8❖ &#FFC94D&lʙᴇᴅᴇʟ'
+    - '&r&8▸ &7Ücret &8› &#FFC94D%price% ⛃ &fakçe, hesaptan düşer.'
+    - ' '
+    - '&r&#5CFF8A➥ &fİşlemi onaylamak için hemen &#FFD84Dsol tıklayın&7.'
+  
+  cancel-button:
+    type: RETURN
+    item: CustomModel[PAPER]{100009}
+    slots:
+    - 14
+    - 15
+    - 16
+    name: <#FF5C5C>&lİptal
+    lore:
+    - '&r&8· &7İşlemi iptal eder, geri dönersiniz.'
+    - ' '
+    - '&r&#5CFF8A➥ &fİptal etmek için &#FFD84Dsol tıklayın&7.'

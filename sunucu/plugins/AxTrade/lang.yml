@@ -1,0 +1,119 @@
+# DOCUMENTATION: https://docs.artillex-studios.com/axtrade.html
+
+player-help:
+- ' '
+- '&8❖ &#33EEBB&lᴛɪᴄᴀʀᴇᴛ ʏᴀʀᴅıᴍ'
+- '&8▸ &f/axtrade <oyuncu> &8› &7ᴛᴀᴋᴀs ɪsᴛᴇɢɪ ɢöɴᴅᴇʀɪɴ.'
+- '&8▸ &f/axtrade accept <oyuncu> &8› &7ᴛᴀᴋᴀs ɪsᴛᴇɢɪɴɪ ᴋᴀʙᴜʟ ᴇᴅɪɴ.'
+- '&8▸ &f/axtrade deny <oyuncu> &8› &7ᴛᴀᴋᴀs ɪsᴛᴇɢɪɴɪ ʀᴇᴅᴅᴇᴅɪɴ.'
+- ' '
+
+admin-help:
+- ' '
+- '&8❖ &#33EEBB&lᴛɪᴄᴀʀᴇᴛ ʏᴀʀᴅıᴍ'
+- '&8▸ &f/axtrade <oyuncu> &8› &7ᴛᴀᴋᴀs ɪsᴛᴇɢɪ ɢöɴᴅᴇʀɪɴ.'
+- '&8▸ &f/axtrade accept <oyuncu> &8› &7ᴛᴀᴋᴀs ɪsᴛᴇɢɪɴɪ ᴋᴀʙᴜʟ ᴇᴅɪɴ.'
+- '&8▸ &f/axtrade deny <oyuncu> &8› &7ᴛᴀᴋᴀs ɪsᴛᴇɢɪɴɪ ʀᴇᴅᴅᴇᴅɪɴ.'
+- '&8▸ &f/axtrade reload &8› &7ᴇᴋʟᴇɴᴛɪʏɪ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇʏɪɴ.'
+- '&8▸ &f/axtrade force <oyuncu> &8› &7ᴛᴀᴋᴀsı ᴢᴏʀʟᴀ ʙᴀşʟᴀᴛıɴ.'
+- '&8▸ &f/axtrade preview &8› &7ᴛᴇsᴛ ɪçɪɴ sᴀʟᴛ ᴏᴋᴜɴᴜʀ ᴛᴀᴋᴀs ᴍᴇɴüsüɴü ᴀçıɴ.'
+- ' '
+
+reload:
+  success: '&7ᴇᴋʟᴇɴᴛɪ ʙᴀşᴀʀıʏʟᴀ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇɴᴅɪ.'
+  failed: '&7ᴇᴋʟᴇɴᴛɪ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇɴᴇᴍᴇᴅɪ. &#33EEBB%file% &7ᴅᴏsʏᴀsıɴᴅᴀ ʜᴀᴛᴀ ᴠᴀʀ. ᴋᴏɴsᴏʟᴜ ᴋᴏɴᴛʀᴏʟ ᴇᴅɪɴ ᴠᴇʏᴀ ʜᴀᴛᴀʟᴀʀı ʙɪʀ YAML ᴅᴏɢʀᴜʟᴀʏıᴄıʏʟᴀ ᴅüᴢᴇʟᴛɪɴ.'
+
+trade:
+  started: '&#33EEBB%player% &7ɪʟᴇ ᴛᴀᴋᴀs ʙᴀşʟᴀᴛᴛıɴıᴢ.'
+  completed: '&#33EEBB%player% &7ɪʟᴇ ᴛᴀᴋᴀsıɴıᴢ ᴛᴀᴍᴀᴍʟᴀɴᴅı.'
+  aborted: '&#33EEBB%player% &7ɪʟᴇ ᴛᴀᴋᴀsıɴıᴢ ɪᴘᴛᴀʟ ᴇᴅɪʟᴅɪ.'
+  blacklisted-item: '&7ʙᴜ ᴇşʏᴀ ᴛᴀᴋᴀs ᴇᴅɪʟᴇᴍᴇᴢ.'
+  inventory-full: '&7ᴅɪɢᴇʀ ᴏʏᴜɴᴄᴜɴᴜɴ ᴇɴᴠᴀɴᴛᴇʀɪɴᴅᴇ ʙᴏş ʏᴇʀ ᴋᴀʟᴍᴀᴅı. ᴛᴀᴋᴀsᴀ ᴅᴀʜᴀ ғᴀᴢʟᴀ ᴇşʏᴀ ᴇᴋʟᴇʏᴇᴍᴇᴢsɪɴɪᴢ.'
+  preview-info: '&7öɴ ɪᴢʟᴇᴍᴇ ᴍᴇɴüsü ᴀçıʟᴅı. ʙᴜ ᴍᴇɴüʏʟᴇ ʏᴀᴘıʟᴀɴᴅıʀᴍᴀʏı ᴛᴇsᴛ ᴇᴅᴇʙɪʟɪʀsɪɴɪᴢ. ᴅüɢᴍᴇʟᴇʀᴇ ᴛıᴋʟᴀᴍᴀᴋ ʜᴀᴛᴀʏᴀ ʏᴏʟ ᴀçᴀʙɪʟɪʀ ᴠᴇ ᴅüɢᴍᴇʟᴇʀ çᴀʟışᴍᴀʏᴀʙɪʟɪʀ. &6(⚠)'
+
+toggle:
+  enabled: '&7ᴛᴀᴋᴀs ɪsᴛᴇᴋʟᴇʀɪɴɪ ᴀçᴛıɴıᴢ.'
+  disabled: '&7ᴛᴀᴋᴀs ɪsᴛᴇᴋʟᴇʀɪɴɪ ᴋᴀᴘᴀᴛᴛıɴıᴢ.'
+
+# summary after a successful trade
+summary:
+  get:
+    item: '&a+ &7%amount%x %item%'
+    currency: '&a&l+ &a%amount% %currency%'
+  give:
+    item: '&c- &7%amount%x %item%'
+    currency: '&c- &7%amount% %currency%'
+
+currency-editor:
+  success: '&7ᴍɪᴋᴛᴀʀ ɢüɴᴄᴇʟʟᴇɴᴅɪ.'
+  failed: '&7ɢᴇçᴇʀsɪᴢ ᴍɪᴋᴛᴀʀ.'
+  not-enough: '&7ʙᴜ ᴘᴀʀᴀ ʙɪʀɪᴍɪɴᴅᴇ ʙᴀᴋɪʏᴇɴɪᴢ ʏᴇᴛᴇʀsɪᴢ.'
+
+request:
+  sent-sender: '&#33EEBB%player% &7ᴀᴅʟı ᴏʏᴜɴᴄᴜʏᴀ ᴛᴀᴋᴀs ɪsᴛᴇɢɪ ɢöɴᴅᴇʀᴅɪɴɪᴢ.'
+  sent-receiver:
+    info: '&#33EEBB%player% &7sɪᴢᴇ ᴛᴀᴋᴀs ɪsᴛᴇɢɪ ɢöɴᴅᴇʀᴅɪ.'
+    accept:
+      message: '&a▸ ᴋᴀʙᴜʟ ᴇᴛ'
+      hover: '&7ᴛᴀᴋᴀs ɪsᴛᴇɢɪɴɪ ᴋᴀʙᴜʟ ᴇᴛᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.'
+    deny:
+      message: '&c▸ ʀᴇᴅᴅᴇᴛ'
+      hover: '&7ᴛᴀᴋᴀs ɪsᴛᴇɢɪɴɪ ʀᴇᴅᴅᴇᴛᴍᴇᴋ ɪçɪɴ ᴛıᴋʟᴀʏıɴ.'
+  no-request: '&#33EEBB%player% &7ᴀᴅʟı ᴏʏᴜɴᴄᴜᴅᴀɴ ɢᴇʟᴇɴ ᴇᴛᴋɪɴ ʙɪʀ ᴛᴀᴋᴀs ɪsᴛᴇɢɪɴɪᴢ ʏᴏᴋ.'
+  deny-sender: '&#33EEBB%player% &7ᴛᴀᴋᴀs ɪsᴛᴇɢɪɴɪᴢɪ ʀᴇᴅᴅᴇᴛᴛɪ.'
+  deny-receiver: '&#33EEBB%player% &7ᴀᴅʟı ᴏʏᴜɴᴄᴜɴᴜɴ ᴛᴀᴋᴀs ɪsᴛᴇɢɪɴɪ ʀᴇᴅᴅᴇᴛᴛɪɴɪᴢ.'
+  cant-trade-self: '&7ᴋᴇɴᴅɪɴɪᴢᴇ ᴛᴀᴋᴀs ɪsᴛᴇɢɪ ɢöɴᴅᴇʀᴇᴍᴇᴢsɪɴɪᴢ.'
+  already-in-trade: '&7ʙᴜ ᴏʏᴜɴᴄᴜ ᴢᴀᴛᴇɴ ʙᴀşᴋᴀ ʙɪʀɪʏʟᴇ ᴛᴀᴋᴀs ʏᴀᴘıʏᴏʀ.'
+  already-sent: '&#33EEBB%player% &7ᴀᴅʟı ᴏʏᴜɴᴄᴜʏᴀ ᴋısᴀ süʀᴇ öɴᴄᴇ ᴛᴀᴋᴀs ɪsᴛᴇɢɪ ɢöɴᴅᴇʀᴅɪɴɪᴢ.'
+  too-far: '&#33EEBB%player% &7ᴀᴅʟı ᴏʏᴜɴᴄᴜʏᴀ ᴛᴀᴋᴀs ɪsᴛᴇɢɪ ɢöɴᴅᴇʀᴍᴇᴋ ɪçɪɴ çᴏᴋ ᴜᴢᴀᴋᴛᴀsıɴıᴢ.'
+  not-accepting: '&7ʙᴜ ᴏʏᴜɴᴄᴜ ᴛᴀᴋᴀs ɪsᴛᴇᴋʟᴇʀɪɴɪ ᴋᴀʙᴜʟ ᴇᴛᴍɪʏᴏʀ.'
+  disallowed-gamemode: '&7sɪᴢ ᴠᴇʏᴀ ᴅɪɢᴇʀ ᴏʏᴜɴᴄᴜ ᴛᴀᴋᴀsᴀ ɪᴢɪɴ ᴠᴇʀɪʟᴍᴇʏᴇɴ ʙɪʀ ᴏʏᴜɴ ᴍᴏᴅᴜɴᴅᴀsıɴıᴢ.'
+  same-ip: '&7sɪᴢɪɴʟᴇ ᴀʏɴı IP ᴀᴅʀᴇsɪɴɪ ᴋᴜʟʟᴀɴᴀɴ ʙɪʀ ʜᴇsᴀᴘʟᴀ ᴛᴀᴋᴀs ʏᴀᴘᴀᴍᴀᴢsıɴıᴢ.'
+  below-required-amount: '&7ᴇɴ ᴀᴢ &#33EEBB%amount% %currency% &7ᴛᴀᴋᴀs ᴇᴛᴍᴇʟɪsɪɴɪᴢ.'
+  blacklisted-world: '&7ʙᴜ ᴅüɴʏᴀᴅᴀ ᴛᴀᴋᴀs ᴋᴀᴘᴀʟı.'
+  expired: '&#33EEBB%player% &7ᴀᴅʟı ᴏʏᴜɴᴄᴜʏᴀ ɢöɴᴅᴇʀᴅɪɢɪɴɪᴢ ᴛᴀᴋᴀs ɪsᴛᴇɢɪɴɪɴ süʀᴇsɪ ᴅᴏʟᴅᴜ. &6(⚠)'
+  disabled-trading: '&7ᴛᴀᴋᴀs ɪsᴛᴇᴋʟᴇʀɪɴɪᴢ ᴋᴀᴘᴀʟı. ᴀçᴍᴀᴋ ɪçɪɴ &#33EEBB/settings &7ᴋᴏᴍᴜᴛᴜɴᴜ ᴋᴜʟʟᴀɴıɴ.'
+
+# this must be 4 lines
+# note: currently the first line must be left empty
+currency-editor-sign:
+- ''
+- '-----------'
+- ʏᴇɴɪ ᴅᴇɢᴇʀɪ
+- ɪʟᴋ sᴀᴛıʀᴀ ʏᴀᴢıɴ.
+
+# list of sounds: https://www.digminecraft.com/lists/sound_list_pc.php
+# set to "" to disable
+sounds:
+  # trade sounds
+  started: entity.player.levelup
+  completed: entity.player.levelup
+  aborted: block.anvil.destroy
+  # trade requests
+  deny: block.anvil.land
+  requested: entity.experience_bottle.throw
+  # gui sounds
+  accept: ui.button.click
+  countdown: ui.button.click
+  cancel: ui.button.click
+
+# can be used in the gui title as %own-status% and %partner-status%
+placeholders:
+  ready: ʜᴀᴢıʀ!
+  waiting: ʙᴇᴋʟɪʏᴏʀ!
+
+commands:
+  invalid-value: '&7ɢᴇçᴇʀsɪᴢ ᴘᴀʀᴀᴍᴇᴛʀᴇ &8› &f%value%'
+  invalid-command: '&7ɢᴇçᴇʀsɪᴢ ᴋᴏᴍᴜᴛ ᴠᴇʏᴀ ᴀʟᴛ ᴋᴏᴍᴜᴛ.'
+  missing-argument: '&7ᴇᴋsɪᴋ ᴀʀɢüᴍᴀɴ. &#33EEBB%value% &7ɪçɪɴ ʙɪʀ ᴅᴇɢᴇʀ ʙᴇʟɪʀᴛᴍᴇʟɪsɪɴɪᴢ.'
+  no-permission: '&7ʙᴜ ᴋᴏᴍᴜᴛᴜ ᴋᴜʟʟᴀɴᴀᴍᴀᴢsıɴıᴢ. &c(⚿)'
+  out-of-range: '&#33EEBB%number% &7ᴅᴇɢᴇʀɪ &#33EEBB%min% &7ɪʟᴇ &#33EEBB%max% &7ᴀʀᴀsıɴᴅᴀ ᴏʟᴍᴀʟıᴅıʀ.'
+  player-only: '&7ʙᴜ ᴋᴏᴍᴜᴛᴜ ʏᴀʟɴıᴢᴄᴀ ᴏʏᴜɴᴄᴜʟᴀʀ ᴋᴜʟʟᴀɴᴀʙɪʟɪʀ.'
+  invalid-player: '&#33EEBB%player% &7ᴀᴅʟı ᴏʏᴜɴᴄᴜ ʙᴜʟᴜɴᴀᴍᴀᴅı.'
+  invalid-selector: '&7ʙᴜ ᴋᴏᴍᴜᴛᴛᴀ ʙᴜ sᴇçɪᴄɪʏɪ ᴋᴜʟʟᴀɴᴀᴍᴀᴢsıɴıᴢ.'
+
+update-notifier: '&7AxTrade ᴇᴋʟᴇɴᴛɪsɪɴɪɴ ʏᴇɴɪ ʙɪʀ süʀüᴍü ᴍᴇᴠᴄᴜᴛ. &8(&fᴍᴇᴠᴄᴜᴛ &8› &c%current% &8| &fɢüɴᴄᴇʟ &8› &a%latest%&8) &e(!)'
+safety: '&7ʙᴜ öᴢᴇʟʟɪᴋ ɢüᴠᴇɴʟɪᴋ ɴᴇᴅᴇɴɪʏʟᴇ ᴅᴇᴠʀᴇ ᴅışı ʙıʀᴀᴋıʟᴅı. ᴇᴋʟᴇɴᴛɪɴɪɴ ɢüɴᴄᴇʟʟᴇɴᴍᴇsɪ ɪçɪɴ sᴜɴᴜᴄᴜ ʏöɴᴇᴛɪᴄɪʟᴇʀɪɴᴇ ᴜʟᴀşıɴ. &6(⚠)'
+
+# do not change this
+version: '9'

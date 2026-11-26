@@ -1,0 +1,32 @@
+tasks:
+  online:
+    type: "playtime"
+    minutes: 600
+display:
+  name: "&#33EEBB&lÇeşitli ▪ Çevrimiçi III"
+  lore-normal:
+    - "&r&8· &7Sunucuda çevrimiçi geçirdiğiniz"
+    - "&r&8· &7her dakika ilerlemenize eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF600 &fdakika çevrimiçi kalın."
+    - "&r&8▸ &7Kademe &8› &#FF77FF3&7/&#FF77FF3&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF1.000 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:misc6online_task:online_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:misc6online_task:online_goal}_fullbar:&f% &#FF77FF{online:progress}&7/&#FF77FF600 &fdakika."
+  type: "CLOCK"
+rewards:
+  - "eco give {player} 1000"
+progress-placeholders:
+  '*': "&#FF77FF{online:progress}&7/&#FF77FF600 &fdakika"
+options:
+  category: "misc"
+  requires:
+    - "misc5online"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 6

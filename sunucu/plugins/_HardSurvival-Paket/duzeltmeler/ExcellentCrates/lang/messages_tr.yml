@@ -1,0 +1,2864 @@
+Command:
+  Drop:
+    Usage: <kasaId> <dünya> <x> <y> <z>
+    Desc: Dünyada belirtilen konuma kasa düşürür.
+    Done: '&e%location_world%&f dünyasında &e%location_x%&f, &e%location_y%&f, &e%location_z%&f konumuna &e%crate_name%&f düşürüldü.'
+  ForceOpen:
+    Desc: Bir oyuncuya zorla kasa açtırır.
+    Usage: <kasaId> [oyuncu]
+    Done: '&e%player_name%&f için zorla &e%crate_name%&f açıldı.'
+    Notify: '&e%crate_name%&f kasasını açmaya zorlandınız.'
+  Give:
+    Usage: <oyuncu | *> <kasaId> [miktar]
+    Desc: Bir oyuncuya kasa verir.
+    Done: '&e%player_name%&f adlı oyuncuya &ex%amount% &fadet &e%crate_name% &fkasası verildi.'
+    Notify: '&ex%amount% &fadet &e%crate_name%&f aldınız!'
+  Key:
+    Desc: Oyuncunun kasa anahtarlarını yönetir veya görüntüler.
+    Error:
+      Player: '&fÇevrimdışı veya geçersiz oyuncu &e%player_name%&f için işlem gerçekleştirilemedi!'
+    Give:
+      Usage: <oyuncu | *> <anahtarId> <miktar>
+      Desc: Bir oyuncuya kasa anahtarı verir.
+      Done: '&e%player_name%&f adlı oyuncuya &ex%amount% &fadet &e%key_name% &fanahtarı verildi.'
+      Notify: '&ex%amount% &fadet &e%key_name%&f aldınız!'
+    Take:
+      Usage: <oyuncu | *> <anahtarId> <miktar>
+      Desc: Bir oyuncudan kasa anahtarı alır.
+      Done: '&e%player_name% &fadlı oyuncudan &ex%amount% &fadet %key_name% &fanahtarı alındı.'
+      Notify: '&ex%amount% &fadet %key_name%&f kaybettiniz!'
+    Set:
+      Usage: <oyuncu | *> <anahtarId> <miktar>
+      Desc: Bir oyuncunun kasa anahtarı miktarını belirler.
+      Done: '&e%player_name%&f için &e%key_name% &fanahtarı miktarı &ex%amount% &folarak ayarlandı.'
+      Notify: '&e%key_name%&f miktarınız &ex%amount%&f olarak değiştirildi!'
+    Show:
+      Desc: Kendi anahtarlarınızın veya başka bir oyuncunun anahtarlarının miktarını gösterir.
+      Usage: '[oyuncu]'
+      Format:
+        List:
+        - <!prefix:"false"!>
+        - '&6&m              &6&l[ &a%player_name% &e&lKasa Anahtarları &6&l]&6&m              &6'
+        - '&7'
+        - '&6▸ &e%key_name%: &6%amount%'
+        Entry: '<lyellow>▪ <lgray>%key_name%: </lgray>x%amount%</lyellow>'
+    Usage: '[yardım]'
+    GiveAll:
+      Usage: <oyuncu> <anahtar> <miktar> [-s]
+      Desc: Çevrimiçi tüm oyunculara anahtar verir.
+      Done: '#fdf35eTüm Oyunculara#d4d9d8 #fdf35ex%amount%#d4d9d8 adet #fdf35e%key_name%#d4d9d8 anahtarı verildi.'
+  Preview:
+    Desc: Kasa önizlemesini açar.
+    Usage: <kasaId> [oyuncu]
+    Done:
+      Others: '&e%player_name%&f için &e%crate_name%&f önizlemesi açıldı.'
+  ResetLimit:
+    Desc: Belirtilen kasa ve ödül için kazanma sınırını sıfırlar.
+    Usage: <oyuncu> <kasaId> [ödülId]
+    Done:
+      Crate: '&e%player_name% &fadlı oyuncunun &e%crate_name%&f kasasındaki tüm ödüller için kazanma sınırı sıfırlandı.'
+      Reward: '&e%player_name% &fadlı oyuncunun &e%crate_name%&f kasasındaki &e%reward_name% &födülü için kazanma sınırı sıfırlandı.'
+  ResetCooldown:
+    Desc: Belirtilen kasa için oyuncunun bekleme süresini sıfırlar.
+    Usage: <oyuncu> <kasaId>
+    Done: '&e%player_name% &fadlı oyuncunun &e%crate_name%&f bekleme süresi sıfırlandı.'
+  Menu:
+    Usage: '[menüId]'
+    Desc: Kasa menüsünü açar.
+    Done:
+      Others: '&e%player_name%&f için &e%menu_id%&f kasa menüsü açıldı.'
+  Editor:
+    Desc: Kasa ve anahtar düzenleyicisini açar.
+  Open:
+    Desc: Bir oyuncuya [zorla] kasa açtırır.
+    Usage: <kasa> [oyuncu] [-f] [-s]
+    Done: '#fdf35e%player_name%#d4d9d8 adlı oyuncuya zorla #fdf35e%crate_name%#d4d9d8 açtırıldı.'
+    Notify: '#fdf35e%crate_name%#d4d9d8 kasasını açmaya zorlandınız.'
+  DropKey:
+    Usage: <anahtar> <x> <y> <z> [dünya]
+    Desc: Belirtilen konuma anahtar düşürür.
+    Done: '#fdf35e%location_world%#d4d9d8 dünyasında #fdf35e%location_x%, %location_y%, %location_z%#d4d9d8 konumuna #fdf35e%key_name%#d4d9d8 düşürüldü.'
+  OpenFor:
+    Desc: Bir oyuncu için kasa açar.
+    Usage: <oyuncu> <kasa> [-f] [-s]
+    Done: <lgray><lyellow>%player_name%</lyellow> için <lyellow>%crate_name%</lyellow> açıldı.</lgray>
+    Notify: <lgray><lyellow>%crate_name%</lyellow> kasasını açmaya zorlandınız.</lgray>
+  Argument:
+    Name:
+      Crate: kasa
+      Key: anahtar
+      X: x
+      Y: y
+      Z: z
+Crate:
+  Error:
+    Invalid: '&fGeçersiz kasa!'
+    Exists: '#fd5e5eBu kimliğe (ID) sahip bir kasa zaten mevcut!'
+  Open:
+    Error:
+      InventorySpace: '&fKasayı açmak için lütfen envanterinizde yer açın!'
+      Cooldown:
+        Temporary: '&e%crate_name%&f kasasını tekrar açabilmek için &e%time% &fbeklemelisiniz!'
+        OneTimed: '&fBu kasayı zaten açtınız, bir daha açamazsınız!'
+      NoKey: '&fBu kasa için anahtarınız yok!'
+      NoRewards: '&fBu kasa sizin için herhangi bir ödül içermiyor!'
+      Cost:
+        Money: '&fBu kasayı açmak için yeterli paranız yok!'
+        Exp: '&fBu kasayı açmak için yeterli tecrübe (EXP) seviyeniz yok!'
+      NoHoldKey:
+      - <! type:"titles:20:80:20" sound:"ENTITY_VILLAGER_NO" !>
+      - '#fd5e5e&lHay aksi!'
+      - '#d4d9d8Kasaları açmak için elinizde bir anahtar tutmalısınız!'
+      CantAfford:
+      - <! type:"titles:20:80:20" sound:"ENTITY_VILLAGER_NO" !>
+      - '#fd5e5e&lHay aksi!'
+      - '#d4d9d8Bunu açmak için #fd5e5e%amount%#d4d9d8 gerekiyor!'
+      Already:
+      - '[sound="entity_villager_no;0.8;1.0",type="title",title_times="20:80:20"]'
+      - <red><b>Hay aksi!</b></red>
+      - <lgray>Zaten bir kasa açıyorsunuz!</lgray>
+      TooExpensive:
+      - <output:"titles:20:80:20"><sound:"entity.villager.no">
+      - <lred><b>Hay aksi!</b></lred>
+      - <lgray>Bunu açmak için <lred>%crate_open_cost%</lred> gerekiyor!</lgray>
+    Reward:
+      Info: '&e%crate_name%&f kasasından &e%reward_name% &födülünü kazandınız!'
+      Broadcast: '&fOyuncu &e%player_name%&f, &e%crate_name%&f kasasından &e%reward_name% &födülünü kazandı!'
+    Milestone:
+      Completed: '<! prefix:"false" sound:"ENTITY_PLAYER_LEVELUP" !>#aefd5e%milestone_openings% Açılış #d4d9d8dönüm noktasını tamamladınız ve ödül olarak #aefd5e%reward_name%#d4d9d8 kazandınız!'
+    TooExpensive:
+    - '[prefix="false"]'
+    - ' '
+    - <red><b>KASA AÇILMADI:</b></red>
+    - '<red>» </red><gray>Kasa: </gray><white>%crate_name%</white>'
+    - '<red>» </red><gray>Açılış maliyetini karşılayamıyorsunuz: %costs%</gray>'
+    - ' '
+  Key:
+    Error:
+      Invalid: '&fGeçersiz anahtar!'
+      Exists: '#fd5e5eBu kimliğe (ID) sahip bir anahtar zaten mevcut!'
+  Placeholder:
+    Cooldown:
+      Blank: Açılmaya hazır!
+  Preview:
+    Error:
+      Cooldown: <lgray>Bu kasayı <lred>%time%</lred> sonra tekrar önizleyebilirsiniz.</lgray>
+  Create:
+    Error:
+      Duplicated: <lred>Bu kimliğe (ID) sahip bir kasa zaten mevcut!</lred>
+  Rewards:
+  - '[prefix="false"]'
+  - ' '
+  - <yellow><b>KASA AÇILDI:</b></yellow>
+  - '<yellow>» </yellow><gray>Kasa: </gray><white>%crate_name%</white>'
+  - '<yellow>» </yellow><gray>Ödüller: </gray><white>%rewards%</white>'
+  - ' '
+  Opened:
+    Result:
+      Reward: '%reward_name%'
+Menu:
+  Invalid: '&fBöyle bir menü mevcut değil!'
+Editor:
+  Crate:
+    Enter:
+      Id: '&aBenzersiz &7bir kasa &akimliği (ID) &7girin...'
+      DisplayName: '&7Kasa &agörünen adını &7girin...'
+      Particle:
+        Name: '&aParçacık &7adını girin...'
+        Data: '&aParçacık &7verisini girin...'
+        MaterialData: '#aefd5e[Eşya_Materyali]#d4d9d8 girin - #aefd5e[Diamond_Block]'
+        RedstoneData: '#aefd5e[Renk] [Boyut]#d4d9d8 girin - #aefd5e[255,0,0] [1.5]'
+      KeyId: '&aAnahtar &7kimliğini (ID) girin...'
+      Block:
+        Location: '&7Kasayı atamak için bir &abloğa &7tıklayın...'
+        Hologram:
+          Text: '&7Bir &ametin &7satırı girin...'
+          Offset: '&7Bir &akaydırma (offset) &7değeri girin...'
+      Cooldown: '&7Saniye cinsinden &abekleme süresi &7girin...'
+      Citizens: '&aCitizens NPC &7ID değerini girin...'
+      AnimationConfig: '&aAnimasyon yapılandırma &7adını girin...'
+      PreviewConfig: '&aÖnizleme yapılandırma &7adını girin...'
+      OpenCost:
+        Money: '&aPara &7maliyetini girin...'
+        Exp: '&aTecrübe (EXP) seviyesi &7maliyetini girin...'
+      BlockLocation: '#d4d9d8Kasayı atamak için bir #aefd5e[Bloğa] #d4d9d8tıklayın.'
+      HologramTemplate: '#aefd5e[Hologram Şablonu]#d4d9d8 girin.'
+      Open_Cost: '#aefd5e[Para Birimi] [Miktar]#d4d9d8 girin.'
+      Seconds: <lgray><lgreen>[Saniye Miktarı]</lgreen> girin.</lgray>
+      ModelName: <lgray><lgreen>[Model Adı]</lgreen> girin.</lgray>
+      Currency: <lgray><lgreen>[Para Birimi ID]</lgreen> girin.</lgray>
+    Error:
+      Create:
+        Exists: '&cBu kimliğe (ID) sahip bir kasa zaten mevcut!'
+    BlockPushback:
+      Name: '#fdf35e&lBlok Geri İtmesi'
+      Lore:
+      - '#d4d9d8Oyuncu kasayı açamadığında'
+      - '#d4d9d8kasa bloğundan geriye itilip'
+      - '#d4d9d8itilmeyeceğini ayarlar.'
+      - ''
+      - '#fdf35e&lMevcut:'
+      - '#fdf35e▪ #d4d9d8Etkin: #fdf35e%crate_block_pushback_enabled%'
+      - ''
+      - '#aefd5e&lİşlemler:'
+      - '#aefd5e▪ #d4d9d8Sol-Tık: #aefd5eAç/Kapat.'
+  Reward:
+    Enter:
+      Id: '&aBenzersiz &7bir ödül &akimliği (ID) &7girin...'
+      DisplayName: '&7Ödül &agörünen adını &7girin...'
+      Chance: '&7Kazanma &aşansını &7girin...'
+      Command: '&7Bir &akomut &7girin...'
+      WinLimit:
+        Amount: '&7Kazanma sınırı &amiktarını &7girin...'
+        Cooldown: '&7Kazanma sınırı &abekleme süresini &7girin...'
+      Rarity: '#aefd5e[Nadirlik]#d4d9d8 girin.'
+      Permissions: '#aefd5e[Yetki Düğümü]#d4d9d8 girin.'
+    Error:
+      Create:
+        Exist: '&cBu kimliğe (ID) sahip bir ödül zaten mevcut!'
+  Key:
+    Error:
+      Create:
+        Exist: Bu kimliğe (ID) sahip bir anahtar zaten mevcut!
+  CrateEditorType:
+    EDITOR_CRATES:
+      Name: Kasa Düzenleyici
+      Lore:
+      - '&6&l[?] Açıklama:'
+      - '&7Kasalarınızı buradan oluşturun ve yapılandırın!'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aGezinmek için &fSol-Tık.'
+    EDITOR_KEYS:
+      Name: Anahtar Düzenleyici
+      Lore:
+      - '&6&l[?] Açıklama:'
+      - '&7Kasa anahtarlarını buradan oluşturun ve yapılandırın!'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aGezinmek için &fSol-Tık.'
+    CRATE_OBJECT:
+      Name: '&e%crate_name% &7(ID: &f%crate_id%&7)'
+      Lore:
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDüzenlemek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aSilmek için &fShift-Sağ-Tık &7(Geri Alınamaz).'
+    CRATE_CREATE:
+      Name: Kasa Oluştur
+      Lore:
+      - '&6&l[?] Açıklama:'
+      - '&7Yeni bir kasa oluşturur.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aOluşturmak için &fSol-Tık.'
+    CRATE_CHANGE_NAME:
+      Name: Kasa Görünen Adı
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%crate_name%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Kasanın görünen adını ayarlar. Bu'
+      - '&7ad mesajlarda, menülerde (GUI),'
+      - '&7hologramlarda vb. kullanılır.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDeğiştirmek için &fSol-Tık.'
+    CRATE_CHANGE_PERMISSION:
+      Name: Yetki Gereksinimi
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&aEtkin: &f%crate_permission_required%'
+      - '&aDüğüm: &f%crate_permission%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Bu kasayı açmak için yetki gerekip'
+      - '&7gerekmediğini ayarlar.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aAçmak/Kapatmak için &fSol-Tık.'
+    CRATE_CHANGE_COOLDOWN:
+      Name: Açılış Bekleme Süresi
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%crate_opening_cooldown%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Bu kasayı tekrar açmak için'
+      - '&7gereken bekleme süresini ayarlar.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Negatif bir değer girildiğinde, kasa'
+      - '&x&F&F&C&3&0&0yalnızca bir kez açılabilir.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDeğiştirmek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aDevre Dışı Bırakmak için &fSağ-Tık.'
+      - '&x&8&6&d&e&2&aTek Seferlik Yapmak için &f[Q] Tuşu.'
+    CRATE_CHANGE_CONFIG:
+      Name: Menü (GUI) Düzeni
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&aÖnizleme: &f%crate_preview_config%'
+      - '&aAçılış: &f%crate_animation_config%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Kasa Önizleme ve Açılış menüleri (GUI)'
+      - '&7için kullanılan yapılandırmayı ayarlar.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Kasa Önizlemelerini /previews/ klasöründe'
+      - '&x&F&F&C&3&0&0oluşturabilir ve düzenleyebilirsiniz.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Kasa Açılışlarını /openings/ klasöründe'
+      - '&x&F&F&C&3&0&0oluşturabilir ve düzenleyebilirsiniz.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aAçılışı Değiştirmek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aAçılışı Kapatmak için &fSağ-Tık.'
+      - '&x&8&6&d&e&2&aÖnizlemeyi Değiştirmek için &fShift-Sol-Tık.'
+      - '&x&8&6&d&e&2&aÖnizlemeyi Kapatmak için &fShift-Sağ-Tık.'
+    CRATE_CHANGE_KEYS:
+      Name: Bağlı Anahtarlar
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%crate_key_ids%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Bu kasayı açabilecek kasa'
+      - '&7anahtarlarının listesini ayarlar.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Hiçbir anahtar bağlanmazsa, kasa'
+      - '&x&F&F&C&3&0&0anahtarsız olarak açılabilir.'
+      - ' '
+      - '&c&l[!] Uyarı:'
+      - '&x&C&7&0&0&3&9Doğru anahtar kimliklerini (ID)'
+      - '&x&C&7&0&0&3&9girdiğinizden emin olun!'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aAnahtar Eklemek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aListeyi Temizlemek için &fSağ-Tık.'
+    CRATE_CHANGE_CITIZENS:
+      Name: Bağlı Citizens NPC'leri
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&aNPC Kimlikleri:'
+      - '&a%crate_attached_citizens%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Tıklandığında bu kasayı açacak ve'
+      - '&7önizleyecek NPC kimliklerinin (ID)'
+      - '&7listesini ayarlar.'
+      - ' '
+      - '&c&l[!] Uyarı:'
+      - '&x&C&7&0&0&3&9Citizens eklentisinin kurulu olması gerekir!'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aNPC Eklemek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aListeyi Temizlemek için &fSağ-Tık.'
+    CRATE_CHANGE_OPEN_COST:
+      Name: Açılış Maliyeti
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&aPara: &f$%crate_opening_cost_money%'
+      - '&aEXP Seviyesi: &f%crate_opening_cost_exp%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Oyuncunun bu kasayı açmak için'
+      - '&7ne kadar para veya tecrübe (EXP)'
+      - '&7ödemesi gerektiğini ayarlar.'
+      - ' '
+      - '&c&l[!] Uyarı:'
+      - '&x&C&7&0&0&3&9Para maliyetinin çalışması için'
+      - '&x&C&7&0&0&3&9Vault + Ekonomi eklentilerinin'
+      - '&x&C&7&0&0&3&9kurulu olması gerekir!'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aParayı Değiştirmek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aEXP Değiştirmek için &fSağ-Tık.'
+      - '&x&8&6&d&e&2&aParayı Kapatmak için &fShift-Sol-Tık.'
+      - '&x&8&6&d&e&2&aEXP Kapatmak için &fShift-Sağ-Tık.'
+    CRATE_CHANGE_ITEM:
+      Name: Kasa Eşyası
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%crate_item_name%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Kasayı oyunculara verdiğinizde'
+      - '&7veya kasa menülerine eklediğinizde'
+      - '&7kullanılacak eşyayı'
+      - '&7ayarlar.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0En iyi sonuç için eşyayı buraya'
+      - '&x&F&F&C&3&0&0koymadan önce özel ad, açıklama (lore)'
+      - '&x&F&F&C&3&0&0ve diğer ayarları uygulayın.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDeğiştirmek için &fSürükle ve Bırak.'
+      - '&x&8&6&d&e&2&aEşyayı Almak için &fSağ-Tık.'
+    CRATE_CHANGE_BLOCK_LOCATION:
+      Name: Blok Konumları ve Geri İtme
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%crate_block_locations%'
+      - '&aGeri İtme Etkin: &f%crate_block_pushback_enabled%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Bu kasanın bağlanacağı blok'
+      - '&7konumlarının listesini ayarlar.'
+      - '&7Bu bloklara tıklandığında kasa'
+      - '&7önizlenir veya açılır.'
+      - '&7Ayrıca kasayı açamayan oyuncuların'
+      - '&7geriye doğru itilip itilmeyeceğini'
+      - '&7belirler.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aBlok Atamak için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aListeyi Temizlemek için &fSağ-Tık.'
+      - '&x&8&6&d&e&2&aGeri İtmeyi Açmak/Kapatmak için &f[Q] Tuşu.'
+    CRATE_CHANGE_BLOCK_HOLOGRAM:
+      Name: Blok Hologramı
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&aEtkin: &f%crate_block_hologram_enabled%'
+      - '&aY Kaydırma (Offset): &f%crate_block_hologram_offset_y%'
+      - '&aMetin:'
+      - '&a%crate_block_hologram_text%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Kasa bloklarının üzerinde görünecek'
+      - '&7hologram metnini ayarlar.'
+      - ' '
+      - '&c&l[!] Uyarı:'
+      - '&x&C&7&0&0&3&9Hologram eklentisi kurulu olmalıdır:'
+      - '&x&C&7&0&0&3&9- HolographicDisplays'
+      - '&x&C&7&0&0&3&9- DecentHolograms'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aSatır Eklemek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aMetni Temizlemek için &fSağ-Tık.'
+      - '&x&8&6&d&e&2&aHologramı Açmak/Kapatmak için &fShift-Sol-Tık.'
+      - '&x&8&6&d&e&2&aY Kaydırmayı Değiştirmek için &fShift-Sağ-Tık.'
+    CRATE_CHANGE_BLOCK_EFFECT:
+      Name: Blok Efekti
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&aModel: &f%crate_block_effect_model%'
+      - '&aParçacık: &f%crate_block_effect_particle_name%'
+      - '&aVeri: &f%crate_block_effect_particle_data%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Kasa bloklarının etrafında sürekli'
+      - '&7oynatılacak efekti ayarlar.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Renkli parçacıklar için veri biçimi: ''R,G,B'''
+      - '&x&F&F&C&3&0&0(255,0,0)'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Eşya/blok parçacıkları için veri biçimi: MATERYAL_ADI'
+      - '&x&F&F&C&3&0&0(SAND)'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aModeli Değiştirmek için &f[Q] Tuşu.'
+      - '&x&8&6&d&e&2&aParçacığı Değiştirmek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aVeriyi Değiştirmek için &fSağ-Tık.'
+    CRATE_CHANGE_REWARDS:
+      Name: Kasa Ödülleri
+      Lore:
+      - '&6&l[?] Açıklama:'
+      - '&7Buradan kasa için ödüller'
+      - '&7oluşturabilir ve yönetebilirsiniz.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aGezinmek için &fSol-Tık.'
+    REWARD_OBJECT:
+      Name: '&e%reward_name% &7(ID: &f%reward_id%&7)'
+      Lore:
+      - '&6&l[?] Açıklama:'
+      - '&7Şans: &f%reward_chance%%'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDüzenlemek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aSilmek için &f[Q] Tuşu &7(Geri Alınamaz).'
+      - '&x&8&6&d&e&2&aİleri Taşımak için &fShift-Sol-Tık.'
+      - '&x&8&6&d&e&2&aGeri Taşımak için &fShift-Sağ-Tık.'
+    REWARD_CREATE:
+      Name: Ödül Oluştur
+      Lore:
+      - '&6&l[?] Açıklama:'
+      - '&7Kasa için yeni bir ödül'
+      - '&7oluşturur.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aOluşturmak için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aHızlı Oluşturmak için &fSürükle ve Bırak.'
+    REWARD_SORT:
+      Name: Ödülleri Sırala
+      Lore:
+      - '&6&l[?] Açıklama:'
+      - '&7Ödüllerinizi belirli bir düzende'
+      - '&7otomatik olarak sıralar.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aŞansa Göre Sıralamak için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aTüre Göre Sıralamak için &fSağ-Tık.'
+      - '&x&8&6&d&e&2&aAda Göre Sıralamak için &fShift-Sol-Tık.'
+    REWARD_CHANGE_NAME:
+      Name: Ödül Görünen Adı
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%reward_name%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Ödülün görünen adını ayarlar. Bu'
+      - '&7ad çoğunlukla mesajlarda kullanılır.'
+      - ' '
+      - '&c&l[!] Uyarı:'
+      - '&x&C&7&0&0&3&9Bu, ödül önizleme eşyasının'
+      - '&x&C&7&0&0&3&9adı DEĞİLDİR!'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDeğiştirmek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aÖnizleme Adıyla Eşitlemek için &fSağ-Tık.'
+    REWARD_CHANGE_PREVIEW:
+      Name: Önizleme Eşyası
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%reward_preview_name%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Bu ödülün önizleme eşyasını'
+      - '&7ayarlar. Bu eşya, ödülleri göstermek'
+      - '&7için kasa önizleme ve açılış'
+      - '&7menülerinde (GUI) görüntülenecektir.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0En iyi sonuç için eşyayı buraya'
+      - '&x&F&F&C&3&0&0koymadan önce özel ad, açıklama (lore)'
+      - '&x&F&F&C&3&0&0ve diğer ayarları uygulayın.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDeğiştirmek için &fSürükle ve Bırak.'
+      - '&x&8&6&d&e&2&aEşyayı Almak için &fSağ-Tık.'
+    REWARD_CHANGE_CHANCE:
+      Name: Şans
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%reward_chance%%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Bu ödülün çekilişte çıkma şansını'
+      - '&7ayarlar.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Ödül şansları aslında ''ağırlık'' olarak'
+      - '&x&F&F&C&3&0&0çalışır, bu yüzden toplamlarının'
+      - '&x&F&F&C&3&0&0100% olması gerekmez.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDeğiştirmek için &fSol-Tık.'
+    REWARD_CHANGE_COMMANDS:
+      Name: Ödül Komutları
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%reward_commands%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Bu ödül oyuncuya verildiğinde'
+      - '&7çalıştırılacak komutların'
+      - '&7listesidir.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Komut eklerken kullanılabilir önekleri'
+      - '&x&F&F&C&3&0&0görmek için sohbete bakın.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aKomut Eklemek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aListeyi Temizlemek için &fSağ-Tık.'
+    REWARD_CHANGE_ITEMS:
+      Name: Ödül Eşyaları
+      Lore:
+      - '&6&l[?] Açıklama:'
+      - '&7Bu ödül kazanıldığında oyuncunun'
+      - '&7envanterine eklenecek eşyaların'
+      - '&7listesidir.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Kaydetmek ve geri dönmek için'
+      - '&x&F&F&C&3&0&0envanteri kapatmanız yeterlidir.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aGezinmek için &fSol-Tık.'
+    REWARD_CHANGE_BROADCAST:
+      Name: Duyuru
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&aEtkin: &f%reward_broadcast%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Bu ödül kazanıldığında çevrimiçi tüm'
+      - '&7oyunculara kazanma mesajı duyurulup'
+      - '&7duyurulmayacağını ayarlar.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aAçmak/Kapatmak için &fSol-Tık.'
+    REWARD_CHANGE_WIN_LIMITS:
+      Name: Kazanma Sınırları
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&aMiktar: &f%reward_win_limit_amount%'
+      - '&aBekleme Süresi: &f%reward_win_limit_cooldown%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Bu ödülün bir oyuncuya ne sıklıkla'
+      - '&7ve kaç kez çıkabileceğini'
+      - '&7ayarlar.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Sınırsız olması için miktarı -1 yapın.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Tek seferlik ödül için bekleme'
+      - '&x&F&F&C&3&0&0süresini -1 yapın.'
+      - ' '
+      - '&c&l[!] Uyarı:'
+      - '&x&C&7&0&0&3&9Bu sınır sunucu geneli için değil,'
+      - '&x&C&7&0&0&3&9oyuncu başınadır.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aMiktarı Değiştirmek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aBekleme Süresini Değiştirmek için &fSağ-Tık.'
+      - '&x&8&6&d&e&2&aDevre Dışı Bırakmak için &f[Q] Tuşu.'
+    KEY_OBJECT:
+      Name: '&e%key_name% &7(ID: &f%key_id%&7)'
+      Lore:
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0Sanal mı: &f%key_virtual%'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDüzenlemek için &fSol-Tık.'
+      - '&x&8&6&d&e&2&aSilmek için &fShift-Sağ-Tık &7(Geri Alınamaz).'
+    KEY_CREATE:
+      Name: Anahtar Oluştur
+      Lore:
+      - '&6&l[?] Açıklama:'
+      - '&7Yeni bir kasa anahtarı oluşturur.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aOluşturmak için &fSol-Tık.'
+    KEY_CHANGE_NAME:
+      Name: Anahtar Görünen Adı
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%key_name%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Anahtarın görünen adını ayarlar. Bu'
+      - '&7ad çoğunlukla mesajlarda kullanılır.'
+      - ' '
+      - '&c&l[!] Uyarı:'
+      - '&x&C&7&0&0&3&9Bu seçenek, anahtar eşyasının'
+      - '&x&C&7&0&0&3&9görünen adını etkilemez!'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDeğiştirmek için &fSol-Tık.'
+    KEY_CHANGE_ITEM:
+      Name: Anahtar Eşyası
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&a%key_item_name%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Anahtar oyuncunun envanterine'
+      - '&7verildiğinde kullanılacak fiziksel'
+      - '&7eşyayı ayarlar.'
+      - ' '
+      - '&e&l[!] Not:'
+      - '&x&F&F&C&3&0&0En iyi sonuç için eşyayı buraya'
+      - '&x&F&F&C&3&0&0koymadan önce özel ad, açıklama (lore)'
+      - '&x&F&F&C&3&0&0ve diğer ayarları uygulayın.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aDeğiştirmek için &fSürükle ve Bırak.'
+      - '&x&8&6&d&e&2&aEşyayı Almak için &fSağ-Tık.'
+    KEY_CHANGE_VIRTUAL:
+      Name: Sanal Anahtar
+      Lore:
+      - '&b&l[?] Mevcut:'
+      - '&aSanal mı: &f%key_virtual%'
+      - ' '
+      - '&6&l[?] Açıklama:'
+      - '&7Bu anahtarın sanal olup olmadığını'
+      - '&7ayarlar. Sanal anahtarlar envanter'
+      - '&7eşyası olarak verilemez ve'
+      - '&7veritabanında saklanır.'
+      - ' '
+      - '&x&5&5&e&1&3&6&l[>] İşlemler:'
+      - '&x&8&6&d&e&2&aAçmak/Kapatmak için &fSol-Tık.'
+    Reward:
+      Rarity:
+        Name: '#fdf35e&lNadirlik'
+        Lore:
+        - '#d4d9d8Ödül nadirliğini ayarlar.'
+        - '#d4d9d8Eklenti vikisinden daha fazla bilgi edinin.'
+        - ''
+        - '#fdf35e&lMevcut:'
+        - '#fdf35e▪ #d4d9d8Nadirlik: #fdf35e%reward_rarity_name%'
+        - ''
+        - '#aefd5e&lİşlemler:'
+        - '#aefd5e▪ #d4d9d8Sol-Tık: #aefd5eDeğiştir.'
+    REWARD_CHANGE_IGNORED_FOR_PERMISSIONS:
+      Name: '#fdf35e&lYetki Kısıtlamaları'
+      Lore:
+      - '#d4d9d8Listedeki herhangi bir yetkiye'
+      - '#d4d9d8sahip olan oyuncular bu ödülü'
+      - '#d4d9d8kazanamazlar.'
+      - ''
+      - '#fdf35e&lMevcut:'
+      - '#d4d9d8%reward_ignored_for_permissions%'
+      - ''
+      - '#aefd5e&lİşlemler:'
+      - '#aefd5e▪ #d4d9d8Sol-Tık: #aefd5eYetki Ekle'
+      - '#aefd5e▪ #d4d9d8Sağ-Tık: #aefd5eListeyi Temizle.'
+    KEY_VIRTUAL:
+      Name: '#fdf35e&lSanal'
+      Lore:
+      - '#d4d9d8Anahtarın sanal olup olmadığını ayarlar.'
+      - ''
+      - '#fdf35e&lMevcut:'
+      - '#fdf35e▪ #d4d9d8Sanal mı: #fdf35e%key_virtual%'
+      - ''
+      - '#fdba5e&lNotlar:'
+      - '#fdba5e▪ #d4d9d8Sanal anahtarlar envanterde değil, veritabanında saklanır.'
+      - ''
+      - '#aefd5e&lİşlemler:'
+      - '#aefd5e▪ #d4d9d8Sol-Tık: #aefd5eAç/Kapat.'
+  Enter:
+    DisplayName: '#aefd5e[Görünen Ad]#d4d9d8 girin.'
+    Amount: '#aefd5e[Miktar]#d4d9d8 girin.'
+    Value: <lgray><lgreen>[Değer]</lgreen> girin.</lgray>
+    Text: <lgray><lgreen>[Metin]</lgreen> girin.</lgray>
+  Milestone:
+    Enter:
+      Reward: '#aefd5e[Ödül Kimliği (ID)]#d4d9d8 girin.'
+  Item:
+    Crate:
+      Milestones:
+        Name: Milestones
+        Lore:
+        - '#fdf35e▪ #d4d9d8Tekrarlanabilir: #fdf35e%crate_milestones_repeatable%'
+        - ''
+        - '#d4d9d8Dönüm noktalarını buradan oluşturun ve yönetin!'
+        - ''
+        - '#aefd5e&lİşlemler:'
+        - '#aefd5e▪ #d4d9d8Sol-Tık: #aefd5eAç'
+        - '#aefd5e▪ #d4d9d8Sağ-Tık: #aefd5eTekrarlanabilirliği Aç/Kapat.'
+        Description:
+        - Reward players for opening
+        - certain amount of crates
+        - in a row!
+        Formatted: true
+        CurrentInfo:
+          Milestones: '%crate_milestones_amount%'
+          Repeatable: '%crate_milestones_repeatable%'
+        ClickActions:
+          LEFT: navigate
+          RIGHT: toggle repeatable
+      Object:
+        Name: '%crate_name%'
+        Lore:
+        - '#aaa8a8%crate_inspect_keys%'
+        - '#aaa8a8%crate_inspect_rewards%'
+        - '#aaa8a8%crate_inspect_opening%'
+        - '#aaa8a8%crate_inspect_preview%'
+        - '#aaa8a8%crate_inspect_hologram%'
+        - ''
+        - '#aaa8a8(Düzenlemek için #e8f2f2Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Silmek için #e8f2f2Shift-Sağ-Tık#aaa8a8 - #ea3131geri alınamaz#aaa8a8).'
+        Description:
+        - '%inspection_problems%'
+        Formatted: true
+        CurrentInfo:
+          ID: '%crate_id%'
+        ClickActions:
+          LEFT: navigate
+      Create:
+        Name: '#ead931&lYeni Kasa'
+        Lore: []
+      DisplayName:
+        Name: Name
+        Lore:
+        - '#aaa8a8Kasa eşyası adıyla #ea3131ilgisi olmayan#aaa8a8'
+        - '#aaa8a8genel kasa adıdır.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Ad: #ead931%crate_name%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8).'
+        Description:
+        - Sets crate name.
+        Formatted: true
+        CurrentInfo:
+          Current: '%crate_name%'
+        ClickActions:
+          LEFT: change
+      Permission:
+        Name: Permission Requirement
+        Lore:
+        - '#aaa8a8Bu kasayı açmak için yetki gerekip'
+        - '#aaa8a8gerekmediğini ayarlar.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Gerekli: #ead931%crate_permission_required%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8)'
+        - '#ead931▪ #aaa8a8Düğüm: #ead931%crate_permission%'
+        Description:
+        - Controls whether permission is
+        - required to open this crate.
+        Formatted: true
+        CurrentInfo:
+          Enabled: '%crate_permission_required%'
+          Permission: '%crate_permission%'
+        ClickActions:
+          LEFT: toggle
+      OpenCooldown:
+        Name: Open Cooldown
+        Lore:
+        - '#aaa8a8Oyuncunun bu kasayı tekrar açmak için'
+        - '#aaa8a8ne kadar beklemesi gerektiğini ayarlar.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Bekleme Süresi: #ead931%crate_open_cooldown%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8).'
+        - ''
+        - '#aaa8a8(Devre dışı bırakmak için #e8f2f2Sağ-Tık#aaa8a8)'
+        - '#aaa8a8(Tek seferlik yapmak için #e8f2f2[Q] Eşya Atma Tuşu#aaa8a8).'
+        Description:
+        - Sets per player cooldown
+        - for crate openings.
+        Formatted: true
+        CurrentInfo:
+          Cooldown: '%crate_open_cooldown%'
+        ClickActions:
+          LEFT: set cooldown
+          RIGHT: remove
+          DROP_KEY: make one-timed
+      Template:
+        Name: '#ead931&lÖnizleme ve Animasyon'
+        Lore:
+        - '#aaa8a8%crate_inspect_preview%'
+        - '#aaa8a8%crate_inspect_opening%'
+        - ''
+        - '#aaa8a8Ödülleri önizlemek ve çekilişleri'
+        - '#aaa8a8canlandırmak için menü (GUI) şablonunu ayarlar.'
+        - ''
+        - '#aaa8a8Bunları #e8f2f2/previews/#aaa8a8 ve #e8f2f2/openings/#aaa8a8'
+        - '#aaa8a8klasörlerinde bulabilir veya oluşturabilirsiniz.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Önizleme: #ead931%crate_preview_config%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8)'
+        - '#ead931▪ #aaa8a8Açılış: #ead931%crate_animation_config%#aaa8a8 (#e8f2f2Sağ-Tık#aaa8a8).'
+        - ''
+        - '#aaa8a8(Devre dışı bırakmak için tıklarken #e8f2f2Shift#aaa8a8 basılı tutun).'
+      Keys:
+        Name: '#ead931&lBağlı Anahtarlar'
+        Lore:
+        - '#aaa8a8%crate_inspect_keys%'
+        - ''
+        - '#aaa8a8Bu kasayı açmak için hangi anahtarların'
+        - '#aaa8a8kullanılabileceğini ayarlar.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#aaa8a8%crate_key_ids%'
+        - ''
+        - '#aaa8a8(Eklemek için #e8f2f2Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Tümünü kaldırmak için #e8f2f2Sağ-Tık#aaa8a8).'
+      OpenCost:
+        Name: Open Cost
+        Lore:
+        - '#aaa8a8Bir oyuncunun bu kasayı açmak'
+        - '#aaa8a8için neyi ve ne kadar ödemesi'
+        - '#aaa8a8gerektiğini ayarlar.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Maliyet(ler): #ead931%crate_open_cost%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8).'
+        - ''
+        - '#aaa8a8(Tümünü kaldırmak için #e8f2f2[Q] Eşya Atma Tuşu#aaa8a8).'
+        Object:
+          Name: <lyellow><b>%name%</b></lyellow>
+          Lore:
+          - '<lyellow>● <lgray>Para Birimi ID: </lgray>%id%</lyellow>'
+          - '<lyellow>● <lgray>Miktar: </lgray>%amount%</lyellow>'
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Miktarı değiştirmek</lyellow> için Sol-Tık.</lgray>
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Kaldırmak</lyellow> için Sağ-Tık.</lgray>
+        Create:
+          Name: <lyellow><b>Maliyet Ekle</b></lyellow>
+          Lore: []
+        Description:
+        - '%inspection_crate_open_cost%'
+        - Player have to pay certain currencies
+        - to open this crate.
+        Formatted: true
+        ClickActions:
+          LEFT: navigate
+      InventoryItem:
+        Name: '#ead931&lEnvanter Eşyası'
+        Lore:
+        - '#aaa8a8Bu eşya, kasayı menülerde göstermek'
+        - '#aaa8a8ve oyunculara fiziksel olarak'
+        - '#aaa8a8vermek için kullanılır.'
+        - ''
+        - '#aaa8a8Eşyayı buraya bırakmadan önce #ead931adını'
+        - '#aaa8a8ve #ead931açıklamasını (lore)#aaa8a8 #ea3131hazırlamalısınız#aaa8a8.'
+        - ''
+        - '#aaa8a8(Değiştirmek için #e8f2f2Sürükle ve Bırak#aaa8a8)'
+        - '#aaa8a8(Kasa eşyasını almak için #e8f2f2Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Ham kopyasını almak için #e8f2f2Sağ-Tık#aaa8a8).'
+      Placement:
+        Info:
+          Name: Placement
+          Lore:
+          - '#aaa8a8Kasayı dünyada istediğiniz konumlara'
+          - '#aaa8a8harika #e8f2f2parçacık efektleri#aaa8a8 ve'
+          - '#aaa8a8#e8f2f2hologram#aaa8a8 ile yerleştirin!'
+          - ''
+          - '#aaa8a8(Gezinmek için #e8f2f2Sol-Tık#aaa8a8).'
+          Description:
+          - Place crate anywhere in the world
+          - with particle effects and hologram!
+          Formatted: true
+          ClickActions:
+            LEFT: navigate
+        Locations:
+          Name: '#ead931&lAtanmış Bloklar'
+          Lore:
+          - '#aaa8a8Oyuncular kasayı açmak veya'
+          - '#aaa8a8önizlemek için aşağıdaki listedeki'
+          - '#aaa8a8bloklarla etkileşime geçebilir.'
+          - ''
+          - '#ead931&lMevcut:'
+          - '#aaa8a8%crate_locations%'
+          - ''
+          - '#aaa8a8(Eklemek için #e8f2f2Sol-Tık#aaa8a8)'
+          - '#aaa8a8(Tümünü kaldırmak için #e8f2f2Sağ-Tık#aaa8a8).'
+        Pushback:
+          Name: '#ead931&lGeri İtme'
+          Lore:
+          - '#aaa8a8Oyuncu kasayı açamadığında kasa'
+          - '#aaa8a8bloğundan geriye itilip itilmeyeceğini'
+          - '#aaa8a8ayarlar.'
+          - ''
+          - '#ead931&lMevcut:'
+          - '#ead931▪ #aaa8a8Etkin: #ead931%crate_pushback_enabled%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8).'
+        Hologram:
+          Name: '#ead931&lHologram'
+          Lore:
+          - '#aaa8a8%crate_inspect_hologram%'
+          - ''
+          - '#aaa8a8Kasa bloklarının üzerinde belirli bir'
+          - '#aaa8a8metin şablonuyla hologram oluşturur.'
+          - ''
+          - '#ead931&lMevcut:'
+          - '#ead931▪ #aaa8a8Etkin: #ead931%crate_hologram_enabled%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8)'
+          - '#ead931▪ #aaa8a8Şablon: #ead931%crate_hologram_template%#aaa8a8 (#e8f2f2Sağ-Tık#aaa8a8).'
+          - ''
+        Effects:
+          Name: '#ead931&lParçacık Efektleri'
+          Lore:
+          - '#aaa8a8Harika bir kasa parçacık efekti oluşturun!'
+          - ''
+          - '#ead931&lMevcut:'
+          - '#ead931▪ #aaa8a8Model: #ead931%crate_effect_model%#aaa8a8 (#e8f2f2[Q] Eşya Atma Tuşu#aaa8a8)'
+          - '#ead931▪ #aaa8a8Parçacık: #ead931%crate_effect_particle_name%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8)'
+          - '#ead931▪ #aaa8a8Veri: #ead931%crate_effect_particle_data%#aaa8a8 (#e8f2f2Sağ-Tık#aaa8a8).'
+        HologramToggle:
+          Name: <lyellow><b>Hologram Durumu</b></lyellow>
+          Lore:
+          - '<lyellow>● <lgray>Etkin: </lgray>%crate_hologram_enabled%</lyellow>'
+          - ''
+          - <lgray>Kasa bloklarının üzerinde hologramı etkinleştirir.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Açmak/kapatmak</lyellow> için tıklayın.</lgray>
+        HologramTemplate:
+          Name: <lyellow><b>Hologram Şablonu</b></lyellow>
+          Lore:
+          - '%inspection_crate_hologram%'
+          - ''
+          - '<lyellow>● <lgray>Mevcut: </lgray>%crate_hologram_template%</lyellow>'
+          - ''
+          - <lgray>Hologram metni seçilen hologram</lgray>
+          - <lgray>şablonuna göre belirlenir.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+        HologramYOffset:
+          Name: <lyellow><b>Hologram Y Kaydırması (Offset)</b></lyellow>
+          Lore:
+          - '<lyellow>● <lgray>Mevcut: </lgray>%crate_hologram_y_offset%</lyellow>'
+          - ''
+          - <lgray>Hologramı tanımlanan değer kadar</lgray>
+          - <lgray>Y ekseninde (dikey) kaydırır.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+        Effect:
+          Model:
+            Name: <lyellow><b>Efekt Modeli</b></lyellow>
+            Lore:
+            - '<lyellow>● <lgray>Mevcut: </lgray>%crate_effect_model%</lyellow>'
+            - ''
+            - <lgray>Efekt modelini ayarlar veya</lgray>
+            - <lgray>efektleri devre dışı bırakır.</lgray>
+            - ''
+            - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için Sol-Tık.</lgray>
+            - <lyellow>[▶]</lyellow> <lgray><lyellow>Devre dışı bırakmak</lyellow> için Sağ-Tık.</lgray>
+          Particle:
+            Name: <lyellow><b>Efekt Parçacığı</b></lyellow>
+            Lore:
+            - '<lyellow>● <lgray>Mevcut: </lgray>%crate_effect_particle_name%</lyellow>'
+            - ''
+            - <lgray>Efekt parçacık türünü ayarlar.</lgray>
+            - ''
+            - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+          ParticleData:
+            Name: <lyellow><b>Parçacık Verisi</b></lyellow>
+            Lore:
+            - '%inspection_crate_particle_data%'
+            - ''
+            - <lgray>Parçacık seçeneklerini ayarlar.</lgray>
+            - ''
+            - <lyellow>[▶]</lyellow> <lgray><lyellow>Düzenlemek</lyellow> için tıklayın.</lgray>
+      Rewards:
+        Name: Rewards
+        Lore:
+        - '#aaa8a8%crate_inspect_rewards%'
+        - ''
+        - '#aaa8a8Buradan genel kasa ödüllerinin'
+        - '#aaa8a8yanı sıra dönüm noktası ödüllerini'
+        - '#aaa8a8oluşturabilirsiniz.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Ödüller: #ead931%crate_rewards_amount%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8).'
+        Description:
+        - '%inspection_crate_rewards%'
+        Formatted: true
+        CurrentInfo:
+          Amount: '%crate_rewards_amount%'
+        ClickActions:
+          LEFT: navigate
+      PreviewAndOpening:
+        Name: <lyellow><b>Önizleme ve Açılış</b></lyellow>
+        Lore:
+        - '<lyellow>● <lgray>Önizleme: </lgray>%crate_preview_config%</lyellow>'
+        - '<lyellow>● <lgray>Açılış: </lgray>%crate_animation_config%</lyellow>'
+        - ''
+        - <lgray>Şunlar için kullanılan yapılandırmaları ayarlar:</lgray>
+        - <lgray><lyellow>● </lyellow>Kasa önizleme menüsü (<lorange>/previews/</lorange>).</lgray>
+        - <lgray><lyellow>● </lyellow>Kasa açılış animasyonu (<lorange>/openingsv2/</lorange>).</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Önizlemeyi değiştirmek</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Açılışı değiştirmek</lyellow> için Sağ-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Önizlemeyi kapatmak</lyellow> için Shift-Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Açılışı kapatmak</lyellow> için Shift-Sağ-Tık.</lgray>
+      KeyRequirement:
+        Name: Key Requirements
+        Lore:
+        - '<lyellow>● <lgray>Etkin: </lgray>%crate_key_required%</lyellow>'
+        - '<lyellow>● <lgray>Anahtarlar: </lgray></lyellow>'
+        - '%crate_key_ids%'
+        - ''
+        - <lgray>Oyuncunun bu kasayı açmak için</lgray>
+        - <lgray>belirli anahtarlara sahip olması gerekir.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Anahtar eklemek</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Tümünü kaldırmak</lyellow> için Sağ-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Gereksinimi açıp kapatmak</lyellow> için [Q / Eşya Atma] Tuşu.</lgray>
+        Description:
+        - '%inspection_crate_key_requirement%'
+        - ''
+        - '%crate_key_ids%'
+        - ''
+        - Player must have certain keys
+        - to open this crate.
+        Formatted: true
+        CurrentInfo:
+          Enabled: '%crate_key_required%'
+          Keys: ''
+        ClickActions:
+          LEFT: add key
+          RIGHT: remove all
+          DROP_KEY: toggle requirement
+      Particle:
+        Data:
+          Red:
+            Name: <lyellow><b>Kırmızı</b></lyellow>
+            Lore:
+            - '<lyellow>● <lgray>Mevcut: </lgray>%value%</lyellow>'
+            - ''
+            - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+          Green:
+            Name: <lyellow><b>Yeşil</b></lyellow>
+            Lore:
+            - '<lyellow>● <lgray>Mevcut: </lgray>%value%</lyellow>'
+            - ''
+            - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+          Blue:
+            Name: <lyellow><b>Mavi</b></lyellow>
+            Lore:
+            - '<lyellow>● <lgray>Mevcut: </lgray>%value%</lyellow>'
+            - ''
+            - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+          Size:
+            Name: <lyellow><b>Boyut</b></lyellow>
+            Lore:
+            - '<lyellow>● <lgray>Mevcut: </lgray>%value%</lyellow>'
+            - ''
+            - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+          Material:
+            Name: <lyellow><b>Materyal</b></lyellow>
+            Lore:
+            - '<lyellow>● <lgray>Mevcut: </lgray>%value%</lyellow>'
+            - ''
+            - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için Sürükle ve Bırak.</lgray>
+          Number:
+            Name: <lyellow><b>Sayı</b></lyellow>
+            Lore:
+            - '<lyellow>● <lgray>Mevcut: </lgray>%value%</lyellow>'
+            - ''
+            - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+      Delete:
+        Name: <red><b>Delete Crate</b></red>
+        Lore:
+        - <lgray>Kasayı kalıcı olarak siler.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Silmek</lyellow> için tıklayın.</lgray>
+        Description:
+        - <gray>Permanently deletes the crate.</gray>
+        Formatted: false
+        ClickActions:
+          LEFT: delete
+      Description:
+        Name: Description
+        Lore:
+        - '%crate_description%'
+        - ''
+        - <lgray>Kasa açıklamasını (lore) ayarlar.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Satır eklemek</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Tümünü kaldırmak</lyellow> için Sağ-Tık.</lgray>
+        Description:
+        - '%crate_description%'
+        - ''
+        - Sets crate description (item lore).
+        Formatted: true
+        ClickActions:
+          LEFT: add line
+          RIGHT: remove all
+      Preview:
+        Name: Preview
+        Lore:
+        - '%inspection_crate_preview%'
+        - ''
+        - '<lyellow>● <lgray>Etkin: </lgray>%crate_preview_enabled%</lyellow>'
+        - '<lyellow>● <lgray>ID: </lgray>%crate_preview_id%</lyellow>'
+        - ''
+        - <lgray>Bu kasa için önizleme menüsünü (GUI) ayarlar.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>ID değiştirmek</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Açmak/kapatmak</lyellow> için Sağ-Tık.</lgray>
+        Description:
+        - '%inspection_crate_preview%'
+        - ''
+        - Sets preview GUI for this crate.
+        Formatted: true
+        CurrentInfo:
+          Enabled: '%crate_preview_enabled%'
+          Id: '%crate_preview_id%'
+        ClickActions:
+          LEFT: change ID
+          RIGHT: toggle
+      Animation:
+        Name: Opening
+        Lore:
+        - '%inspection_crate_animation%'
+        - ''
+        - '<lyellow>● <lgray>Etkin: </lgray>%crate_animation_enabled%</lyellow>'
+        - '<lyellow>● <lgray>ID: </lgray>%crate_animation_id%</lyellow>'
+        - ''
+        - <lgray>Bu kasa için açılış animasyonunu ayarlar.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>ID değiştirmek</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Açmak/kapatmak</lyellow> için Sağ-Tık.</lgray>
+        Description:
+        - '%inspection_crate_animation%'
+        - ''
+        - Sets opening animation for this crate.
+        Formatted: true
+        CurrentInfo:
+          Enabled: '%crate_animation_enabled%'
+          Id: '%crate_animation_id%'
+        ClickActions:
+          LEFT: change ID
+          RIGHT: toggle
+      InventoryStack:
+        Name: Inventory Item
+        Lore:
+        - '%inspection_crate_item%'
+        - ''
+        - <lgray>Bu kasa için fiziksel eşyayı ayarlar.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için Sürükle ve Bırak.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Eşyayı almak</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Ham kopyasını almak</lyellow> için Sağ-Tık.</lgray>
+        Description:
+        - '%inspection_crate_item%'
+        - ''
+        - Sets item for this crate.
+        Formatted: true
+        ClickActions:
+          LEFT: get item
+          RIGHT: get raw copy
+          DRAG_N_DROP: replace
+    Milestone:
+      Create:
+        Name: '#fdf35e&lYeni Dönüm Noktası'
+        Lore: []
+      Object:
+        Name: '#fdf35e&lDönüm Noktası: %milestone_openings%'
+        Lore:
+        - '#fdf35e▪ #d4d9d8Açılış Sayısı: #fdf35e%milestone_openings%'
+        - '#fdf35e▪ #d4d9d8Ödül Kimliği (ID): #fdf35e%milestone_reward_id%'
+        - ''
+        - '#aefd5e&lİşlemler:'
+        - '#aefd5e▪ #d4d9d8Sol-Tık: #aefd5eAçılış Sayısını Değiştir'
+        - '#aefd5e▪ #d4d9d8Sağ-Tık: #aefd5eÖdül Kimliğini Değiştir'
+        - '#aefd5e▪ #d4d9d8Shift-Sağ-Tık: #aefd5eSil #fd5e5e(Geri Alınamaz).'
+    Crates:
+      Name: '#ead931&lKasalar'
+      Lore:
+      - '#aaa8a8(Gezinmek için #e8f2f2Sol-Tık#aaa8a8).'
+    Keys:
+      Name: '#ead931&lAnahtarlar'
+      Lore:
+      - '#aaa8a8(Gezinmek için #e8f2f2Sol-Tık#aaa8a8).'
+    Reward:
+      Object:
+        Name: '#ead931&l%reward_name%#aaa8a8 (ID: #e8f2f2%reward_id%#aaa8a8)'
+        Lore:
+        - '#aaa8a8%reward_inspect_content%'
+        - ''
+        - '#ead931▪ #aaa8a8Şans: #ead931%reward_chance%%'
+        - '#ead931▪ #aaa8a8Gerçek Şans: #ead931%reward_real_chance%%'
+        - '#ead931▪ #aaa8a8Nadirlik: #ead931%reward_rarity_name%'
+        - ''
+        - '#aaa8a8(Düzenlemek için #e8f2f2Sol-Tık#aaa8a8)'
+        - '#aaa8a8(İleri taşımak için #e8f2f2Shift-Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Geri taşımak için #e8f2f2Shift-Sağ-Tık#aaa8a8)'
+        - '#aaa8a8(Silmek için #e8f2f2[Q] Eşya Atma Tuşu#aaa8a8 - #ea3131geri alınamaz#aaa8a8).'
+      Create:
+        Name: '#ead931&lYeni Ödül'
+        Lore:
+        - '#aaa8a8Başlıkta da belirtildiği gibi...'
+        - ''
+        - '#aaa8a8#74ea31[!]#aaa8a8 Hızlıca oluşturmak için eşyayı'
+        - '#aaa8a8doğrudan #74ea31bu düğmenin#aaa8a8 üzerine bırakın!'
+        - ''
+        - '#aaa8a8(Manuel oluşturmak için #e8f2f2Sol-Tık#aaa8a8).'
+      Sort:
+        Name: '#ead931&lÖdülleri Sırala'
+        Lore:
+        - '#aaa8a8Ödülleri belirtilen düzende'
+        - '#aaa8a8otomatik olarak sıralar.'
+        - ''
+        - '#74ea31▪ #aaa8a8[Sayı 1]: #74ea31Şansa Göre'
+        - '#74ea31▪ #aaa8a8[Sayı 2]: #74ea31Türe Göre'
+        - '#74ea31▪ #aaa8a8[Sayı 3]: #74ea31Ada Göre'
+        - '#74ea31▪ #aaa8a8[Sayı 4]: #74ea31Nadirliğe Göre.'
+        Info:
+          Name: <lyellow><b>Ödülleri Sırala</b></lyellow>
+          Lore:
+          - <lgray>Ödülleri belirtilen düzende</lgray>
+          - <lgray>otomatik olarak sıralar.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Gezinmek</lyellow> için Sol-Tık.</lgray>
+        ByWeight:
+          Name: <lyellow><b>Ağırlığa Göre</b></lyellow>
+          Lore: []
+        ByRarity:
+          Name: <lyellow><b>Nadirliğe Göre</b></lyellow>
+          Lore: []
+        ByChance:
+          Name: <lyellow><b>Şansa Göre</b></lyellow>
+          Lore: []
+        ByName:
+          Name: <lyellow><b>Ada Göre</b></lyellow>
+          Lore: []
+        ByItem:
+          Name: <lyellow><b>Eşyaya Göre</b></lyellow>
+          Lore: []
+      DisplayName:
+        Name: '#ead931&lGörünen Ad'
+        Lore:
+        - '#aaa8a8Ödül eşyası veya önizlemesiyle'
+        - '#aaa8a8#ea3131ilgisi olmayan#aaa8a8 genel ödül adıdır.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Görünen Ad: #ead931%reward_name%'
+        - ''
+        - '#aaa8a8(Düzenlemek için #e8f2f2Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Önizleme adını kopyalamak için #e8f2f2Shift-Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Önizleme adına uygulamak için #e8f2f2Shift-Sağ-Tık#aaa8a8).'
+      Preview:
+        Name: '#ead931&lÖnizleme Eşyası'
+        Lore:
+        - '#aaa8a8Önizleme ve açılış menüleri (GUI) için'
+        - '#aaa8a8görsel ödül #e8f2f2temsilidir#aaa8a8.'
+        - ''
+        - '#aaa8a8#ea3131[!]#aaa8a8 Oyuncuların bu ödülden'
+        - '#aaa8a8kazanacağı içerikle #ea3131hiçbir ilgisi yoktur#aaa8a8.'
+        - ''
+        - '#aaa8a8(Değiştirmek için #e8f2f2Sürükle ve Bırak#aaa8a8)'
+        - '#aaa8a8(Kopyasını almak için #e8f2f2Sağ-Tık#aaa8a8).'
+      Weight:
+        Name: '#ead931&lNadirlik ve Ağırlık'
+        Lore:
+        - '#aaa8a8Ödül nadirliğini ve ağırlığını ayarlar.'
+        - '#aaa8a8#ea3131(Detaylar için belgeleri okuyun).'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Nadirlik: #ead931%reward_rarity_name%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8)'
+        - '#ead931▪ #aaa8a8Ham Şans: #ead931%reward_chance%%#aaa8a8 (#e8f2f2Sağ-Tık#aaa8a8)'
+        - '#ead931▪ #aaa8a8Gerçek Şans: #ead931%reward_real_chance%%'
+      Commands:
+        Name: '#ead931&lKomutlar'
+        Lore:
+        - '#aaa8a8Aşağıda listelenen tüm komutlar'
+        - '#aaa8a8bu ödül kazanıldığında #e8f2f2konsoldan'
+        - '#aaa8a8çalıştırılacaktır.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#aaa8a8%reward_editor_commands%'
+        - ''
+        - '#aaa8a8#ead931&lDeğişkenler (Placeholders):'
+        - '#ead931▪ #aaa8a8PlaceholderAPI: #ead931Tümü desteklenir.'
+        - '#ead931▪ #aaa8a8%player_name%: #ead931Oyuncu adı için.'
+        - ''
+        - '#aaa8a8(Eklemek için #e8f2f2Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Tümünü kaldırmak için #e8f2f2Sağ-Tık#aaa8a8).'
+      Items:
+        Name: '#ead931&lEşyalar'
+        Lore:
+        - '#aaa8a8Aşağıda listelenen tüm eşyalar'
+        - '#aaa8a8bu ödül kazanıldığında oyuncunun'
+        - '#aaa8a8envanterine eklenecektir.'
+        - ''
+        - '#aaa8a8Eşyanın adında ve açıklamasında (lore)'
+        - '#aaa8a8#e8f2f2PlaceholderAPI#aaa8a8 değişkenlerini kullanabilirsiniz.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#aaa8a8%reward_editor_items%'
+        - ''
+        - '#aaa8a8(Düzenlemek için #e8f2f2Sol-Tık#aaa8a8).'
+      Broadcast:
+        Name: '#ead931&lDuyuru'
+        Lore:
+        - '#aaa8a8Biri bu ödülü kazandığında eklentinin'
+        - '#aaa8a8genel bir mesaj duyurup duyurmayacağını'
+        - '#aaa8a8ayarlar.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Etkin: #ead931%reward_broadcast%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8).'
+      WinLimits:
+        Name: '#ead931&lKazanma Sınırları'
+        Lore:
+        - '#aaa8a8Her bir oyuncunun bu ödülü ne sıklıkla'
+        - '#aaa8a8ve kaç kez kazanabileceğini ayarlar.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Miktar: #ead931%reward_win_limit_amount%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8)'
+        - '#ead931▪ #aaa8a8Bekleme Süresi: #ead931%reward_win_limit_cooldown%#aaa8a8 (#e8f2f2Sağ-Tık#aaa8a8).'
+        - ''
+        - '#aaa8a8(Tek seferlik yapmak için #e8f2f2Shift-Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Devre dışı bırakmak için #e8f2f2Shift-Sağ-Tık#aaa8a8).'
+      IgnoredPermissions:
+        Name: '#ead931&lYetki Kısıtlamaları'
+        Lore:
+        - '#aaa8a8Aşağıda listelenen yetkilerden herhangi'
+        - '#aaa8a8birine sahip olan oyuncular bu ödülü'
+        - '#aaa8a8kazanamazlar.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#aaa8a8%reward_ignored_for_permissions%'
+        - ''
+        - '#aaa8a8(Eklemek için #e8f2f2Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Tümünü kaldırmak için #e8f2f2Sağ-Tık#aaa8a8).'
+      SetPlaceholders:
+        Name: <lyellow><b>Değişkenleri Uygula</b></lyellow>
+        Lore:
+        - '<lyellow>● <lgray>Etkin: </lgray>%reward_placeholder_apply%</lyellow>'
+        - ''
+        - <lgray>Kazanıldığında tüm ödül eşyalarına kasa,</lgray>
+        - <lgray>ödül ve oyuncu değişkenlerini uygular.</lgray>
+        - ''
+        - <lgray>Bu seçenek özel eşyaların yapısını <lred>bozabilir</lred>.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Açmak/kapatmak</lyellow> için tıklayın.</lgray>
+      GlobalWinLimit:
+        Name: <lyellow><b>Genel Kazanma Sınırları</b></lyellow>
+        Lore:
+        - '<lyellow>● <lgray>Etkin: </lgray>%reward_global_win_limit_enabled%</lyellow>'
+        - '<lyellow>● <lgray>Miktar: </lgray>%reward_global_win_limit_amount%</lyellow>'
+        - '<lyellow>● <lgray>Bekleme Süresi: </lgray>%reward_global_win_limit_cooldown%</lyellow>'
+        - '<lyellow>● <lgray>Bekleme Süresi Adımı: </lgray>%reward_global_win_limit_step%</lyellow>'
+        - ''
+        - <lgray><lorange>Tüm sunucu</lorange> için ödül bekleme süresini ve</lgray>
+        - <lgray>toplam kazanılabilme sayısını ayarlar.</lgray>
+        - ''
+        - <lgray>Daha fazla detay için <lorange>belgeleri</lorange> okuyun.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Açmak/kapatmak</lyellow> için [Q / Eşya Atma] Tuşu.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Miktarı değiştirmek</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Bekleme süresini değiştirmek</lyellow> için Sağ-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Bekleme süresi adımını değiştirmek</lyellow> için Shift-Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Gece yarısı sıfırlaması</lyellow> için Shift-Sağ-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Kayıtlı verileri sıfırlamak</lyellow> için [F / El Değiştirme] Tuşu.</lgray>
+      PlayerWinLimit:
+        Name: <lyellow><b>Oyuncu Kazanma Sınırları</b></lyellow>
+        Lore:
+        - '<lyellow>● <lgray>Etkin: </lgray>%reward_player_win_limit_enabled%</lyellow>'
+        - '<lyellow>● <lgray>Miktar: </lgray>%reward_player_win_limit_amount%</lyellow>'
+        - '<lyellow>● <lgray>Bekleme Süresi: </lgray>%reward_player_win_limit_cooldown%</lyellow>'
+        - '<lyellow>● <lgray>Bekleme Süresi Adımı: </lgray>%reward_player_win_limit_step%</lyellow>'
+        - ''
+        - <lgray><lorange>Her oyuncu</lorange> için ödül bekleme süresini ve</lgray>
+        - <lgray>kazanılabilme sayısını ayrı ayrı ayarlar.</lgray>
+        - ''
+        - <lgray>Daha fazla detay için <lorange>belgeleri</lorange> okuyun.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Açmak/kapatmak</lyellow> için [Q / Eşya Atma] Tuşu.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Miktarı değiştirmek</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Bekleme süresini değiştirmek</lyellow> için Sağ-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Bekleme süresi adımını değiştirmek</lyellow> için Shift-Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Gece yarısı sıfırlaması</lyellow> için Shift-Sağ-Tık.</lgray>
+      Limit:
+        Global:
+          Name: <lyellow><b>Genel Kazanma Sınırları</b></lyellow>
+          Lore:
+          - <lgray><lorange>Sunucu genelinde</lorange> ödül bekleme süresini ve</lgray>
+          - <lgray>toplam kazanılabilme sayısını ayarlar.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Gezinmek</lyellow> için tıklayın.</lgray>
+        Player:
+          Name: <lyellow><b>Oyuncu Kazanma Sınırları</b></lyellow>
+          Lore:
+          - <lgray><lorange>Oyuncu bazında</lorange> ödül bekleme süresini ve</lgray>
+          - <lgray>kazanılabilme sayısını ayarlar.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Gezinmek</lyellow> için tıklayın.</lgray>
+        Toggle:
+          Name: <lyellow><b>Etkin</b></lyellow>
+          Lore:
+          - '<lyellow>● <lgray>Mevcut: </lgray>%limit_enabled%</lyellow>'
+          - ''
+          - <lgray>Sınırın etkin olup olmadığını kontrol eder.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Açmak/kapatmak</lyellow> için tıklayın.</lgray>
+        Amount:
+          Name: <lyellow><b>Miktar</b></lyellow>
+          Lore:
+          - '<lyellow>● <lgray>Mevcut: </lgray>%limit_amount%</lyellow>'
+          - ''
+          - <lgray>Sınır türüne bağlı olarak <lyellow>genel</lyellow></lgray>
+          - <lgray>veya <lyellow>oyuncu başına</lyellow> alınabilecek ödül</lgray>
+          - <lgray>sayısını ayarlar.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için Sol-Tık.</lgray>
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Sınırsız yapmak</lyellow> için Sağ-Tık.</lgray>
+        Cooldown:
+          Name: <lyellow><b>Bekleme Süresi</b></lyellow>
+          Lore:
+          - '<lyellow>● <lgray>Mevcut: </lgray>%limit_cooldown%</lyellow>'
+          - ''
+          - <lgray>Bekleme süresi uygulandığında, oyuncular</lgray>
+          - <lgray>bu süre dolana kadar ödülü tekrar</lgray>
+          - <lgray>kazanamazlar.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için Sol-Tık.</lgray>
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Gece yarısı sıfırlaması</lyellow> için Sağ-Tık.</lgray>
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Devre dışı bırakmak</lyellow> için [Q / Eşya Atma] Tuşu.</lgray>
+        CooldownStep:
+          Name: <lyellow><b>Bekleme Süresi Adımı</b></lyellow>
+          Lore:
+          - '<lyellow>● <lgray>Mevcut: </lgray>%limit_cooldown_step%</lyellow>'
+          - ''
+          - <lgray>Bekleme süresinin devreye girmesi için gereken kazanma sayısını ayarlar.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+        Reset:
+          Name: <lyellow><b>Sıfırla</b></lyellow>
+          Lore:
+          - <lgray>Mevcut kayıtlı miktar ve bekleme</lgray>
+          - <lgray>süresi verilerini sıfırlar.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Sıfırlamak</lyellow> için tıklayın.</lgray>
+      Creation:
+        Button:
+          Name: <lyellow><b>Ödül Oluştur</b></lyellow>
+          Lore:
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Gezinmek</lyellow> için tıklayın.</lgray>
+        Info:
+          Name: <lyellow><b>Oluşturma Sihirbazı</b></lyellow>
+          Lore:
+          - ''
+          - '<lgray><lyellow><b>Adım #1:</b></lyellow></lgray>'
+          - <lgray>Yeni ödülün temeli olarak seçmek üzere</lgray>
+          - <lgray>envanterinizdeki bir eşyaya tıklayın.</lgray>
+          - ''
+          - '<lgray><lyellow><b>Adım #2:</b></lyellow></lgray>'
+          - <lgray>Yeni ödülü oluşturmak için ödül türü</lgray>
+          - <lgray>düğmesini seçin ve tıklayın.</lgray>
+        Item:
+          Name: <lyellow><b>Eşya Ödülü</b></lyellow>
+          Lore:
+          - <lgray>Çekilişte çıktığında eşya(ları) doğrudan</lgray>
+          - <lgray>oyuncunun envanterine verir.</lgray>
+          - ''
+          - <lgray><green>✔</green> Özel Eşyalar.</lgray>
+          - <lgray><green>✔</green> NBT Desteği.</lgray>
+          - <lgray><green>✔</green> Değişkenler (Placeholders).</lgray>
+          - <lgray><green>✔</green> 27 eşyaya kadar.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Oluşturmak</lyellow> için tıklayın.</lgray>
+        Command:
+          Name: <lyellow><b>Komut Ödülü</b></lyellow>
+          Lore:
+          - <lgray>Çekilişte çıktığında belirtilen komut(ları)</lgray>
+          - <lgray>değişkenlerle birlikte çalıştırır.</lgray>
+          - ''
+          - <lgray><green>✔</green> Özel Ad.</lgray>
+          - <lgray><green>✔</green> Özel Açıklama (Lore).</lgray>
+          - <lgray><green>✔</green> Değişkenler (Placeholders).</lgray>
+          - <lgray><green>✔</green> Sınırsız Komut.</lgray>
+          - ''
+          - <lyellow>[▶]</lyellow> <lgray><lyellow>Oluşturmak</lyellow> için tıklayın.</lgray>
+      Delete:
+        Name: <lyellow><b><lred>Ödülü Sil</lred></b></lyellow>
+        Lore:
+        - <lgray>Ödülü kalıcı olarak siler.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Silmek</lyellow> için tıklayın.</lgray>
+      Name:
+        Name: <lyellow><b>Görünen Ad</b></lyellow>
+        Lore:
+        - '<lyellow>● <lgray>Mevcut: </lgray>%reward_name%</lyellow>'
+        - ''
+        - <lgray>Ödül adını ayarlar.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+      Description:
+        Name: <lyellow><b>Açıklama</b></lyellow>
+        Lore:
+        - '%reward_description%'
+        - ''
+        - <lgray>Ödül açıklamasını (lore) ayarlar.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Satır eklemek</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Tümünü kaldırmak</lyellow> için Sağ-Tık.</lgray>
+      Icon:
+        Name: <lyellow><b>Simge</b></lyellow>
+        Lore:
+        - '%inspection_reward_preview%'
+        - ''
+        - <lgray>Ödül simgesini ayarlar.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için Sürükle ve Bırak.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Bir kopyasını almak</lyellow> için Sağ-Tık.</lgray>
+      Rarity:
+        Name: <lyellow><b>Nadirlik</b></lyellow>
+        Lore:
+        - '<lyellow>● <lgray>Mevcut: </lgray>%reward_rarity_name%</lyellow>'
+        - '<lyellow>● <lgray>Çıkma Şansı: </lgray>%reward_rarity_roll_chance%%</lyellow>'
+        - ''
+        - <lgray>Bu ödülün çıkma şansını etkileyen</lgray>
+        - <lgray>nadirlik seviyesini ayarlar.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Değiştirmek</lyellow> için tıklayın.</lgray>
+      CommandsContent:
+        Name: <lyellow><b>Komut İçeriği</b></lyellow>
+        Lore:
+        - '%inspection_reward_content%'
+        - '%reward_editor_commands%'
+        - ''
+        - <lgray>Ödül kazanıldığında listelenen komutları çalıştırır.</lgray>
+        - ''
+        - <lgray>Oyuncu adı için <lorange>%player_name%</lorange> kullanın.</lgray>
+        - <lgray>Oyuncu adına çalıştırmak için <lorange>player:</lorange> önekini kullanın.</lgray>
+        - <lgray>Daha fazla değişken için <lorange>Değişkenleri Uygula</lorange> seçeneğini etkinleştirin.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Komut eklemek</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Tümünü kaldırmak</lyellow> için Sağ-Tık.</lgray>
+      ItemsContent:
+        Name: <lyellow><b>Eşya İçeriği</b></lyellow>
+        Lore:
+        - '%inspection_reward_content%'
+        - '%reward_editor_items%'
+        - ''
+        - <lgray>Ödül kazanıldığında listelenen eşyaları verir.</lgray>
+        - ''
+        - <lgray>Değişkenlere izin vermek için <lorange>Değişkenleri Uygula</lorange> seçeneğini etkinleştirin.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Açmak</lyellow> için tıklayın.</lgray>
+      RequiredPermissions:
+        Name: <lyellow><b>Gerekli Yetkiler</b></lyellow>
+        Lore:
+        - '%reward_required_permissions%'
+        - ''
+        - <lgray>Ödül, yalnızca oyuncu listelenen yetkilerden</lgray>
+        - <lgray><lgreen>herhangi birine sahipse</lgreen> çıkabilir.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Yetki eklemek</lyellow> için Sol-Tık.</lgray>
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Tümünü kaldırmak</lyellow> için Sağ-Tık.</lgray>
+      CustomPreview:
+        Name: Custom Icon
+        Description:
+        - Controls whether reward
+        - should have a custom icon.
+        Formatted: true
+        CurrentInfo:
+          Enabled: '%reward_editor_custom_preview%'
+        ClickActions:
+          LEFT: toggle
+    Key:
+      Object:
+        Name: '#ead931&l%key_name%#aaa8a8 (ID: #e8f2f2%key_id%#aaa8a8)'
+        Lore:
+        - '#ead931▪ #aaa8a8Sanal: #ead931%key_virtual%'
+        - ''
+        - '#aaa8a8(Düzenlemek için #e8f2f2Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Silmek için #e8f2f2Shift-Sağ-Tık#aaa8a8 - #ea3131geri alınamaz#aaa8a8).'
+      Create:
+        Name: '#ead931&lYeni Anahtar'
+        Lore: []
+      DisplayName:
+        Name: '#ead931&lGörünen Ad'
+        Lore:
+        - '#aaa8a8Anahtar eşyası adıyla #ea3131ilgisi olmayan#aaa8a8'
+        - '#aaa8a8genel anahtar adıdır.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Ad: #ead931%key_name%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8).'
+      Item:
+        Name: '#ead931&lAnahtar Eşyası'
+        Lore:
+        - '#aaa8a8Fiziksel anahtar eşyasını ayarlar.'
+        - ''
+        - '#aaa8a8Eşyayı buraya bırakmadan önce #ead931adını'
+        - '#aaa8a8ve #ead931açıklamasını (lore)#aaa8a8 #ea3131hazırlamalısınız#aaa8a8.'
+        - ''
+        - '#aaa8a8(Değiştirmek için #e8f2f2Sürükle ve Bırak#aaa8a8)'
+        - '#aaa8a8(Anahtar eşyasını almak için #e8f2f2Sol-Tık#aaa8a8)'
+        - '#aaa8a8(Ham kopyasını almak için #e8f2f2Sağ-Tık#aaa8a8).'
+      Virtual:
+        Name: '#ead931&lSanal'
+        Lore:
+        - '#aaa8a8Anahtarın sanal olup olmadığını ayarlar.'
+        - ''
+        - '#ead931&lMevcut:'
+        - '#ead931▪ #aaa8a8Etkin: #ead931%key_virtual%#aaa8a8 (#e8f2f2Sol-Tık#aaa8a8).'
+      Delete:
+        Name: <lyellow><b><lred>Anahtarı Sil</lred></b></lyellow>
+        Lore:
+        - <lgray>Anahtarı kalıcı olarak siler.</lgray>
+        - ''
+        - <lyellow>[▶]</lyellow> <lgray><lyellow>Silmek</lyellow> için tıklayın.</lgray>
+  Error:
+    BadName: <lred>Yalnızca Latin harfleri ve rakamlara izin verilir.</lred>
+  Title:
+    Main: <black>ExcellentCrates Düzenleyici</black>
+    Crates: <black>Kasa Düzenleyici</black>
+    Crate:
+      Settings: <black>Kasa Ayarları</black>
+      Milestones: <black>Kasa Dönüm Noktaları</black>
+      Effect: <black>Kasa Efekti</black>
+      Placement: <black>Kasa Yerleşimi</black>
+      CostOptions: <black>Maliyet Seçenekleri</black>
+      CostOption: <black>Maliyet Seçeneği Ayarları</black>
+      OpenCosts: <black>Crate Open Costs</black>
+    Reward:
+      List: <black>Kasa Ödülleri</black>
+      Settings: <black>Ödül Ayarları</black>
+      Sort: <black>Ödül Sıralaması</black>
+      Limits: <black>Ödül Sınırları</black>
+      Creation: <black>Ödül Oluşturucu</black>
+      Content: <black>Ödül Eşyaları</black>
+    Keys: <black>Anahtar Düzenleyici</black>
+    Key:
+      Settings: <black>Anahtar Ayarları</black>
+    ItemSave: <black>Item Save Method</black>
+  Button:
+    Main:
+      Crates:
+        Name: <green><b>Kasalar</b></green>
+        Lore:
+        - <gray>Oluşturulmuş <green>%amount%</green> kasa var.</gray>
+        - ' '
+        - <green>→ <u>Açmak için tıklayın.</u></green>
+      Keys:
+        Name: <gold><b>Anahtarlar</b></gold>
+        Lore:
+        - <gray>Oluşturulmuş <gold>%amount%</gold> anahtar var.</gray>
+        - ' '
+        - <gold>→ <u>Açmak için tıklayın.</u></gold>
+    Crates:
+      Crate:
+        Name: '%crate_name%'
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>ID: <white>%crate_id%</white></gray>'
+        - ' '
+        - <soft_yellow>→ <u>Açmak için tıklayın.</u></soft_yellow>
+      Create:
+        Name: <green><b>Yeni Kasa</b></green>
+        Lore:
+        - <gray>Yepyeni kasalar oluşturmak için</gray>
+        - <gray>bu düğmeyi kullanın!</gray>
+        - ' '
+        - <green>→ <u>Oluşturmak için tıklayın.</u></green>
+    Crate:
+      Delete:
+        Name: <red><b>Kasayı Sil</b></red>
+        Lore:
+        - <gray>Kasayı kalıcı olarak siler.</gray>
+        - ' '
+        - <red>→ <u>Silmek için [<key:key.drop>] tuşuna basın.</u></red>
+      DisplayName:
+        Name: <soft_yellow><b>Ad</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Mevcut: <white>%crate_name%</white></gray>'
+        - ' '
+        - <gray>Kasanın görünen adını ayarlar.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Değiştirmek için tıklayın.</u></soft_yellow>
+      Description:
+        Name: <soft_yellow><b>Açıklama</b></soft_yellow>
+        Lore:
+        - '%crate_description%'
+        - '%empty-if-above%'
+        - <gray>Kasa açıklamasını ayarlar.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+      Item:
+        Name: <soft_yellow><b>Kasa Eşyası</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Yığınlanabilir (Stackable): <white>%state%</white></gray>'
+        - ' '
+        - <gray>Kasanın eşyasını değiştirmek için</gray>
+        - <gray><soft_yellow>bu</soft_yellow> düğmenin üzerine bir eşya bırakın.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Yığınlamayı açıp kapatmak için tıklayın.</u></soft_yellow>
+      Preview:
+        Set:
+          Name: <soft_yellow><b>Önizleme Menüsü (GUI)</b></soft_yellow>
+          Lore:
+          - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+          - '<gray><dark_gray>» </dark_gray>Önizleme ID: <white>%value%</white></gray>'
+          - ' '
+          - <gray>Kasa için önizleme menüsünü (GUI) ayarlar.</gray>
+          - ' '
+          - <soft_yellow>→ <u>Değiştirmek için tıklayın.</u></soft_yellow>
+        Unset:
+          Name: <soft_yellow><b>Önizleme Menüsü (GUI)</b></soft_yellow>
+          Lore:
+          - '<gray><dark_gray>» </dark_gray>Durum: <white><red>Devre Dışı.</red></white></gray>'
+          - ' '
+          - <gray>Bu kasa için önizleme menüsünü (GUI) ayarlar.</gray>
+          - ' '
+          - <soft_yellow>→ <u>Değiştirmek için tıklayın.</u></soft_yellow>
+      Opening:
+        Set:
+          Name: <soft_yellow><b>Açılış Animasyonu</b></soft_yellow>
+          Lore:
+          - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+          - '<gray><dark_gray>» </dark_gray>Açılış ID: <white>%value%</white></gray>'
+          - ' '
+          - <gray>Kasa için açılış animasyonunu ayarlar.</gray>
+          - ' '
+          - <soft_yellow>→ <u>Değiştirmek için tıklayın.</u></soft_yellow>
+        Unset:
+          Name: <soft_yellow><b>Açılış Animasyonu</b></soft_yellow>
+          Lore:
+          - '<gray><dark_gray>» </dark_gray>Durum: <white><red>Devre Dışı.</red></white></gray>'
+          - ' '
+          - <gray>Kasa için açılış animasyonunu ayarlar.</gray>
+          - ' '
+          - <soft_yellow>→ <u>Değiştirmek için tıklayın.</u></soft_yellow>
+      LinkedBlocks:
+        Name: <soft_yellow><b>Bağlı Blok</b></soft_yellow>
+        Lore:
+        - <dark_gray>Bağlantıyı kesmek için <gold>[<key:key.drop>]</gold> tuşuna basın.</dark_gray>
+        - ' '
+        - '<gray><dark_gray>» </dark_gray>Bağlı: <white>%state%</white></gray>'
+        - ' '
+        - <gray>Bağlama aracını kullanarak kasayı</gray>
+        - <gray>bir bloğa bağlayın.</gray>
+        - ' '
+        - <gray>Bağlı blokla etkileşime geçmek</gray>
+        - <gray>kasayı önizleyecek ve açacaktır.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Bağlama aracını almak için tıklayın.</u></soft_yellow>
+      BlockPushback:
+        Name: <soft_yellow><b>Blok Geri İtmesi</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%state%</white></gray>'
+        - ' '
+        - <gray>Oyuncular gereksinimleri karşılamıyorsa</gray>
+        - <gray>onları kasadan geriye doğru iter.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak/kapatmak için tıklayın.</u></soft_yellow>
+      CostOptions:
+        Name: <soft_yellow><b>Maliyet Seçenekleri</b></soft_yellow>
+        Lore:
+        - <gray>Buradan kasayı açmak için gereken</gray>
+        - <gray><soft_yellow>'maliyeti'</soft_yellow> ayarlayabilirsiniz; </gray>
+        - <gray>bu <soft_yellow>anahtar</soft_yellow>, <soft_yellow>para birimi</soft_yellow> veya her ikisi olabilir.</gray>
+        - ' '
+        - <gray>Oyuncuların kasayı nasıl açmak</gray>
+        - <gray>istediklerini seçmelerine olanak tanıyan</gray>
+        - <gray>birden fazla maliyet seçeneği ekleyebilirsiniz.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak için tıklayın.</u></soft_yellow>
+      Permission:
+        Name: <soft_yellow><b>Yetki Gereksinimi</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%state%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Yetki: <white>%value%</white></gray>'
+        - ' '
+        - <gray>Kasayı açmak için yetki gerekip</gray>
+        - <gray>gerekmediğini kontrol eder.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak/kapatmak için tıklayın.</u></soft_yellow>
+      OpeningCooldown:
+        Name: <soft_yellow><b>Açılış Sınırları</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%state%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Bekleme Süresi: <white>%value%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Sınır Miktarı: <white>%amount%</white></gray>'
+        - ' '
+        - <gray>Belirli bir zaman diliminde oyuncu</gray>
+        - <gray>başına açılabilecek kasa sayısını</gray>
+        - <gray>sınırlar.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+      Effect:
+        Name: <soft_yellow><b>Kasa Efekti</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Model: <white>%type%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Parçacık: <white>%value%</white></gray>'
+        - ' '
+        - <gray>Kasa blokları için efekti ayarlar.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+      Hologram:
+        Name: <soft_yellow><b>Kasa Hologramı</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Etkinlik: <white>%state%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Şablon: <white>%value%</white></gray>'
+        - ' '
+        - <gray>Bağlı kasa bloğunun üzerinde</gray>
+        - <gray>otomatik yönetilen hologram oluşturur.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+      Rewards:
+        Name: <soft_yellow><b>Ödüller</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Ödüller: <white>%amount%</white></gray>'
+        - ' '
+        - <gray>Kasanın ödüllerini ekleyin ve yönetin!</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak için tıklayın.</u></soft_yellow>
+      Milestones:
+        Name: <soft_yellow><b>Dönüm Noktaları</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Dönüm Noktaları: <white>%amount%</white></gray>'
+        - ' '
+        - <gray>Kasa için ödüllü özel dönüm</gray>
+        - <gray>noktaları oluşturun!</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak için tıklayın.</u></soft_yellow>
+      Post-Open-Commands:
+        Name: <soft_yellow><b>Açılış Sonrası Komutları</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Komutlar: <white>%amount%</white></gray>'
+        - ' '
+        - <gray>Kasa açıldığında listelenen</gray>
+        - <gray>komutları çalıştırır.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+      ItemStackable:
+        Name: Item Stackable
+        Description:
+        - Controls whether crate item is stackable.
+        Formatted: true
+        CurrentInfo:
+          Current: '%crate_item_stackable%'
+        ClickActions:
+          LEFT: toggle
+    Milestone:
+      Create:
+        Name: <soft_yellow><b>Yeni Dönüm Noktası</b></soft_yellow>
+        Lore: []
+      Object:
+        Name: '<soft_yellow><b>Dönüm Noktası: %milestone_openings%</b></soft_yellow>'
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Açılış Sayısı: <white>%milestone_openings%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Ödül ID: <white>%milestone_reward_id%</white></gray>'
+        - ' '
+        - <soft_yellow>→ <u>Açılış sayısını değiştirmek için Sol-Tık.</u></soft_yellow>
+        - <soft_yellow>→ <u>Ödülü değiştirmek için Sağ-Tık.</u></soft_yellow>
+        - <soft_yellow>→ <u>Silmek için Shift-Sağ-Tık <soft_red>(geri alınamaz).</soft_red></u></soft_yellow>
+    Rewards:
+      Reward:
+        Name: '%reward_name%'
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>ID: <white>%reward_id%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Ağırlık: <white>%reward_weight% → <green>%reward_roll_chance%%</green></white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Nadirlik: <white>%reward_rarity_name% → <green>%reward_rarity_roll_chance%%</green></white></gray>'
+        - ' '
+        - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+      Creation:
+        Name: <green><b>Ödül Oluşturma</b></green>
+        Lore:
+        - <gray>Yeni bir ödül oluşturmak için</gray>
+        - <gray>eşyayı <green>bu</green> düğmenin üzerine bırakın.</gray>
+      Sorting:
+        Name: <soft_yellow><b>Ödülleri Sırala</b></soft_yellow>
+        Lore:
+        - <gray>Ödülleri belirli bir düzende</gray>
+        - <gray>otomatik olarak sıralar.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak için tıklayın.</u></soft_yellow>
+      MassMode:
+        Name: <soft_yellow><b>Toplu Oluşturma Modu</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%state%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Ödül Türü: <white>%type%</white></gray>'
+        - ' '
+        - <gray>Envanterinizdeki eşyalara tıklayarak</gray>
+        - <gray>kasaya hızlıca birden fazla ödül</gray>
+        - <gray>eklemenizi sağlar.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Modu açıp kapatmak için tıklayın.</u></soft_yellow>
+        - <soft_yellow>→ <u>Türü değiştirmek için tıklayın.</u></soft_yellow>
+      ArrangeMode:
+        Name: <soft_yellow><b>Düzenleme Modu</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%state%</white></gray>'
+        - ' '
+        - <gray>Ödülleri sola veya sağa kaydırarak</gray>
+        - <gray>sıralamanızı sağlar.</gray>
+        - ' '
+        - <gray>Sola kaydırmak için <soft_yellow>Sol-Tık</soft_yellow>,</gray>
+        - <gray>sağa kaydırmak için <soft_yellow>Sağ-Tık</soft_yellow> kullanın.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak/kapatmak için tıklayın.</u></soft_yellow>
+    Reward:
+      Items:
+        Name: <soft_yellow><b>Verilecek Eşyalar</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Eşyalar: <white>%amount%</white></gray>'
+        - ' '
+        - <gray>Kazanıldığında listelenen eşyaları verir.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak için tıklayın.</u></soft_yellow>
+      Commands:
+        Name: <soft_yellow><b>Çalıştırılacak Komutlar</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Komutlar: <white>%amount%</white></gray>'
+        - ' '
+        - <gray>Kazanıldığında listelenen komutları çalıştırır.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+      PreviewNormal:
+        Name: <soft_yellow><b>Önizleme Eşyası</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - ' '
+        - <gray>Ödül önizlemesini değiştirmek için</gray>
+        - <gray><soft_yellow>bu</soft_yellow> düğmenin üzerine bir eşya bırakın.</gray>
+      PreviewCustom:
+        Name: <soft_yellow><b>Önizleme Eşyası</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Özel Kullan: <white>%state%</white></gray>'
+        - ' '
+        - <gray>Ödül önizlemesini değiştirmek için</gray>
+        - <gray><soft_yellow>bu</soft_yellow> düğmenin üzerine bir eşya bırakın.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Özel kullanımı açıp kapatmak için tıklayın.</u></soft_yellow>
+      RarityWeight:
+        Name: <soft_yellow><b>Nadirlik ve Ağırlık</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Nadirlik: <white>%reward_rarity_name% → <soft_green>%reward_rarity_roll_chance%%</soft_green></white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Ağırlık: <white>%reward_weight% → <soft_green>%reward_roll_chance%%</soft_green></white></gray>'
+        - ' '
+        - <soft_yellow>→ <u>Değiştirmek için tıklayın.</u></soft_yellow>
+      Name:
+        Name: <soft_yellow><b>Görünen Ad</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Mevcut: <white>%reward_name%</white></gray>'
+        - ' '
+        - <soft_yellow>→ <u>Değiştirmek için tıklayın.</u></soft_yellow>
+      Description:
+        Name: <soft_yellow><b>Açıklama</b></soft_yellow>
+        Lore:
+        - '%reward_description%'
+        - '%empty-if-above%'
+        - <soft_yellow>→ <u>Değiştirmek için tıklayın.</u></soft_yellow>
+      Broadcast:
+        Name: <soft_yellow><b>Kazanma Duyurusu</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%state%</white></gray>'
+        - ' '
+        - <gray>Kazanıldığında tüm çevrimiçi oyunculara</gray>
+        - <gray>duyuru mesajı gönderilmesini sağlar.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak/kapatmak için tıklayın.</u></soft_yellow>
+      Permissions:
+        Name: <soft_yellow><b>Yetkiler</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Toplam Yetki: <white>%amount%</white></gray>'
+        - ' '
+        - <gray>Oyuncunun yetkilerine göre ödüle</gray>
+        - <gray>erişimini kısıtlar.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+      Limits:
+        Name: <soft_yellow><b>Sınırlar</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%state%</white></gray>'
+        - ' '
+        - <gray>Bu ödülün ne sıklıkla ve kaç kez</gray>
+        - <gray>kazanılabileceğini kontrol eder.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+      Delete:
+        Name: <soft_red><b>Ödülü Sil</b></soft_red>
+        Lore:
+        - <gray>Ödülü kalıcı olarak siler.</gray>
+        - ' '
+        - <soft_red>→ <u>Silmek için <key:key.drop> tuşuna basın.</u></soft_red>
+      ItemPlaceholders:
+        Name: <soft_yellow><b>Eşya Değişkenleri</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%state%</white></gray>'
+        - ' '
+        - <gray>Eşya değişkenlerinin işlenmesini sağlar:</gray>
+        - <gray><soft_yellow>→</soft_yellow> Kasa değişkenleri <dark_gray>(belgelere bakın).</dark_gray></gray>
+        - <gray><soft_yellow>→</soft_yellow> Ödül değişkenleri <dark_gray>(belgelere bakın).</dark_gray></gray>
+        - <gray><soft_yellow>→</soft_yellow> %player_name% değişkeni.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak/kapatmak için tıklayın.</u></soft_yellow>
+      SortMode:
+        Name: '%mode%'
+        Description:
+        - Sort reward by their <lyellow>%mode%</lyellow>.
+        Formatted: true
+        ClickActions:
+          LEFT: ascending
+          RIGHT: descending
+    Keys:
+      Create:
+        Name: <green><b>Yeni Anahtar</b></green>
+        Lore:
+        - <gray>Yepyeni anahtarlar oluşturmak için</gray>
+        - <gray>bu düğmeyi kullanın!</gray>
+        - ' '
+        - <green>→ <u>Oluşturmak için tıklayın.</u></green>
+      Key:
+        Name: '%key_name%'
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>ID: <white>%key_id%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Sanal: <white>%state%</white></gray>'
+        - ' '
+        - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+    Key:
+      Delete:
+        Name: <red><b>Anahtarı Sil</b></red>
+        Lore:
+        - <gray>Anahtarı kalıcı olarak siler.</gray>
+        - ' '
+        - <red>→ <u>Silmek için [<key:key.drop>] tuşuna basın.</u></red>
+      Name:
+        Name: <soft_yellow><b>Görünen Ad</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Mevcut: <white>%key_name%</white></gray>'
+        - ' '
+        - <soft_yellow>→ <u>Değiştirmek için tıklayın.</u></soft_yellow>
+      Item:
+        Name: <soft_yellow><b>Anahtar Eşyası</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%inspection%</white></gray>'
+        - '<gray><dark_gray>» </dark_gray>Yığınlanabilir (Stackable): <white>%state%</white></gray>'
+        - ' '
+        - <gray>Anahtarın eşyasını değiştirmek için</gray>
+        - <gray><soft_yellow>bu</soft_yellow> düğmenin üzerine bir eşya bırakın.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Yığınlamayı açıp kapatmak için tıklayın.</u></soft_yellow>
+      Virtual:
+        Name: <soft_yellow><b>Sanal</b></soft_yellow>
+        Lore:
+        - '<gray><dark_gray>» </dark_gray>Durum: <white>%state%</white></gray>'
+        - ' '
+        - <gray>Anahtarın sanal olup olmadığını kontrol eder.</gray>
+        - ' '
+        - <soft_yellow>→ <u>Açmak/kapatmak için tıklayın.</u></soft_yellow>
+      ItemStackable:
+        Name: Item Stackable
+        Description:
+        - Controls whether key item is stackable.
+        Formatted: true
+        CurrentInfo:
+          Current: '%key_item_stackable%'
+        ClickActions:
+          LEFT: toggle
+    ItemType:
+      ByNBT:
+        Name: By Pure NBT
+        Description:
+        - Saves item by its NBT data.
+        - ''
+        - <gray><green>✔</green> Saves the whole item NBT data.</gray>
+        - <gray>compatible with newer MC versions.</gray>
+        - ''
+        - <gray><red>✘</red> Does <red>not</red> reflect any changes made</gray>
+        - <gray>in its original plugin's configuration.</gray>
+        Formatted: true
+        ClickActions:
+          LEFT: select
+      ByID:
+        Name: By Item ID
+        Description:
+        - Saves item by its unique ID.
+        - ''
+        - <gray><green>✔</green> Always reflects all changes made.</gray>
+        - <gray>in its original plugin's configuration.</gray>
+        - ''
+        - <gray><red>✘</red> Does <red>not</red> saves any NBT data</gray>
+        - <gray>added outside of the item configuration.</gray>
+        Formatted: true
+        ClickActions:
+          LEFT: select
+  Costs:
+    Data:
+      Vacant:
+        Name: <soft_aqua><b>Boş Yuva</b></soft_aqua>
+        Lore:
+        - <gray>Kasanız için bir maliyet seçeneği ekleyin!</gray>
+        - ' '
+        - <soft_aqua>→ <u>Oluşturmak için tıklayın.</u></soft_aqua>
+      Filled:
+        Name: '<yellow><b>Maliyet Seçeneği: </b></yellow><white>%cost_name%</white> <gray>(ID: <white>%cost_id%</white>)</gray>'
+        Lore:
+        - <i><dark_gray>Silmek için <soft_red><key:key.drop></soft_red> tuşuna basın.</dark_gray></i>
+        - ' '
+        - '%costs%'
+        - ' '
+        - <yellow>→ <u>Düzenlemek için tıklayın.</u></yellow>
+      Empty:
+        Name: '<red><b>Maliyet Seçeneği: </b></red><white>%cost_name%</white> <gray>(ID: <white>%cost_id%</white>)</gray>'
+        Lore:
+        - <i><dark_gray>Silmek için <soft_red><key:key.drop></soft_red> tuşuna basın.</dark_gray></i>
+        - ' '
+        - <soft_red>Tanımlanmış maliyet yok!</soft_red>
+        - ' '
+        - <red>→ <u>Düzenlemek için tıklayın.</u></red>
+    Toggle:
+      Enabled:
+        Name: <green><b>Etkin</b></green>
+        Lore:
+        - <green>→ <u>Açmak/kapatmak için tıklayın.</u></green>
+      Disabled:
+        Name: <white><b>Devre Dışı</b></white>
+        Lore:
+        - <white>→ <u>Açmak/kapatmak için tıklayın.</u></white>
+      Nothing:
+        Name: <gray>< Veri Yok ></gray>
+        Lore: []
+    Status:
+      Good:
+        Name: '<green><b>Durum: </b></green><white>İyi</white>'
+        Lore:
+        - <gray>Tüm girdiler geçerli!</gray>
+      Warn:
+        Name: '<yellow><b>Durum: </b></yellow><white>Uyarı</white>'
+        Lore:
+        - <gray>Bazı girdiler geçersiz!</gray>
+      Bad:
+        Name: '<red><b>Durum: </b></red><white>Geçersiz</white>'
+        Lore:
+        - <gray>Geçerli girdi yok!</gray>
+      Nothing:
+        Name: '<gray><b>Durum: </b></gray><white>< Veri Yok ></white>'
+        Lore: []
+  CostOptions:
+    Name:
+      Name: <soft_yellow><b>Ad</b></soft_yellow>
+      Lore:
+      - '<gray><dark_gray>» </dark_gray>Mevcut: <white>%cost_name%</white></gray>'
+      - ' '
+      - <soft_yellow>→ <u>Değiştirmek için tıklayın.</u></soft_yellow>
+    Icon:
+      Name: <soft_yellow><b>Simge</b></soft_yellow>
+      Lore:
+      - '<gray><dark_gray>» </dark_gray>Özel Eşyalar: <white>%state%</white></gray>'
+      - ' '
+      - <gray>Simgeyi değiştirmek için buraya</gray>
+      - <gray>bir eşya sürükleyip bırakın.</gray>
+      - ' '
+      - <soft_yellow>→ <u>Açmak/kapatmak için Sağ-Tık.</u></soft_yellow>
+    VacantEntry:
+      Name: <green><b>Boş Yuva</b></green>
+      Lore:
+      - <gray>Maliyet girdisi için boş bir yuva.</gray>
+      - ' '
+      - <green>→ <u>Oluşturmak için tıklayın.</u></green>
+# Burada dil yapılandırmasında kullanmak üzere kendi özel değişkenlerinizi oluşturabilirsiniz.
+# Anahtar = Değişken, Değer = Değiştirici.
+Placeholders:
+  '%gray%': '#d4d9d8'
+  '%red%': '#fd5e5e'
+  '%green%': '#aefd5e'
+Other:
+  Midnight: Gece Yarısı
+  Free: Ücretsiz
+  BrokenItem:
+    Name: <lred><b>< Geçersiz Eşya ></b></lred>
+    Lore:
+    - <lgray>Bu eşya düzgün ayrıştırılamadı.</lgray>
+    - <lgray>Detaylar için konsol kayıtlarını kontrol edin.</lgray>
+    Description:
+    - <lgray>This item wasn't parsed properly.</lgray>
+    - <lgray>Check console logs for details.</lgray>
+    Formatted: false
+  Cooldown:
+    Ready: <green>Açılmaya Hazır!</green>
+  LastOpener:
+    Empty: '-'
+  LastReward:
+    Empty: '-'
+  NextMilestone:
+    Empty: '-'
+Error:
+  Command:
+    Argument:
+      InvalidCrate: <lgray><lred>%value%</lred> geçerli bir kasa değil!</lgray>
+      InvalidKey: <lgray><lred>%value%</lred> geçerli bir anahtar değil!</lgray>
+  DataIsLoading: <soft_red>Veriler hala yükleniyor... Lütfen daha sonra tekrar deneyin.</soft_red>
+Key:
+  Create:
+    Error:
+      Duplicated: <lred>Bu kimliğe (ID) sahip bir anahtar zaten mevcut!</lred>
+Inspection:
+  Problems: '%amount% sorun'
+  NoProblems: Sorun bulunamadı
+EffectModel:
+  None: Yok
+  Helix: Sarmal (Helix)
+  Spiral: Spiral
+  Sphere: Küre
+  Heart: Kalp
+  Pulsar: Pulsar
+  Beacon: Fener
+  Tornado: Kasırga
+  Vortex: Girdap
+  Simple: Basit
+Inspections:
+  Generic:
+    Overview:
+      onTrue: Sorun tespit edilmedi.
+      onFalse: Sorun tespit edildi!
+    Item:
+      onTrue: Eşya geçerli.
+      onFalse: Eşya geçersiz!
+    Commands:
+      onTrue: Tüm komutlar geçerli.
+      onFalse: Geçersiz komutlar tespit edildi!
+  Crate:
+    Preview:
+      onTrue: Önizleme geçerli.
+      onFalse: Önizleme geçersiz!
+    Opening:
+      onTrue: Açılış geçerli.
+      onFalse: Açılış geçersiz!
+    Hologram:
+      onTrue: Hologram şablonu geçerli.
+      onFalse: Hologram şablonu geçersiz!
+  Reward:
+    Preview:
+      onTrue: Önizleme eşyası geçerli.
+      onFalse: Önizleme eşyası geçersiz!
+    Items:
+      onTrue: Tüm eşyalar geçerli.
+      onFalse: Geçersiz eşyalar tespit edildi!
+    NoItems: Eşya eklenmedi.
+    NoCommands: Komut tanımlanmadı.
+UI:
+  Costs:
+    Option:
+      Available:
+        Name: <white>%cost_name%</white>
+        Lore:
+        - '%costs%'
+        - '%empty-if-above%'
+        - '<yellow><b>MEVCUT AÇILIŞ HAKKI: </b></yellow><white><u>%available%</u></white>'
+        - ''
+        - <green>→ <u>Seçmek için tıklayın.</u></green>
+      Unavailable:
+        Name: <white>%cost_name%</white>
+        Lore:
+        - '%costs%'
+        - '%empty-if-above%'
+        - <red><b>BUNU KARŞILAYAMAZSINIZ.</b></red>
+    Entry0:
+      Available: <white>%entry%</white> <gray>(<green>✔</green>)</gray>
+      Unavailable: <white>%entry%</white> <gray>(<red>✘</red>)</gray>
+  OpenAmount:
+    Single:
+      Name: <yellow><b>Bir Tane Aç</b></yellow>
+      Lore:
+      - <gray>Tek bir kasa açar.</gray>
+      - ''
+      - <yellow>→ <u>Seçmek için tıklayın.</u></yellow>
+    All:
+      Name: <yellow><b>Tümünü Aç</b></yellow>
+      Lore:
+      - <gray>En fazla <white>%max%</white> kasa açar.</gray>
+      - ''
+      - <yellow>→ <u>Seçmek için tıklayın.</u></yellow>
+Dialog:
+  Generic:
+    Creation:
+      Body:
+        Contents:
+        - Yeni nesne için <soft_yellow>benzersiz bir kimlik</soft_yellow> (ID) girin.
+        - ''
+        - <soft_orange>⚠</soft_orange> Bu kimliği <soft_orange>komutlarda</soft_orange> ve <soft_orange>yapılandırma dosyalarında</soft_orange> referans olarak kullanmanız gerekecektir; bu nedenle <soft_orange>anlaşılır</soft_orange> ve <soft_orange>kolay hatırlanır</soft_orange> bir kimlik seçmeniz en iyisidir.
+        - ''
+        - <soft_red>→</soft_red> Yalnızca <soft_red>harflere</soft_red>, <soft_red>rakamlara</soft_red> ve <soft_red>alt çizgiye (_)</soft_red> izin verilir.
+        Width: 400
+    Name:
+      Body:
+        Contents: <soft_yellow>Görünen adı</soft_yellow> girin.
+        Width: 400
+      Input:
+        Name: Ad
+        ReplaceName: Eşya Adını Değiştir
+    Description:
+      Body:
+        Contents: <soft_yellow>Açıklamayı</soft_yellow> girin.
+        Width: 400
+      Input:
+        Description: Açıklama
+        ReplaceItemLore: Eşya Açıklamasını (Lore) Değiştir
+    Item:
+      Body:
+        Normal:
+          Contents:
+          - Lütfen eşya değişimini onaylayın.
+          - <gray>Gerekirse ek alanları kontrol edin.</gray>
+          Width: 400
+        Custom:
+          Contents:
+          - Lütfen eşya değişimini onaylayın.
+          - <gray>Gerekirse ek alanları kontrol edin.</gray>
+          - ''
+          - <soft_red><b>ÖNEMLİ NOT:</b></soft_red>
+          - Yukarıdaki eşya kullandığınız eşyayla eşleşmiyorsa, <soft_red>NBT Olarak Kaydet</soft_red> seçeneğini etkinleştirin.
+          - <gray>Bu seçenek, tüm eşya verilerinin eksiksiz kaydedilmesini sağlar.</gray>
+          Width: 400
+      Input:
+        NBT: <soft_red>NBT Olarak Kaydet</soft_red>
+        ReplaceName: Eşyanın Adını Kullan
+        ReplaceDesc: Eşyanın Açıklamasını (Lore) Kullan
+  Key:
+    Creation:
+      Title: <yellow><b>ANAHTAR</b></yellow><dark_gray> » </dark_gray><white>Oluşturma</white>
+    Name:
+      Title: <yellow><b>ANAHTAR</b></yellow><dark_gray> » </dark_gray><white>Ad</white>
+    Item:
+      Title: <yellow><b>ANAHTAR</b></yellow><dark_gray> » </dark_gray><white>Eşya</white>
+  CostEntry:
+    Key:
+      Title: <yellow><b>MALİYET GİRDİSİ</b></yellow><dark_gray> » </dark_gray><white>Anahtar Seçenekleri</white>
+      Body:
+        Contents:
+        - Kasayı açmak için hangi anahtarın ve kaç adet gerektiğini belirtin.
+        - ''
+        - <soft_yellow>ExcellentCrates Düzenleyici</soft_yellow> üzerinden anahtar oluşturabilir ve düzenleyebilirsiniz.
+        Width: 400
+      Input:
+        Key: <soft_yellow>Anahtar</soft_yellow>
+        Amount: Miktar
+    Creation:
+      Title: <yellow><b>MALİYET GİRDİSİ</b></yellow><dark_gray> » </dark_gray><white>Oluşturma</white>
+      Body:
+        Contents: Bir maliyet türü seçin.
+        Width: 400
+      BodyEmpty:
+        Contents:
+        - <soft_red><u>MEVCUT MALİYET TÜRÜ YOK.</u></soft_red>
+        - ''
+        - 'Bu mesajı aşağıdaki nedenlerden biriyle görüyor olabilirsiniz:'
+        - ''
+        - <soft_red>→</soft_red> <soft_red>Anahtarlar (Keys)</soft_red> modülü kullanılamıyor veya oluşturulmuş hiç anahtar yok. ExcellentCrates düzenleyicisini kullanarak anahtar oluşturabilirsiniz.
+        - ''
+        - <soft_red>→</soft_red> Desteklenen hiçbir <soft_red>ekonomi</soft_red> veya <soft_red>para birimi</soft_red> eklentisi kurulu değil ya da ana <soft_red>nightcore</soft_red> yapılandırma dosyasında entegrasyonları devre dışı bırakılmış.
+        Width: 400
+  Crates:
+    Creation:
+      Title: <yellow><b>KASALAR</b></yellow><dark_gray> » </dark_gray><white>Oluşturma</white>
+  Crate:
+    Name:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Ad</white>
+    Description:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Açıklama</white>
+    Item:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Eşya</white>
+    Preview:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Önizleme Şablonu</white>
+      Body:
+        Contents:
+        - Kasa için bir önizleme menüsü (GUI) şablonu seçin.
+        - Önizlemeleri <soft_yellow>/previews/</soft_yellow> dizininde oluşturabilir ve düzenleyebilirsiniz.
+        - ''
+        - <soft_yellow>→ </soft_yellow>Kasa önizlemesini devre dışı bırakmak için <soft_yellow>Etkin</soft_yellow> kutusunun işaretini kaldırın.
+        Width: 400
+      Input:
+        Enabled: Etkin
+        Preview: <soft_yellow>Önizleme</soft_yellow>
+    Opening:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Açılış Animasyonu</white>
+      Body:
+        Contents:
+        - Kasa için bir açılış animasyonu seçin.
+        - Animasyonları <soft_yellow>/openings/</soft_yellow> dizininde oluşturabilir ve düzenleyebilirsiniz.
+        - ''
+        - <soft_yellow>→ </soft_yellow>Kasa açılış animasyonunu devre dışı bırakmak için <soft_yellow>Etkin</soft_yellow> kutusunun işaretini kaldırın.
+        Width: 400
+      Input:
+        Enabled: Etkin
+        Opening: <soft_yellow>Açılış</soft_yellow>
+    OpeningCooldown:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Açılış Sınırları</white>
+      Body:
+        Contents:
+        - Buradan oyuncu başına kasa açılış sınırlarını ayarlayabilirsiniz.
+        - ''
+        - <soft_yellow>Bekleme Süresi</soft_yellow>, bir oyuncunun kasayı <soft_yellow>Miktar</soft_yellow> kısmında belirtilen sayıda açabileceği zaman dilimini (saniye cinsinden) belirler.
+        - ''
+        - Bu süre dolduğunda oyuncunun kasa açma sayacı sıfırlanır ve kasa tekrar kullanılabilir hale gelir.
+        - ''
+        - Bekleme süresi sayacı, sıfırlamadan sonra açılan ilk kasayla birlikte işlemeye başlar.
+        - ''
+        - <soft_yellow>→</soft_yellow> Kasayı tek seferlik (asla sıfırlanmayan) yapmak için <soft_yellow>Bekleme Süresi</soft_yellow> değerini <soft_yellow>-1</soft_yellow> olarak ayarlayın.
+        - ''
+        - <soft_yellow>→</soft_yellow> Bu özelliği devre dışı bırakmak için <soft_yellow>Etkin</soft_yellow> kutusunun işaretini kaldırın.
+        Width: 400
+      Input:
+        Cooldown: Bekleme Süresi <gray>(saniye cinsinden)</gray>
+        Amount: Miktar <gray>(min. 1)</gray>
+    Effect:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Blok Efekti</white>
+      Body:
+        Contents:
+        - Buradan kasa için <soft_yellow>efekt modelini</soft_yellow> ve <soft_yellow>parçacık türünü</soft_yellow> seçebilirsiniz.
+        - Bu efektler kasaya bağlı blokların etrafında gösterilir.
+        Width: 400
+      Input:
+        Enabled: Etkin
+        Model: <soft_yellow>Efekt Modeli</soft_yellow>
+      Button:
+        Particle:
+          Label: '<soft_yellow>Parçacık: </soft_yellow>%s'
+          Width: 150
+    Particle:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Parçacık Türü</white>
+      Body:
+        Contents:
+        - İstediğiniz <soft_yellow>parçacık türünü</soft_yellow> seçin.
+        - ''
+        - Yıldız işareti <soft_red>(*)</soft_red> ile belirtilen parçacıkların doldurulması gereken ek seçenekleri vardır.
+        Width: 400
+    ParticleData:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Parçacık Verisi</white>
+      Body:
+        Color:
+          Contents: Bu parçacık türü, RGB biçiminde bir <soft_yellow>renk</soft_yellow> belirtilmesini gerektirir.
+          Width: 400
+        Item:
+          Contents: Bu parçacık türü, bir <soft_yellow>eşya adı</soft_yellow> belirtilmesini gerektirir.
+          Width: 400
+        Block:
+          Contents: Bu parçacık türü, bir <soft_yellow>blok adı</soft_yellow> belirtilmesini gerektirir.
+          Width: 400
+        Generic:
+          Contents: Bu parçacık türü, <soft_yellow>ek seçeneklerin</soft_yellow> belirtilmesini gerektirir.
+          Width: 400
+      Input:
+        Red: <soft_red>Kırmızı</soft_red>
+        Green: <soft_green>Yeşil</soft_green>
+        Blue: <soft_blue>Mavi</soft_blue>
+        Alpha: Alfa (Saydamlık)
+        Size: Boyut
+        Power: Güç
+        Delay: Gecikme
+        BlockName: Blok Adı
+        ItemName: Eşya Adı
+    Hologram:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Hologram Ayarları</white>
+      Body:
+        Contents:
+        - Buradan kasa için <soft_yellow>hologram şablonunu</soft_yellow> seçebilir ve blok yüksekliğine uyması için <soft_yellow>Y kaydırmasını (offset)</soft_yellow> ayarlayabilirsiniz.
+        - ''
+        - Hologram şablonlarını <soft_yellow>config.yml</soft_yellow> dosyasında oluşturabilir ve düzenleyebilirsiniz.
+        - ''
+        - <soft_yellow>→ </soft_yellow>Kasa hologramını devre dışı bırakmak için <soft_yellow>Etkin</soft_yellow> kutusunun işaretini kaldırın.
+        Width: 400
+      Input:
+        Enabled: Etkin
+        Template: <soft_yellow>Şablon</soft_yellow>
+        YOffset: <soft_yellow>Y Kaydırması (Offset)</soft_yellow>
+    Post-Open-Commands:
+      Title: <yellow><b>KASA</b></yellow><dark_gray> » </dark_gray><white>Açılış Sonrası Komutları</white>
+      Body:
+        Contents:
+        - Bir oyuncu her kasa açtığında çalıştırılacak en fazla <soft_yellow>5 komut</soft_yellow> girin. Komutlar aşağıda listelenen alanlarla aynı sırayla çalıştırılacaktır.
+        - ''
+        - <soft_yellow>→</soft_yellow> Kasayı açan oyuncunun adını eklemek için <soft_yellow>%player_name%</soft_yellow> değişkenini kullanın.
+        - ''
+        - '<soft_yellow>→</soft_yellow> Dahili <soft_yellow>Kasa</soft_yellow> değişkenlerini kullanabilirsiniz: Belgeleri görüntülemek için <click:open_url:"https://nightexpressdev.com/excellentcrates/placeholders/internal"><soft_green><u>BURAYA</u></soft_green></click> tıklayın.'
+        - ''
+        - <soft_yellow>→</soft_yellow> <soft_yellow>PlaceholderAPI</soft_yellow> eklentisindeki herhangi bir değişkeni kullanabilirsiniz.
+        Width: 400
+      Input:
+        Command: Komut <soft_yellow>#%s</soft_yellow>
+  Rewards:
+    Creation:
+      Title: <yellow><b>ÖDÜL</b></yellow><dark_gray> » </dark_gray><white>Oluşturma</white>
+      Input:
+        Method: Eşyayı NBT Olarak Kaydet
+      Button:
+        ItemType:
+          Label: <soft_blue>Eşya Ödülü</soft_blue>
+          Tooltip: <soft_blue>Eşya</soft_blue> ödül türü, kazanıldığında oyuncuya bir veya daha fazla eşya verir.<br><br>Varsayılan olarak eşya için <soft_yellow>%1$s</soft_yellow> kullanılacaktır, ancak bunu istediğiniz zaman değiştirebilirsiniz.
+          Width: 150
+        CommandType:
+          Label: <soft_orange>Komut Ödülü</soft_orange>
+          Tooltip: <soft_orange>Komut</soft_orange> ödül türü, kazanıldığında bir veya daha fazla komut çalıştırır.<br><br>Varsayılan olarak önizleme için <soft_yellow>%1$s</soft_yellow> kullanılacaktır, ancak bunu istediğiniz zaman değiştirebilirsiniz.
+          Width: 150
+      Body:
+        Normal:
+          Contents:
+          - Lütfen oluşturmak için bir ödül türü seçin.
+          - <gray>Her türün kısa açıklamasını görmek için imleci ilgili düğmenin üzerine getirin.</gray>
+          Width: 400
+        Custom:
+          Contents:
+          - Lütfen oluşturmak için bir ödül türü seçin.
+          - <gray>Her türün kısa açıklamasını görmek için imleci ilgili düğmenin üzerine getirin.</gray>
+          - ''
+          - <soft_red><b>ÖNEMLİ NOT:</b></soft_red>
+          - Yukarıdaki eşya kullandığınız eşyayla eşleşmiyorsa, <soft_red>Eşyayı NBT Olarak Kaydet</soft_red> seçeneğini etkinleştirin.
+          - <gray>Bu seçenek, tüm eşya verilerinin eksiksiz kaydedilmesini sağlar.</gray>
+          Width: 400
+    Sorting:
+      Mode:
+        RARITY: Nadirlik
+        WEIGHT: Ağırlık
+        CHANCE: Şans
+        NAME: Ad
+        ITEM: Eşya
+      Title: <yellow><b>ÖDÜLLER</b></yellow><dark_gray> » </dark_gray><white>Sıralama</white>
+      Body:
+        Contents: Lütfen bir sıralama ölçütü seçin.
+        Width: 400
+      Input:
+        Reversed: Ters Sırala
+      Button:
+        Mode:
+          Label: '<soft_yellow>→</soft_yellow> Mod: <soft_yellow>%s</soft_yellow>'
+          Width: 150
+  Reward:
+    Preview:
+      Title: <yellow><b>ÖDÜL</b></yellow><dark_gray> » </dark_gray><white>Önizleme</white>
+      Input:
+        NBT: <soft_red>NBT Olarak Kaydet</soft_red>
+        ReplaceName: Ödül Adını Değiştir
+        ReplaceDesc: Ödül Açıklamasını Değiştir
+      Body:
+        Normal:
+          Contents:
+          - Lütfen ödül önizleme değişimini onaylayın.
+          - <gray>Gerekirse ek alanları kontrol edin.</gray>
+          Width: 400
+        Custom:
+          Contents:
+          - Lütfen ödül önizleme değişimini onaylayın.
+          - <gray>Gerekirse ek alanları kontrol edin.</gray>
+          - ''
+          - <soft_red><b>ÖNEMLİ NOT:</b></soft_red>
+          - Yukarıdaki eşya kullandığınız eşyayla eşleşmiyorsa, <soft_red>NBT Olarak Kaydet</soft_red> seçeneğini etkinleştirin.
+          - <gray>Bu seçenek, tüm eşya verilerinin eksiksiz kaydedilmesini sağlar.</gray>
+          Width: 400
+    Item:
+      Title: <yellow><b>ÖDÜL</b></yellow><dark_gray> » </dark_gray><white>Eşya</white>
+      Body:
+        Contents:
+        - Lütfen eşya kaydetme yöntemini seçin.
+        - ''
+        - <soft_red><b>ÖNEMLİ NOT:</b></soft_red>
+        - Yukarıdaki eşya kullandığınız eşyayla eşleşmiyorsa, <soft_red>NBT Olarak Kaydet</soft_red> seçeneğini kullanın.
+        - <gray>Bu seçenek, tüm eşya verilerinin eksiksiz kaydedilmesini sağlar.</gray>
+        Width: 400
+      Button:
+        NBT:
+          Label: <sprite:"item/creeper_spawn_egg"> <soft_green>NBT</soft_green> Olarak Kaydet
+          Width: 150
+        Reference:
+          Label: <sprite:"item/knowledge_book"> <soft_green>Referans</soft_green> Olarak Kaydet
+          Width: 150
+    Commands:
+      Title: <yellow><b>ÖDÜL</b></yellow><dark_gray> » </dark_gray><white>Komutlar</white>
+      Body:
+        Contents:
+        - Bir oyuncu ödülü her kazandığında çalıştırılacak en fazla <soft_yellow>5 komut</soft_yellow> girin. Komutlar aşağıda listelenen alanlarla aynı sırayla çalıştırılacaktır.
+        - ''
+        - <soft_yellow>→</soft_yellow> Ödülü kazanan oyuncunun adını eklemek için <soft_yellow>%player_name%</soft_yellow> değişkenini kullanın.
+        - ''
+        - '<soft_yellow>→</soft_yellow> Dahili <soft_yellow>Kasa</soft_yellow> ve <soft_yellow>Ödül</soft_yellow> değişkenlerini kullanabilirsiniz: Belgeleri görüntülemek için <click:open_url:"https://nightexpressdev.com/excellentcrates/placeholders/internal"><soft_green><u>BURAYA</u></soft_green></click> tıklayın.'
+        - ''
+        - <soft_yellow>→</soft_yellow> <soft_yellow>PlaceholderAPI</soft_yellow> eklentisindeki herhangi bir değişkeni kullanabilirsiniz.
+        Width: 400
+      Input:
+        Command: Komut <soft_yellow>#%s</soft_yellow>
+    Name:
+      Title: <yellow><b>ÖDÜL</b></yellow><dark_gray> » </dark_gray><white>Ad</white>
+    Description:
+      Title: <yellow><b>ÖDÜL</b></yellow><dark_gray> » </dark_gray><white>Açıklama</white>
+    Weight:
+      Title: <yellow><b>ÖDÜL</b></yellow><dark_gray> » </dark_gray><white>Ağırlık ve Nadirlik</white>
+      Body:
+        Contents:
+        - Ödül için istediğiniz <soft_yellow>nadirliği</soft_yellow> ve <soft_yellow>ağırlığı</soft_yellow> ayarlayın.
+        - ''
+        - Nadirlik ve ağırlık sisteminin nasıl çalıştığı hakkında daha fazla bilgiyi <click:open_url:"https://nightexpressdev.com/excellentcrates/rewards/rarity-weights/"><soft_green><u>BURADAN</u></soft_green></click> öğrenebilirsiniz.
+        Width: 400
+      Input:
+        Rarity: <soft_yellow>Nadirlik</soft_yellow>
+        Weight: <soft_yellow>Ağırlık</soft_yellow>
+    Permissions:
+      Title: <yellow><b>ÖDÜL</b></yellow><dark_gray> » </dark_gray><white>Yetkiler</white>
+      Body:
+        Contents:
+        - Bir oyuncunun bu ödüle erişebilmesi için sahip olması veya olmaması gereken yetkileri belirtin.
+        - ''
+        - Oyuncunun <green>sahip olması gereken</green> yetkileri listelemek için <green><b>+</b></green> önekini, <red>sahip olmaması gereken</red> yetkiler içinse <red><b>-</b></red> önekini kullanın.
+        - ''
+        - Oyuncu, <green>'pozitif'</green> yetkilerden en az birine sahip olmalı ve <red>'negatif'</red> yetkilerin hiçbirine sahip olmamalıdır.
+        Width: 400
+      Input:
+        Permissions: Yetkiler
+    Limits:
+      Title: <yellow><b>ÖDÜL</b></yellow><dark_gray> » </dark_gray><white>Sınırlar</white>
+      Body:
+        Contents:
+        - Buradan bu ödülün ne sıklıkla ve kaç kez kazanılabileceğini ayarlayabilirsiniz.
+        - ''
+        - <soft_orange>Genel (Global)</soft_orange> ayarlar aynı anda tüm oyuncular için geçerliyken, <soft_blue>Bireysel</soft_blue> olanlar her oyuncu için ayrı ayrı uygulanır.
+        - ''
+        - <sprite:"item/clock_00"> Belirtilen gün sayısından sonra bekleme süresini <soft_yellow>gece yarısı</soft_yellow> sıfırlamak için <soft_yellow>Günlük</soft_yellow> bekleme süresi modunu kullanın.
+        - <sprite:"item/clock_00"> <soft_yellow>Saniye</soft_yellow> cinsinden tam bir bekleme süresi ayarlamak için <soft_yellow>Özel</soft_yellow> bekleme süresi modunu kullanın.
+        - ''
+        - <sprite:"item/barrier"> Bekleme süresini devre dışı bırakmak için değerini <soft_red>0</soft_red> olarak ayarlayın.
+        - <sprite:"item/barrier"> Çekiliş sınırını kaldırmak için değerini <soft_red>-1</soft_red> olarak ayarlayın.
+        Width: 400
+      Input:
+        Enabled: Etkin
+        CooldownMode: <soft_yellow>Bekleme Süresi Modu</soft_yellow>
+        GlobalAmount: <soft_orange>(Genel)</soft_orange> Maks. Çekiliş
+        GlobalCooldown: <soft_orange>(Genel)</soft_orange> Bekleme Süresi
+        PlayerAmount: <soft_blue>(Bireysel)</soft_blue> Maks. Çekiliş
+        PlayerCooldown: <soft_blue>(Bireysel)</soft_blue> Bekleme Süresi
+  CostOption:
+    Creation:
+      Title: <yellow><b>MALİYET SEÇENEĞİ</b></yellow><dark_gray> » </dark_gray><white>Oluşturma</white>
+    Name:
+      Title: <yellow><b>MALİYET SEÇENEĞİ</b></yellow><dark_gray> » </dark_gray><white>Ad</white>
+      Body:
+        Contents:
+        - Seçilen maliyet seçeneği için <soft_yellow>görünen adı</soft_yellow> ayarlar.
+        - <soft_yellow>"Anahtarlar"</soft_yellow> veya <soft_yellow>"Altınlar"</soft_yellow> gibi kapsayıcı bir ad seçmek en iyisidir.
+        Width: 400
+Enums:
+  RewardType:
+    COMMAND: Komut
+    ITEM: Eşya
+  CooldownMode:
+    DAILY: Günlük
+    CUSTOM: Özel
+Assets:
+  Particle:
+    landing_lava: İnen Lav
+    white_ash: Beyaz Kül
+    gust_emitter_large: Büyük Rüzgar Yayıcı
+    item_slime: Balçık Eşyası
+    dragon_breath: Ejderha Nefesi
+    falling_honey: Düşen Bal
+    large_smoke: Büyük Duman
+    angry_villager: Kızgın Köylü
+    cloud: Bulut
+    flash: Parlama
+    mycelium: Miselyum
+    spore_blossom_air: Spor Çiçeği Havası
+    block: Blok
+    warped_spore: Çarpık Spor
+    flame: Alev
+    heart: Kalp
+    ash: Kül
+    raid_omen: Baskın Kehaneti
+    block_marker: Blok İşaretleyici
+    dripping_honey: Damlayan Bal
+    infested: İstila Edilmiş
+    falling_lava: Düşen Lav
+    dust_pillar: Toz Sütunu
+    underwater: Su Altı
+    explosion: Patlama
+    spit: Tükürük
+    sculk_charge_pop: Sculk Şarj Patlaması
+    bubble_pop: Baloncuk Patlaması
+    falling_nectar: Düşen Nektar
+    item: Eşya
+    fishing: Balık Tutma
+    lava: Lav
+    trail: İz
+    dripping_lava: Damlayan Lav
+    cherry_leaves: Kiraz Yaprakları
+    snowflake: Kar Tanesi
+    glow_squid_ink: Parlayan Mürekkep Balığı Mürekkebi
+    falling_water: Düşen Su
+    pale_oak_leaves: Soluk Meşe Yaprakları
+    dripping_obsidian_tear: Damlayan Obsidyen Gözyaşı
+    bubble_column_up: Yukarı Baloncuk Sütunu
+    smoke: Duman
+    block_crumble: Blok Parçalanması
+    effect: Efekt
+    sculk_soul: Sculk Ruhu
+    item_snowball: Kartopu Eşyası
+    dust: Toz
+    crit: Kritik Vuruş
+    nautilus: Notilus
+    crimson_spore: Kızıl Spor
+    campfire_cosy_smoke: Kamp Ateşi Rahat Dumanı
+    small_gust: Küçük Rüzgar
+    small_flame: Küçük Alev
+    instant_effect: Anında Efekt
+    falling_spore_blossom: Düşen Spor Çiçeği
+    vault_connection: Kasa Bağlantısı
+    dust_color_transition: Toz Renk Geçişi
+    happy_villager: Mutlu Köylü
+    landing_honey: İnen Bal
+    falling_obsidian_tear: Düşen Obsidyen Gözyaşı
+    entity_effect: Varlık Efekti
+    explosion_emitter: Patlama Yayıcı
+    sweep_attack: Süpürme Saldırısı
+    wax_on: Cilalama
+    damage_indicator: Hasar Göstergesi
+    trial_omen: İmtihan Kehaneti
+    white_smoke: Beyaz Duman
+    witch: Cadı
+    vibration: Titreşim
+    portal: Portal
+    bubble: Baloncuk
+    enchanted_hit: Büyülü Vuruş
+    soul_fire_flame: Ruh Ateşi Alevi
+    reverse_portal: Ters Portal
+    sculk_charge: Sculk Şarjı
+    splash: Su Sıçraması
+    dripping_dripstone_lava: Damlayan Damla Taşı Lavı
+    item_cobweb: Örümcek Ağı Eşyası
+    glow: Parıltı
+    trial_spawner_detection_ominous: Uğursuz İmtihan Çağırıcı Algılaması
+    sneeze: Hapşırık
+    landing_obsidian_tear: İnen Obsidyen Gözyaşı
+    dolphin: Yunus
+    falling_dripstone_lava: Düşen Damla Taşı Lavı
+    gust: Rüzgar
+    end_rod: End Çubuğu
+    wax_off: Cila Sökme
+    shriek: Çığlık
+    elder_guardian: Yaşlı Gardiyan
+    dripping_dripstone_water: Damlayan Damla Taşı Suyu
+    note: Nota
+    egg_crack: Yumurta Çatlaması
+    firework: Havai Fişek
+    rain: Yağmur
+    trial_spawner_detection: İmtihan Çağırıcı Algılaması
+    falling_dripstone_water: Düşen Damla Taşı Suyu
+    current_down: Aşağı Akıntı
+    composter: Gübre Varili
+    dripping_water: Damlayan Su
+    campfire_signal_smoke: Kamp Ateşi Sinyal Dumanı
+    electric_spark: Elektrik Kıvılcımı
+    poof: Puf Dumanı
+    falling_dust: Düşen Toz
+    ominous_spawning: Uğursuz Doğuş
+    scrape: Kazıma
+    soul: Ruh
+    sonic_boom: Sonik Patlama
+    squid_ink: Mürekkep Balığı Mürekkebi
+    gust_emitter_small: Küçük Rüzgar Yayıcı
+    enchant: Büyü
+    dust_plume: Toz Bulutu
+    totem_of_undying: Ölümsüzlük Totemi
+    tinted_leaves: Renkli Yapraklar
+    copper_fire_flame: Bakır Ateşi Alevi
+    firefly: Ateş Böceği
+Costs:
+  Currency:
+    Name: <green>[$]</green> <white>Para Birimi</white>
+    EditButton:
+      Name: <yellow><b>Para Birimi Maliyeti</b></yellow><gray> - </gray><white>%name%</white>
+      Lore:
+      - <i><dark_gray>Silmek için <soft_red><key:key.drop></soft_red> tuşuna basın.</dark_gray></i>
+      - ' '
+      - '<gray><dark_gray>» </dark_gray>Para Birimi ID: <white>%id%</white></gray>'
+      - '<gray><dark_gray>» </dark_gray>Miktar: <white>%amount%</white></gray>'
+      - ' '
+      - <soft_yellow>→ <u>Düzenlemek için tıklayın.</u></soft_yellow>
+  Key:
+    Name: <white>Anahtar</white>
+    Format: <gray>x%amount% %name%</gray>
+    EditButton:
+      Name: <yellow><b>Anahtar Maliyeti</b></yellow><gray> - </gray><white>%name%</white>
+      Lore:
+      - <i><dark_gray>Silmek için <soft_red><key:key.drop></soft_red> tuşuna basın.</dark_gray></i>
+      - ' '
+      - '<gray><dark_gray>» </dark_gray>Anahtar ID: <white>%id%</white></gray>'
+      - '<gray><dark_gray>» </dark_gray>Miktar: <white>%amount%</white></gray>'
+      - ' '
+      - <yellow>→ <u>Düzenlemek için tıklayın.</u></yellow>
+RewardSortMode:
+  WEIGHT: Weight
+  RARITY: Rarity
+  CHANCE: Chance
+  NAME: Name
+  ITEM: Item

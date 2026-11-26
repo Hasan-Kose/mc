@@ -1,0 +1,33 @@
+tasks:
+  drink:
+    type: "consume"
+    amount: 20
+    item: MILK_BUCKET
+display:
+  name: "&#33EEBB&lSimyacı ▪ Süt İç II"
+  lore-normal:
+    - "&r&8· &7Tükettiğiniz her uygun içecek, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF20 &fSüt Kovası tüketin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF3&f, orta zorluk seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF500 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:brewer26drink_task:drink_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:brewer26drink_task:drink_goal}_fullbar:&f% &#FF77FF{drink:progress}&7/&#FF77FF20 &fiçildi."
+  type: "MILK_BUCKET"
+rewards:
+  - "eco give {player} 500"
+progress-placeholders:
+  '*': "&#FF77FF{drink:progress}&7/&#FF77FF20 &fiçildi"
+options:
+  category: "brewer"
+  requires:
+    - "brewer25drink"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 26

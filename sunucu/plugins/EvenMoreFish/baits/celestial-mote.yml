@@ -1,0 +1,18 @@
+id: celestialmote
+disabled: false
+
+item:
+  material: END_CRYSTAL
+  displayname: "<#fc5c65><bold>ɢöᴋsᴇʟ ᴢᴇʀʀᴇ"
+  lore:
+    - "<i><gray>ᴘᴀʀʟᴀʏᴀɴ ʙɪʀ ᴢᴇʀʀᴇʏᴇ ᴅöɴüşᴍüş ʏıʟᴅıᴢ ᴛᴏᴢᴜ.</gray></i>"
+    - "<i><gray>ᴜᴢᴀᴋ ɢöᴋsᴇʟ ɢᴇʟɢɪᴛʟᴇʀɪɴ ʀɪᴛᴍɪɴɪ ʏᴀɴᴋıʟᴀʀ</gray></i>"
+    - "<i><gray>ɢɪʙɪ ʜᴀғɪғçᴇ ᴀᴛıʏᴏʀ.</gray></i>"
+    - "<gray>"
+    - "<#fc5c65>♦ <#fc5c65>ᴇғsᴀɴᴇᴠɪ ʙᴀʟıᴋʟᴀʀı <white>çᴇᴋᴇʀ."
+can-be-caught: false
+catch-weight: 2
+application-weight: 20
+max-baits: 32
+rarity-modifiers:
+  Legendary: '*2'

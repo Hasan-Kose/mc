@@ -1,0 +1,643 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ DENGE ÇEKİRDEĞİ (TEK DOĞRULUK KAYNAĞI)
+#  Bu dosyadaki her sayı, üretici (generator.py) tarafından
+#  ilgili eklenti config'lerine işlenir. Elle config düzenlemek
+#  yerine burayı değiştirip üreticiyi yeniden çalıştırın.
+# ══════════════════════════════════════════════════════════════
+
+ekonomi:
+  # Değer çapası: medyan oyuncunun 1 saatlik emeği = 2000 ⛃.
+  # Bir eşyanın temel değeri  V = T(sn) × CAPA / 3600
+  capa_saatlik_emek: 2000
+
+  # Alış / satış katsayıları (V üzerinden).
+  #   satış tabanı  S0 = V × satis_orani
+  #   alış tabanı   B0 = V × alis_orani
+  # B0 / S0 = 3.2  →  al-sat arbitrajı matematiksel olarak imkânsız.
+  satis_orani: 0.50
+  alis_orani: 1.60
+
+  # Satış fiyatı çürümesi (oyuncu başına, günlük sıfırlanır):
+  #   P(n) = S0 × 0.5^(n / H)     (H = kategori yarı ömrü, adet)
+  #   Taban: P ≥ S0 × taban_orani
+  taban_orani: 0.30
+  sifirlama_saati: '00:00:00'
+
+  # Alış fiyatı talep eğrisi (sunucu geneli, günlük sıfırlanır):
+  #   B(n) = B0 × (1 + talep_k × n / D),   D = H × 10
+  #   Tavan: B ≤ B0 × alis_tavan
+  talep_k: 0.50
+  alis_tavan: 2.00
+
+  # Satış çubuğu / satış asası (AxSellwands builtin fiyatları
+  # çürümeyi bypass ettiği için TABAN fiyattan öder).
+  sellwand_orani: 0.30
+  sellstick_carpani: 0.90
+
+  # Kategori yarı ömürleri (adet / gün / oyuncu)
+  yari_omur:
+    toplu_blok: 2304
+    ciftlik: 1728
+    odun: 1152
+    maden: 512
+    ganimet: 640
+    nadir: 64
+    efsane: 8
+
+# Köylü takası (S32). Vanilla köylünün zümrüt ÖDEDİĞİ en ucuz takaslar (Java 1.21+/26.2, indirimsiz taban):
+# eşya → 1 zümrüt için gereken adet. Kür (zombi köylü iyileştirme) ve Köyün Kahramanı indirimi adedi daha da
+# düşürür; yani bu tablo arbitrajın alt sınırıdır. Takas başına 12–16 kullanım, köylü iş bloğunda çalışırken
+# Minecraft gününde 2 kez yenilenir (gerçek saatte en çok ~6 yenileme). Üretici, zümrüt satılabilirse
+# (deger_kayit.yml → EMERALD sat) her takasta S0(zümrüt) ≤ adet × S0(girdi) şartını arar; tutmazsa durur.
+# Hesap: veri/koylu_arbitraji.csv. Gerekçe: tasarım §3.5.
+koylu_takasi:
+  takaslar:
+    WHEAT: 20             # çiftçi, acemi
+    POTATO: 26            # çiftçi, acemi
+    CARROT: 22            # çiftçi, acemi
+    BEETROOT: 15          # çiftçi, acemi
+    PUMPKIN: 6            # çiftçi, çırak
+    MELON: 4              # çiftçi, kalfa (karpuz bloğu)
+    SWEET_BERRIES: 10     # kasap, usta
+    CHICKEN: 14           # kasap, acemi
+    PORKCHOP: 7           # kasap, acemi
+    STICK: 32             # okçu, acemi
+    STRING: 14            # okçu, kalfa
+    FEATHER: 24           # okçu, uzman
+    PAPER: 24             # kütüphaneci / haritacı, acemi
+    ROTTEN_FLESH: 32      # din adamı, acemi
+    GOLD_INGOT: 3         # din adamı, çırak
+    NETHER_WART: 22       # din adamı, usta
+    COAL: 10              # balıkçı, çırak (zırhçı / alet / silah ustası acemi: 15)
+    WHITE_WOOL: 18        # çoban, acemi
+    CLAY_BALL: 10         # duvarcı, acemi
+    STONE: 20             # duvarcı, çırak
+    LEATHER: 6            # sepici, acemi
+  # deger_kayit.yml'de olmayan girdilerin emeği (sn/adet); diğerleri deger_kayit.yml → T
+  girdi_emek:
+    MELON: 2.5            # karpuz bloğu kırma (deger_kayit.yml → kirma_emek.ciftci.MELON)
+    STICK: 0.3            # 1 kütük (2,4 sn) → 4 kalas → 8 çubuk
+    PAPER: 0.3            # 3 şeker kamışı (3 × 0,9 sn) → 3 kâğıt
+
+caglar:
+  # Medyan saatlik kazanç hedefi:  W(e) = 1500 × 1.55^(e-1)
+  ucret_taban: 1500
+  ucret_carpan: 1.55
+  # Yükselme maliyeti = W(e-1) × saat_yuku  (yuvarlanır)
+  # Gün 5 (S42): Kadim saat_yuku 80 → 66. 80'de Netherit'te bedel bağlayıcıydı (690 000 ⛃, Kadim'e
+  # ~110 sa); 66'da C(6) = 570 000 ⛃ ve geçiş süre kapısıyla 90 sa (bedel bağlayıcı değil).
+  liste:
+    - {sira: 1, ad: 'Çakıl Çağı',   sembol: '◇', renk: '#9AA5A8', saat_yuku: 0,  ruh: 0,    sure: 0,  guc: 0,   meslek: 0,   parca: 0}
+    - {sira: 2, ad: 'Bakır Çağı',   sembol: '◈', renk: '#D9824B', saat_yuku: 5,  ruh: 0,    sure: 4,  guc: 20,  meslek: 10,  parca: 0}
+    - {sira: 3, ad: 'Demir Çağı',   sembol: '◆', renk: '#C9D1D6', saat_yuku: 12, ruh: 150,  sure: 15, guc: 60,  meslek: 35,  parca: 0}
+    - {sira: 4, ad: 'Elmas Çağı',   sembol: '⬥', renk: '#4FE3E0', saat_yuku: 24, ruh: 600,  sure: 40, guc: 130, meslek: 80,  parca: 4}
+    - {sira: 5, ad: 'Netherit Çağı',sembol: '⬢', renk: '#B07A6A', saat_yuku: 45, ruh: 2500, sure: 80, guc: 230, meslek: 140, parca: 16}
+    - {sira: 6, ad: 'Kadim Çağ',    sembol: '⚜', renk: '#E8C46A', saat_yuku: 66, ruh: 8000, sure: 140, guc: 380, meslek: 220, parca: 48}
+
+# Kadim Mühür: Kadim Çağ sonrası tekrarlanabilir prestij (sonsuz para yutağı)
+muhur:
+  kademe: 10
+  taban: 750000
+  carpan: 1.35
+  ruh_taban: 6000
+
+meslek:
+  max_seviye: 100
+  max_meslek: 3
+  # Meslek, toplam saatlik kazancın bu kadarını üretir; geri kalanı satış.
+  gelir_payi: 0.40
+  # Seviye çarpanı (doygun, sınırlı):  1 + A × L / (L + K)
+  seviye_A: 0.60
+  seviye_K: 40
+  # Çoklu meslek cezası: × (1 − ceza × (meslek_sayısı − 1))
+  coklu_ceza: 0.10
+  # Seviye XP eğrisi:  60L + 6L² + 0.05L³
+  xp_a: 60
+  xp_b: 6
+  xp_c: 0.05
+  # Saatlik para limiti:  limit_taban + limit_egim × toplam_seviye   (Jobs Economy.Limit.Money.MoneyLimit,
+  # değişken totallevel = oyuncunun mevcut mesleklerinin seviye toplamı; jar: JobsPlayer.getTotalLevels)
+  # S49: eğim 15 → 21. Kural: çağ kapısındaki toplam seviyede (caglar.liste[].meslek) limit ≥ hedef meslek geliri
+  # gelir_payi × W(e). 15'te Demir–Kadim girişinde limit hedefin %76–92'siydi (Kadim 4 100 < 5 368); bunu sağlayan
+  # en küçük tam eğim 21 (Kadim girişinde 5 420). Simülasyonda kesinti %5,1 → %2,0, yalnızca üst verimli oyuncular.
+  limit_taban: 800
+  limit_egim: 21
+  vergi_yuzde: 8
+  # J6: meslek dosyaları canlıdan türetilir; yalnızca ödeme/XP yazılır. Canlıda olup tasarım tablosunda
+  # (deger_kayit.yml → kirma_emek, yaratik_emek; elitler) olmayan eylemin emeği: T = canlı gelir / canli_kalibrasyon.
+  # Değer, canlı gelir / tasarım emeği oranlarının medyanıdır (5 meslekte eşleşen 67 girdi: 0,50 ⛃/emek-sn).
+  # Üretici medyanı yeniden hesaplar; %10'dan çok saparsa durur.
+  canli_kalibrasyon: 0.50
+  # Dosyada kalan ama ödeme vermeyen canlı eylemler (değerler 0): ekim, hasat emeğinin (T) içinde zaten sayılı
+  # ve yerleştir-kır döngüsüyle tekrarlanabilir; çiçekler çimene kemik tozu dökülerek emeksiz üretilir (yerleştirme
+  # koruması doğal büyümeyi kapsamaz); demir ve kar golemi otomatik çiftlikte üretilir.
+  odemesiz:
+    farmer:
+      Place: [wheat, potatoes, carrots, beetroots, cocoa, pumpkin_stem, melon_stem]
+      Break: [dandelion, poppy, blue_orchid, allium, azure_bluet, red_tulip, orange_tulip, white_tulip, pink_tulip,
+              oxeye_daisy]
+    hunter: {Kill: [IRON_GOLEM, SNOWMAN]}
+  # Spawner yakınında ödeme oranı → LuckPerms izni jobs.nearspawner.-(1 − oran)
+  spawner_odeme: 0.15
+  # Yerleştir-kır koruması (Jobs GlobalBlockTimer, saniye).
+  # Jobs 5.2.6.6 üst sınırları: yerleştirme 900, kırma 60 (üretici aşımı reddeder).
+  # Daha uzun koruma gerekiyorsa Jobs/restrictedBlocks.yml → blocksTimer (blok bazında).
+  blok_koruma_yerlestir_sn: 900
+  blok_koruma_kir_sn: 60
+
+yetenek:
+  # AuraSkills:  multiplier × (level − 1)^us + base
+  carpan: 70
+  us: 2.25
+  taban: 200
+
+# Elit yaratıklar (MythicMobs). Ödül = ruh_taban + seviye ✧ (seviye: WorldScaling).
+#   parca_sans    : ölümde +1 Kadim Parça olasılığı
+#   parca_garanti : kesin düşen Kadim Parça adedi (yalnızca boss)
+#   jobs_emek     : Jobs Hunter MMKill ödemesinin emek karşılığı (sn) → meslek_degeri()
+#   spawn_sans    : vanilla doğal spawn'ın bu elitle değiştirilme olasılığı (Action: REPLACE)
+#   spawn_bekleme : aynı randomspawn için bekleme (sn)
+elitler:
+  hs_gece_avcisi:       {can: 60,  hasar: 8,  zirh: 6,  ruh_taban: 3,   parca_sans: 0.03,  jobs_emek: 45,  spawn_sans: 0.05,   spawn_oncelik: 10}
+  hs_kemik_okcu:        {can: 45,  hasar: 6,  zirh: 4,  ruh_taban: 3,   parca_sans: 0.03,  jobs_emek: 40,  spawn_sans: 0.04,   spawn_oncelik: 9}
+  hs_magara_dokumacisi: {can: 50,  hasar: 7,  zirh: 0,  ruh_taban: 2,   parca_sans: 0.025, jobs_emek: 35,  spawn_sans: 0.04,   spawn_oncelik: 8}
+  hs_kul_muhafiz:       {can: 120, hasar: 14, zirh: 8,  ruh_taban: 6,   parca_sans: 0.06,  jobs_emek: 70,  spawn_sans: 0.04,   spawn_oncelik: 10}
+  hs_hiclik_gezgini:    {can: 140, hasar: 16, zirh: 0,  ruh_taban: 8,   parca_sans: 0.08,  jobs_emek: 90,  spawn_sans: 0.03,   spawn_oncelik: 10}
+  hs_curuk_lord:        {can: 900, hasar: 18, zirh: 12, ruh_taban: 120, parca_garanti: 2, parca_sans: 0.5, jobs_emek: 900, spawn_sans: 0.0015, spawn_oncelik: 50, spawn_bekleme: 1800}
+
+elit_spawn:
+  magara_azami_y: 40        # Mağara Dokumacısı yalnızca Y < 40 (MythicMobs height{h=<40})
+  lord_min_uzaklik: 1500    # Çürük Lord: spawn'a en az bu kadar blok
+  end_min_uzaklik: 800      # Hiçlik Gezgini: End dış adaları
+
+# Kadim Tezgâh (DeluxeMenus) bedelleri — anahtar = MythicMobs eşya adı. Hepsi yakılır.
+kadim_tezgah:
+  KadimKilic:    {yuva: 20, bedel: 60000, ruh: 2500, parca: 12}
+  KadimKazma:    {yuva: 21, bedel: 60000, ruh: 2500, parca: 12}
+  KadimGogusluk: {yuva: 23, bedel: 80000, ruh: 3500, parca: 16}
+  KadimTilsim:   {yuva: 24, bedel: 15000, ruh: 800,  parca: 4}
+
+# ExcellentEconomy para birimleri. Üretici CANLI currencies/souls.yml dosyasını temel alır ve
+# yalnızca buradaki anahtarları yazar (yorumlar ve diğer değerler korunur).
+para_birimleri:
+  souls:
+    Name: Ruh
+    Symbol: '✧'
+    Format: '%amount% ✧'
+    Icon: {Material: SOUL_LANTERN}
+    Transfer_Allowed: false
+  parca:
+    Name: Kadim Parça
+    Symbol: '⚜'
+    Format: '%amount% ⚜'
+    Command_Aliases: 'parca,parça'
+    Icon: {Material: ECHO_SHARD}
+    Transfer_Allowed: false
+    Column_Name: parca
+    Prefix: 'ᴋᴀᴅɪᴍ'
+    Exchange: {Allowed: false, Rates: {}}
+
+yaratik:
+  # MythicMobs dünya ölçekleme (spawn noktasından uzaklık)
+  blok_basina_seviye: 400
+  can_egim: 0.15      # Can  = V × (1 + 0.15 (L−1))
+  hasar_egim: 0.08    # Hasar= V × (1 + 0.08 (L−1))
+
+olum:
+  # PvE ölüm cezası (yok edilir = para çekimi)
+  yuzde: 3
+  muafiyet_alti: 1000
+  tavan: 30000
+  # Para düşürme komutu (ekonomi sağlayıcınıza göre değiştirin)
+  komut: 'eco take %player% {miktar}'
+
+dunyalar:
+  hayatta_kalma: world
+  nether: world_nether
+  end: world_the_end
+  zindan_1: dungeon1
+  zindan_2: dungeon2
+
+placeholder:
+  ruh_bakiye: '%excellenteconomy_balance_raw_souls%'
+  oyun_saati: '%statistic_hours_played%'
+  yetenek_gucu: '%auraskills_power%'
+  meslek_toplam: '%jobsr_user_totallevels%'
+
+# ══════════════════════════════════════════════════════════════
+#  ÖDÜLLER (GELİR KAPILARI) — Gün 3
+#  Her ödül, çağın hedef saatlik kazancı W(e) cinsinden tanımlanır:
+#      ödül (⛃) = oran × W(e),   W(e) = ucret_taban × ucret_carpan^(e−1)
+#  Oyuncunun çağını bilmeyen eklentiler e = 1 (Çakıl, W = 1500) kullanır; çağı atlatan
+#  eşyalar ya çağ izniyle kilitlenir (Required_Permissions / permission) ya da değer
+#  eşdeğeri Akçe'ye çevrilir. Eşya ödülünün ⛃ karşılığı = S0 = T × capa / 3600 × satis_orani.
+# ══════════════════════════════════════════════════════════════
+oduller:
+  # Bütçe: ödüller meslek+satış gelirinin ÜSTÜNE eklenir. Pay ≤ tavan olursa medyan kazanç
+  # ≤ 1,15 W(e) kalır (§10 izleme bandı ±%20) ve meslek payı 0,40/1,15 ≈ 0,35'in altına inmez.
+  butce:
+    medyan_gunluk_saat: 2.2     # §8 simülasyonunun medyan oyun süresi
+    pay_hedef: 0.12             # yinelenen ödüllerin Çakıl Çağı'ndaki (en kötü durum) hedef payı
+    pay_tavan: 0.15             # yinelenen + tek seferlik toplam; üretici aşan dengede durur
+    oy_sitesi: 2                # etkin oy sitesi varsayımı (canlı VoteSites.yml'de şu an 0 etkin)
+    afk_gunluk_saat: 4          # medyan oyuncunun AFK havuzunda geçirdiği süre (varsayım)
+    chatgames_gunluk_kazanma: 1 # medyan oyuncunun günde kazandığı sohbet oyunu (varsayım)
+    # S30 (26.11.2026): 1 → 0,5. Vuruş şansı %10 ile 1 parti/gün varsayımı pay tavanını (0,158 > 0,15) aşıyordu;
+    # simülasyonda ölçülen katılım kişi başı günde 0,22 (VoteParty 200 oyda bir), 0,5 bunun 2,3 katı. Eski: 1.
+    pinata_gunluk: 0.5          # medyan oyuncunun katıldığı günlük piñata (varsayım)
+    # Tek seferlik ödüller (Quests, battlepass) Kadim'e kadarki birikimli kazancın payı olarak
+    # hesaplanır: Σ W(e) × süre(e+1) (çağda geçen en az süre, caglar.liste → sure).
+
+  # Eşyanın ⛃ karşılığı için emek tahmini (sn). deger_kayit.yml'de olmayan eşyalar içindir;
+  # listede de burada da olmayan eşya ödülü üreticiyi durdurur (yeni eşya gözden kaçmasın).
+  esya_emek_tahmini:
+    COAL_BLOCK: 54              # 9 kömür
+    IRON_BLOCK: 99              # 9 demir külçe
+    GOLD_BLOCK: 225             # 9 altın külçe
+    DIAMOND_BLOCK: 990          # 9 elmas
+    BOOKSHELF: 60               # 3 kitap + 6 kalas
+    FIREWORK_ROCKET: 3
+    STICKY_PISTON: 35
+    BREAD: 6
+    BAKED_POTATO: 1.5
+    COOKED_BEEF: 10.5
+    GOLDEN_CARROT: 25
+    GOLDEN_APPLE: 210           # 8 altın külçe + elma
+    ENCHANTED_GOLDEN_APPLE: 1800  # üretilemez, sandık ganimeti
+    EXPERIENCE_BOTTLE: 12
+    XP_PUANI: 1.7               # "experience add N" için deneyim puanı başına
+    NAME_TAG: 120
+    SADDLE: 120
+    BOW: 15
+    TRIDENT: 1200
+    ELYTRA: 7200
+    ANCIENT_DEBRIS: 940
+    DIAMOND_PICKAXE: 335
+    DIAMOND_AXE: 335
+    DIAMOND_SHOVEL: 112
+    DIAMOND_CHESTPLATE: 880
+    NETHERITE_SWORD: 4420
+    NETHERITE_PICKAXE: 4530
+    NETHERITE_AXE: 4530
+    NETHERITE_SHOVEL: 4310
+    SILENCE_ARMOR_TRIM_SMITHING_TEMPLATE: 300
+    RIB_ARMOR_TRIM_SMITHING_TEMPLATE: 300
+    EYE_ARMOR_TRIM_SMITHING_TEMPLATE: 300
+    VEX_ARMOR_TRIM_SMITHING_TEMPLATE: 300
+
+  # Çağ atlatma eşiği: eşya (önek eşleşmesi, en uzun önek kazanır) → en erken uygun çağ.
+  # Listede yoksa 1. Kasa ve AFK ödüllerinde bu çağın izni (hs.cag.N) koşul olarak eklenir;
+  # izin koşulu desteklemeyen eklentilerde (piñata, kupon kodu) eşya Akçe'ye çevrilir.
+  esya_cagi:
+    DIAMOND: 4
+    ENCHANTED_GOLDEN_APPLE: 4
+    TOTEM_OF_UNDYING: 4
+    TRIDENT: 4
+    NETHERITE: 5
+    ANCIENT_DEBRIS: 5
+    NETHER_STAR: 5
+    ELYTRA: 5
+
+  # Oy (VotingPlugin → ExcellentCrates "vote" anahtarı). Günlük oy değeri site sayısına bölünür.
+  oy:
+    gunluk_toplam_oran: 0.05    # tüm siteler toplamı → oy başına 0,025 W(1) = 37,5 ⛃ (2 site)
+
+  # Kasalar (ExcellentCrates): anahtar başına beklenen değer (Çakıl Çağı oyuncusu için).
+  # Altın dükkânı fiyatları 50/100/200 (sunshine/blaze/oceanic) ile aynı oranda: 1 : 2 : 4 : 8.
+  kasalar:
+    vote:     {oran: oy}        # oy başına değer
+    sunshine: {oran: 0.15}
+    blaze:    {oran: 0.30}
+    oceanic:  {oran: 0.60}
+    amethyst: {oran: 1.20}
+  # 1 Altın (ExcellentEconomy coins) = sunshine anahtarı değeri / altın fiyatı
+  altin_degeri: {kasa: sunshine, fiyat: 50}
+
+  # Günlük görevler (ODailyQuests): kategori başına ortalama ödül. Oyuncu her gün her
+  # kategoriden 1 görev alır (quests_per_category: 1/1/1) → günlük set = 0,09 W(1).
+  gunluk_gorev:
+    easy: 0.02
+    medium: 0.03
+    hard: 0.04
+
+  # Giriş ödülleri (DeluxeMenus rewards/rewards.yml): anahtar + altın dahil toplam değer.
+  giris_odulu:
+    gunluk: 0.01
+    haftalik: 0.20
+    aylik: 0.60
+    rutbe_carpani: 1.5          # ranked_rewards.yml (rütbeli oyuncu) → bkz. SORUNLAR "Karar bekliyor"
+
+  # Tek seferlik başarımlar (Quests ~417 dosya ve DeluxeMenus battlepass): canlıdaki kademe
+  # oranları korunur; 250 ⛃'lik kademe = birim_oran × W(e_görev). e_görev görev hedefinin
+  # bulunduğu dünyadan gelir (Nether → Demir 3, End → Netherit 5; diğerleri Çakıl 1).
+  basarim:
+    kademe_taban: 250
+    birim_oran: 0.012           # 250'lik kademe → 0,012 W(1) = 18 ⛃ (yuvarlanınca 20)
+    cag_anahtarlari:
+      3: [brewing, bartering, splashthrow, blaze, wither_skeleton, zombified_piglin, magma_cube,
+          ghast, netherrack, nether_quartz_ore, nether_gold_ore, ancient_debris, nether_wart]
+      5: [end_stone]
+
+  # Sohbet oyunları (ChatGames): kazanan başına. Canlıdaki "common" kasası yok (ödül boşa düşüyor).
+  chatgames: {oran: 0.01}
+
+  # Piñata (AT-PinataParty, VoteParty'de çıkar): parti başına katılımcı başına beklenen değer.
+  # Oran kararlar.S30_pinata_oran'dadır (S30: vuruş şansı %10).
+
+  # AFK havuzu (AxAFKZone): AFK saati başına en çok bu değer; anahtar ödülleri kaldırılır.
+  afk: {saatlik_oran: 0.004, sure_adimi_sn: 300}
+
+  # Balık satışı (EvenMoreFish, UltimateShop dışı satış yolu): av başına ödenen = S0(av emeği).
+  # EvenMoreFish 2.5.5'te satışa günlük sınır ya da çürüme YOK (jar: yalnızca catch-limit / player-catch-limit,
+  # ömür boyu ve veritabanı kapalıyken etkisiz). Otomatik/AFK balık çiftliğine karşı tek kapı exploits.afk-fishing
+  # (S31): olta iğnesi önceki konumun ±menzil kutusuyla çakışırken azami_av'dan sonraki her av iptal edilir
+  # (PlayerFishEvent iptal → vanilla ganimet de gelmez). mcMMO kurulursa koruma devre dışı kalır (jar: MainConfig).
+  balik:
+    av_emegi_sn: 20
+    afk_koruma: true            # exploits.afk-fishing.enabled (canlı: false)
+    afk_azami_av: 10            # exploits.afk-fishing.max-caught (canlıyla aynı)
+    afk_menzil: 3               # exploits.afk-fishing.range, blok (canlıyla aynı; iğne > 2 × menzil uzağa atılmalı)
+
+  # Başlangıç kodu (CrazyVouchers codes/Starter-Money.yml): sabit + rastgele beklenen değer.
+  baslangic_kodu: {sabit_oran: 0.30, rastgele_oran: 0.20}
+
+# ══════════════════════════════════════════════════════════════
+#  YUTAKLAR (GİDER KAPILARI) — Gün 4
+#  Her gider, çağın hedef saatlik kazancı W(e) cinsinden tanımlanır:
+#      gider (⛃) = oran × W(e),   W(e) = ucret_taban × ucret_carpan^(e−1)
+#  Çağı bilmeyen ve grup bazlı fiyat desteklemeyen eklentiler (Essentials command-costs,
+#  PlayerWarps, UltimateClaims, NotBounties) referans_cag'ı kullanır. Grup bazlı fiyat
+#  destekleyen eklentiler (BetterRTP PermissionGroup) her çağ için ayrı fiyat alır.
+#  Yüzde vergiler (AxTrade, PlayerAuctions, NotBounties) çağdan bağımsız olarak ölçeklenir.
+#  Kanıtlar ve envanter: docs/GIDER_ENVANTERI.md, tasarım belgesi §13.
+# ══════════════════════════════════════════════════════════════
+yutaklar:
+  # Sabit ücretlerin çapası: W(3) = 3 604 ⛃/sa (Demir). Çakıl'ı ezmeyen, Kadim'de anlamını
+  # yitirmeyen orta nokta: /home Çakıl'da saatlik kazancın %1,2'si, Kadim'de %0,13'ü.
+  referans_cag: 3
+
+  # Oyuncudan oyuncuya para aktarımının vergisi (yüzde, yakılır). Tek oran: AxTrade para
+  # takası, PlayerAuctions satış/teklif kesintisi, NotBounties ödül koyma vergisi.
+  # /pay yüzde vergi desteklemez → sabit ücret (essentials.komut_oran.pay, SORUNLAR S38).
+  devir_vergisi_yuzde: 5
+
+  # Bakır Çağı ticaret kilidi: bu izinler default grupta kapatılır, cag-2'de açılır.
+  # Hepsi jar'dan doğrulandı (docs/GIDER_ENVANTERI.md). Mezattan alım ve teklif de satıcıya para
+  # aktarır (alt hesap pahalı bir çöp ilanı satın alır) → pa.purchase ve pa.bid de kilitli.
+  # PlayerAuctions ilan hakkı (pa.limit.N) mezat.ilan_siniri'nden gelir; Çakıl'da ilan hakkı yoktur.
+  ticaret_kilidi:
+    cag: 2
+    izinler: [essentials.pay, axtrade.trade, pa.purchase, pa.bid, notbounties.set, notbounties.whitelist]
+
+  # Essentials (Vault sağlayıcısı). command-costs grup bazlı DEĞİL (Settings.getCommandCost tek
+  # değer; muafiyet yalnızca essentials.nocommandcost.<komut>) → referans_cag ile fiyatlanır.
+  essentials:
+    komut_oran:
+      home: 0.005           # her /home
+      tpa: 0.01             # istek kabul edilince isteyenden
+      tpahere: 0.01
+      back: 0.01
+      warp: 0.005           # sunucu warpları (/warp)
+      pay: 0.005            # sabit ücret; yüzde vergi Essentials'ta yok
+      repair: 0.10          # elindeki eşya
+      repair-all: 0.30      # tüm envanter (Commandrepair "repair-all" alt maliyeti)
+      feed: 0.02
+      heal: 0.10
+      hat: 0.01
+      enderchest: 0.01
+      ptime: 0.005
+    # Ev sınırı (sethome-multiple.cagN + LuckPerms essentials.sethome.multiple.cagN).
+    # Not: canlıdaki default: 3, essentials.sethome.multiple izni olan herkese taban olur (S23/S40).
+    ev_siniri: {1: 2, 2: 3, 3: 4, 4: 5, 5: 6, 6: 8}
+
+  # PlayerAuctions (mezat). Satış vergisi = devir_vergisi_yuzde (percentage-cut, holder boş → yakılır).
+  mezat:
+    ilan_ucreti_yuzde: 1            # economy.sell-price + sell-price-rate: true (ilan anında alınır)
+    ilan_ucreti_asgari_oran: 0.002  # min-sell-price-rate = 0,002 × W(ref) = 7,2 → 5 ⛃ (yuvarlama)
+    ilan_siniri: {2: 3, 3: 5, 4: 7, 5: 9, 6: 12}   # pa.limit.N (en büyüğü geçerli; Çakıl'da yok)
+
+  # NotBounties: ödül koyma vergisi = devir_vergisi_yuzde (bounty-tax, ondalık). Beyaz liste ücreti:
+  odul_koyma:
+    beyaz_liste_oran: 0.01          # bounty-whitelist.cost (oyuncu başına)
+
+  # PlayerWarps 5.0.0. CUSTOM fiyat modeli bu sürümde her zaman 0 döndürür (CustomPrice.getPrice) →
+  # FIXED kullanılır. free-warps: 0 → ilk warp da ücretli.
+  warp:
+    olusturma_oran: 0.5
+    ad_degistirme_oran: 0.05
+    tasima_oran: 0.05
+    one_cikarma_oran: 2.0           # feature-warp-fee (1 saat öne çıkarma)
+    giris_ucreti_tavan_oran: 0.02   # max-warp-admission: ziyaretçi → sahibe vergisiz aktarım, düşük tutulur
+    sinir: {1: 1, 2: 1, 3: 2, 4: 2, 5: 3, 6: 4}   # playerwarps.limit.N (en büyüğü geçerli)
+
+  # BetterRTP: PermissionGroup (betterrtp.group.cagN, Priority = N) ile çağ başına fiyat.
+  # economy.yml varsayılanı referans_cag fiyatıdır (grup izni olmayanlar için).
+  rtp:
+    dunya_oran: {world: 0.15, world_nether: 0.30, world_the_end: 0.45}
+
+  # UltimateClaims: güç hücresi dakikada 1 güç harcar (PowerCellTask, 1200 tick) ve sahibi
+  # çevrimdışıyken de işler. Cost Equation DEFAULT → dakikalık ücret × chunk sayısı.
+  claim:
+    chunk_haftalik_oran: 0.20       # chunk başına haftalık bakım = 0,20 × W(ref) ≈ 721 ⛃
+    maliyet_denklemi: DEFAULT
+    # Yakıt eşyalarının dakika değeri = S0(eşya) / dakikalık chunk ücreti (emek çapası).
+    chunk_siniri: {1: 4, 2: 4, 3: 6, 4: 8, 5: 10, 6: 12}   # ultimateclaims.maxclaims.N (en büyüğü)
+
+  # Kozmetikler (DeluxeMenus menüleri: eco take + lp permission set). Güç vermezler, saf yutak.
+  # Kategori ortalaması = saat × W(cag); kategori içindeki göreli fiyatlar korunur.
+  # Kategori = menü dosya adı (sondaki _N atılır). backpacks ve fishing_baits işlevseldir,
+  # kozmetik değildir: fiyatlarına dokunulmaz (docs/GIDER_ENVANTERI.md).
+  kozmetik:
+    cag: 4
+    # Kategori ölçeği |f − 1| bu değerden küçükse fiyatlar korunur ve menü dosyası yazılmaz
+    # (yuvarlama gürültüsü olmasın). W veya saat değişip sapma büyürse bütün kategori yeniden ölçeklenir.
+    tolerans: 0.02
+    saat:
+      cosmetics_hats: 1.99
+      cosmetics_emotes: 2.79
+      cosmetics_projectile: 7.42
+      cosmetics_particle: 9.07
+      cosmetics_balloons: 10.8
+      cosmetics_chatcolors: 6.6
+      cosmetics_glows: 6.64
+      tags_memes: 2.35
+      tags_flags: 3.58
+      tags_texts: 5.45
+      petshop: 8.14
+      toolskins_axes: 13.5
+      toolskins_hoes: 13.5
+      toolskins_pickaxes: 13.5
+      toolskins_shovels: 13.5
+      toolskins_swords: 13.5
+      furniture: 0.36
+
+  # Yutak / kaynak bütçesi (tasarım §13) ve Gün 5 simülasyon parametreleri.
+  # Kaynak: W(e) (meslek %40 + satış %60) + ödüller (Gün 3, oduller.butce payı).
+  # Yutak: çağ bedeli + ölüm cezası + aşağıdaki kullanım varsayımlarıyla giderler.
+  butce:
+    oran_alt: 0.70                  # ömür boyu (Çakıl → Kadim + kadim_sure_sa) yutak/kaynak alt sınırı
+    oran_ust: 0.95                  # üst sınır; dışındaysa üretici durur
+    zaman_carpani: 1.5              # çağda geçen süre = (sure(e+1) − sure(e)) × çarpan (Ruh/meslek kapıları)
+    kadim_sure_sa: 100              # Kadim'de bir mühür başına geçen süre
+    olum_saatlik: 0.1               # PvE ölümü / oyun saati
+    kullanim_saatlik: {home: 1.5, tpa: 0.3, back: 0.15, warp: 0.3, pay: 0.1, repair: 0.05, rtp: 0.1}
+    claim_sahip_orani: 0.6          # claim sahibi oyuncu payı
+    claim_chunk: {1: 2, 2: 3, 3: 4, 4: 5, 5: 7, 6: 9}   # medyan claim büyüklüğü
+    mezat_ciro_payi: 0.10           # gelirin mezatta satılan kısmı (satıcı cirosu)
+    takas_ciro_payi: 0.03           # gelirin AxTrade ile el değiştiren kısmı
+    dukkan_alis_payi: 0.05          # gelirin UltimateShop alışına giden kısmı (B0 = 1,6 V)
+    kozmetik_payi: {1: 0.0, 2: 0.01, 3: 0.02, 4: 0.04, 5: 0.06, 6: 0.08}
+
+# ══════════════════════════════════════════════════════════════
+#  KARARLAR (SORUNLAR "Karar bekliyor" → uygulandı, 26.11.2026)
+#  docs/SONRAKI_ADIMLAR.md §1'deki önerilen seçenekler. Her satır tek başına geri alınır:
+#  değeri "eski" yazana çevirip üreticiyi (ve simülasyonu) yeniden çalıştırın. Ayrıntı:
+#  docs/KARARLAR_UYGULAMA.md. Dokunulmayanlar: Geçiş (docs/GECIS.md), S25 (giris_odulu.rutbe_carpani
+#  1,5 kalır), S47.
+# ══════════════════════════════════════════════════════════════
+kararlar:
+  # S26: CrazyVouchers codes/Starter-Money.yml → options.enabled (online-mode=false: alt hesapla tekrar).
+  S26_baslangic_kodu_acik: false          # eski: true
+  # S44: Essentials min-money (config.YAMA.yml). 0 → borçlanma (essentials.eco.loan) kapanır. null: yazılmaz.
+  S44_essentials_min_para: 0              # eski: null (canlı -10000)
+  # S38 (b): essentials.pay default ve çağ gruplarından kaldırılır; para aktarımı AxTrade takasıyla (%5 vergili).
+  # LuckPerms komutları, ConditionalEvents /pay reddi ve çağ menüsü metni buna göre üretilir.
+  S38_pay_kaldir: true                    # eski: false (Bakır Çağı'nda /pay açılır)
+  # S40 (a): Essentials sethome-multiple.default (config.YAMA.yml). Mevcut 3. ev kalır, yenisi kurulamaz.
+  S40_ev_varsayilan: 2                    # eski: null (canlı default: 3 korunur)
+  # S43: BetterRTP rütbe grupları (canlı PermissionGroup) → Priority (çağ gruplarının 1–6'sından büyük) ve Price.
+  # Price = rtp_rutbe_fiyat_cagi fiyatı (grup oyuncunun çağını bilemez; referans çağ, tasarım §13).
+  S43_rtp_rutbe_oncelik: {guardian: 7, champion: 8}   # eski: {} (rütbe gruplarına dokunulmaz)
+  S43_rtp_rutbe_fiyat_cagi: 3
+  # S39: UltraCosmetics Attribute-Bonus.<kategori>.GENERIC_ARMOR. {} yazılamaz: eklenti jar'daki varsayılan
+  # config'i her açılışta birleştirir (addDefault, eksik yol → 2 geri gelir); 0 değeri bonusu kaldırır.
+  S39_kozmetik_zirh: {EMOTES: 0, HATS: 0}             # eski: {EMOTES: 2, HATS: 2}
+  # S27: MythicMobs mobs/bosses.yml → souls give <trigger.name> N (son vuruşa).
+  S27_boss_ruh: {boss_1: 300, boss_2: 500}            # eski: {boss_1: 4000, boss_2: 5000}
+  # S30: piñata katılımcı başına beklenen değer = oran × W(1). 0,074 → vuruş ödülü şansı %10.
+  # Üretici yinelenen ödüllerin pay tavanını (oduller.butce.pay_tavan) denetler, aşarsa durur.
+  S30_pinata_oran: 0.074                  # eski: 0.04 (%1,5)
+  # S57 (b): PlayerAuctions tr_TR (lang.no-permission.pa.purchase / pa.bid) ve NotBounties language.yml
+  # (no-permission) izin metni Bakır Çağı'na yönlendirir.
+  S57_dil_kilit_mesaji: true              # eski: false (eklentinin genel izin metni)
+
+# ══════════════════════════════════════════════════════════════
+#  SİMÜLASYON (AJAN TABANLI, 60 GÜN) — Gün 5
+#  kaynak/egriler.py bu bölümü, yukarıdaki oduller/yutaklar bölümlerini ve üreticinin
+#  gerçekleşen ödül değerlerini (veri/odul_butcesi.csv, veri/kasa_degerleri.csv) okur.
+#  Üretici bu bölümü kullanmaz; değiştirmek hiçbir config'i etkilemez.
+#  Önce generator.py, sonra egriler.py çalıştırılır. Tasarım §8, docs/GUN5_SIMULASYON.md.
+#  "Canlı" diye işaretli değerler canlı config ile karşılaştırılır; farklıysa simülasyon durur.
+# ══════════════════════════════════════════════════════════════
+simulasyon:
+  tohum: 7                        # tüm rastgelelik bu tohumdan (deterministik)
+  gun: 60
+  oyuncu: 400
+  katilim_gun: 30                 # oyuncular ilk 30 günde katılır (eşit dağılım)
+  # Günlük oyun süresi lognormal; medyan = oduller.butce.medyan_gunluk_saat (oynanan günlerde).
+  gunluk_saat_sigma: 0.55
+  gunluk_dalgalanma: 0.4          # gün içi çarpan U(1 − d, 1 + d)
+  verim_sigma: 0.35               # oyuncu verimi lognormal (medyan 1) → kazanç = W(e) × verim
+  kapi_sigma: 0.20                # meslek/güç kapısı hız farkı (lognormal, medyan 1)
+  tampon: 1.15                    # bedel ancak bakiye ≥ bedel × tampon iken ödenir (yedek akçe)
+  jobs_limiti: true               # meslek geliri ≤ (limit_taban + limit_egim × toplam seviye) × saat
+  # Bir sonraki hedefin (çağ bedeli × tampon, Kadim'de Tezgâh/Mühür) üstündeki bakiyenin günlük harcanan
+  # payı (kozmetik kataloğu 16,6 milyon ⛃). Para kapısını geçip Ruh/parça/süre bekleyen oyuncu.
+  fazla_harcama: 0.0
+
+  # Oyuncu tipleri. saat: günlük süre çarpanı (sonra medyan yeniden 2,2'ye ölçeklenir);
+  # oynama: bir günde oynama olasılığı; afk: AFK havuzu saati çarpanı (× afk_gunluk_saat);
+  # savas: elit avlama çarpanı; olum: ölüm sıklığı çarpanı; mezat_satis: mezat satıcı ağırlığı;
+  # kozmetik: kozmetik harcama çarpanı; oy: site başına günlük oy olasılığı; gorev: günlük
+  # görev tamamlama olasılığı; otomasyon: çiftlik geliri; boss: zindan boss grubuna katılır.
+  tipler:
+    ciftci:   {pay: 0.25, saat: 1.0, oynama: 0.90, afk: 0.5, savas: 0.5, olum: 0.8, mezat_satis: 1.0, kozmetik: 1.0, oy: 0.7, gorev: 0.8, otomasyon: true,  boss: false}
+    savasci:  {pay: 0.20, saat: 1.3, oynama: 0.90, afk: 0.5, savas: 3.0, olum: 2.5, mezat_satis: 1.0, kozmetik: 1.0, oy: 0.6, gorev: 0.8, otomasyon: false, boss: true}
+    tuccar:   {pay: 0.10, saat: 1.1, oynama: 0.90, afk: 1.0, savas: 0.7, olum: 0.7, mezat_satis: 6.0, kozmetik: 1.5, oy: 0.8, gorev: 0.8, otomasyon: false, boss: false}
+    afkci:    {pay: 0.15, saat: 0.6, oynama: 0.85, afk: 2.5, savas: 0.4, olum: 0.5, mezat_satis: 0.5, kozmetik: 0.5, oy: 0.9, gorev: 0.5, otomasyon: false, boss: false}
+    gundelik: {pay: 0.30, saat: 0.6, oynama: 0.55, afk: 0.3, savas: 0.8, olum: 1.0, mezat_satis: 0.5, kozmetik: 0.7, oy: 0.4, gorev: 0.5, otomasyon: false, boss: false}
+
+  # Ödül mekanikleri (sıklık sunucu düzeyinde; değerler üreticinin çıktısından).
+  odul:
+    chatgames_aralik_sn: 600      # canlı ChatGames/config.yml → game-interval (kazanan ∝ çevrimiçi süre)
+    voteparty_esik: 200           # canlı VotingPlugin/SpecialRewards.yml → VoteParty.VotesRequired
+    rutbe_orani: 0.10             # rütbeli oyuncu payı (varsayım, S25); rütbe ödülü = giriş × rutbe_carpani
+    # Başlangıç kodu açık/kapalı: kararlar.S26_baslangic_kodu_acik (açıkken oyuncu başına 1 kez)
+
+  # Ruh ve Kadim Parça (devredilemez). Elit karışımı denge.yml → elitler (spawn_sans ağırlıklı).
+  ruh:
+    elit_saatlik: 4               # savas = 1 olan oyuncunun oyun saatinde öldürdüğü elit (varsayım)
+    ortalama_seviye: {hayatta_kalma: 3, nether: 4, end: 3}   # WorldScaling L (spawn'a uzaklık)
+    lord_uzak_payi: 0.3           # Çürük Lord yalnızca > lord_min_uzaklik: avın uzakta geçen payı
+    # Çağa göre avlanılan dünyaların payı (Nether Demir'de, End Netherit'te açılır)
+    dunya_payi:
+      1: {hayatta_kalma: 1.0}
+      2: {hayatta_kalma: 1.0}
+      3: {hayatta_kalma: 0.5, nether: 0.5}
+      4: {hayatta_kalma: 0.5, nether: 0.5}
+      5: {hayatta_kalma: 0.34, nether: 0.33, end: 0.33}
+      6: {hayatta_kalma: 0.34, nether: 0.33, end: 0.33}
+
+  # Zindan bossları (MythicMobs). Ruh: kararlar.S27_boss_ruh (paket mobs/bosses.yml ile karşılaştırılır).
+  boss:
+    cag: {boss_1: 4, boss_2: 5}         # Zindan I Elmas, Zindan II Netherit
+    yeniden_dogma_sn: 14400             # canlı MythicMobs/spawners/boss1.yml, boss2.yml → Warmup
+    grup_min: 2                         # boss bu kadar savaşçı çevrimiçiyken kesilir (can 60–80 bin)
+    grup_boyutu: 3
+    bolusum: false                      # false: Ruh'un tamamı son vuruşa (<trigger.name>)
+
+  # Otomatik çiftlik (yalnızca otomasyon: true). Ürün satışı çürür: gelir = S0·H·F(n/H),
+  # F(x) = ∫ max(0,5^u, taban_orani) du (taban sonrası doğrusal). adet / çevrimiçi saat, tam kapasite.
+  otomasyon:
+    urunler: {SUGAR_CANE: 1500, IRON_INGOT: 300, BONE: 250}
+    tam_kapasite_saat: 60         # çiftlik bu kadar oyun saatinde tam kapasiteye ulaşır
+    ciftlik_afk_saat: 3           # çiftlik başında AFK (yüklü chunk) saati / gün
+
+  # Kapatılan istismar kanalları (S31, S32, S66). Taban değerler paketin hâlidir (kanal kapalı = 0); senaryolar
+  # kanalı açarak paketin neyi önlediğini ölçer. Kanal kapalıyken kalem hiç eklenmez (taban çıktısı değişmez).
+  istismar:
+    balik_av_saatlik: 180         # AFK balık çiftliği av / saat (S31: 180 av × 5,55 ⛃ ≈ 1 000 ⛃/sa, çürüme yok)
+    balik_afk_oran: 0             # AFK havuzu saatinin balık çiftliğinde geçen payı (afk-fishing açık → 0)
+    zumrut_saatlik: 0             # otomasyoncunun köylüden aldığı zümrüt / çevrimiçi saat (zümrüt satılamaz → 0)
+    cubuk_orani: 0                # satışını UltimateShop satış çubuğuyla yapan oyuncu payı (free sürümde çubuk yok → 0)
+    cubuk_carpani: 0.9            # çubuk çarpanı (paket: ekonomi.sellstick_carpani; canlı C.yml 1,5)
+
+  # "Eski sistem" eğrisi bir varsayımdır (karşılaştırma için): sabit fiyat + otomasyon.
+  eski_sistem: {saatlik: 2500, gunluk_buyume: 0.06, harcama: 0.08}
+
+  hedef:
+    haftalik_buyume_tavan: 0.12   # kişi başı bakiye, son 4 hafta ortalaması
+    kadim_tavan: 0.08             # 60. gün Kadim payı
+    netherit_kadim_sa: 90         # S42: Netherit'te geçen medyan oyun saati hedefi
+
+  # Duyarlılık: her parametre × (1 ± degisim). S36/S46 varsayımları + model varsayımları.
+  duyarlilik:
+    degisim: 0.5
+    parametreler: [oy_sitesi, afk_saat, pinata, home, olum, zaman_carpani, chatgames, claim_sahip,
+                   mezat_ciro, kozmetik, dukkan, elit_saatlik, otomasyon]
+
+  # Kararların seçenekleri (SORUNLAR; kararlar bölümü). Yalnızca etki ölçülür; taban = paketin şu anki hâli.
+  senaryolar:
+    - {kod: S26, ad: 'startermoney kapalı (taban, karar)', degisim: {}}
+    - {kod: S26, ad: 'startermoney açık (eski, 750 ⛃)', degisim: {baslangic_kodu_acik: true}}
+    - {kod: S27, ad: 'boss 4000/5000 ✧ son vuruşa (eski, canlı)', degisim: {boss_ruh: {boss_1: 4000, boss_2: 5000}}}
+    - {kod: S27, ad: 'boss 300/500 ✧ son vuruşa (taban, karar)', degisim: {}}
+    - {kod: S27, ad: 'boss 300/500 ✧ grupça bölüşülür', degisim: {boss_ruh: {boss_1: 300, boss_2: 500}, boss_bolusum: true}}
+    - {kod: S27, ad: 'Ruh kıt (elit hızı 2): boss 4000/5000 ✧', degisim: {elit_saatlik: 2, boss_ruh: {boss_1: 4000, boss_2: 5000}}}
+    - {kod: S27, ad: 'Ruh kıt (elit hızı 2): boss 300/500 ✧', degisim: {elit_saatlik: 2}}
+    - {kod: S25, ad: 'rütbe ödülü × 1,5 (taban)', degisim: {}}
+    - {kod: S25, ad: 'rütbe ödülü yalnızca kozmetik (× 0)', degisim: {rutbe_carpani: 0}}
+    - {kod: S25, ad: 'rütbe ödülü × 3', degisim: {rutbe_carpani: 3}}
+    - {kod: S30, ad: 'piñata vuruş şansı %1,5 (eski)', degisim: {pinata_vurus_sansi: 1.5}}
+    - {kod: S30, ad: 'piñata vuruş şansı %10 (taban, karar)', degisim: {}}
+    - {kod: S30, ad: 'piñata vuruş şansı %35 (canlı)', degisim: {pinata_vurus_sansi: 35}}
+    - {kod: S38, ad: '/pay kaldırıldı, aktarım takasla (taban, karar)', degisim: {}}
+    - {kod: S38, ad: '/pay Bakır Çağında açık (eski)', degisim: {pay_kaldir: false}}
+    - {kod: S31, ad: 'afk-fishing koruması açık (taban, paket)', degisim: {}}
+    - {kod: S31, ad: 'koruma kapalı (canlı): AFK saatinin yarısı balık çiftliğinde', degisim: {balik_afk_oran: 0.5}}
+    - {kod: S32, ad: 'zümrüt satılamaz (taban, paket)', degisim: {}}
+    - {kod: S32, ad: 'zümrüt satılır (canlı fiyat): otomasyoncu saatte 30 zümrüt', degisim: {zumrut_saatlik: 30}}
+    - {kod: S32, ad: 'zümrüt satılır (canlı fiyat): otomasyoncu saatte 100 zümrüt', degisim: {zumrut_saatlik: 100}}
+    - {kod: S66, ad: 'satış çubuğu kullanılmıyor (taban, free sürüm)', degisim: {}}
+    - {kod: S66, ad: 'premium: oyuncuların %10u C çubuğu ×1,5 (canlı)', degisim: {cubuk_orani: 0.1, cubuk_carpani: 1.5}}
+    - {kod: S66, ad: 'premium: oyuncuların %10u çubuk ×0,9 (paket)', degisim: {cubuk_orani: 0.1, cubuk_carpani: 0.9}}

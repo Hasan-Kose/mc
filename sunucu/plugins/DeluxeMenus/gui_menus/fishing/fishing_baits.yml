@@ -1,0 +1,182 @@
+menu_title: '&f七七七七七七七七七七七七七'
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'abyssalshard':
+    material: AMETHYST_SHARD
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#9a17ec&lᴀʙʏssᴀʟ sʜᴀʀᴅ'
+    lore:
+      - '&r&8· &7&oDenizin dibindeki derin bir yarıktan çıkarıldı.'
+      - '&r&8· &7&oGüçlü varlıklarla yankılanan, bu dünyaya'
+      - '&r&8· &7&oait olmayan bir frekansla uğulduyor.'
+      - ' '
+      - '&r&8▸ &fDestansı balıkları çeker.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF40 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 40'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] emf admin bait abyssalshard 1 %player_name%"
+      - "[console] eco take %player_name% 40"
+      - "[message] &f &#badc58Abyssal Shard &fyemi satın alındı. &8(&#5CFF8A✔&8)"
+
+
+  'celestialmote':
+    material: END_CRYSTAL
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#fc5c65&lᴄᴇʟᴇsᴛɪᴀʟ ᴍᴏᴛᴇ'
+    lore:
+      - '&r&8· &7&oParıldayan bir zerreye dönüşmüş yıldız tozu.'
+      - '&r&8· &7&oGüçlü varlıklarla yankılanan bir şeyi'
+      - '&r&8· &7&oyansıtırcasına hafifçe titreşiyor.'
+      - ' '
+      - '&r&8▸ &fEfsanevi balıkları çeker.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF450 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 450'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] emf admin bait celestialmote 1 %player_name%"
+      - "[console] eco take %player_name% 450"
+      - "[message] &f &#badc58Celestial Mote &fyemi satın alındı. &8(&#5CFF8A✔&8)"
+
+
+  'emberedworm':
+    material: MAGMA_CREAM
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#E67E22&lEmbered Worm'
+    lore:
+      - '&r&8· &7&oMagmayla ıslanmış toprakta'
+      - '&r&8· &7&odoğan parlak bir solucan.'
+      - '&r&8· &7&oSıradan balıklar için fazla sıcak; ama sıcaklığa'
+      - '&r&8· &7&ove tehlikeye çekilenler için karşı konulmaz.'
+      - ' '
+      - '&r&8▸ &fNadir ve destansı balıkları çeker.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF60 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 60'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] emf admin bait emberedworm 1 %player_name%"
+      - "[console] eco take %player_name% 60"
+      - "[message] &f &#badc58Embered Worm &fyemi satın alındı. &8(&#5CFF8A✔&8)"
+
+
+  'gildedscale':
+    material: PRISMARINE_SHARD
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#12CBC4&lɢɪʟᴅᴇᴅ sᴄᴀʟᴇ'
+    lore:
+      - '&r&8· &7&oNehir yatağında ışıldayan bir pul.'
+      - '&r&8· &7&oYalnızca sayısız savaştan sağ'
+      - '&r&8· &7&oçıkmış balıklardan düştüğü söylenir.'
+      - ' '
+      - '&r&8▸ &fNadir balıkları çeker.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF60 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 30'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] emf admin bait gildedscale 1 %player_name%"
+      - "[console] eco take %player_name% 30"
+      - "[message] &f &#badc58Gilded Scale &fyemi satın alındı. &8(&#5CFF8A✔&8)"
+
+
+  'whisperingleech':
+    material: ECHO_SHARD
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#1289A7&lWhispering Leech'
+    lore:
+      - '&r&8· &7&oBu sülük, elde tutulunca fısıldar.'
+      - '&r&8· &7&oKimine göre düşüncenin özüyle beslenir'
+      - '&r&8· &7&ove yalnızca en bilinçli canlıları cezbeder.'
+      - ' '
+      - '&r&8▸ &fDestansı ve efsanevi balıkları çeker.'
+      - '&r&8▸ &7Fiyat &8› &#FF77FF580 &#FFC94D⛃ &fakçe&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%vault_eco_balance% &#FFC94D⛃ &fakçe.'
+      - ' '
+      - '&r&#5CFF8A➥ &fSatın almak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%vault_eco_balance% >= 580'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli akçeniz yok. &8(&#FF5C5C✘&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] emf admin bait whisperingleech 1 %player_name%"
+      - "[console] eco take %player_name% 580"
+      - "[message] &f &#badc58Whispering Leech &fyemi satın alındı. &8(&#5CFF8A✔&8)"

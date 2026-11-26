@@ -1,0 +1,594 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'guide_1':
+    material: PAPER
+    model_data: 176
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#a422f5&lYemler'
+    lore:
+      - '&r&8· &7Yemler, daha nadir balıkları yakalama'
+      - '&r&8· &7şansını artırmak için oltaya uygulanır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴇʀᴇᴅᴇɴ ᴀʟıɴıʀ'
+      - '&r&8▸ &fSpawn''daki Balıkçı NPC''si.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʏᴇᴍ ᴛüʀʟᴇʀɪ'
+      - '&r&8▸ &fAbyssal Shard ve Celestial Mote.'
+      - '&r&8▸ &fEmbered Worm ve Gilded Scale.'
+      - '&r&8▸ &fWhispering Leech.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_2':
+    material: PAPER
+    model_data: 177
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&3&lAFK Havuzu'
+    lore:
+      - '&r&8· &7AFK havuzunda hiçbir şey yapmadan'
+      - '&r&8· &7ödül kazanabilirsiniz. Ödül almak için'
+      - '&r&8· &7havuzda AFK kalmanız yeterlidir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ɢɪᴅɪʟɪʀ'
+      - '&r&8▸ &f/warp AFK komutuyla.'
+      - ' '
+      - '&r&8❖ &#33EEBB&löᴅüʟʟᴇʀ'
+      - '&r&8▸ &#FF77FF10 &#FFC94D⛃ &fakçe, yüzde 95 ihtimalle.'
+      - '&r&8▸ &fSunshine anahtarı, yüzde 5 ihtimalle.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_3':
+    material: PAPER
+    model_data: 178
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&c&lPvP Arenası'
+    lore:
+      - '&r&8· &7Arena, sunucuda PvP''nin açık'
+      - '&r&8· &7olduğu tek yerdir. Ganimetleri için'
+      - '&r&8· &7diğer oyuncularla savaşabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ɢɪᴅɪʟɪʀ'
+      - '&r&8▸ &f/warp arena komutuyla.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴀᴘᴀʟı öᴢᴇʟʟɪᴋʟᴇʀ'
+      - '&r&8▸ &f/fly komutu.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_4':
+    material: PAPER
+    model_data: 179
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#c09473&lGünlük Görevler'
+    lore:
+      - '&r&8· &7Görev Panosu size her gün, tamamlayıp'
+      - '&r&8· &7karşılığında ödül alacağınız 3 tür görev verir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &fSpawn''daki Görev Panosu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɢöʀᴇᴠ ᴋᴀᴅᴇᴍᴇʟᴇʀɪ'
+      - '&r&8▸ &fKolay (toplam 10) ve orta (toplam 10).'
+      - '&r&8▸ &fZor (toplam 10).'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_5':
+    material: PAPER
+    model_data: 180
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#bd6a62&lYetenekler'
+    lore:
+      - '&r&8· &7Sunucuda oynayıp farklı türde'
+      - '&r&8· &7işler yaptıkça yetenekleriniz'
+      - '&r&8· &7gelişir ve özel beceriler açarsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &fSpawn''daki Yetenek NPC''si veya /skills komutu.'
+      - ' '
+      - '&r&8▸ &7Toplam yetenek &8› &#FF77FF12&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_6':
+    material: PAPER
+    model_data: 181
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#cbcbcb&lAyarlar'
+    lore:
+      - '&r&8· &7Sunucudaki deneyiminizi kişiselleştirebilirsiniz.'
+      - '&r&8· &7Bunun için Ayarlar menüsünü'
+      - '&r&8· &7kullanabilirsiniz. Buradaki seçenekleri'
+      - '&r&8· &7dilediğiniz gibi açıp kapatabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &fSurvival menüsünden veya /settings komutu.'
+      - ' '
+      - '&r&8▸ &7Toplam ayar &8› &#FF77FF13&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_7':
+    material: PAPER
+    model_data: 182
+    amount: 1
+    slot: 19
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#21bcda&lProfil'
+    lore:
+      - '&r&8· &7Profil menüsü, tüm istatistiklerinizin'
+      - '&r&8· &7gösterildiği menüdür. Profil resminizi'
+      - '&r&8· &7özelleştirebilirsiniz; profilinizi'
+      - '&r&8· &7diğer oyuncular da görebilir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &fSurvival menüsünden veya /profile komutu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘʀᴏғɪʟ ʀᴇsɪᴍʟᴇʀɪ'
+      - '&r&8▸ &fRed Oakshade Edge.'
+      - '&r&8▸ &fDeep Underwater.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_8':
+    material: PAPER
+    model_data: 183
+    amount: 1
+    slot: 20
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#63df5b&lEşya Dükkânı'
+    lore:
+      - '&r&8· &7Eşya dükkânında, değerli malzemeler'
+      - '&r&8· &7dâhil pek çok eşyayı alıp satabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8· &7Spawn''daki Eşya Dükkânı'
+      - '&r&8· &7NPC''si veya /shop komutu.'
+      - ' '
+      - '&r&8▸ &7Kategori sayısı &8› &#FF77FF7&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_9':
+    material: PAPER
+    model_data: 184
+    amount: 1
+    slot: 21
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#fc5c65&lEvler'
+    lore:
+      - '&r&8· &7Ev özelliğiyle, /home komutunu'
+      - '&r&8· &7kullanarak saniyeler içinde'
+      - '&r&8· &7ışınlanabileceğiniz noktalar belirlersiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴇᴠ ɴᴀsıʟ ʙᴇʟɪʀʟᴇɴɪʀ'
+      - '&r&8· &7Evinizi belirlemek istediğiniz yerde'
+      - '&r&8· &7durup /sethome komutunu kullanın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴇᴠ ᴋᴏᴍᴜᴛʟᴀʀı'
+      - '&r&8▸ &f/home &8› &7Evinize ışınlar.'
+      - '&r&8▸ &f/sethome &8› &7Yeni bir ev oluşturur.'
+      - '&r&8▸ &f/delhome &8› &7Bir evi siler.'
+      - '&r&8▸ &f/renamehome &8› &7Bir evi yeniden adlandırır.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_10':
+    material: FLINT
+    model_data: 49
+    amount: 1
+    slot: 23
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#eaca26&lMeslekler'
+    lore:
+      - '&r&8· &7Aynı anda en fazla 3 mesleğe'
+      - '&r&8· &7katılarak akçe kazanabilirsiniz.'
+      - '&r&8· &7Oduncu mesleğinde odun kesmek gibi'
+      - '&r&8· &7meslek işlerini yaptıkça kazanırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴘᴜᴀɴ ᴅüᴋᴋᴀɴı ɴᴇᴅɪʀ'
+      - '&r&8· &7Meslek işlerini yaparken meslek'
+      - '&r&8· &7puanı da kazanırsınız; bu puanlarla'
+      - '&r&8· &7meslek dükkânından eşya alabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴍᴇsʟᴇᴋʟᴇʀᴇ ɴᴀsıʟ ᴋᴀᴛıʟıɴıʀ'
+      - '&r&8· &7Spawn''daki Meslek NPC''siyle'
+      - '&r&8· &7veya /jobs komutuyla.'
+      - ' '
+      - '&r&8▸ &7Toplam meslek &8› &#FF77FF12&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_11':
+    material: PAPER
+    model_data: 185
+    amount: 1
+    slot: 24
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#c67959&lÖdüller'
+    lore:
+      - '&r&8· &7Sunucuda oynadığınız için ödül alabilirsiniz.'
+      - '&r&8· &7İki ödül kategorisi vardır: Normal ve Rütbeli.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &fSpawn''daki Ödül NPC''si veya /rewards komutu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&löᴅüʟ ᴛüʀʟᴇʀɪ'
+      - '&r&8▸ &fGünlük ödül, haftalık ödül ve aylık ödül.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_12':
+    material: PAPER
+    model_data: 140
+    amount: 1
+    slot: 25
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&b&lKasalar'
+    lore:
+      - '&r&8· &7Kasalarda, yalnızca açarak elde'
+      - '&r&8· &7edebileceğiniz değerli eşyalar'
+      - '&r&8· &7ve özel kuponlar bulunur.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴀsᴀ ᴀɴᴀʜᴛᴀʀı ɴᴀsıʟ ᴀʟıɴıʀ'
+      - '&r&8· &7Sunucu web mağazası (/store),'
+      - '&r&8· &7Battlepass veya AFK havuzu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴀsᴀ ᴛüʀʟᴇʀɪ'
+      - '&r&8▸ &fOy, Sunshine, Blaze, Oceanic ve Amethyst.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_13':
+    material: PAPER
+    model_data: 186
+    amount: 1
+    slot: 28
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#3bb9fe&lTakas'
+    lore:
+      - '&r&8· &7Takas sistemi, dolandırılma endişesi'
+      - '&r&8· &7olmadan diğer oyuncularla güvenle'
+      - '&r&8· &7eşya takas etmenizi sağlar.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴛᴀᴋᴀs ʏᴀᴘıʟıʀ'
+      - '&r&8▸ &f/trade komutuyla.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴛᴀᴋᴀs ᴋᴏᴍᴜᴛʟᴀʀı'
+      - '&r&8▸ &f/trade accept &8› &7Takas isteğini kabul eder.'
+      - '&r&8▸ &f/trade deny &8› &7Takas isteğini reddeder.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_14':
+    material: PAPER
+    model_data: 187
+    amount: 1
+    slot: 29
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#45aaf2&lRütbeler'
+    lore:
+      - '&r&8· &7Sunucuda, web mağazasından satın alınabilen'
+      - '&r&8· &7ve ayrıcalıklarla gelen özel rütbeler vardır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴇʀᴇᴅᴇɴ ᴀʟıɴıʀ'
+      - '&r&8▸ &fSunucu web mağazasından (/store).'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʀüᴛʙᴇ ʟɪsᴛᴇsɪ'
+      - '&r&8▸ &f    &8.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_15':
+    material: PAPER
+    model_data: 188
+    amount: 1
+    slot: 30
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&e&lEmojiler'
+    lore:
+      - '&r&8· &7Sohbet ederken emoji kullanmayı seviyorsanız'
+      - '&r&8· &7bu sunucuda da emojileri kullanabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lʟɪsᴛᴇʏɪ ɢöʀᴍᴇᴋ ɪçɪɴ'
+      - '&r&8▸ &f/emojis komutu.'
+      - ' '
+      - '&r&8▸ &7Toplam emoji &8› &#FF77FF38&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_16':
+    material: PAPER
+    model_data: 189
+    amount: 1
+    slot: 32
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&d&lSohbet Oyunları'
+    lore:
+      - '&r&8· &7Sohbet oyunları, sohbette ara sıra çıkan'
+      - '&r&8· &7eğlenceli küçük oyunlardır. Oyunlardan'
+      - '&r&8· &7birini kazandığınızda ödül alırsınız.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴇ ᴢᴀᴍᴀɴ çıᴋᴀʀ'
+      - '&r&8▸ &fOn beş dakikada bir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴏʏᴜɴ ᴛüʀʟᴇʀɪ'
+      - '&r&8▸ &fKarışık harfler, ters yazı ve tepki.'
+      - '&r&8▸ &fBoşluk doldurma, yazma ve matematik.'
+      - '&r&8▸ &fDeğişken ve bilgi yarışması.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_17':
+    material: PAPER
+    model_data: 50
+    amount: 1
+    slot: 33
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#e1a471&lMobilya'
+    lore:
+      - '&r&8· &7Bu sunucudaki özel mobilyalarla'
+      - '&r&8· &7evinizin görünümünü geliştirebilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴇʀᴇᴅᴇɴ ᴀʟıɴıʀ'
+      - '&r&8▸ &fSpawn''daki Mobilya NPC''si.'
+      - ' '
+      - '&r&8▸ &7Toplam mobilya &8› &#FF77FF28&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_18':
+    material: PAPER
+    model_data: 274
+    amount: 1
+    slot: 34
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#3c8cd3&lGörevler'
+    lore:
+      - '&r&8· &7Görevler, akçe kazanmak'
+      - '&r&8· &7ve keyifli vakit geçirmek için'
+      - '&r&8· &7tamamlayabileceğiniz çeşitli işlerdir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &fSpawn''daki Görev NPC''si veya /quests komutu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪʟᴇʀ'
+      - '&r&8▸ &fAvcılık, madencilik, demircilik ve inşaat.'
+      - '&r&8▸ &fÇiftçilik, balıkçılık, odunculuk ve büyücülük.'
+      - '&r&8▸ &fİksircilik ve eritme.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_19':
+    material: PAPER
+    model_data: 215
+    amount: 1
+    slot: 37
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#48e040&lSatış Asaları'
+    lore:
+      - '&r&8· &7Satış asasıyla bir sandığa sağ'
+      - '&r&8· &7tıklayarak içindeki her şeyi'
+      - '&r&8· &7anında dükkâna satabilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɪşʟᴇᴠʟᴇʀ'
+      - '&r&8▸ &fEşyaları satmak için sağ tıklayın.'
+      - '&r&8▸ &fEşyaların değerini görmek için sol tıklayın.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴇʀᴇᴅᴇɴ ᴇʟᴅᴇ ᴇᴅɪʟɪʀ'
+      - '&r&8▸ &fKasalar.'
+      - '&r&8▸ &fAltın dükkânı.'
+      - '&r&8▸ &fWeb mağazası &8› &7/store&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_20':
+    material: PAPER
+    model_data: 275
+    amount: 1
+    slot: 38
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#80c5e1&lEtiketler'
+    lore:
+      - '&r&8· &7Etiketler, sohbette adınızın'
+      - '&r&8· &7yanında görünen ve satın alıp'
+      - '&r&8· &7kuşanabileceğiniz özel unvanlardır.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8▸ &fSpawn''daki Etiket NPC''si veya /tags komutu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪʟᴇʀ'
+      - '&r&8▸ &fYazılar, bayraklar ve mimler.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_21':
+    material: PAPER
+    model_data: 276
+    amount: 1
+    slot: 39
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#ff6192&lPinyata'
+    lore:
+      - '&r&8· &7Oy hedefine ulaşıldığında Pinyata'
+      - '&r&8· &7Partisi başlar. Ödülleri ücretsiz almak'
+      - '&r&8· &7için pinyata çıktığında ona vurun.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lçıᴋᴛıɢı ʏᴇʀ'
+      - '&r&8▸ &fKasalar bölgesinde.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_22':
+    material: PAPER
+    model_data: 277
+    amount: 1
+    slot: 41
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#ac594d&lZindanlar'
+    lore:
+      - '&r&8· &7Zindanlar, ruh kazanmak için yaratıklarla'
+      - '&r&8· &7ve bosslarla savaşabileceğiniz yerlerdir.'
+      - '&r&8· &7Ruh ile özel büyüler alabilir, düşük bir'
+      - '&r&8· &7ihtimalle özel silahlar da düşürebilirsiniz.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴀsıʟ ᴜʟᴀşıʟıʀ'
+      - '&r&8· &7Spawn''daki Zindan NPC''si'
+      - '&r&8· &7veya /dungeons komutu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴢɪɴᴅᴀɴ ɢᴀɴɪᴍᴇᴛʟᴇʀɪ'
+      - '&r&8▸ &fRuh.'
+      - '&r&8▸ &fGoverth Kılıcı (Goverth bossundan).'
+      - '&r&8▸ &fVoidpiercer Tırpanı (Voidpiercer bossundan).'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'guide_23':
+    material: PAPER
+    model_data: 278
+    amount: 1
+    slot: 42
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d30fe1&lÖzel Büyüler'
+    lore:
+      - '&r&8· &7Bu büyüler sunucuya özeldir ve'
+      - '&r&8· &7vanilla büyülerden farklıdır. Yalnızca'
+      - '&r&8· &7spawn''daki Büyücü NPC''sinden'
+      - '&r&8· &7ruh karşılığında elde edilebilir.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lɴᴇʀᴇᴅᴇɴ ᴇʟᴅᴇ ᴇᴅɪʟɪʀ'
+      - '&r&8· &7Spawn''daki Büyücü NPC''si'
+      - '&r&8· &7veya /enchants komutu.'
+      - ' '
+      - '&r&8❖ &#33EEBB&lᴋᴀᴛᴇɢᴏʀɪʟᴇʀ'
+      - '&r&8▸ &fZırh, aletler, evrensel, yay ve silah.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+
+  'back':
+    material: PAPER
+    model_data: 168
+    amount: 1
+    slot: 18
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#d4a177Önceki Sayfa'
+    lore:
+      - '&r&8· &7Önceki sayfaya dönersiniz.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] guide_1"

@@ -1,0 +1,33 @@
+tasks:
+  kill:
+    type: "mobkilling"
+    amount: 50
+    mob: ZOMBIFIED_PIGLIN
+display:
+  name: "&#33EEBB&lAvcı ▪ Zombileşmiş Piglin II"
+  lore-normal:
+    - "&r&8· &7Öldürdüğünüz her uygun yaratık, bu"
+    - "&r&8· &7görevin ilerlemesine anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF50 &fZombileşmiş Piglin öldürün."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF3&f, orta zorluk seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF2.000 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:hunter35zombifiedpiglin_task:kill_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:hunter35zombifiedpiglin_task:kill_goal}_fullbar:&f% &#FF77FF{kill:progress}&7/&#FF77FF50 &földürüldü."
+  type: "ZOMBIFIED_PIGLIN_SPAWN_EGG"
+rewards:
+  - "eco give {player} 2000"
+progress-placeholders:
+  '*': "&#FF77FF{kill:progress}&7/&#FF77FF50 &földürüldü"
+options:
+  category: "hunter"
+  requires:
+    - "hunter34zombifiedpiglin"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 35

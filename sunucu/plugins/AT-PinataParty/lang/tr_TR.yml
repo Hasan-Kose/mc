@@ -1,0 +1,60 @@
+# =====================================================================
+# AT-PinataParty — Türkçe (tr_TR) · Small Caps
+#
+# Renk paleti:
+#   &#FF7EB6  vurgu (pembe)     &#FFD27A  değer / sayı (altın)
+#   &#8EF0A8  başarı (yeşil)    &#FF7A7A  hata (kırmızı)
+#   &#E8E8E8  ana metin         &#9A9A9A  ikincil metin
+# Tüm metinler Small Caps. Satırlar varsayılan sohbet genişliğine (320 px) sığacak uzunlukta tutuldu.
+# =====================================================================
+
+# Dil şeması sürümü. Elle DEĞİŞTİRMEYİNİZ.
+lang-version: '1'
+
+prefix: '&#FFD84D&lɢ&#FFD753&lʀ&#FFD658&lᴀ&#FFD65E&lɪ&#FFD564&lɴ&#FFD469&lʟ&#FFD46F&lᴏ&#FFD374&lʀ&#FFD27A&lᴅ &8› &f'
+
+# Genel Mesajlar
+no-permission: '%prefix% &#FF7A7Aʙᴜ ɪşʟᴇᴍɪ ʏᴀᴘᴍᴀʏᴀ ʏᴇᴛᴋɪɴɪᴢ ʙᴜʟᴜɴᴍᴜʏᴏʀ.'
+reloaded: '%prefix% &#8EF0A8ᴀʏᴀʀʟᴀʀ ʙᴀşᴀʀɪʏʟᴀ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇɴᴅɪ.'
+unknown-command: '%prefix% &#FF7A7Aɢᴇçᴇʀꜱɪᴢ ᴋᴏᴍᴜᴛ. &#FFD27A/pp help&#FF7A7A ʏᴀᴢɪɴɪᴢ.'
+invalid-location: '%prefix% &#FFD27A%location% &#FF7A7Aᴀᴅɪɴᴅᴀ ʙɪʀ ᴋᴏɴᴜᴍ ʙᴜʟᴜɴᴀᴍᴀᴅɪ.'
+location-set: '%prefix% &#FFD27A%location% &#8EF0A8ᴋᴏɴᴜᴍᴜ ʙᴜʟᴜɴᴅᴜğᴜɴᴜᴢ ʏᴇʀᴇ ᴀʏᴀʀʟᴀɴᴅɪ.'
+pinata-not-active: '%prefix% &#FF7A7Aşᴜ ᴀɴᴅᴀ ꜱüʀᴇɴ ʙɪʀ ᴘɪɴᴀᴛᴀ ᴘᴀʀᴛɪꜱɪ ʏᴏᴋ.'
+pinata-spawn-failed: '%prefix% &#FF7A7Aᴘɪɴᴀᴛᴀ ᴏʟᴜşᴛᴜʀᴜʟᴀᴍᴀᴅɪ, ᴋᴏɴꜱᴏʟᴜ ɪɴᴄᴇʟᴇʏɪɴɪᴢ.'
+pinata-stopped: '%prefix% &#FF7A7Aᴘɪɴᴀᴛᴀ ᴘᴀʀᴛɪꜱɪ ᴅᴜʀᴅᴜʀᴜʟᴅᴜ.'
+player-only: '%prefix% &#FF7A7Aʙᴜ ᴋᴏᴍᴜᴛᴜ ʏᴀʟɴɪᴢᴄᴀ ᴏʏᴜɴᴄᴜʟᴀʀ ᴋᴜʟʟᴀɴᴀʙɪʟɪʀ.'
+summon-success: ''
+max-pinatas-reached: '%prefix% &#FF7A7Aᴘɪɴᴀᴛᴀ ꜱɪɴɪʀɪ ᴅᴏʟᴅᴜ. &#9A9A9A(&#FFD27A%count%&#9A9A9A/&#FFD27A%limit%&#9A9A9A)'
+
+# Yardım Mesajı
+help-message:
+- ' '
+- '<gradient:#FF7EB6:#FFD27A>&lᴘɪɴᴀᴛᴀ ᴘᴀʀᴛɪꜱɪ</gradient> &#9A9A9A▸ &#E8E8E8ᴋᴏᴍᴜᴛ ʟɪꜱᴛᴇꜱɪ'
+- ' '
+- '&#FF7EB6/pp summon <konum> &#9A9A9A▸ &#E8E8E8ᴋᴀʏɪᴛʟɪ ᴋᴏɴᴜᴍᴅᴀ ᴘɪɴᴀᴛᴀ çɪᴋᴀʀɪʀ.'
+- '&#FF7EB6/pp summonhere &#9A9A9A▸ &#E8E8E8ʙᴜʟᴜɴᴅᴜğᴜɴᴜᴢ ʏᴇʀᴅᴇ çɪᴋᴀʀɪʀ.'
+- '&#FF7EB6/pp setspawn <isim> &#9A9A9A▸ &#E8E8E8ʏᴇɴɪ ʙɪʀ ᴋᴏɴᴜᴍ ᴋᴀʏᴅᴇᴅᴇʀ.'
+- '&#FF7EB6/pp stop &#9A9A9A▸ &#E8E8E8ꜱüʀᴇɴ ᴘᴀʀᴛɪʏɪ ꜱᴏɴʟᴀɴᴅɪʀɪʀ.'
+- '&#FF7EB6/pp reload &#9A9A9A▸ &#E8E8E8ᴀʏᴀʀʟᴀʀɪ ʏᴇɴɪᴅᴇɴ ʏüᴋʟᴇʀ.'
+- ' '
+
+# Geri Sayım Mesajları
+pinata-spawning:
+  title: '<gradient:#FF7EB6:#FFD27A>&lʜᴀᴢɪʀ ᴏʟᴜɴᴜᴢ!</gradient>'
+  subtitle: '&#E8E8E8ᴘɪɴᴀᴛᴀ ʙɪʀᴀᴢᴅᴀɴ ᴏʀᴛᴀʏᴀ çɪᴋᴀᴄᴀᴋ.'
+  countdown: '&#E8E8E8ᴘɪɴᴀᴛᴀ ᴘᴀʀᴛɪꜱɪɴɪɴ ʙᴀşʟᴀᴍᴀꜱɪɴᴀ &#FFD27A%time% ꜱᴀɴɪʏᴇ&#E8E8E8 ᴋᴀʟᴅɪ!'
+
+pinata-spawned: '&#8EF0A8ᴘɪɴᴀᴛᴀ ꜱᴀɴᴅɪᴋʟᴀʀᴅᴀ ʙᴇʟɪʀᴅɪ, ᴠᴜʀᴍᴀʏᴀ ʙᴀşʟᴀʏɪɴɪᴢ!'
+pinata-despawned: '%prefix% &#FF7A7Aᴘɪɴᴀᴛᴀ ᴘᴀʀᴛɪꜱɪ ʙɪʀ ʏᴇᴛᴋɪʟɪ ᴛᴀʀᴀꜰɪɴᴅᴀɴ ʙɪᴛɪʀɪʟᴅɪ.'
+
+# Vuruş Mesajları
+pinata-hit: '&#8EF0A8ᴛᴀᴍ ɪꜱᴀʙᴇᴛ! ᴘɪɴᴀᴛᴀʏᴀ ᴠᴜʀᴅᴜɴᴜᴢ.'
+pinata-hit-broadcast: '%prefix% &#FFD27A%player% &#E8E8E8ᴘɪɴᴀᴛᴀʏᴀ ᴠᴜʀᴅᴜ! &#9A9A9A(&#FF7EB6%hits%&#9A9A9A/&#FF7EB6%total_hits%&#9A9A9A)'
+pinata-hit-miss: '&#FFD27Aɪꜱᴋᴀʟᴀᴅɪɴɪᴢ! ᴘɪɴᴀᴛᴀʏᴀ ɪꜱᴀʙᴇᴛ ᴇᴛᴛɪʀᴇᴍᴇᴅɪɴɪᴢ.'
+pinata-hit-cooldown: '&#FF7A7Açᴏᴋ ʜɪᴢʟɪꜱɪɴɪᴢ! ᴛᴇᴋʀᴀʀ ᴠᴜʀᴍᴀᴋ ɪçɪɴ ʙᴇᴋʟᴇʏɪɴɪᴢ.'
+
+# Bitiş Mesajları
+pinata-death:
+  title: '<gradient:#FF7EB6:#FFD27A>&lᴘᴀʀᴛɪ ꜱᴏɴᴀ ᴇʀᴅɪ!</gradient>'
+  subtitle: '&#E8E8E8ᴋᴀᴛɪʟɪᴍɪɴɪᴢ ɪçɪɴ ᴛᴇşᴇᴋᴋüʀ ᴇᴅᴇʀɪᴢ.'
+  chat: '&#8EF0A8ᴘɪɴᴀᴛᴀ ᴘᴀʀçᴀʟᴀɴᴅɪ! ᴋᴀᴛɪʟᴅɪğɪɴɪᴢ ɪçɪɴ ᴛᴇşᴇᴋᴋüʀʟᴇʀ.'

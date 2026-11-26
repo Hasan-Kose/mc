@@ -1,0 +1,62 @@
+# ══════════════════════════════════════════════════════════════
+#  HARD SURVIVAL ◆ KADİM TEÇHİZAT
+#  Yalnızca Kadim Tezgâh'tan (DeluxeMenus) alınır; asıl değeri yakılan Ruh ve Parça.
+#  Bu dosya generator.py tarafından üretildi. Elle düzenlemeyin;
+#  kaynak/denge.yml veya kaynak/deger_kayit.yml'yi değiştirin.
+# ══════════════════════════════════════════════════════════════
+KadimKilic:
+  Id: NETHERITE_SWORD
+  Display: '&#E8C46A&l⚜ Kadim Kılıç'
+  Lore:
+  - '&r&8· &7Çağların külünden dövüldü,'
+  - '&r&8· &7sahibinin adını taşır.'
+  - ' '
+  - '&r&8▸ &7Köken &8› &fKadim Tezgâh''ta dövüldü.'
+  Enchantments:
+  - 'SHARPNESS:5'
+  - 'UNBREAKING:4'
+  - 'LOOTING:3'
+  Attributes:
+    MainHand:
+      AttackDamage: 9.5
+      AttackSpeed: -2.4
+  Options:
+    Unbreakable: false
+  Hide:
+  - ATTRIBUTES
+KadimKazma:
+  Id: NETHERITE_PICKAXE
+  Display: '&#E8C46A&l⚜ Kadim Kazma'
+  Lore:
+  - '&r&8· &7Taş ona boyun eğer,'
+  - '&r&8· &7cevher ona yol açar.'
+  - ' '
+  - '&r&8▸ &7Köken &8› &fKadim Tezgâh''ta dövüldü.'
+  Enchantments:
+  - 'EFFICIENCY:6'
+  - 'UNBREAKING:4'
+  - 'FORTUNE:3'
+KadimGogusluk:
+  Id: NETHERITE_CHESTPLATE
+  Display: '&#E8C46A&l⚜ Kadim Göğüslük'
+  Lore:
+  - '&r&8· &7Gecenin pençesi bu zırhta'
+  - '&r&8· &7kendi gölgesine çarpar.'
+  - ' '
+  - '&r&8▸ &7Köken &8› &fKadim Tezgâh''ta dövüldü.'
+  Enchantments:
+  - 'PROTECTION:5'
+  - 'UNBREAKING:4'
+  Attributes:
+    Chest:
+      Armor: 8
+      ArmorToughness: 3.5
+      KnockbackResistance: 0.12
+KadimTilsim:
+  Id: TOTEM_OF_UNDYING
+  Display: '&#E8C46A&l⚜ Kadim Tılsım'
+  Lore:
+  - '&r&8· &7Bir kez ölümü geri çevirir;'
+  - '&r&8· &7ikinci kez değil.'
+  - ' '
+  - '&r&8▸ &7Köken &8› &fKadim Tezgâh''ta dövüldü.'

@@ -1,0 +1,70 @@
+# ==================== [SECTION] SETTINGS ====================
+# > [MenuType] : String | Represents the menu type. Allowed values: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/MenuType.html
+# > [Title] : String | Sets menu title.
+# > [Auto_Refresh] : Integer | Defines menu refresh rate in seconds. Set 0 to disable.
+# > [PlaceholderAPI -> Enabled] : Boolean | When enabled, applies PlaceholderAPI placeholders for all items in the menu per player.
+#  
+# ==================== [SECTION] CONTENT ====================
+# You can freely edit items in this section as you wish (add, remove, modify items).
+# > [Item] : Section | Item to display.
+#     [*] Navigate to https://nightexpressdev.com/nightcore/configuration/item-formation/ for a list of available options.
+# > [Priority] : Integer | Item priority. Higher values will override other item(s) in the same slot(s).
+# > [Slots] : Int Array | Item slots, starts from 0. Split with commas.
+#     Slots: '0,4,9,10'
+# > [Type] : String | Defines item click action.
+#     [*] Available types: ['close', 'user_skin', 'page_next', 'page_previous', 'open', 'milestones']
+# > [Click_Commands] : Section | Executes commands on click with PlaceholderAPI support.
+#     [*] Works only if [Type] is not set (null).
+#     [*] Available click types: [LEFT, RIGHT, SHIFT_LEFT, SHIFT_RIGHT, DROP_KEY, SWAP_KEY, DRAG_N_DROP]
+#     [*] Use prefix 'player:' to run command by a player.
+#     Click_Commands:
+#       LEFT:
+#       - say Hello
+#       - give %player_name% diamond 1
+#       - player: warp shop
+# ==================================================
+Settings:
+  MenuType: generic_9x5
+  Title: <white>七七七七七七七七</white>
+  Auto_Refresh: -1
+  PlaceholderAPI:
+    Enabled: true
+Reward:
+  # When enabled, displays only rewards that can be rolled out for a player.
+  Hide_Unavailable: true
+  Slots: 10,11,12,13,14,15,16,19,20,21,22,23,24,25,28,29,30,31,32,33,34
+  Name: '%reward_name%'
+  Lore:
+    Default:
+    - <dark_gray>· <gray>Bu ödül, kasayı açtığınızda nadirlik kademesine
+    - <dark_gray>· <gray>bağlı olarak envanterinize doğrudan aktarılır.
+    - ' '
+    - '%reward_description%'
+    - '%empty-if-above%'
+    - '%limits%'
+    - '%no_permission%'
+    - '%empty-if-above%'
+    - <dark_gray><st>            </st> <dark_gray>· <#FFAA00>❖ <b>öᴅüʟ ʙɪʟɢɪsɪ</b> <#FFAA00>❖ <dark_gray>· <dark_gray><st>            </st>
+    - <dark_gray>▸ <gray>Nadirlik <dark_gray>› %reward_rarity_name% <white>kademesinde yer alır.
+    - <dark_gray>▸ <gray>Çıkma Şansı <dark_gray>› <#FF77FF>%reward_roll_chance%% <white>olasılıkla düşer.
+    - ' '
+    - <dark_gray><st>            </st> <dark_gray>· <#5CC8FF>❖ <b>ᴋᴀsᴀ ʙɪʟɢɪsɪ</b> <#5CC8FF>❖ <dark_gray>· <dark_gray><st>            </st>
+    - <dark_gray>▸ <gray>Boş Yuva <dark_gray>› <white>Kasa açmadan önce yer açın. <dark_gray>(<#FFA94D>⚠<dark_gray>)
+    - <dark_gray>▸ <gray>Anahtar <dark_gray>› <white>Etkinlik ve mağazadan alınır. <dark_gray>(<#5CC8FF>ℹ<dark_gray>)
+    - ' '
+    - <gray><italic>"Şans cesurun yanında, ganimet kasadadır."</italic>
+    - <#5CFF8A>➠ <white>Kasa anahtarı edinmek için <#FFD84D>/store <white>yazın<gray>.
+    No_Permission:
+    - <dark_gray>▸ <gray>Erişim <dark_gray>› <white>Bu ödülü kazanma yetkiniz yok. <dark_gray>(<#FF5C5C>✘<dark_gray>)
+    Limits:
+      Info:
+      - <dark_gray><st>          </st> <dark_gray>· <#FFA94D>❖ <b>ᴋᴀᴢᴀɴᴍᴀ sɪɴɪʀɪ</b> <#FFA94D>❖ <dark_gray>· <dark_gray><st>          </st>
+      - '%personal_limits%'
+      - '%server_limits%'
+      Personal:
+      - <dark_gray>▸ <gray>Kişisel Sınır <dark_gray>› <#FF77FF>%amount%<dark_gray>/<#FF77FF>%max% <white>hak kullanıldı.
+      Server:
+      - <dark_gray>▸ <gray>Sunucu Sınırı <dark_gray>› <#FF77FF>%amount%<dark_gray>/<#FF77FF>%max% <white>hak kullanıldı.
+    LimitInfo:
+    - <dark_gray>▸ <gray>Kalan Hak <dark_gray>› <#FFD84D>%amount% <white>kez daha kazanılabilir.
+Content: []

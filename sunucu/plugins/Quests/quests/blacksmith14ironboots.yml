@@ -1,0 +1,32 @@
+tasks:
+  craft:
+    type: "crafting"
+    amount: 1
+    item: IRON_BOOTS
+display:
+  name: "&#33EEBB&lDemirci ▪ Demir Bot"
+  lore-normal:
+    - "&r&8· &7Üretim masasında ürettiğiniz her"
+    - "&r&8· &7eşya ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF1 &fDemir Bot üretin."
+    - "&r&8▸ &7Ödül &8› &#FF77FF250 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:blacksmith14ironboots_task:craft_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:blacksmith14ironboots_task:craft_goal}_fullbar:&f% &#FF77FF{craft:progress}&7/&#FF77FF1 &füretildi."
+  type: "IRON_BOOTS"
+  itemflags:
+    - "HIDE_ATTRIBUTES"
+rewards:
+  - "eco give {player} 250"
+progress-placeholders:
+  '*': "&#FF77FF{craft:progress}&7/&#FF77FF1 &füretildi"
+options:
+  category: "blacksmith"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 14

@@ -1,0 +1,30 @@
+tasks:
+  cure:
+    type: "curing"
+    amount: 1
+display:
+  name: "&#33EEBB&lÇeşitli ▪ Zombi Köylü İyileştir I"
+  lore-normal:
+    - "&r&8· &7Zayıflık iksiri ve altın elma ile tedavi"
+    - "&r&8· &7ettiğiniz her bir zombi köylü sayılır."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF1 &fZombi Köylü iyileştirin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF1&7/&#FF77FF3&f, başlangıç seviyesi."
+    - "&r&8▸ &7Ödül &8› &#FF77FF1.000 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:misc34cure_task:cure_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:misc34cure_task:cure_goal}_fullbar:&f% &#FF77FF{cure:progress}&7/&#FF77FF1 &fiyileştirildi."
+  type: "GOLDEN_APPLE"
+rewards:
+  - "eco give {player} 1000"
+progress-placeholders:
+  '*': "&#FF77FF{cure:progress}&7/&#FF77FF1 &fiyileştirildi"
+options:
+  category: "misc"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 34

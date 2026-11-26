@@ -1,0 +1,31 @@
+tasks:
+  craft:
+    type: "crafting"
+    amount: 1
+    item: "RESPAWN_ANCHOR"
+display:
+  name: "&#33EEBB&lGörev 20"
+  lore-normal:
+    - "&r&8· &7Görevleri sırayla bitirerek Battlepass"
+    - "&r&8· &7kademelerinin kilidini teker teker açın."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF1 &fYeniden Doğma Çapası üretin."
+    - "&r&8▸ &7Ödül &8› &fBattlepass &#FF77FF20&f. kademesi."
+    - "&r&8▸ &7Sonraki &8› &fGörev &#FF77FF21 &fkilidi açılır."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:bp20_task:craft_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:bp20_task:craft_goal}_fullbar:&f% &#FF77FF{craft:progress}&7/&#FF77FF1 &füretildi."
+  type: "BOOK"
+rewards:
+  - "lp user {player} permission set battlepass.quest.20 false"
+  - "lp user {player} permission set battlepass.tier.20 true"
+  - "lp user {player} permission set battlepass.quest.21 true"
+progress-placeholders:
+  '*': "&#FF77FF{craft:progress}&7/&#FF77FF1 &füretildi"
+options:
+  category: "battlepass"
+  requires:
+    - "bp19"
+  repeatable: false

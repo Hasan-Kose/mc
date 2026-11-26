@@ -1,0 +1,81 @@
+menu_title: '&f七七七七七七七七'
+open_command: dungeons
+register_command: true
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'dungeon_1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 9
+      - 10
+      - 11
+      - 12
+      - 18
+      - 19
+      - 20
+      - 21
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#4ea42d&lOvergrown Zindanı'
+    lore:
+      - '&r&8· &7Zindana ışınlanın, yaratıklarla'
+      - '&r&8· &7savaşın, ruh toplayın ve bossu yenin.'
+      - ' '
+      - '&r&8▸ &7Zorluk &8› &fOrta&7.'
+      - '&r&8▸ &7Sonraki boss &8› &f%mythic_spawner_boss1_warmupleft%&7.'
+      - '&r&8▸ &7Ganimet &8› &fRuh; bosstan nadir silah düşebilir.'
+      - ' '
+      - '&r&#5CFF8A➥ &fGirmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_ENDERMAN_TELEPORT"
+      - "[player] essentials:warp Overgrown"
+      - "[close]"
+
+  'dungeon_2':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 5
+      - 6
+      - 7
+      - 8
+      - 14
+      - 15
+      - 16
+      - 17
+      - 23
+      - 24
+      - 25
+      - 26
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#864bca&lᴠᴏɪᴅsᴘɪʀᴇ ᴢɪɴᴅᴀɴı'
+    lore:
+      - '&r&8· &7Zindana ışınlanın, yaratıklarla'
+      - '&r&8· &7savaşın, ruh toplayın ve bossu yenin.'
+      - ' '
+      - '&r&8▸ &7Zorluk &8› &fZor&7.'
+      - '&r&8▸ &7Sonraki boss &8› &f%mythic_spawner_boss2_warmupleft%&7.'
+      - '&r&8▸ &7Ganimet &8› &fRuh; bosstan nadir silah düşebilir.'
+      - ' '
+      - '&r&#5CFF8A➥ &fGirmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_ENDERMAN_TELEPORT"
+      - "[player] essentials:warp Voidspire"
+      - "[close]"

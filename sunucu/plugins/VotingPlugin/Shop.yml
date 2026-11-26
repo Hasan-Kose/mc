@@ -1,0 +1,188 @@
+####################################################################################################
+# VotingPlugin – VoteShop Configuration (Shop.yml)
+# Author: BenCodez
+#
+# This file controls the /vote shop GUI (VoteShop) and all purchasable items.
+# Players spend vote points to buy rewards (items/commands/messages/etc).
+#
+# ─────────────────────────────────────────────────────────────────────────────
+# 📑 Config Index (matches this file)
+# ─────────────────────────────────────────────────────────────────────────────
+#  • VoteShop (GUI settings)
+#  • Shop (items for sale + category buttons)
+#  • Categories (optional extra shop pages)
+#  • ExtraItems (optional display-only items)
+#  • ShopConfirmPurchase (confirmation GUI layout)
+#
+# ─────────────────────────────────────────────────────────────────────────────
+# 🧠 Tips
+# ─────────────────────────────────────────────────────────────────────────────
+# • To disable an entire section, set it to {} or remove it.
+# • Setting a message to '' disables it (empty string).
+# • Removing a config entry causes the plugin to fall back to its internal default.
+#   (Only remove entries intentionally, as defaults may change between versions.)
+# • Identifiers should be unique and contain no spaces.
+#
+# ─────────────────────────────────────────────────────────────────────────────
+# 🗂 Categories
+# ─────────────────────────────────────────────────────────────────────────────
+# Categories are optional and extend the existing VoteShop.
+# Old shop configs still work exactly the same.
+#
+# To create a category button in the main shop:
+#
+# Shop:
+#   Blocks:
+#     Category: 'Blocks'
+#     DisplayItem:
+#       Material: CHEST
+#       Name: '&bBloklar'
+#
+# Then define the category contents under:
+#
+# Categories:
+#   Blocks:
+#     Name: '&bBloklar'
+#     Shop:
+#       ItemIdentifier:
+#         ...
+#
+# If a Shop entry has Category set, clicking it will open that category
+# instead of purchasing an item.
+#
+# ─────────────────────────────────────────────────────────────────────────────
+# 🖼 DisplayItem
+# ─────────────────────────────────────────────────────────────────────────────
+# DisplayItem is the preferred place for GUI item display settings.
+#
+# Example:
+#
+# DisplayItem:
+#   Material: DIAMOND
+#   Amount: 1
+#   Name: '&4Elmas Satın Al'
+#   Lore:
+#     - '&c&lBedel: &c3 oy puanı'
+#
+# Older style is still supported:
+#
+# Material: DIAMOND
+# Amount: 1
+# Name: '&4Elmas Satın Al'
+# Lore:
+#   - '&c&lBedel: &c3 oy puanı'
+#
+# If DisplayItem is missing the plugin will automatically fall back
+# to the older format.
+#
+####################################################################################################
+
+VoteShop:
+  Enabled: false
+  Name: 'VoteShop'
+  # Backbutton for main voteshop
+  BackButton: true
+  HideLimitedReached: true
+  LimitReached: '&aSınırına ulaştın.'
+  RequireConfirmation: false
+  Disabled: '&cOy dükkânı devre dışı.'
+  ReopenGUIOnPurchase: false
+  # Default back button for category pages (can be overridden per category)
+  BackButtonItem:
+    Material: BARRIER
+    Amount: 1
+    Name: '&cGeri'
+    Slot: -2 # Sets to last slot
+
+Shop:
+  Diamond:
+    Identifier_Name: 'Diamond'
+    DisplayItem:
+      Material: DIAMOND
+      Amount: 1
+      Name: '&4Elmas Satın Al'
+      Lore:
+        - '&c&lBedel: &c3 oy puanı'
+    Cost: 3
+    Permission: ''
+    HideOnNoPermission: true
+    CloseGUI: true
+    RequireConfirmation: false
+    Rewards:
+      Items:
+        Diamond:
+          Material: DIAMOND
+          Amount: 1
+
+  Blocks:
+    Category: 'Blocks'
+    DisplayItem:
+      Material: CHEST
+      Amount: 1
+      Name: '&bBloklar'
+      Lore:
+        - '&7Blok ödüllerini açar.'
+    Permission: ''
+    HideOnNoPermission: true
+
+Categories:
+  Blocks:
+    Name: '&bBloklar'
+    BackButton: true
+    BackButtonItem:
+      Material: BARRIER
+      Amount: 1
+      Slot: -2 # Sets to last slot
+      Name: '&cGeri'
+      Lore:
+        - '&7Oy dükkânına döner.'
+    Shop:
+      Emerald:
+        Identifier_Name: 'Emerald'
+        DisplayItem:
+          Material: EMERALD
+          Amount: 1
+          Name: '&aZümrüt Satın Al'
+          Lore:
+            - '&c&lBedel: &c5 oy puanı'
+        Cost: 5
+        Permission: ''
+        HideOnNoPermission: true
+        CloseGUI: true
+        RequireConfirmation: false
+        Rewards:
+          Items:
+            Emerald:
+              Material: EMERALD
+              Amount: 1
+
+      Stone:
+        Identifier_Name: 'Stone'
+        Material: STONE
+        Amount: 16
+        Name: '&7Taş Satın Al'
+        Lore:
+          - '&c&lBedel: &c1 oy puanı'
+        Cost: 1
+        Permission: ''
+        HideOnNoPermission: true
+        CloseGUI: true
+        RequireConfirmation: false
+        Rewards:
+          Items:
+            Stone:
+              Material: STONE
+              Amount: 16
+
+ShopConfirmPurchase:
+  # Use dialog instead of GUI
+  UseDialog: false
+  Title: 'Satın Alım Onaylansın mı?'
+  YesItem:
+    Material: EMERALD_BLOCK
+    Amount: 1
+    Name: '&aEvet'
+  NoItem:
+    Material: BARRIER
+    Amount: 1
+    Name: '&cHayır'

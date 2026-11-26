@@ -1,0 +1,66 @@
+# =====================================================================
+# AT-PinataParty — Español
+#
+# Elige qué archivo usa el plugin con «language» en config.yml.
+# Cualquier clave que falte en este archivo se toma de la versión en
+# inglés (lang/en_US.yml).
+#
+# Formato de color disponible en cada valor:
+#   &a, &l, &r, ...             códigos de color/formato clásicos
+#   &#RRGGBB / #RRGGBB          color hexadecimal
+#   #{RRGGBB} / <SOLID:RRGGBB>  color hexadecimal, forma de etiqueta
+#   <gradient:#RRGGBB:#RRGGBB>texto</gradient>
+#   <GRADIENT:RRGGBB>texto</GRADIENT:RRGGBB>
+#   <RAINBOW>texto</RAINBOW>
+#   &s0 ... &q4                 paleta con nombre de 125 colores
+# =====================================================================
+
+# Versión del esquema de idioma. El plugin la usa para añadir los
+# mensajes nuevos al actualizar. NO la edites a mano.
+lang-version: 1
+
+prefix: '&d&lPinata &7»'
+
+# Mensajes generales
+no-permission: '%prefix% &cNo tienes permiso para hacer eso.'
+reloaded: '%prefix% &aConfiguración recargada correctamente.'
+unknown-command: '%prefix% &cComando desconocido. Usa /pp help para ver la ayuda.'
+invalid-location: '%prefix% &cNo se encontró la ubicación «%location%».'
+location-set: '%prefix% &aLa ubicación «%location%» se ha fijado en tu posición actual.'
+pinata-not-active: '%prefix% &cNo hay ninguna Pinata Party activa.'
+pinata-spawn-failed: '%prefix% &cNo se pudo generar la piñata. Revisa la consola.'
+pinata-stopped: '%prefix% &cLa Pinata Party se ha detenido.'
+player-only: '%prefix% &cEste comando solo puede ejecutarlo un jugador.'
+summon-success: '%prefix% &aSe ha invocado una piñata en &e%location%&a.'
+max-pinatas-reached: '%prefix% &c¡No se pueden generar más piñatas! Límite alcanzado (&e%count%&c/&e%limit%&c).'
+
+# Mensaje de ayuda
+help-message:
+- '&d&lAyuda de PinataParty'
+- '&d/pp summon <ubicación> &7- Invoca una piñata en la ubicación indicada.'
+- '&d/pp summonhere &7- Invoca una piñata en tu posición.'
+- '&d/pp setspawn <nombre> &7- Guarda una ubicación de aparición.'
+- '&d/pp stop &7- Detiene la Pinata Party actual.'
+- '&d/pp reload &7- Recarga la configuración.'
+
+# Mensajes de la cuenta atrás
+pinata-spawning:
+  title: '&d&l¡Prepárate!'
+  subtitle: '&f¡Está a punto de aparecer una piñata!'
+  countdown: '%prefix% &e¡Una Pinata Party empieza en &a%time% &esegundos!'
+
+pinata-spawned: '%prefix% &a¡Ha aparecido una piñata en &b%location%&a! ¡Ve a buscarla!'
+pinata-despawned: '%prefix% &cLa Pinata Party se ha terminado a la fuerza.'
+
+# Mensajes de golpes
+pinata-hit: '%prefix% &a¡Has golpeado la piñata!'
+# Solo se muestra si «pinata.broadcast-hits» está activado en config.yml.
+pinata-hit-broadcast: '%prefix% &e%player% &aha golpeado la piñata! &7(&c%hits%&7/&c%total_hits%&7)'
+pinata-hit-miss: '%prefix% &e¡Has fallado el golpe!'
+pinata-hit-cooldown: '%prefix% &c¡Espera un momento antes de volver a golpear!'
+
+# Mensajes del final
+pinata-death:
+  title: '&d&l¡Se acabó la Pinata Party!'
+  subtitle: '&f¡Gracias por participar!'
+  chat: '%prefix% &a¡La piñata ha sido destruida! ¡Todos reciben una recompensa!'

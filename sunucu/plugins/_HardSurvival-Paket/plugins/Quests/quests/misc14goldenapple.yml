@@ -1,0 +1,34 @@
+# HARD SURVIVAL ◆ generator.py: canlı dosyadan türetildi; yalnızca ödül (2500 → 180 ⛃, çağ 1) değişti.
+tasks:
+  craft:
+    type: "crafting"
+    amount: 8
+    item: GOLDEN_APPLE
+display:
+  name: "&#33EEBB&lÇeşitli ▪ Altın Elma II"
+  lore-normal:
+    - "&r&8· &7Üretim masasında ürettiğiniz her"
+    - "&r&8· &7eşya ilerlemenize anında eklenir."
+    - ""
+    - "&r&8❖ &#33EEBB&lɢöʀᴇᴠ ʙɪʟɢɪʟᴇʀɪ"
+    - "&r&8▸ &7Hedef &8› &#FF77FF8 &fAltın Elma üretin."
+    - "&r&8▸ &7Kademe &8› &#FF77FF2&7/&#FF77FF2&f, son ve en zor seviye."
+    - "&r&8▸ &7Ödül &8› &#FF77FF180 &#FFC94D⛃ &fakçe, tek seferlik."
+  lore-started:
+    - ""
+    - "&r&8❖ &#33EEBB&lɪʟᴇʀʟᴇᴍᴇ"
+    - "&r&8▸ &f%progress_bar_{quests_quest:misc14goldenapple_task:craft_progress}_c:&f_p:&f_r:&f_l:8_m:{quests_quest:misc14goldenapple_task:craft_goal}_fullbar:&f% &#FF77FF{craft:progress}&7/&#FF77FF8 &füretildi."
+  type: "GOLDEN_APPLE"
+rewards:
+  - "eco give {player} 180"
+progress-placeholders:
+  '*': "&#FF77FF{craft:progress}&7/&#FF77FF8 &füretildi"
+options:
+  category: "misc"
+  requires:
+    - "misc13goldenapple"
+  repeatable: false
+  cooldown:
+    enabled: true
+    time: 82600
+  sort-order: 14

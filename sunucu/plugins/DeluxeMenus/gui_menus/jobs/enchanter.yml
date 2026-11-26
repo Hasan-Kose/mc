@@ -1,0 +1,374 @@
+menu_title: '&f七七七七七七七七'
+size: 54
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'job_1':
+    material: FLINT
+    model_data: 10
+    amount: 1
+    slot: 10
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fİksirci mesleğini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] brewer_job"
+
+  'job_2':
+    material: FLINT
+    model_data: 19
+    amount: 1
+    slot: 11
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fOduncu mesleğini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] lumberjack_job"
+
+  'job_3':
+    material: FLINT
+    model_data: 13
+    amount: 1
+    slot: 12
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fKazıcı mesleğini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] digger_job"
+
+  'job_4':
+    material: FLINT
+    model_data: 14
+    amount: 1
+    slot: 13
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fBüyücü mesleğini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[refresh]"
+
+  'job_5':
+    material: FLINT
+    model_data: 15
+    amount: 1
+    slot: 14
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fKâşif mesleğini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] explorer_job"
+
+  'job_6':
+    material: FLINT
+    model_data: 16
+    amount: 1
+    slot: 15
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fÇiftçi mesleğini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] farmer_job"
+
+  'job_7':
+    material: FLINT
+    model_data: 17
+    amount: 1
+    slot: 16
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&#5CFF8A➥ &fBalıkçı mesleğini görmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] fisherman_job"
+
+  'job_nextpage':
+    material: PAPER
+    model_data: 52
+    amount: 1
+    slot: 17
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&lsᴏɴʀᴀᴋɪ sᴀʏғᴀ →'
+    lore:
+      - '&r&#5CFF8A➥ &fSonraki mesleğe gitmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] explorer_job"
+
+  'job_previouspage':
+    material: PAPER
+    model_data: 53
+    amount: 1
+    slot: 9
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#7e84a8&l← öɴᴄᴇᴋɪ sᴀʏғᴀ'
+    lore:
+      - '&r&#5CFF8A➥ &fÖnceki sayfaya gitmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ITEM_BOOK_PAGE_TURN"
+      - "[openguimenu] digger_job"
+
+
+
+
+
+
+
+
+
+#jobs
+
+  'job_join':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 19
+      - 20
+      - 21
+      - 28
+      - 29
+      - 30
+      - 37
+      - 38
+      - 39
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Silah ve zırh büyüleyerek akçe kazanırsınız.'
+      - ' '
+      - '&r&8▸ &7Çalışan &8› &f%jobsr_totalplayers_enchanter%&7.'
+      - '&r&8▸ &7Seviye &8› &f%jobsr_user_jlevel_enchanter%/%jobsr_user_jmaxlvl_enchanter%&7.'
+      - ' '
+      - '&r&8▸ &7İlerleme &8› &f%progress_bar_{jobsr_user_jexp_enchanter}_c:&f_p:&f_r:&f_l:8_m:{jobsr_user_jmaxexp_enchanter}_fullbar:&f% &#76b742%jobsr_user_jexp_enchanter%&8/%jobsr_user_jmaxexp_enchanter%&7.'
+      - '&r&8▸ &7Mesleğiniz &8› &#FF77FF%jobsr_user_joinedjobcount% &f/ &#FF77FF3 &fmeslek dolu.'
+      - ' '
+      - '&r&#5CFF8A➥ &fKatılmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] jobs:jobs join enchanter"
+      - "[refresh]"
+
+
+
+  'job_leave':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 19
+      - 20
+      - 21
+      - 28
+      - 29
+      - 30
+      - 37
+      - 38
+      - 39
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&f'
+    lore:
+      - '&r&8· &7Silah ve zırh büyüleyerek akçe kazanırsınız.'
+      - ' '
+      - '&r&8▸ &7Çalışan &8› &f%jobsr_totalplayers_enchanter%&7.'
+      - '&r&8▸ &7Seviye &8› &f%jobsr_user_jlevel_enchanter%/%jobsr_user_jmaxlvl_enchanter%&7.'
+      - ' '
+      - '&r&8▸ &7İlerleme &8› &f%progress_bar_{jobsr_user_jexp_enchanter}_c:&f_p:&f_r:&f_l:8_m:{jobsr_user_jmaxexp_enchanter}_fullbar:&f% &#76b742%jobsr_user_jexp_enchanter%&8/%jobsr_user_jmaxexp_enchanter%&7.'
+      - '&r&8▸ &7Meslek Puanı &8› &#FF77FF%jobsr_user_points_fixed% &fpuanınız var.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAyrılmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission1:
+          type: string contains
+          input: "%jobsr_user_isin_enchanter%"
+          output: 'True'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] jobs:jobs leave enchanter"
+      - "[refresh]"
+
+
+
+
+
+  'job_info':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 22
+      - 23
+      - 24
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#f9a31b&lʙɪʟɢɪ'
+    lore:
+      - '&r&8· &7Büyücü mesleğiyle ilgili tüm'
+      - '&r&8· &7bilgileri buradan görebilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Seviye &8› &fHer seviye kazancı &#FF77FFyüzde 1 &fartırır.'
+      - '&r&8▸ &7Çoklu Meslek &8› &fHer ek meslek kazancı &#FF77FFyüzde 5 &fazaltır.'
+      - ' '
+      - '&r&#5CFF8A➥ &fGörüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] job_info_enchanter"
+
+  'job_join1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 31
+      - 32
+      - 33
+    priority: 2
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#14a02e&lᴍᴇsʟᴇɢᴇ ᴋᴀᴛıʟ'
+    lore:
+      - '&r&8· &7Büyüleyerek akçe kazanmak'
+      - '&r&8· &7için bu mesleğe katılabilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Sınır &8› &fAynı anda en fazla &#FF77FF3 &fmesleğe katılınır. &8(&#5CC8FFℹ&8)'
+      - ' '
+      - '&r&#5CFF8A➥ &fKatılmak için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] jobs:jobs join enchanter"
+      - "[refresh]"
+
+
+  'job_leave2':
+    material: PAPER
+    model_data: 130
+    amount: 1
+    slot: 32
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#14a02e&lᴍᴇsʟᴇᴋᴛᴇɴ ᴀʏʀıʟ'
+    lore:
+      - '&r&8· &7Büyüleyerek akçe kazanmayı bırakmak'
+      - '&r&8· &7için meslekten ayrılabilirsiniz.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAyrılmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission1:
+          type: string contains
+          input: "%jobsr_user_isin_enchanter%"
+          output: 'True'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] jobs:jobs leave enchanter"
+      - "[refresh]"
+  'job_leave1':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 31
+      - 33
+    priority: 1
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#14a02e&lᴍᴇsʟᴇᴋᴛᴇɴ ᴀʏʀıʟ'
+    lore:
+      - '&r&8· &7Büyüleyerek akçe kazanmayı bırakmak'
+      - '&r&8· &7için meslekten ayrılabilirsiniz.'
+      - ' '
+      - '&r&#5CFF8A➥ &fAyrılmak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission1:
+          type: string contains
+          input: "%jobsr_user_isin_enchanter%"
+          output: 'True'
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[player] jobs:jobs leave enchanter"
+      - "[refresh]"
+
+  'job_shop':
+    material: PAPER
+    model_data: 100009
+    amount: 1
+    slots:
+      - 40
+      - 41
+      - 42
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    update: true
+    display_name: '&#df3e23&lᴅüᴋᴋᴀɴ'
+    lore:
+      - '&r&8· &7Meslek puanlarınızla eşya almak için'
+      - '&r&8· &7meslek dükkânına göz atabilirsiniz.'
+      - ' '
+      - '&r&8▸ &7Puanınız &8› &#FF77FF%jobsr_user_points_fixed% &fmeslek puanı.'
+      - ' '
+      - '&r&#5CFF8A➥ &fGörüntülemek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] job_shop"

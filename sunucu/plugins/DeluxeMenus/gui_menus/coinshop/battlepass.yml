@@ -1,0 +1,95 @@
+menu_title: '&f七七七七七七七七'
+size: 27
+update_interval: 1
+
+open_commands:
+  - '[sound] BLOCK_ENDER_CHEST_OPEN'
+
+items:
+  'confirm_owned':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 10
+    - 11
+    - 12
+    priority: 1
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&a&lsᴀᴛıɴ ᴀʟᴍᴀʏı ᴏɴᴀʏʟᴀ'
+    lore:
+      - '&r&#5CFF8A➥ &fOnaylamak için &#FFD84Dsol tıklayın&7.'
+    view_requirement:
+      requirements:
+        permission:
+          type: "has permission"
+          permission: battlepass.premium
+    click_commands:
+      - "[sound] BLOCK_NOTE_BLOCK_PLING"
+      - "[message] &f Zaten Premium Pass'e sahipsiniz. &8(&#5CC8FFℹ&8)"
+      - "[close]"
+  'confirm':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 10
+    - 11
+    - 12
+    priority: 2
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&a&lsᴀᴛıɴ ᴀʟᴍᴀʏı ᴏɴᴀʏʟᴀ'
+    lore:
+      - '&r&#5CFF8A➥ &fOnaylamak için &#FFD84Dsol tıklayın&7.'
+    click_requirement:
+      requirements:
+        money:
+          type: javascript
+          expression: '%excellenteconomy_balance_raw_coins% >= 250'
+          deny_commands:
+            - "[sound] ENTITY_VILLAGER_NO"
+            - "[message] &f Bunu satın almak için yeterli altınınız yok. &8(&#FF5C5C✘&8)"
+            - "[message] &f Altın satın alabileceğiniz adres &8› &#33EEBB%rp_store%&7. &8(&#5CC8FFℹ&8)"
+            - "[close]"
+    click_commands:
+      - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+      - "[console] lp user %player_name% permission set battlepass.premium true"
+      - "[console] coins take %player_name% 250"
+      - "[message] &f Battlepass Premium satın alındı. &8(&#5CFF8A✔&8)"
+      - "[close]"
+  'battlepass':
+    material: PAPER
+    model_data: 170
+    slot: 13
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&#ffb108&lʙᴀᴛᴛʟᴇᴘᴀss'
+    lore:
+      - '&r&8· &7Bu Premium Pass ile Battlepass''teki'
+      - '&r&8· &7Premium ödüllerin kilidini açarsınız.'
+      - ' '
+      - '&r&8▸ &7Fiyat &8› &#FF77FF250 &f altın&7.'
+      - '&r&8▸ &7Bakiyeniz &8› &#FF77FF%excellenteconomy_balance_raw_coins% &faltın.'
+  'cancel':
+    material: PAPER
+    model_data: 100009
+    slots:
+    - 14
+    - 15
+    - 16
+    update: true
+    item_flags:
+      - HIDE_ATTRIBUTES
+      - HIDE_ENCHANTS
+    display_name: '&c&lsᴀᴛıɴ ᴀʟᴍᴀʏı ɪᴘᴛᴀʟ ᴇᴛ'
+    lore:
+      - '&r&#5CFF8A➥ &fİptal etmek için &#FFD84Dsol tıklayın&7.'
+    click_commands:
+      - "[sound] UI_BUTTON_CLICK"
+      - "[openguimenu] coinshop"
