@@ -11,13 +11,14 @@ Kullanım:
                           [--meslek-payi 0.37] [--kaynak-elle 120000]
 
 Her kaynak yoksa ya da okunamazsa atlanır ve raporda "veri yok" yazılır. Yalnızca Python 3 standart kitaplığı.
-Biçimler eklenti jar'larından doğrulandı (ayrıntı: docs/OLCUM.md §5); doğrulanamayanlar orada listelenir.
+Kaynak biçimleri ve doğrulama sınırları docs/OLCUM.md §3'te açıklanmıştır.
 """
 import argparse
 import csv
 import datetime as dt
 import glob
 import gzip
+import importlib.util
 import json
 import math
 import os
@@ -28,7 +29,17 @@ import statistics
 import sys
 import tempfile
 
-SURUM = 1
+# Windows haftalık görevi -I kullanır. Arama yolunu genişletmeden yalnızca
+# betiğin yanındaki modülü yükle (çalışma klasörü farklı olabilir).
+if __package__:
+    from . import sans_spawner_olcum as spawner
+else:
+    _yol = os.path.join(os.path.dirname(os.path.realpath(__file__)), "sans_spawner_olcum.py")
+    _spec = importlib.util.spec_from_file_location("sans_spawner_olcum", _yol)
+    spawner = importlib.util.module_from_spec(_spec)
+    _spec.loader.exec_module(spawner)
+
+SURUM = 2
 
 # --------------------------------------------------------------------------------------------------
 # Tasarım hedefleri (01_TASARIM_BELGESI.md §4 ve §10)
@@ -787,6 +798,10 @@ def hesapla(a):
             V["ee"]["bakiye"] = [{"deger": d, "gorulme": None} for d in kul.values()]
             V["ee"]["bakiye_kaynak"] = "günlük (yalnızca günlükte işlemi olan oyuncular, son 'New balance' değeri)"
         V["ee"]["ayar"] = ayar
+    # --- Şans Spawner (Akçe harcaması, ayrı doğrudan ölçüm) ---
+    sp, n = spawner.sans_spawner_oku(plugins, simdi, a.gun)
+    kayit("SansSpawner işlem günlüğü (⛃ harcama)", n, sp)
+    V["sans_spawner"] = sp
     # --- Jobs ---
     jb, n = jobs_oku(plugins, simdi, a.aktif_gun, a.gun)
     kayit("Jobs SQLite (seviyeler, ödeme günlüğü)", n, jb)
@@ -868,6 +883,16 @@ def gosterge(V, a, onceki):
     if kaynak7 and G["arz_degisim7"] is not None:
         G["yutak7"] = kaynak7 - G["arz_degisim7"]
         G["oran"] = G["yutak7"] / kaynak7
+    # Şans Spawner çekimleri Essentials arz değişimine zaten yansır.
+    # Ayrı gözlem kalemi: kaynak7/yutak7/oran hesaplarına eklenmez.
+    sp = V.get("sans_spawner")
+    G["sans_spawner_harcama7"] = sp["harcama7"] if sp is not None else None
+    G["sans_spawner_yutak_payi"] = None
+    if (sp and G["gun_farki"] == sp["gun"] and G["yutak7"] is not None
+            and math.isfinite(G["yutak7"]) and G["yutak7"] > 0
+            and not sp["bozuk_satir"] and not sp["bilinmeyen_sonuc"]):
+        # Yuvarlanmış haftalık tutar yerine ham pencere değerini kullan.
+        G["sans_spawner_yutak_payi"] = 100 * float(sp["harcama"]) * 7 / sp["gun"] / G["yutak7"]
     # saatlik kazanç (ortalama tahmini)
     G["saat7"] = G["saatlik"] = G["saatlik_oran"] = None
     st = V.get("stats")
@@ -1168,15 +1193,17 @@ def rapor(V, G, S, O, a, denge):
         ek("_veri yok: kaynak ölçülemedi. Jobs ödeme günlüğünü açın (`Logging.Use: true`) ya da haftalık ⛃ kaynağını `--kaynak-elle` ile verin._")
     else:
         satir = [("Kaynak (haftalık, tahmini)", n0(G["kaynak7"]) + " ⛃"), ("Kaynak yöntemi", G["kaynak_not"])]
-        if G["arz_degisim7"] is not None:
+        if G["oran"] is not None:
             satir += [("Arz değişimi (haftalık)", ("+" if G["arz_degisim7"] >= 0 else "") + n0(G["arz_degisim7"]) + " ⛃"),
                       ("Yutak = kaynak − arz değişimi", n0(G["yutak7"]) + " ⛃"),
                       ("**Yutak / kaynak**", "**%s**" % n2(G["oran"]))]
+        elif G["kaynak7"] == 0:
+            satir.append(("Yutak / kaynak", "veri yok (kaynak sıfır)"))
         else:
-            satir.append(("Yutak / kaynak", "veri yok (önceki CSV satırı yok)"))
+            satir.append(("Yutak / kaynak", "veri yok (arz değişimi hesaplanamadı)"))
         ek(tablo(["Gösterge", "Değer"], satir))
     ek("")
-    ek("_Tahmin, ⛃ için doğrudan işlem günlüğü olmadığından türetilir: Vault ⛃ işlemleri `operations.log`'a yazılmaz. "
+    ek("_Toplam ⛃ yutağı, bütün Vault işlemlerini kapsayan doğrudan bir günlük olmadığından türetilir: Vault ⛃ işlemleri `operations.log`'a yazılmaz. "
        "Meslek payı varsayımı §12.4'e göre 0,35–0,39 arasıdır; çağ dağılımına göre `--meslek-payi` ile ayarlanır. Ruh için yutak/kaynak §4'te doğrudan ölçülür._")
     ek("")
     if G["saatlik"] is not None:
@@ -1184,6 +1211,37 @@ def rapor(V, G, S, O, a, denge):
            "çağ dağılımıyla ağırlıklı W(e) = %s ⛃/sa (oran %s). Tasarım hedefi medyan olduğundan bu yalnızca yön göstergesidir." % (
                n0(G["saat7"]), n0(G["saatlik"]), n0(G["w_agirlikli"]), n2(G["saatlik_oran"])))
         ek("")
+    ek("### Şans Spawner · doğrudan gözlenen Akçe harcaması")
+    ek("")
+    sp = V.get("sans_spawner")
+    if sp is None:
+        ek("_veri yok (bkz. Veri kaynakları)_")
+    else:
+        ek("Son %d günde **%s ⛃**; 7 güne ölçeklenmiş **%s ⛃/hafta**." %
+           (sp["gun"], n2(sp["harcama"]), n2(G["sans_spawner_harcama7"])))
+        ek("")
+        ek(tablo(["Sonuç", "Pencere içi kayıt", "Gerçekleşen harcama (⛃)"],
+                 [(s, n0(sp["sonuclar"][s]["adet"]), n2(sp["sonuclar"][s]["harcama"]))
+                  for s in spawner.SONUCLAR]))
+        ek("")
+        ek(tablo(["Gösterge", "Değer"], [
+            ("Ücretli deneme", n0(sp["ucretli_islem"])),
+            ("Sıfır bedelli deneme (bypass hariç)", n0(sp["sifir_bedelli_islem"])),
+            ("Ücretli denemelerde başarı", yz(sp["basari_yuzde"], 2) if sp["basari_yuzde"] is not None else "—"),
+            ("Başarısız denemelere harcanan", n2(sp["basarisiz_harcama"]) + " ⛃"),
+            ("Ödeme girişimlerinde yetersiz bakiye",
+             yz(sp["yetersiz_bakiye_yuzde"], 2) if sp["yetersiz_bakiye_yuzde"] is not None else "—"),
+            ("Tahmini yutak içindeki pay",
+             yz(G["sans_spawner_yutak_payi"], 2) if G["sans_spawner_yutak_payi"] is not None else "—"),
+        ]))
+        ek("")
+        if sp["bozuk_satir"] or sp["bilinmeyen_sonuc"]:
+            ek("**Eksik ölçüm olabilir.** Atlanan kayıt sayılarını Veri kaynakları bölümünde kontrol edin.")
+            ek("")
+        ek("_Yalnızca işlem günlüğünde görülen harcama ölçülür. Çekimler zaten arz değişimine "
+           "yansıdığından toplam yutağa veya kaynağa eklenmez. Pay için ölçüm aralıkları aynı, "
+           "tahmini yutak pozitif ve günlükteki kayıtlar geçerli olmalıdır._")
+    ek("")
     # --- 7 ---
     ek("## 7 · Ticaret günlükleri")
     ek("")
@@ -1269,6 +1327,19 @@ def csv_satiri(V, G):
     put("meslek_geliri_haftalik", G["meslek7"])
     put("kaynak_haftalik", G["kaynak7"])
     put("yutak_kaynak", G["oran"])
+    # Tarihsel sütunlar korunur; günlük yoksa ölçüm alanları boş kalır.
+    sp = V.get("sans_spawner")
+    put("sans_spawner_yutak_payi_yuzde", G.get("sans_spawner_yutak_payi"))
+    for alan in ("gun", "harcama", "ucretli_islem", "sifir_bedelli_islem",
+                 "ucretli_basari", "basari_yuzde", "basarisiz_harcama", "yetersiz_bakiye_yuzde",
+                 "bozuk_satir", "bilinmeyen_sonuc", "pencere_disi"):
+        put("sans_spawner_" + alan, sp[alan] if sp is not None else None)
+    put("sans_spawner_harcama_haftalik", G.get("sans_spawner_harcama7"))
+    for sonuc in spawner.SONUCLAR:
+        onek = "sans_spawner_" + sonuc.lower()
+        put(onek + "_adet", sp["sonuclar"][sonuc]["adet"] if sp is not None else None)
+        if sonuc in spawner.UCRET_SONUCLARI:
+            put(onek + "_harcama", sp["sonuclar"][sonuc]["harcama"] if sp is not None else None)
     put("oyun_saati_toplam", V["stats"]["saat"] if V.get("stats") else None)
     put("saatlik_kazanc_tahmin", G["saatlik"])
     put("w_agirlikli", G["w_agirlikli"])
@@ -1305,6 +1376,8 @@ def main(argv=None):
     if a.gun < 1 or a.aktif_gun < 1:
         ap.error("--gun ve --aktif-gun en az 1 olmalı")
     a.simdi = dt.datetime.fromisoformat(a.simdi) if a.simdi else dt.datetime.now().replace(microsecond=0)
+    if a.simdi.utcoffset() is not None:
+        ap.error("--simdi sunucunun saat dilimsiz yerel zamanı olmalı")
     for akis in (sys.stdout, sys.stderr):
         try:
             akis.reconfigure(encoding="utf-8", errors="replace")
